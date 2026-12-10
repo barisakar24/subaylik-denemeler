@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "son": 4,
+ "son": 6,
  "denemeler": [
   {
    "no": 1,
@@ -21,6 +21,16 @@
    "no": 4,
    "tarih": "2026-12-09",
    "yol": "denemeler/4.json"
+  },
+  {
+   "no": 5,
+   "tarih": "2026-12-10",
+   "yol": "denemeler/5.json"
+  },
+  {
+   "no": 6,
+   "tarih": "2026-12-10",
+   "yol": "denemeler/6.json"
   }
  ]
 }
