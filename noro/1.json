@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 1,
+ "tarih": "2026-12-13",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    10,
+    16
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    2,
+    11
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    3,
+    17
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    4,
+    12
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    5,
+    18
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    13,
+    19
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    6,
+    14
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    15,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Hep ya hiç ilkesi ve frekans kodlaması",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nC-016"
+  },
+  {
+   "no": 2,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Gerstmann sendromu ve açısal girus",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nF-018"
+  },
+  {
+   "no": 3,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "İnsula ve tiksinti",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nG-018"
+  },
+  {
+   "no": 4,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Monoküler yoksunluk ve kritik dönem",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nH-003"
+  },
+  {
+   "no": 5,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Melanopsinli retina hücreleri ve melatonin",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nI-005"
+  },
+  {
+   "no": 6,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Hemodinamik yanıt ve gecikme",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nK-003"
+  },
+  {
+   "no": 7,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Sınır bölge (watershed) enfarktı",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nA-024"
+  },
+  {
+   "no": 8,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Yavaş akson taşınımı ve sitoiskelet",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nB-019"
+  },
+  {
+   "no": 9,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Kan-beyin bariyeri ve P-glikoprotein",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nD-010"
+  },
+  {
+   "no": 10,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Fototransdüksiyon ve karanlık akımı",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nE-020"
+  },
+  {
+   "no": 11,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Görsel akımlar: algı için görme ve eylem için görme",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nF-019"
+  },
+  {
+   "no": 12,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Uzun süreli baskılanma (LTD) mekanizması",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nH-009"
+  },
+  {
+   "no": 13,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Korsakoff tablosu",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nJ-013"
+  },
+  {
+   "no": 14,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Anlamsal ve sözdizimsel ihlallerin karşılığı",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nK-019"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Sosyal beyin hipotezi",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nL-020"
+  },
+  {
+   "no": 16,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "İşitme yolunun iki yanlı temsili",
+   "zorluk": 3,
+   "dogru": "C",
+   "soru_id": "nE-025"
+  },
+  {
+   "no": 17,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Prelimbik ve infralimbik korteksin korku ve sönmedeki karşıt rolleri",
+   "zorluk": 3,
+   "dogru": "A",
+   "soru_id": "nG-013"
+  },
+  {
+   "no": 18,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Denetlenebilirlik ve prefrontal koruma",
+   "zorluk": 3,
+   "dogru": "E",
+   "soru_id": "nI-025"
+  },
+  {
+   "no": 19,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Yan medüller sendrom",
+   "zorluk": 3,
+   "dogru": "D",
+   "soru_id": "nJ-025"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Primatlarda trikromasi evrimi",
+   "zorluk": 3,
+   "dogru": "B",
+   "soru_id": "nL-014"
+  }
+ ]
+}
