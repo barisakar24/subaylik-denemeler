@@ -1,0 +1,622 @@
+{
+ "surum": 1,
+ "tur": "pdr",
+ "no": 4,
+ "tarih": "2026-12-13",
+ "soru_sayisi": 50,
+ "sure_dk": 70,
+ "bolumler": [
+  {
+   "alan": "A",
+   "ad": "Psikolojide Temel Kavramlar",
+   "ilk": 1,
+   "son": 8
+  },
+  {
+   "alan": "B",
+   "ad": "Psikolojik Danışma Kuramları",
+   "ilk": 9,
+   "son": 14
+  },
+  {
+   "alan": "C",
+   "ad": "PD İlke ve Teknikleri",
+   "ilk": 15,
+   "son": 21
+  },
+  {
+   "alan": "D",
+   "ad": "Grupla Psikolojik Danışma",
+   "ilk": 22,
+   "son": 27
+  },
+  {
+   "alan": "E",
+   "ad": "Bireyi Tanıma Teknikleri",
+   "ilk": 28,
+   "son": 33
+  },
+  {
+   "alan": "F",
+   "ad": "Mesleki Rehberlik ve Kariyer",
+   "ilk": 34,
+   "son": 38
+  },
+  {
+   "alan": "G",
+   "ad": "Rehberlik Temelleri ve Programlar",
+   "ilk": 39,
+   "son": 41
+  },
+  {
+   "alan": "H",
+   "ad": "Araştırma ve İstatistik",
+   "ilk": 42,
+   "son": 43
+  },
+  {
+   "alan": "I",
+   "ad": "Meslek Etiği ve Yasal Konular",
+   "ilk": 44,
+   "son": 45
+  },
+  {
+   "alan": "J",
+   "ad": "Davranış Bozuklukları ve Özel Eğitim",
+   "ilk": 46,
+   "son": 50
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "alan": "A",
+   "unite": "u05",
+   "unite_ad": "Bellek ve bilgi işleme",
+   "konu": "Anısal ve işlemsel bellek",
+   "zorluk": 1,
+   "dogru": "D",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u05-q04"
+  },
+  {
+   "no": 2,
+   "alan": "A",
+   "unite": "u12",
+   "unite_ad": "Bilişsel gelişim: Piaget ve Vygotsky",
+   "konu": "Korunum",
+   "zorluk": 1,
+   "dogru": "E",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u12-q04"
+  },
+  {
+   "no": 3,
+   "alan": "A",
+   "unite": "u15",
+   "unite_ad": "Bağlanma, özerkleşme, ayrılık kaygısı",
+   "konu": "Güvenli bağlanmanın işlevi",
+   "zorluk": 1,
+   "dogru": "D",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u15-q04"
+  },
+  {
+   "no": 4,
+   "alan": "A",
+   "unite": "u01",
+   "unite_ad": "Psikoloji nedir? Ekoller ve bakış açıları",
+   "konu": "Ekolojik sistem kuramı",
+   "zorluk": 2,
+   "dogru": "E",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u01-q07"
+  },
+  {
+   "no": 5,
+   "alan": "A",
+   "unite": "u06",
+   "unite_ad": "Güdü, duygu ve heyecan",
+   "konu": "Refleks ve içgüdü",
+   "zorluk": 2,
+   "dogru": "A",
+   "kaynak": "ÖABT 2014 · soru 7",
+   "soru_id": "c2014-07"
+  },
+  {
+   "no": 6,
+   "alan": "A",
+   "unite": "u06",
+   "unite_ad": "Güdü, duygu ve heyecan",
+   "konu": "Birincil ve ikincil güdüler",
+   "zorluk": 2,
+   "dogru": "C",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u06-q05"
+  },
+  {
+   "no": 7,
+   "alan": "A",
+   "unite": "u13",
+   "unite_ad": "Kişilik gelişimi: Freud ve Erikson",
+   "konu": "Erikson: üretkenliğe karşı durgunluk",
+   "zorluk": 2,
+   "dogru": "C",
+   "kaynak": "ÖABT 2020 · soru 10",
+   "soru_id": "c2020-10"
+  },
+  {
+   "no": 8,
+   "alan": "A",
+   "unite": "u13",
+   "unite_ad": "Kişilik gelişimi: Freud ve Erikson",
+   "konu": "Marcia: kimlik statüleri",
+   "zorluk": 3,
+   "dogru": "A",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u13-q18"
+  },
+  {
+   "no": 9,
+   "alan": "B",
+   "unite": "u24",
+   "unite_ad": "Gerçeklik terapisi ve seçim kuramı (Glasser)",
+   "konu": "Kuramı tanıma",
+   "zorluk": 1,
+   "dogru": "E",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u24-q01"
+  },
+  {
+   "no": 10,
+   "alan": "B",
+   "unite": "u27",
+   "unite_ad": "Üçüncü dalga terapiler",
+   "konu": "ACT: A-C-T",
+   "zorluk": 1,
+   "dogru": "A",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u27-q04"
+  },
+  {
+   "no": 11,
+   "alan": "B",
+   "unite": "u19",
+   "unite_ad": "Adler ve Neo-Freudcular",
+   "konu": "Adler: yaşam stili tipleri",
+   "zorluk": 2,
+   "dogru": "C",
+   "kaynak": "ÖABT 2016 · soru 8",
+   "soru_id": "c2016-08"
+  },
+  {
+   "no": 12,
+   "alan": "B",
+   "unite": "u22",
+   "unite_ad": "Varoluşçu yaklaşım ve Gestalt",
+   "konu": "Yabancılaşma kavramı",
+   "zorluk": 2,
+   "dogru": "C",
+   "kaynak": "ÖABT 2014 · soru 8",
+   "soru_id": "c2014-08"
+  },
+  {
+   "no": 13,
+   "alan": "B",
+   "unite": "u26",
+   "unite_ad": "Çözüm odaklı ve öyküsel terapi",
+   "konu": "Özgün sonuçlar",
+   "zorluk": 2,
+   "dogru": "D",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u26-q10"
+  },
+  {
+   "no": 14,
+   "alan": "B",
+   "unite": "u28",
+   "unite_ad": "Diğer güncel kuramlar ve eklektik yaklaşım",
+   "konu": "Bağlanma terapisi",
+   "zorluk": 3,
+   "dogru": "C",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u28-q14"
+  },
+  {
+   "no": 15,
+   "alan": "C",
+   "unite": "u29",
+   "unite_ad": "Psikolojik danışma süreci ve ilişki",
+   "konu": "Süreç basamakları: müdahale",
+   "zorluk": 1,
+   "dogru": "D",
+   "kaynak": "ÖABT 2020 · soru 66",
+   "soru_id": "c2020-66"
+  },
+  {
+   "no": 16,
+   "alan": "C",
+   "unite": "u32",
+   "unite_ad": "Etkileme becerileri",
+   "konu": "Yüzleştirme",
+   "zorluk": 1,
+   "dogru": "B",
+   "kaynak": "ÖABT 2015 · soru 42",
+   "soru_id": "c2015-42"
+  },
+  {
+   "no": 17,
+   "alan": "C",
+   "unite": "u33",
+   "unite_ad": "İletişim engelleri ve ben dili",
+   "konu": "Etkin dinleme ve engeller",
+   "zorluk": 1,
+   "dogru": "D",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u33-q03"
+  },
+  {
+   "no": 18,
+   "alan": "C",
+   "unite": "u30",
+   "unite_ad": "Dinleme becerileri",
+   "konu": "Onaylama",
+   "zorluk": 2,
+   "dogru": "B",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u30-q08"
+  },
+  {
+   "no": 19,
+   "alan": "C",
+   "unite": "u33",
+   "unite_ad": "İletişim engelleri ve ben dili",
+   "konu": "Tam mesaj",
+   "zorluk": 2,
+   "dogru": "B",
+   "kaynak": "ÖABT 2019 · soru 46",
+   "soru_id": "c2019-46"
+  },
+  {
+   "no": 20,
+   "alan": "C",
+   "unite": "u34",
+   "unite_ad": "Zor anlar: direnç, kriz, intihar riski",
+   "konu": "Yüksek risk: güvenliği sağlama",
+   "zorluk": 2,
+   "dogru": "A",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u34-q12"
+  },
+  {
+   "no": 21,
+   "alan": "C",
+   "unite": "u32",
+   "unite_ad": "Etkileme becerileri",
+   "konu": "Kendini açmanın ilkeleri",
+   "zorluk": 3,
+   "dogru": "D",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u32-q15"
+  },
+  {
+   "no": 22,
+   "alan": "D",
+   "unite": "u35",
+   "unite_ad": "Grup türleri ve grup amaçları",
+   "konu": "Grubun üstün yanları",
+   "zorluk": 1,
+   "dogru": "D",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u35-q05"
+  },
+  {
+   "no": 23,
+   "alan": "D",
+   "unite": "u36",
+   "unite_ad": "Grup lideri becerileri",
+   "konu": "Oturumu sonlandırma",
+   "zorluk": 1,
+   "dogru": "B",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u36-q02"
+  },
+  {
+   "no": 24,
+   "alan": "D",
+   "unite": "u35",
+   "unite_ad": "Grup türleri ve grup amaçları",
+   "konu": "Grup büyüklüğü ve oturum süresi",
+   "zorluk": 2,
+   "dogru": "A",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u35-q12"
+  },
+  {
+   "no": 25,
+   "alan": "D",
+   "unite": "u36",
+   "unite_ad": "Grup lideri becerileri",
+   "konu": "Grup liderinde karşıt aktarım ve süpervizyon",
+   "zorluk": 2,
+   "dogru": "A",
+   "kaynak": "ÖABT 2020 · soru 42",
+   "soru_id": "c2020-42"
+  },
+  {
+   "no": 26,
+   "alan": "D",
+   "unite": "u38",
+   "unite_ad": "Büyük grup ve sınıf rehberliği",
+   "konu": "Grup rehberliğine uygun konular",
+   "zorluk": 2,
+   "dogru": "C",
+   "kaynak": "ÖABT 2016 · soru 50",
+   "soru_id": "c2016-50"
+  },
+  {
+   "no": 27,
+   "alan": "D",
+   "unite": "u38",
+   "unite_ad": "Büyük grup ve sınıf rehberliği",
+   "konu": "Etkinlik uygulama ilkeleri",
+   "zorluk": 3,
+   "dogru": "A",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u38-q12"
+  },
+  {
+   "no": 28,
+   "alan": "E",
+   "unite": "u41",
+   "unite_ad": "Test dışı teknikler 1: kendini anlatma ve gözlem",
+   "konu": "Anketin avantaj ve sakıncaları",
+   "zorluk": 1,
+   "dogru": "D",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u41-q05"
+  },
+  {
+   "no": 29,
+   "alan": "E",
+   "unite": "u39",
+   "unite_ad": "Ölçmenin temelleri: geçerlik, güvenirlik, puanlar",
+   "konu": "Ölçmenin standart hatası",
+   "zorluk": 2,
+   "dogru": "E",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u39-q10"
+  },
+  {
+   "no": 30,
+   "alan": "E",
+   "unite": "u39",
+   "unite_ad": "Ölçmenin temelleri: geçerlik, güvenirlik, puanlar",
+   "konu": "Test sonuçlarını yorumlama",
+   "zorluk": 2,
+   "dogru": "A",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u39-q15"
+  },
+  {
+   "no": 31,
+   "alan": "E",
+   "unite": "u40",
+   "unite_ad": "Testler: yetenek, başarı, ilgi, kişilik",
+   "konu": "Yetenek-başarı karşılaştırması",
+   "zorluk": 2,
+   "dogru": "C",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u40-q14"
+  },
+  {
+   "no": 32,
+   "alan": "E",
+   "unite": "u42",
+   "unite_ad": "Test dışı teknikler 2: sosyometri ve diğerleri",
+   "konu": "Toplu dosya özellikleri",
+   "zorluk": 2,
+   "dogru": "D",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u42-q09"
+  },
+  {
+   "no": 33,
+   "alan": "E",
+   "unite": "u40",
+   "unite_ad": "Testler: yetenek, başarı, ilgi, kişilik",
+   "konu": "Test seçimi: K-BIT",
+   "zorluk": 3,
+   "dogru": "E",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u40-q18"
+  },
+  {
+   "no": 34,
+   "alan": "F",
+   "unite": "u46",
+   "unite_ad": "Okulda kariyer programı",
+   "konu": "Program basamakları: ihtiyaç belirleme",
+   "zorluk": 1,
+   "dogru": "B",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u46-q05"
+  },
+  {
+   "no": 35,
+   "alan": "F",
+   "unite": "u43",
+   "unite_ad": "Kariyer 1: Temel kavramlar, Parsons ve Holland",
+   "konu": "Roe meslek grupları",
+   "zorluk": 2,
+   "dogru": "A",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u43-q06"
+  },
+  {
+   "no": 36,
+   "alan": "F",
+   "unite": "u44",
+   "unite_ad": "Kariyer 2: Gelişimsel kuramlar",
+   "konu": "Super: kariyer örüntüleri",
+   "zorluk": 2,
+   "dogru": "E",
+   "kaynak": "ÖABT 2018 · soru 35",
+   "soru_id": "c2018-35"
+  },
+  {
+   "no": 37,
+   "alan": "F",
+   "unite": "u44",
+   "unite_ad": "Kariyer 2: Gelişimsel kuramlar",
+   "konu": "Tiedeman-O'Hara: ayarlama dönemi",
+   "zorluk": 3,
+   "dogru": "E",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u44-q15"
+  },
+  {
+   "no": 38,
+   "alan": "F",
+   "unite": "u45",
+   "unite_ad": "Kariyer 3: Öğrenme ve karar odaklı kuramlar",
+   "konu": "Gottfredson: daraltma evreleri",
+   "zorluk": 3,
+   "dogru": "C",
+   "kaynak": "ÖABT 2018 · soru 34",
+   "soru_id": "c2018-34"
+  },
+  {
+   "no": 39,
+   "alan": "G",
+   "unite": "u51",
+   "unite_ad": "Konsültasyon, veli ve öğretmenle çalışma",
+   "konu": "Konsültasyon",
+   "zorluk": 1,
+   "dogru": "B",
+   "kaynak": "ÖABT 2014 · soru 47",
+   "soru_id": "c2014-47"
+  },
+  {
+   "no": 40,
+   "alan": "G",
+   "unite": "u48",
+   "unite_ad": "Rehberlik hizmet modelleri ve türleri",
+   "konu": "Müdahale hizmetleri",
+   "zorluk": 2,
+   "dogru": "A",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u48-q11"
+  },
+  {
+   "no": 41,
+   "alan": "G",
+   "unite": "u49",
+   "unite_ad": "Eğitsel ve kişisel rehberlik; kademeler",
+   "konu": "Bireysel rehberlik ve psikolojik danışma ayrımı",
+   "zorluk": 3,
+   "dogru": "B",
+   "kaynak": "ÖABT 2016 · soru 44",
+   "soru_id": "c2016-44"
+  },
+  {
+   "no": 42,
+   "alan": "H",
+   "unite": "u53",
+   "unite_ad": "Araştırma yöntemleri",
+   "konu": "Kesitsel ve boylamsal desen",
+   "zorluk": 1,
+   "dogru": "B",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u53-q04"
+  },
+  {
+   "no": 43,
+   "alan": "H",
+   "unite": "u54",
+   "unite_ad": "Betimsel istatistik ve program değerlendirme",
+   "konu": "Ki-kare testi",
+   "zorluk": 2,
+   "dogru": "E",
+   "kaynak": "ÖABT 2015 · soru 37",
+   "soru_id": "c2015-37"
+  },
+  {
+   "no": 44,
+   "alan": "I",
+   "unite": "u55",
+   "unite_ad": "Etik ilkeler ve standartlar",
+   "konu": "Etik ilkelerin amaçları",
+   "zorluk": 2,
+   "dogru": "B",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u55-q15"
+  },
+  {
+   "no": 45,
+   "alan": "I",
+   "unite": "u56",
+   "unite_ad": "Etik ikilemler ve yasal yükümlülükler",
+   "konu": "İstismar türleri",
+   "zorluk": 3,
+   "dogru": "E",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u56-q17"
+  },
+  {
+   "no": 46,
+   "alan": "J",
+   "unite": "u61",
+   "unite_ad": "Şizofreni yelpazesi (ZOR)",
+   "konu": "Sanrı türleri: büyüklük sanrısı",
+   "zorluk": 1,
+   "dogru": "C",
+   "kaynak": "ÖABT 2019 · soru 27",
+   "soru_id": "c2019-27"
+  },
+  {
+   "no": 47,
+   "alan": "J",
+   "unite": "u64",
+   "unite_ad": "Nörogelişimsel 1: DEHB, öğrenme ve iletişim (ZOR)",
+   "konu": "ÖÖB: dışlama ölçütleri",
+   "zorluk": 2,
+   "dogru": "C",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u64-q07"
+  },
+  {
+   "no": 48,
+   "alan": "J",
+   "unite": "u60",
+   "unite_ad": "Depresif ve iki uçlu bozukluklar (ZOR)",
+   "konu": "İki uçlu (bipolar) bozukluk",
+   "zorluk": 3,
+   "dogru": "C",
+   "kaynak": "ÖABT 2020 · soru 26",
+   "soru_id": "c2020-26"
+  },
+  {
+   "no": 49,
+   "alan": "J",
+   "unite": "u60",
+   "unite_ad": "Depresif ve iki uçlu bozukluklar (ZOR)",
+   "konu": "Siklotimi - ikiuçlu II ayrımı",
+   "zorluk": 3,
+   "dogru": "B",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u60-q20"
+  },
+  {
+   "no": 50,
+   "alan": "J",
+   "unite": "u62",
+   "unite_ad": "Kişilik bozuklukları (ZOR)",
+   "konu": "Şizoid - çekingen ayrımı",
+   "zorluk": 3,
+   "dogru": "D",
+   "kaynak": "PDR Kampı soru bankası",
+   "soru_id": "u62-q06"
+  }
+ ]
+}
