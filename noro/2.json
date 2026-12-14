@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 2,
+ "tarih": "2026-12-14",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    7
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2,
+    8
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    3,
+    16
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    9,
+    17
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    18
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    19
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    4,
+    12
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    13,
+    20
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    5,
+    14
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    6,
+    15
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Okülomotor sinir felci",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nA-003"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Kinezin ve dinein: akson taşınımının yönü",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nB-001"
+  },
+  {
+   "no": 3,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Miyelinin iletimi hızlandırma mekanizması",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nC-004"
+  },
+  {
+   "no": 4,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Suprakiazmatik çekirdek nakli",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nI-004"
+  },
+  {
+   "no": 5,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Difüzyon ölçümlerinin yorumu",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nK-007"
+  },
+  {
+   "no": 6,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Sesli öğrenme modeli: ötücü kuşlar",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nL-016"
+  },
+  {
+   "no": 7,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Posterior serebral arter enfarktı ve makula korunması",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nA-019"
+  },
+  {
+   "no": 8,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Gs–adenilil siklaz–cAMP–PKA yolu",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nB-006"
+  },
+  {
+   "no": 9,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Kısmi agonistin ortama göre değişen etkisi",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nD-006"
+  },
+  {
+   "no": 10,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Serebellar yarıküre lezyonu bulguları",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nE-009"
+  },
+  {
+   "no": 11,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Yapay şaşılık ve binoküler nöronların kaybı",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nH-020"
+  },
+  {
+   "no": 12,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Annelik bakımı ve glukokortikoid alıcı geninin düzenlenmesi",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nI-015"
+  },
+  {
+   "no": 13,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Nöbet türleri ve EEG karşılıkları",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nJ-010"
+  },
+  {
+   "no": 14,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "tDCS ile TMS'in etki biçimi farkı",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nK-013"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Primat ve kemirgen nöron ölçekleme kuralları",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nL-005"
+  },
+  {
+   "no": 16,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Uzay kenetleme (space clamp) sorunu",
+   "zorluk": 3,
+   "dogru": "E",
+   "soru_id": "nC-026"
+  },
+  {
+   "no": 17,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Geri dönüşsüz antagonizma ve yedek reseptörler",
+   "zorluk": 3,
+   "dogru": "D",
+   "soru_id": "nD-028"
+  },
+  {
+   "no": 18,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Prefrontal gecikme etkinliği ve uzamsal çalışma belleği",
+   "zorluk": 3,
+   "dogru": "B",
+   "soru_id": "nF-013"
+  },
+  {
+   "no": 19,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Orbitofrontal kortekste ekonomik değer kodlaması",
+   "zorluk": 3,
+   "dogru": "C",
+   "soru_id": "nG-026"
+  },
+  {
+   "no": 20,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Parkinson hastalığında belirti öncesi dönem",
+   "zorluk": 3,
+   "dogru": "A",
+   "soru_id": "nJ-022"
+  }
+ ]
+}
