@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 3,
+ "tarih": "2026-12-15",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    7
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2,
+    8
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    9,
+    16
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    3,
+    17
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    4,
+    10
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    11,
+    18
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    5,
+    19
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    6,
+    12
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    13
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    15
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "İletim (kondüksiyon) afazisi lokalizasyonu",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nA-004"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "S4 segmenti: voltaj sensörü",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nB-004"
+  },
+  {
+   "no": 3,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Veziküler monoamin taşıyıcısı ve rezerpin",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nD-015"
+  },
+  {
+   "no": 4,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "İki nokta ayırt etme ve alıcı alan yoğunluğu",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nE-015"
+  },
+  {
+   "no": 5,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Klüver-Bucy sendromu ve amigdala",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nG-001"
+  },
+  {
+   "no": 6,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "NMDA reseptörü: eşzamanlılık dedektörü",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nH-004"
+  },
+  {
+   "no": 7,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Weber sendromu (ventral orta beyin)",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nA-006"
+  },
+  {
+   "no": 8,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "CREB fosforilasyonu ve CRE'ye bağlı yazılım",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nB-024"
+  },
+  {
+   "no": 9,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Post-tetanik potansiyalizasyon",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nC-023"
+  },
+  {
+   "no": 10,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Yansıyan ağrı",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nE-019"
+  },
+  {
+   "no": 11,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Yeniden pekiştirme (reconsolidation)",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nF-010"
+  },
+  {
+   "no": 12,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Kritik dönemin açılmasında GABA ketlemesinin rolü",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nH-019"
+  },
+  {
+   "no": 13,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Deksametazon baskılama testi yorumu",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nI-009"
+  },
+  {
+   "no": 14,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Afazi türlerinin ayrımı",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nJ-015"
+  },
+  {
+   "no": 15,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Çoklu karşılaştırma düzeltmesi",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nK-011"
+  },
+  {
+   "no": 16,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Eşli uyaran kolaylaşması",
+   "zorluk": 3,
+   "dogru": "A",
+   "soru_id": "nC-013"
+  },
+  {
+   "no": 17,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Lityumun hücre içi hedefleri",
+   "zorluk": 3,
+   "dogru": "B",
+   "soru_id": "nD-026"
+  },
+  {
+   "no": 18,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Anlamsal demans ve anterior temporal lob",
+   "zorluk": 3,
+   "dogru": "E",
+   "soru_id": "nF-028"
+  },
+  {
+   "no": 19,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Engelleme (blocking) ve dopamin tahmin hatası",
+   "zorluk": 3,
+   "dogru": "A",
+   "soru_id": "nG-025"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Filogenetik karşılaştırmalı yöntem",
+   "zorluk": 3,
+   "dogru": "C",
+   "soru_id": "nL-025"
+  }
+ ]
+}
