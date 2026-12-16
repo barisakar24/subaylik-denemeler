@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 4,
+ "tarih": "2026-12-16",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    16
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    1,
+    10
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    2,
+    11
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    3,
+    12
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    4,
+    17
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    5,
+    18
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    13,
+    19
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    14,
+    20
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    6,
+    15
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Fleksör çekme ve çapraz ekstansör refleksi",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nE-017"
+  },
+  {
+   "no": 2,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Artikülatuvar baskılama ve fonolojik döngü",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nF-002"
+  },
+  {
+   "no": 3,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Korku koşullanmasında lateral ve merkez amigdala",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nG-003"
+  },
+  {
+   "no": 4,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Nörotrofik hipotez ve gelişimsel nöron ölümü",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nH-015"
+  },
+  {
+   "no": 5,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "HPA ekseni basamakları",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nI-001"
+  },
+  {
+   "no": 6,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Zebra balığı larvası ve tüm beyin görüntüleme",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nL-017"
+  },
+  {
+   "no": 7,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Gq–PLC–IP3/DAG yolu",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nB-007"
+  },
+  {
+   "no": 8,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "GHK denklemi ve göreli geçirgenlik",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nC-005"
+  },
+  {
+   "no": 9,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Trisiklik antidepresanların yan etki profili",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nD-020"
+  },
+  {
+   "no": 10,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Spinal merkezi örüntü üreteci",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nE-024"
+  },
+  {
+   "no": 11,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Agrafisiz aleksi (saf aleksi)",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nF-020"
+  },
+  {
+   "no": 12,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Korkunun sönmesi, yenilenme ve kendiliğinden geri gelme",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nG-008"
+  },
+  {
+   "no": 13,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Obsesif kompulsif bozuklukta devre modeli",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nJ-017"
+  },
+  {
+   "no": 14,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Çıkarma mantığı ve saf ekleme varsayımı",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nK-009"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Kuşlarda nidopallium kaudolaterale",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nL-007"
+  },
+  {
+   "no": 16,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Siringomiyeli ve ön beyaz komissür",
+   "zorluk": 3,
+   "dogru": "D",
+   "soru_id": "nA-026"
+  },
+  {
+   "no": 17,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Sinaptik etiketleme ve protein yakalama",
+   "zorluk": 3,
+   "dogru": "E",
+   "soru_id": "nH-011"
+  },
+  {
+   "no": 18,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Kortizol yanıtını belirleyen görev özellikleri",
+   "zorluk": 3,
+   "dogru": "A",
+   "soru_id": "nI-021"
+  },
+  {
+   "no": 19,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Demiyelinizasyonda iletim ve ısı duyarlılığı",
+   "zorluk": 3,
+   "dogru": "C",
+   "soru_id": "nJ-024"
+  },
+  {
+   "no": 20,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Seçim sonrası korelasyonların şişmesi",
+   "zorluk": 3,
+   "dogru": "A",
+   "soru_id": "nK-022"
+  }
+ ]
+}
