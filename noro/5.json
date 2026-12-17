@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 5,
+ "tarih": "2026-12-17",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    7
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2,
+    8
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    3,
+    9
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    10,
+    16
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    12
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    4
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    5
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    13,
+    17
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    6,
+    18
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    14,
+    19
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    15,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Hipoglossal sinir lezyonu",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nA-018"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Nissl maddesi ve nöronda protein sentezi",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nB-017"
+  },
+  {
+   "no": 3,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Mutlak ve göreli refrakter dönem",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nC-003"
+  },
+  {
+   "no": 4,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Grelin ve arkuat NPY/AgRP nöronları",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nG-015"
+  },
+  {
+   "no": 5,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Londra taksi şoförleri ve hipokampal yapısal plastisite",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nH-016"
+  },
+  {
+   "no": 6,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Parkinson hastalığının patolojisi",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nJ-003"
+  },
+  {
+   "no": 7,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Horner sendromu ve sempatik yol",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nA-010"
+  },
+  {
+   "no": 8,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Erken anlık genler (IEG) ve c-fos",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nB-009"
+  },
+  {
+   "no": 9,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Uzunluk sabiti (λ)",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nC-007"
+  },
+  {
+   "no": 10,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "SSRI etkisinin gecikmesi ve otoreseptör duyarsızlaşması",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nD-019"
+  },
+  {
+   "no": 11,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "T1R tat reseptörleri: tatlı ve umami",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nE-022"
+  },
+  {
+   "no": 12,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Izgara hücreleri ve yer hücreleri",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nF-008"
+  },
+  {
+   "no": 13,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Tarla faresi türlerinde alıcı dağılımı ve eş bağı",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nI-018"
+  },
+  {
+   "no": 14,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Ters çıkarım sorunu",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nK-012"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Kafadanbacaklı ve omurgalı gözü: analoji",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nL-010"
+  },
+  {
+   "no": 16,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Etkinlik ile güç ayrımı",
+   "zorluk": 3,
+   "dogru": "E",
+   "soru_id": "nD-013"
+  },
+  {
+   "no": 17,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "İkiz tasarımıyla hipokampus hacminin yorumu",
+   "zorluk": 3,
+   "dogru": "B",
+   "soru_id": "nI-023"
+  },
+  {
+   "no": 18,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Yineleme uzunluğu ve başlangıç yaşı",
+   "zorluk": 3,
+   "dogru": "A",
+   "soru_id": "nJ-023"
+  },
+  {
+   "no": 19,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Anlamlılık ile etki büyüklüğünün ayrımı",
+   "zorluk": 3,
+   "dogru": "D",
+   "soru_id": "nK-025"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Dorsal ventriküler sırtın homolojisi tartışması",
+   "zorluk": 3,
+   "dogru": "C",
+   "soru_id": "nL-013"
+  }
+ ]
+}
