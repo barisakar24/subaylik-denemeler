@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 6,
+ "tarih": "2026-12-18",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    7,
+    16
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    1,
+    17
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    8,
+    18
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    2,
+    9
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    3,
+    19
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    4,
+    10
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    5,
+    11
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    6,
+    12
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    13
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    20
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    15
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "İyonotropik ve metabotropik reseptör hız farkı",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nB-003"
+  },
+  {
+   "no": 2,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "L-DOPA ile karbidopa birlikteliği",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nD-004"
+  },
+  {
+   "no": 3,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Optik kiazma basısı",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nE-018"
+  },
+  {
+   "no": 4,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Prozopagnozi ve fusiform girus",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nF-015"
+  },
+  {
+   "no": 5,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Duygu kuramları: iki etmen kuramı",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nG-016"
+  },
+  {
+   "no": 6,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Sinaptik budama ve bölgesel olgunlaşma zamanlaması",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nH-018"
+  },
+  {
+   "no": 7,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Anterior serebral arter enfarktı",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nA-007"
+  },
+  {
+   "no": 8,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Zaman sabiti ve zamansal toplama",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nC-008"
+  },
+  {
+   "no": 9,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Yarışmalı antagonistin doz-yanıt eğrisine etkisi",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nD-005"
+  },
+  {
+   "no": 10,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Zihin kuramı: yanlış inanç ve temporoparietal bileşke",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nF-023"
+  },
+  {
+   "no": 11,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Bağlamsal korku ve hipokampusun zamanla sınırlı rolü",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nG-020"
+  },
+  {
+   "no": 12,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Erken körlükte çapraz kipli plastisite",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nH-022"
+  },
+  {
+   "no": 13,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Stres altında bellek sisteminin kayması",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nI-013"
+  },
+  {
+   "no": 14,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Dalma nöbetlerinde talamokortikal döngü",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nJ-016"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Radyal birim hipotezi",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "nL-008"
+  },
+  {
+   "no": 16,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Medial longitudinal fasikül ve internükleer oftalmopleji",
+   "zorluk": 3,
+   "dogru": "D",
+   "soru_id": "nA-012"
+  },
+  {
+   "no": 17,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Sinaptotagmin-1 ve senkron salınım",
+   "zorluk": 3,
+   "dogru": "C",
+   "soru_id": "nB-011"
+  },
+  {
+   "no": 18,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Akomodasyon ve Na+ inaktivasyonu",
+   "zorluk": 3,
+   "dogru": "E",
+   "soru_id": "nC-028"
+  },
+  {
+   "no": 19,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Subtalamik çekirdek lezyonu ve hemiballismus",
+   "zorluk": 3,
+   "dogru": "B",
+   "soru_id": "nE-011"
+  },
+  {
+   "no": 20,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Çift daldırma ve döngüsel çözümleme",
+   "zorluk": 3,
+   "dogru": "A",
+   "soru_id": "nK-021"
+  }
+ ]
+}
