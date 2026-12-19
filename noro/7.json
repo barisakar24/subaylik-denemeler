@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 7,
+ "tarih": "2026-12-19",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    3
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    4,
+    5
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    6,
+    7
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    8,
+    9
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    10,
+    11
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    12,
+    13
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    14,
+    15
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    16
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    17,
+    18
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    19,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Broca alanı",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nA-518"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Nörotransmitter kavramı",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nB-510"
+  },
+  {
+   "no": 3,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Mutlak refrakter dönem",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nC-509"
+  },
+  {
+   "no": 4,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Asetilkolin ve kas",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nD-505"
+  },
+  {
+   "no": 5,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Alkolün kısa süreli etkileri",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nD-512"
+  },
+  {
+   "no": 6,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Koku ve talamus",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nE-515"
+  },
+  {
+   "no": 7,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Birincil motor korteks",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nE-519"
+  },
+  {
+   "no": 8,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "H.M. vakası",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nF-502"
+  },
+  {
+   "no": 9,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Yürütücü işlevler",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nF-507"
+  },
+  {
+   "no": 10,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "James-Lange kuramı",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nG-519"
+  },
+  {
+   "no": 11,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "İnsula ve tiksinti",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nG-524"
+  },
+  {
+   "no": 12,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Zenginleştirilmiş çevre",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nH-508"
+  },
+  {
+   "no": 13,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Miyelinleşmenin süresi",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nH-510"
+  },
+  {
+   "no": 14,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "HPA ekseninin bileşenleri",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nI-504"
+  },
+  {
+   "no": 15,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Savaş-kaç tepkisinin belirtileri",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nI-506"
+  },
+  {
+   "no": 16,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Parkinson ve dopamin",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nJ-501"
+  },
+  {
+   "no": 17,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Yapısal MRI",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nK-506"
+  },
+  {
+   "no": 18,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Yanlılığı azaltma",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nK-520"
+  },
+  {
+   "no": 19,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Kuşlarda şarkı öğrenimi",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nL-511"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Korteks kıvrımlarının işlevi",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nL-514"
+  }
+ ]
+}
