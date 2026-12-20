@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "tur": "pdr",
- "son": 10,
+ "son": 11,
  "denemeler": [
   {
    "no": 1,
@@ -52,6 +52,11 @@
    "no": 10,
    "tarih": "2026-12-19",
    "yol": "pdr/10.json"
+  },
+  {
+   "no": 11,
+   "tarih": "2026-12-20",
+   "yol": "pdr/11.json"
   }
  ]
 }
