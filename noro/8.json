@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 8,
+ "tarih": "2026-12-20",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    2
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    3,
+    4
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    5,
+    6
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    10,
+    11
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    12,
+    13
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    14,
+    15
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    16
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    17,
+    18
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    19,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Beyincik ve denge",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nA-505"
+  },
+  {
+   "no": 2,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "MSS ve ÇSS ayrımı",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nA-511"
+  },
+  {
+   "no": 3,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Uyarıcı nörotransmitter",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nB-512"
+  },
+  {
+   "no": 4,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Nöronda sinyalin yönü",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nB-518"
+  },
+  {
+   "no": 5,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Repolarizasyonda K+ çıkışı",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nC-505"
+  },
+  {
+   "no": 6,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Aksiyon potansiyelinin başladığı yer",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nC-516"
+  },
+  {
+   "no": 7,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Geri alım",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nD-510"
+  },
+  {
+   "no": 8,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "İstemli hareket ve refleks ayrımı",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nE-518"
+  },
+  {
+   "no": 9,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Kör görme",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nF-522"
+  },
+  {
+   "no": 10,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Ventral tegmental alan",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nG-506"
+  },
+  {
+   "no": 11,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Temel duygular",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nG-521"
+  },
+  {
+   "no": 12,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "LTP ve öğrenme",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nH-507"
+  },
+  {
+   "no": 13,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Apoptoz",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nH-517"
+  },
+  {
+   "no": 14,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Kortizolde negatif geri bildirim",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nI-521"
+  },
+  {
+   "no": 15,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Genel uyum sendromu",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nI-522"
+  },
+  {
+   "no": 16,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Alzheimer ve bellek",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nJ-502"
+  },
+  {
+   "no": 17,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Çift kör desen",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nK-513"
+  },
+  {
+   "no": 18,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "DTI ve ak madde",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nK-518"
+  },
+  {
+   "no": 19,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Mutlak beyin büyüklüğü",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nL-504"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Meyve sineği modeli",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nL-506"
+  }
+ ]
+}
