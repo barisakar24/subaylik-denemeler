@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 9,
+ "tarih": "2026-12-21",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    2
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    3,
+    4
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    5,
+    6
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    7,
+    8
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    9,
+    10
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    11,
+    12
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    13
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    15
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    16
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    17,
+    18
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    19,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Talamus ve duyusal aktarım",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nA-507"
+  },
+  {
+   "no": 2,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Ventriküller ve BOS",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nA-513"
+  },
+  {
+   "no": 3,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Akson ucu",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nB-502"
+  },
+  {
+   "no": 4,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Reseptör kavramı",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nB-509"
+  },
+  {
+   "no": 5,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Dinlenim potansiyeli",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nC-501"
+  },
+  {
+   "no": 6,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Elektriksel sinaps",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nC-512"
+  },
+  {
+   "no": 7,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Glutamat: başlıca uyarıcı",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nD-504"
+  },
+  {
+   "no": 8,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Yoksunluk",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nD-517"
+  },
+  {
+   "no": 9,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Kör nokta",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nE-501"
+  },
+  {
+   "no": 10,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Hareketin çapraz kontrolü",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nE-520"
+  },
+  {
+   "no": 11,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Ayrık beyin",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nF-512"
+  },
+  {
+   "no": 12,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Yarımküre farkları ve mitler",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nF-523"
+  },
+  {
+   "no": 13,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Leptin ve tokluk",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nG-509"
+  },
+  {
+   "no": 14,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Folik asit ve nöral tüp",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nH-509"
+  },
+  {
+   "no": 15,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Işık ve biyolojik saatin ayarı",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nI-513"
+  },
+  {
+   "no": 16,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Şizofrenide halüsinasyon",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nJ-507"
+  },
+  {
+   "no": 17,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "PET'in ölçüm temeli",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nK-515"
+  },
+  {
+   "no": 18,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Nörogörüntüleme yöntemi olmayan",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nK-521"
+  },
+  {
+   "no": 19,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Prefrontal korteks ve insan",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nL-502"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Aplysia ve basit öğrenme",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nL-510"
+  }
+ ]
+}
