@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 10,
+ "tarih": "2026-12-22",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2,
+    3
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    4,
+    5
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    6,
+    7
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    8,
+    9
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    10,
+    11
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    12,
+    13
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    14,
+    15
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    16,
+    17
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    18
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    19
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Oksipital lob ve görme",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nA-502"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Astrositin görevleri",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nB-505"
+  },
+  {
+   "no": 3,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Mikroglia",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nB-517"
+  },
+  {
+   "no": 4,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "IPSP'nin etkisi",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nC-514"
+  },
+  {
+   "no": 5,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Kimyasal sinapsın aşamaları",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nC-518"
+  },
+  {
+   "no": 6,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "GABA: başlıca ketleyici",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nD-503"
+  },
+  {
+   "no": 7,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Kan-beyin bariyeri",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nD-515"
+  },
+  {
+   "no": 8,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Konilerin özellikleri",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nE-502"
+  },
+  {
+   "no": 9,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Denge: yarım daire kanalları",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nE-508"
+  },
+  {
+   "no": 10,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Broca alanı",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nF-509"
+  },
+  {
+   "no": 11,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Dikkatsizlik körlüğü",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nF-514"
+  },
+  {
+   "no": 12,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Sönme",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nG-503"
+  },
+  {
+   "no": 13,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Hipotalamus-hipofiz bağlantısı",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nG-510"
+  },
+  {
+   "no": 14,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Nöral tüpün oluşturduğu yapılar",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nH-511"
+  },
+  {
+   "no": 15,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Nöroplastisite örnekleri",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nH-512"
+  },
+  {
+   "no": 16,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Sempatik sinir sistemi",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nI-507"
+  },
+  {
+   "no": 17,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Hipertiroidi belirtileri",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nI-516"
+  },
+  {
+   "no": 18,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "DEHB belirtileri",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nJ-508"
+  },
+  {
+   "no": 19,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Korelasyon ve nedensellik",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nK-510"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Zebra balığı modeli",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nL-507"
+  }
+ ]
+}
