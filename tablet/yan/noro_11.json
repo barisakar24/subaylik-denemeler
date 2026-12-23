@@ -405,7 +405,35 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), sinaptik iletim ve ödül bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Sinir-kas kavşağında iletim**dir; iskelet kasını kasan sinyal dopaminle değil, kas tipi nikotinik reseptörlere bağlanan asetilkolinle iletilir.\n\n### Neden böyle?\nDopamin, birkaç ana yolakla işlev gören bir katekolamindir (tirozinden sentezlenen monoamin grubu). **Nigrostriatal yolak** substantia nigra pars compacta'dan striatuma uzanır ve bazal gangliyonlardaki doğrudan ve dolaylı devreleri D1 ve D2 reseptörleri üzerinden ayarlayarak hareketin başlatılmasını kolaylaştırır. **Mezolimbik yolak** ventral tegmental alandan (VTA) nükleus akumbense uzanır ve motivasyon, ödüle yönelme ve pekiştirmeli öğrenmede (davranışın sonuçlarına göre ayarlanması) rol oynar.\n\nSinir-kas kavşağı ise bambaşka bir sistemdir. Omurilikteki alfa motor nöronlar, kas lifine asetilkolin (ACh) salar. ACh, ligand kapılı iyon kanalı olan kas tipi nikotinik reseptörlere bağlanır, son plak potansiyeli oluşur ve kasılma başlar. Miyastenia gravis (bu reseptörlere karşı otoantikor gelişen hastalık) ve kürar zehirlenmesi bu yüzden kas güçsüzlüğüne yol açar; dopaminle ilgileri yoktur.\n\nParkinson hastalığındaki hareket bozukluğu ise dopaminin kası doğrudan uyarmasından değil, beyinde hareket *seçimi ve başlatılması* devresinin bozulmasından kaynaklanır. Kas ve motor nöron sağlamdır, eksik olan merkezî düzenlemedir.\n\n### Çeldiriciler neden yanlış?\n- **Ödülden öğrenme:** Dopamin nöronları ödül tahmin hatasını (beklenen ile alınan ödül arasındaki fark) kodlar ve öğrenme sinyali işlevi görür.\n- **Ödül ve haz duygusu:** Ders kitaplarında dopaminin işlevleri arasında sayılır. Güncel görüşe göre dopamin hazzın kendisinden (\"liking\") çok istemeyi (\"wanting\") taşır; yine de ödül sisteminin merkezindedir.\n- **Motivasyon:** Mezolimbik dopamin, bir hedef için çaba harcama isteğini ve teşvik belirginliğini (uyaranın çekici ve dikkat çekici hâle gelmesi) düzenler.\n- **Hareketlerin başlatılması ve kontrolü:** Nigrostriatal dopamin kaybı Parkinson'un bradikinezisini (hareket yavaşlığı) açıklar.\n\n### Araştırmalardan\nSchultz, Dayan ve Montague, maymunlarda dopamin nöronlarının beklenmedik ödüle patlama yaptığını gösterdi. Ödül öngörülebilir hâle geldikçe bu yanıt, ödülü haber veren ipucuna kayıyordu. Beklenen ödül gelmediğinde ise ateşleme baskılanıyordu. Bu bulgu, dopamini zamansal fark öğrenmesindeki tahmin hatası sinyaline bağladı [1]. Berridge ve Robinson, dopamini tüketen sıçanlarda tat kaynaklı haz tepkilerinin korunduğunu, ancak ödül için çabanın azaldığını göstererek \"teşvik belirginliği\" kuramını geliştirdi [2].\n\n### Akılda kalsın\nDopamin şirketin yöneticisidir; neyin istendiğine ve hangi hareketin başlatılacağına karar verir. Kası kasan işçinin elindeki alet ise asetilkolindir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Schultz, Dayan ve Montague",
+      "yil": 1997,
+      "baslik": "A Neural Substrate of Prediction and Reward",
+      "dergi": "Science",
+      "doi": "10.1126/science.275.5306.1593",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Berridge ve Robinson",
+      "yil": 1998,
+      "baslik": "What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?",
+      "dergi": "Brain Research Reviews",
+      "doi": "10.1016/s0165-0173(98)00019-8",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-23",
+    "token": [
+     1185,
+     2173
+    ]
+   }
   },
   {
    "no": 4,
@@ -2209,7 +2237,44 @@
    },
    "kaynak": "Rosenzweig ve Bennett (1996), Behavioural Brain Research 78:57-65; Kempermann, Kuhn ve Gage (1997), Nature 386:493-495",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık C'dir: Deney yalnızca sütten yeni kesilmiş sıçanları içerdiği için yetişkin beyinde etkinin oluşmadığı sonucu bu verilerden çıkarılamaz. Üstelik sonraki çalışmalar yetişkinlerde de yapısal değişim olduğunu göstermiştir.\n\n### Neden böyle?\nZenginleştirilmiş çevre (enriched environment; nesneler, tüneller ve koşu tekerleğiyle sürekli yenilenen karmaşık bir kafes), Berkeley grubunun 1960'lardan itibaren yürüttüğü deneylerin merkezindedir. Bu ortamda büyüyen sıçanlarda korteks daha kalın ve ağırdır. Ağırlık artışının önemli bir bölümü yeni nöronlardan değil, nöropilden (nöron gövdeleri arasındaki dendrit, akson, glia uzantısı ve sinapslardan oluşan ağ) kaynaklanır. Bu ağda dendrit dallanması artar, dendrit dikenleri (çoğu uyarıcı sinapsı taşıyan küçük çıkıntılar) çoğalır, glia ve kılcal damar desteği de genişler.\n\nBu tablo, deneyime bağımlı plastisitenin (deneyimin sinaptik bağlantıları yeniden biçimlendirmesi) somut bir kanıtıdır. Greenough, bu süreci deneyim-beklenen ve deneyime-bağımlı plastisite olarak ikiye ayırmıştır. Deneyim-beklenen plastisite, türün her bireyinin karşılaşacağı uyaranlara göre ayarlanmış kritik dönemlerle ilişkilidir. Deneyime-bağımlı plastisite ise bireye özgü öğrenmeyle yaşam boyu sürer. Zenginleştirme etkileri büyük ölçüde ikinci türe girer. Bu nedenle etkinin yaşla sınırlı olması beklenmez. Nitekim yetişkin, hatta yaşlı hayvanlarda da kortikal değişimler ve hipokampusta nörogenez artışı bildirilmiştir.\n\n### Çeldiriciler neden yanlış?\n- **Deneyim, dendrit ve sinaps düzeyinde yapısal değişikliklere yol açabilir:** Dendrit dallanması ve diken artışı bu sonucu doğrudan destekler.\n- **Kortikal ağırlık artışı kısmen nöropil büyümesinden kaynaklanabilir:** Nöron başına dallanmanın artması, ağırlığın nöron sayısından çok bağlantı dokusundan geldiğine işaret eder.\n- **Çevresel uyarım, öğrenme performansını olumlu yönde etkileyebilir:** Labirent öğrenmesindeki üstünlük bunu gösterir.\n- **Etkinin bir bölümü, sosyal birliktelikten bağımsız olarak ortaya çıkar:** Gruplar hâlinde standart kafes koşulu sosyal etkiyi denetler. Zenginleştirilmiş grubun bu gruptan da üstün olması, fazladan etkinin nesne ve uzam karmaşıklığından geldiğini gösterir.\n\n### Araştırmalardan\nGreenough ve Volkmar, karmaşık ortamda büyütülen sıçanların görsel korteks piramidal nöronlarında dendrit dallanmasının belirgin biçimde arttığını Golgi boyamasıyla gösterdi [1]. Rosenzweig ve Bennett, onlarca yıllık bulguları derleyerek kortikal ağırlık, kalınlık ve sinaptik değişimlerin farklı yaşlarda, yetişkinlikte de ortaya çıktığını özetledi [2]. Kempermann, Kuhn ve Gage ise zenginleştirilmiş ortamda yaşayan yetişkin farelerin dentat girusunda yeni nöronların hayatta kalmasının arttığını ve hipokampal nöron sayısının yükseldiğini buldu [3].\n\n### Akılda kalsın\nBeyin bir kez dökülüp donan bir heykel değil, ömür boyu budanan ve yeniden filizlenen bir bahçedir. Oyuncaklı kafes gençte de yetişkinde de dendritleri gürleştirir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Greenough ve Volkmar",
+      "yil": 1973,
+      "baslik": "Pattern of dendritic branching in occipital cortex of rats reared in complex environments",
+      "dergi": "Experimental Neurology",
+      "doi": "10.1016/0014-4886(73)90090-3",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Rosenzweig ve Bennett",
+      "yil": 1996,
+      "baslik": "Psychobiology of plasticity: effects of training and experience on brain and behavior",
+      "dergi": "Behavioural Brain Research",
+      "doi": "10.1016/0166-4328(95)00216-2",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Kempermann ve ark.",
+      "yil": 1997,
+      "baslik": "More hippocampal neurons in adult mice living in an enriched environment",
+      "dergi": "Nature",
+      "doi": "10.1038/386493a0",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-23",
+    "token": [
+     1781,
+     2402
+    ]
+   }
   },
   {
    "no": 18,
