@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 1,
+ "tarih": "2026-12-23",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    1,
+    8
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    2,
+    9
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    3,
+    10
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    4
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    5
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    12
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    13
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    15
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    7
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "noro",
+   "konu": "DEHB – katekolamin hipotezi",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pA-017"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "tedavi",
+   "konu": "Şizofreni – akut alevlenmede ilk basamak ilaç sınıfı",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pB-022"
+  },
+  {
+   "no": 3,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Manik epizod süre eşiği",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pC-011"
+  },
+  {
+   "no": 4,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Yıkıcı duygudurum düzenleyememe bozukluğu",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pD-004"
+  },
+  {
+   "no": 5,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "vaka",
+   "konu": "Yaygın kaygı bozukluğu – tipik vaka",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pE-002"
+  },
+  {
+   "no": 6,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "Biriktiricilik bozukluğu, aşırı edinmeyle",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pF-003"
+  },
+  {
+   "no": 7,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "noro",
+   "konu": "Tourette – kortiko-striato-talamo-kortikal devre",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pL-017"
+  },
+  {
+   "no": 8,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "vaka",
+   "konu": "Zihinsel yetiyitimi – ağırlık düzeyinin uyum işlevine göre belirlenmesi",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pA-006"
+  },
+  {
+   "no": 9,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Sanrısal bozukluk – tanıyla bağdaşmayan özellik",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pB-014"
+  },
+  {
+   "no": 10,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "Hızlı döngülü bipolar I",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pC-008"
+  },
+  {
+   "no": 11,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Dissosiyatif kimlik bozukluğu – psikoz ayrımı",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pG-006"
+  },
+  {
+   "no": 12,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "vaka",
+   "konu": "REM uyku davranış bozukluğu – rüyayı canlandırma",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pH-008"
+  },
+  {
+   "no": 13,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Erken remisyon belirleyicisi süresi",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pI-014"
+  },
+  {
+   "no": 14,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "ayirici",
+   "konu": "Gerstmann sendromu bileşenleri",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pJ-015"
+  },
+  {
+   "no": 15,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "noro",
+   "konu": "Dürtüsel saldırganlık – serotonerjik işlev düşüklüğü",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pK-019"
+  }
+ ]
+}
