@@ -1381,7 +1381,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), epilepsi konusu",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Nöronların aşırı ve eşzamanlı ateşlenmesi**dir. Epileptik nöbet, bir nöron topluluğunun anormal derecede yoğun ve senkron elektriksel boşalımının geçici klinik yansımasıdır.\n\n### Neden böyle?\nUluslararası Epilepsi ile Mücadele Ligi (ILAE), epileptik nöbeti beyindeki anormal, aşırı ya da senkron nöronal etkinliğe bağlı geçici belirti ve bulgular olarak tanımlar. Sağlıklı kortekste uyarılma (glutamat aracılı) ile ketlenme (GABA aracılı) arasında ince bir denge vardır. Bu denge uyarılma lehine bozulduğunda, örneğin iyon kanalı mutasyonları (kanalopatiler), GABAerjik ara nöron kaybı ya da sklerozla, nöronlar birbirini ardı ardına tetikler.\n\nHücre düzeyindeki imza, paroksismal depolarizasyon kayması (PDS) denen olaydır: uzun süren, büyük bir depolarizasyonun üzerine binen aksiyon potansiyeli patlamaları. Binlerce nöronda eşzamanlı PDS, EEG'de interiktal diken olarak görülür. Ketleyici çevre çökünce etkinlik yayılır ve nöbet başlar. Belirtiler etkinliğin yerine göre değişir. Motor kortekste kasılmalar, temporal lobda déjà vu ya da otomatizmler, talamokortikal ağlarda ise absans (kısa bilinç dalmaları) görülür. Fokal başlangıçlı nöbet iki hemisfere yayılırsa iki taraflı tonik-klonik nöbete dönüşebilir.\n\nKlinik açıdan epilepsi bir DSM-5-TR tanısı değil, nörolojik bir hastalıktır. Ayırıcı tanıda DSM-5-TR'deki işlevsel nörolojik belirti bozukluğu (dönüşüm bozukluğu), \"nöbetler ya da ataklar ile\" belirleyicisiyle önem taşır. Bu tabloda psikojenik non-epileptik nöbetler görülür, ancak EEG'de epileptiform boşalım yoktur. Altın standart video-EEG izlemidir.\n\n### Çeldiriciler neden yanlış?\n- **Beyne giden kan akışının tıkanması:** Bu, iskemik inmenin mekanizmasıdır. İnme epilepsiye yol açabilir (inme sonrası epilepsi) ama nöbetin kendisi elektriksel bir olaydır.\n- **Aksonlardaki miyelinin yıkılması:** Bu, multipl skleroz gibi demiyelinizan hastalıkların temelidir ve sonucu iletimin yavaşlamasıdır.\n- **Beyin zarlarının iltihabı:** Bu tablo menenjittir. Nöbeti tetikleyebilir ama nöbetin tanımı değildir.\n- **Dopamin üreten nöronların kaybı:** Bu, Parkinson hastalığında substantia nigra'daki dejenerasyondur.\n\n### Araştırmalardan\nMatsumoto ve Ajmone Marsan, deneysel epilepsi modellerinde hücre içi kayıtlarla interiktal dikenlerin altında yatan paroksismal depolarizasyon kaymasını tanımladı [1]. Fisher ve arkadaşları ILAE adına nöbeti aşırı ya da senkron nöronal etkinlik olarak tanımladı ve epilepsiyi nöbet üretmeye kalıcı yatkınlık olarak kavramsallaştırdı [2]. 2014'teki pratik tanıma göre epilepsi şu durumlardan biriyle konur [3]:\n- 24 saatten fazla arayla iki provoke olmamış nöbet,\n- tek nöbet ile birlikte yüksek yineleme riski,\n- bir epilepsi sendromu tanısı.\n\n### Akılda kalsın\nBeyin bir orkestraysa epileptik nöbet, şefin (ketlenmenin) sahneden çekildiği ve tüm çalgıların aynı anda en yüksek sesle çaldığı andır. İnme ise orkestranın elektriğinin kesilmesidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Matsumoto ve Ajmone Marsan",
+      "yil": 1964,
+      "baslik": "Cortical cellular phenomena in experimental epilepsy: Interictal manifestations",
+      "dergi": "Experimental Neurology",
+      "doi": "10.1016/0014-4886(64)90025-1",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Fisher ve ark.",
+      "yil": 2005,
+      "baslik": "Epileptic Seizures and Epilepsy: Definitions Proposed by the International League Against Epilepsy (ILAE) and the International Bureau for Epilepsy (IBE)",
+      "dergi": "Epilepsia",
+      "doi": "10.1111/j.0013-9580.2005.66104.x",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Fisher ve ark.",
+      "yil": 2014,
+      "baslik": "ILAE Official Report: A practical clinical definition of epilepsy",
+      "dergi": "Epilepsia",
+      "doi": "10.1111/epi.12550",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-23",
+    "token": [
+     1208,
+     2425
+    ]
+   }
   },
   {
    "no": 11,
