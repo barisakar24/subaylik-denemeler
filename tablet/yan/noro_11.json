@@ -542,7 +542,44 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), işitme sistemi bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Tüy hücreleri'dir: Korti organındaki bu mekanoreseptörler, koklea sıvısındaki titreşimi elektriksel sinyale çeviren işitmenin asıl duyu hücreleridir.\n\n### Neden böyle?\nSes dalgası orta kulak kemikçikleriyle oval pencereye iletilir ve koklea içindeki sıvıda basınç dalgası oluşturur. Bu dalga baziler zarı (Korti organının üzerinde durduğu esnek zar) titreştirir. Zar tabandan tepeye doğru giderek genişler ve esner; bu nedenle yüksek frekanslar tabanda, alçak frekanslar tepede en büyük titreşimi yaratır. Bu düzene tonotopi (frekansların uzaysal haritası) denir.\n\nTüy hücrelerinin tepesinde merdiven gibi dizilmiş stereosiller (aktin iskeletli sert çıkıntılar) bulunur. Bu yapılar tektoryal zara göre kaydığında stereosilleri birbirine bağlayan uç bağlantıları (tip links) gerilir ve mekanoelektrik transdüksiyon kanalları açılır. Potasyumdan zengin endolenften (skala media sıvısı) hücreye K+ girer ve hücre depolarize olur. Ardından voltaj kapılı Ca2+ kanalları açılır, hücre glutamat salar ve spiral ganglion nöronları uyarılır. Ters yöndeki eğilme ise kanalları kapatır.\n\nİki alt tür vardır. Yaklaşık 3.500 iç tüy hücresi afferent bilginin büyük kısmını işitme sinirine taşır. Yaklaşık 12.000 dış tüy hücresi ise prestin proteini sayesinde boy değiştirir ve koklear amplifikatör olarak çalışır: duyarlılığı ve frekans seçiciliğini artırır. Memelilerde tüy hücreleri yenilenmez. Bu yüzden gürültü ve ototoksik ilaçların yol açtığı hasar kalıcı sensörinöral işitme kaybına dönüşebilir.\n\n### Çeldiriciler neden yanlış?\n- **Çubuk hücreleri:** Retinadaki fotoreseptörlerdir; loş ışıkta görmeye aracılık eder.\n- **Koku reseptörleri:** Koku epitelindeki kemoreseptör nöronlardır; molekülleri algılar ve yenilenebilirler.\n- **Purkinje hücreleri:** Beyincik korteksinin GABAerjik çıkış nöronlarıdır; duyu reseptörü değildir.\n- **Schwann hücreleri:** Periferik sinir sisteminde miyelin üreten glia hücreleridir. Kokleada sesi algılamazlar; vestibüler schwannoma ise bu hücrelerden köken alan bir tümördür.\n\n### Araştırmalardan\nHudspeth ve Corey, stereosil demetini mikroiğneyle kontrollü biçimde iterek transdüksiyonun yöne duyarlı olduğunu gösterdi: en uzun sterosile doğru eğilme hücreyi depolarize ediyor, ters yön hiperpolarize ediyordu [1]. Brownell ve arkadaşları, izole dış tüy hücrelerinin elektriksel uyarıyla boy değiştirdiğini bularak elektromotiliteyi tanımladı [2]. Kujawa ve Liberman ise farelerde yalnızca geçici eşik kayması yaratan gürültünün bile tüy hücresi–sinir sinapslarını kalıcı biçimde yok ettiğini gösterdi; bu bulgu \"gizli işitme kaybı\" kavramını doğurdu [3].\n\n### Akılda kalsın\nTüy hücresi, tepesindeki çan iplerine bağlı bir çan kulesi gibidir: sıvı ipi çeker, kapı açılır, potasyum girer ve sinire mesaj gider. Kısaca, tüy eğilir → ses duyulur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hudspeth ve Corey",
+      "yil": 1977,
+      "baslik": "Sensitivity, polarity, and conductance change in the response of vertebrate hair cells to controlled mechanical stimuli.",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.74.6.2407",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Brownell ve ark.",
+      "yil": 1985,
+      "baslik": "Evoked Mechanical Responses of Isolated Cochlear Outer Hair Cells",
+      "dergi": "Science",
+      "doi": "10.1126/science.3966153",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Kujawa ve Liberman",
+      "yil": 2009,
+      "baslik": "Adding Insult to Injury: Cochlear Nerve Degeneration after “Temporary” Noise-Induced Hearing Loss",
+      "dergi": "The Journal of Neuroscience",
+      "doi": "10.1523/jneurosci.2845-09.2009",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-23",
+    "token": [
+     1142,
+     2493
+    ]
+   }
   },
   {
    "no": 5,
