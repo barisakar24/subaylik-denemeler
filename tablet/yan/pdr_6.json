@@ -1,0 +1,5492 @@
+{
+ "surum": 1,
+ "tur": "pdr",
+ "no": 6,
+ "tarih": "2026-12-15",
+ "baslik": "PDR ÖABT Deneme 6",
+ "sure_dk": 70,
+ "sayfa_sayisi": 58,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 13,
+ "kagit_sayfa": 13,
+ "anahtar_sayfa": 14,
+ "cozum_sayfa": 15,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "c2019-05",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    209.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     113.4,
+     56.6,
+     125.2
+    ],
+    "B": [
+     45.4,
+     130.7,
+     56.6,
+     142.5
+    ],
+    "C": [
+     45.4,
+     147.9,
+     56.6,
+     159.7
+    ],
+    "D": [
+     45.4,
+     165.2,
+     56.6,
+     177.0
+    ],
+    "E": [
+     45.4,
+     182.4,
+     56.0,
+     194.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     111.4,
+     284.7,
+     129.7
+    ],
+    "B": [
+     43.4,
+     128.7,
+     284.7,
+     146.9
+    ],
+    "C": [
+     43.4,
+     145.9,
+     284.7,
+     164.2
+    ],
+    "D": [
+     43.4,
+     163.2,
+     284.7,
+     181.4
+    ],
+    "E": [
+     43.4,
+     180.4,
+     284.7,
+     209.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Psikolojide Temel Kavramlar",
+   "ders_kod": "A",
+   "konu": "Uzun süreli bellek: semantik bellek · 📄 ÖABT 2019 · soru 5",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdaki sorulardan hangisi semantik bellekte yer alan bilginin hatırlanmasına yöneliktir?",
+   "siklar": [
+    "Çamaşır makinesini nasıl çalıştıracaksın?",
+    "Hangi ağaçların meyvesi yenir?",
+    "Dün öğretmeninle neler konuştun?",
+    "Çikolatalı kek nasıl yapılıyor?",
+    "Elbiseni hangi mağazadan aldın?"
+   ],
+   "aciklama": {
+    "neden": "Semantik bellek genel dünya bilgisini, kavramları ve olguları tutar. “Hangi ağaçların meyvesi yenir?” sorusu kişinin kendi yaşantısına değil, herkesin bilebileceği bir olguya dayanır. Ne zaman ve nerede öğrenildiği önemli değildir; bu yüzden semantiktir.",
+    "siklar": [
+     "İşlemsel (prosedürel) bellek olurdu: makineyi çalıştırmak bir işin nasıl yapılacağını, adım adım beceriyi içerir; bilgi değil beceri hatırlanır.",
+     "Doğru: meyvesi yenen ağaçlar genel dünya bilgisidir; semantik bellekte saklanır.",
+     "Epizodik bellek olurdu: dün öğretmenle konuşulanlar zamanı ve yeri belli kişisel bir yaşantıdır; genel bilgi değildir.",
+     "İşlemsel (prosedürel) bellek olurdu: kek yapmak bir tarifin, yani bir işin nasıl yapılacağının adımlarıdır.",
+     "Epizodik bellek olurdu: elbisenin alındığı mağaza kişinin kendi başından geçen bir olaydır; genel olgu değildir."
+    ],
+    "tuzak": "Kek tarifi “bilgi” gibi göründüğü için semantik sanılabilir. Ama soru “nasıl yapılıyor?” diye adımları sorar; nasıl yapılır = işlemsel, ne/hangisi = semantik.",
+    "sifre": "NE biliyorum = semantik; NE YAŞADIM = epizodik; NASIL yaparım = işlemsel",
+    "ozet": "<b>Kaynak:</b> ÖABT 2019 · soru 5 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 2,
+   "id": "u08-q10",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    210.9,
+    284.7,
+    407.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     311.4,
+     56.6,
+     323.2
+    ],
+    "B": [
+     45.4,
+     328.7,
+     56.6,
+     340.5
+    ],
+    "C": [
+     45.4,
+     345.9,
+     56.6,
+     357.7
+    ],
+    "D": [
+     45.4,
+     363.2,
+     56.6,
+     375.0
+    ],
+    "E": [
+     45.4,
+     380.4,
+     56.0,
+     392.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     309.4,
+     284.7,
+     327.7
+    ],
+    "B": [
+     43.4,
+     326.7,
+     284.7,
+     344.9
+    ],
+    "C": [
+     43.4,
+     343.9,
+     284.7,
+     362.2
+    ],
+    "D": [
+     43.4,
+     361.2,
+     284.7,
+     379.4
+    ],
+    "E": [
+     43.4,
+     378.4,
+     284.7,
+     407.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Psikolojide Temel Kavramlar",
+   "ders_kod": "A",
+   "konu": "Thorndike: hazırbulunuşluk",
+   "z": 1,
+   "resim": false,
+   "metin": "Teneffüste basketbol oynamaya çok istekli olan ve hazırlığını yapan Can'a, nöbetçi öğretmen sahaya çıkması için izin vermez. Can bu duruma çok sinirlenir.",
+   "oncul": [],
+   "kok": "Buna göre, Can'ın tepkisi Thorndike'ın aşağıdaki yasalarından hangisiyle açıklanır?",
+   "siklar": [
+    "Hazırbulunuşluk yasası",
+    "Tekrar yasası",
+    "Ait olma",
+    "Tepki analojisi",
+    "Etki yasası"
+   ],
+   "aciklama": {
+    "neden": "Can basketbola hem istekli hem de hazır; tam o anda izin verilmiyor ve sinirleniyor. Thorndike'ın hazırbulunuşluk yasasına göre hazır olan birey davranışı yapamazsa kızgınlık duyar. Vakadaki ipucu davranışın sonucu değil, engellenmesidir.",
+    "siklar": [
+     "Doğru: istekli ve hazır olduğu hâlde davranışı engellenen Can kızgınlık duyuyor.",
+     "Tekrar yasası olurdu: bağ kullanıldıkça güçlenir, kullanılmadıkça zayıflar; Can'ın öfkesi tekrarla değil engellenmeyle ilgilidir.",
+     "Ait olma olurdu: birbirine ait görünen uyarıcı ve tepkinin daha kolay bağlanmasıdır; vakada öğrenilen bir bağ yok.",
+     "Tepki analojisi olurdu: yeni durumda benzer eski duruma verilen tepki verilir; Can'ın öfkesi bir benzetmeden doğmuyor.",
+     "Etki yasası olurdu: davranışın ardından gelen doyurucu sonuç bağı güçlendirir; burada davranış hiç yapılamadan engelleniyor."
+    ],
+    "tuzak": "Etki yasası Thorndike'ın en bilinen yasası olduğu için akla ilk gelir. Ama etki yasası yapılan davranışın sonucuyla ilgilidir; burada davranış hiç yapılamıyor, hazır olma engelleniyor.",
+    "sifre": "Hazırım ama izin yok = ÖFKE → hazırbulunuşluk yasası",
+    "ozet": "<b>Hazırbulunuşluk yasası: istek + izin</b>: İstekli ve hazır olan bireye **izin verilirse** mutluluk duyar. · İstekli ve hazır olan bireye **izin verilmezse** kızgınlık duyar. · İstekli ve hazır **değilken zorlanırsa** kızgınlık duyar. 1930'dan sonra değişmedi.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 3,
+   "id": "u11-q01",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    408.9,
+    284.7,
+    578.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     494.4,
+     56.6,
+     506.2
+    ],
+    "B": [
+     45.4,
+     511.7,
+     56.6,
+     523.5
+    ],
+    "C": [
+     45.4,
+     528.9,
+     56.6,
+     540.7
+    ],
+    "D": [
+     45.4,
+     546.2,
+     56.6,
+     558.0
+    ],
+    "E": [
+     45.4,
+     563.4,
+     56.0,
+     575.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     492.4,
+     284.7,
+     510.7
+    ],
+    "B": [
+     43.4,
+     509.7,
+     284.7,
+     527.9
+    ],
+    "C": [
+     43.4,
+     526.9,
+     284.7,
+     545.2
+    ],
+    "D": [
+     43.4,
+     544.2,
+     284.7,
+     562.4
+    ],
+    "E": [
+     43.4,
+     561.4,
+     284.7,
+     578.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Psikolojide Temel Kavramlar",
+   "ders_kod": "A",
+   "konu": "Baştan ayağa gelişim",
+   "z": 1,
+   "resim": false,
+   "metin": "Bebek Yağız iki aylıkken başını dik tutabilmekte, altı aylıkken desteksiz oturmakta, ancak on bir aylıkken tutunarak ayağa kalkabilmektedir.",
+   "oncul": [],
+   "kok": "Buna göre, Yağız'ın gelişimi aşağıdaki ilkelerden hangisine örnektir?",
+   "siklar": [
+    "Gelişim baştan ayağa doğrudur.",
+    "Gelişim içten dışa doğrudur.",
+    "Gelişim genelden özele doğrudur.",
+    "Gelişim nöbetleşe devam eder.",
+    "Gelişimde bireysel farklar vardır."
+   ],
+   "aciklama": {
+    "neden": "Yağız önce başını tutuyor, sonra oturuyor, en son ayağa kalkıyor. Bedensel denetim boyundan gövdeye, oradan bacaklara iniyor. Bu sıra baştan ayağa gelişim ilkesinin tam örneğidir.",
+    "siklar": [
+     "Doğru: denetim önce baş-boyunda, sonra gövdede, en son bacaklarda kazanılıyor.",
+     "İçten dışa ilkesi olurdu: gelişim merkezden çevreye, gövdeden uçlara doğru ilerler; vakada yukarıdan aşağı bir sıra var.",
+     "Genelden özele ilkesi olurdu: önce kaba motor, sonra ince motor hareketler gelir; vakada beden bölgelerinin yukarıdan aşağı sırası anlatılıyor.",
+     "Nöbetleşe gelişim olurdu: farklı alanlar dönem dönem öne geçer, biri hızlanırken öteki yavaşlar; vakada böyle bir dönüşüm yok.",
+     "Bireysel farklar ilkesi olurdu: çocuklar aynı aşamaya farklı zamanlarda ulaşır; vakada başka çocukla karşılaştırma yok."
+    ],
+    "tuzak": "İçten dışa ilkesi de bir yön ilkesi olduğu için karışır. Yöne bakılır: yukarıdan aşağı ise baştan ayağa, merkezden uçlara ise içten dışa.",
+    "sifre": "Baş → gövde → bacak = baştan ayağa; merkez → uçlar = içten dışa",
+    "ozet": "<b>İlke 6B: İçten dışa doğru</b>: Önce **merkezi sinir sistemi** (beyin), sonra kalp, sindirim sistemi gibi organlar gelişir. · Gelişim **merkezden çevreye** doğru sürer. · Bebeğin sinir sistemi merkezden uçlara doğru gelişir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 4,
+   "id": "c2019-17",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    322.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     225.9,
+     327.4,
+     237.7
+    ],
+    "B": [
+     316.2,
+     243.2,
+     327.4,
+     255.0
+    ],
+    "C": [
+     316.2,
+     260.4,
+     327.4,
+     272.2
+    ],
+    "D": [
+     316.2,
+     277.7,
+     327.4,
+     289.5
+    ],
+    "E": [
+     316.2,
+     294.2,
+     326.8,
+     306.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     223.9,
+     561.0,
+     242.2
+    ],
+    "B": [
+     314.2,
+     241.2,
+     561.0,
+     259.4
+    ],
+    "C": [
+     314.2,
+     258.4,
+     561.0,
+     276.7
+    ],
+    "D": [
+     314.2,
+     275.7,
+     561.0,
+     293.2
+    ],
+    "E": [
+     314.2,
+     292.2,
+     561.0,
+     322.4
+    ]
+   },
+   "dogru": "E",
+   "ders": "Psikolojide Temel Kavramlar",
+   "ders_kod": "A",
+   "konu": "Saldırganlığı açıklayan kuramlar · 📄 ÖABT 2019 · soru 17",
+   "z": 2,
+   "resim": false,
+   "metin": "Çocuk ve gençlerdeki saldırgan davranışları önlemeye yönelik bir bilimsel toplantıda katılımcılar, saldırganlığın nedenlerine ilişkin fikirlerini ifade etmişlerdir. Uzmanlar; saldırganlığı bilinçli olmayan ölüm içgüdüsü, kalıtsallık, doğuştan saldırgan eğilimli olmak, çocukların yetiştikleri çevrede saldırgan davranışların onaylanması ve çocukların diğerlerini daha tehdit edici ve tehlikeli algılamaları ile açıklamışlardır.",
+   "oncul": [],
+   "kok": "Bu toplantıda saldırganlığın nedenlerine ilişkin, aşağıdaki kuramlardan hangisinin görüşlerine <b><u>yer verilmemiştir</u></b>?",
+   "siklar": [
+    "Bilişsel",
+    "Psikanalitik",
+    "Davranışçı",
+    "Biyolojik",
+    "Hümanistik"
+   ],
+   "aciklama": {
+    "neden": "Toplantıda dört bakış var: ölüm içgüdüsü psikanalitik, kalıtsallık ve doğuştan eğilim biyolojik, çevrede saldırganlığın onaylanması davranışçı, başkalarını tehditkâr algılama bilişsel bakıştır. Engellenen kendini gerçekleştirme ihtiyacı gibi hümanistik bir açıklama hiç söylenmemiştir.",
+    "siklar": [
+     "Bilişsel kurama yer verilmiş: çocukların başkalarını tehdit edici ve tehlikeli algılaması bir yorumlama, yani bilişsel açıklamadır.",
+     "Psikanalitik kurama yer verilmiş: bilinçli olmayan ölüm içgüdüsü Freud'un açıklamasıdır.",
+     "Davranışçı kurama yer verilmiş: yetiştiği çevrede saldırganlığın onaylanması pekiştirme ve model almayla açıklamadır.",
+     "Biyolojik kurama yer verilmiş: kalıtsallık ve doğuştan saldırgan eğilimli olmak biyolojik açıklamadır.",
+     "Doğru: kendini gerçekleştirme ihtiyacının engellenmesi gibi hümanistik bir açıklama toplantıda geçmiyor."
+    ],
+    "tuzak": "“Doğuştan saldırgan eğilim” psikanalitik içgüdüye benzediği için biyolojik bakışın eksik olduğu sanılabilir. Oysa ölüm içgüdüsü ayrıca söylenmiş; kalıtsallık ve doğuştan eğilim biyolojik kuramı karşılıyor.",
+    "sifre": "İçgüdü=Freud, gen=biyoloji, onay=davranışçı, algı=bilişsel; YOK = hümanistik",
+    "ozet": "<b>Kaynak:</b> ÖABT 2019 · soru 17 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 5,
+   "id": "c2025-08",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    323.4,
+    561.0,
+    573.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     489.9,
+     327.4,
+     501.7
+    ],
+    "B": [
+     316.2,
+     507.2,
+     327.4,
+     519.0
+    ],
+    "C": [
+     316.2,
+     524.4,
+     327.4,
+     536.2
+    ],
+    "D": [
+     316.2,
+     541.7,
+     327.4,
+     553.5
+    ],
+    "E": [
+     316.2,
+     558.9,
+     326.8,
+     570.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     487.9,
+     561.0,
+     506.2
+    ],
+    "B": [
+     314.2,
+     505.2,
+     561.0,
+     523.4
+    ],
+    "C": [
+     314.2,
+     522.4,
+     561.0,
+     540.7
+    ],
+    "D": [
+     314.2,
+     539.7,
+     561.0,
+     557.9
+    ],
+    "E": [
+     314.2,
+     556.9,
+     561.0,
+     573.7
+    ]
+   },
+   "dogru": "C",
+   "ders": "Psikolojide Temel Kavramlar",
+   "ders_kod": "A",
+   "konu": "Gelişimde kritik dönemler · 📄 AGS 2025 (ÖABT PDR) · soru 8",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [
+    "I. Bir davranış, kendisi için kritik olan dönemde kazanılmadığında sonraki süreçte kazanılması daha zordur.",
+    "II. Kritik dönem uyarıcılara açık ve duyarlı olunan dönemdir.",
+    "III. Okul öncesi yıllarda kritik dönemler bulunmamaktadır."
+   ],
+   "kok": "Gelişimde kritik dönemlerle ilgili yukarıda numaralanmış ifadelerden hangileri <b><u>yanlıştır</u></b>?",
+   "siklar": [
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız III",
+    "I ve II",
+    "I ve III"
+   ],
+   "aciklama": {
+    "neden": "I doğrudur: kritik dönemde kazanılmayan davranış sonradan daha zor kazanılır. II doğrudur: kritik dönem uyarıcılara en açık ve duyarlı olunan dönemdir. III yanlıştır: dil ve bağlanma gibi pek çok kritik dönem tam da okul öncesi yıllardadır.",
+    "siklar": [
+     "Yalnız I olamaz: I doğru bir ifadedir; kritik dönem kaçırılırsa öğrenme zorlaşır.",
+     "Yalnız II olamaz: II doğru bir ifadedir; kritik dönem duyarlılığın en yüksek olduğu zamandır.",
+     "Doğru: yalnız III yanlıştır; okul öncesi kritik dönemlerin yoğun olduğu yıllardır.",
+     "I ve II olamaz: ikisi de kritik dönemin doğru tanımıdır; kök yanlış olanı soruyor.",
+     "I ve III olamaz: III yanlış olsa da I doğrudur; kombinasyon yalnız yanlış ifadeyi içermeli."
+    ],
+    "tuzak": "Kök “yanlıştır” diye sorduğu için doğru ifadeler de işaretlenebilir. Her öncüle önce doğru/yanlış yazıp sonra yalnız yanlışları seçmek gerekir.",
+    "sifre": "Kritik dönem = en duyarlı pencere; en yoğun okul öncesinde (dil, bağlanma)",
+    "ozet": "<b>Kaynak:</b> AGS 2025 (ÖABT PDR) · soru 8 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 6,
+   "id": "u13-q08",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    278.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     181.7,
+     56.6,
+     193.5
+    ],
+    "B": [
+     45.4,
+     198.9,
+     56.6,
+     210.7
+    ],
+    "C": [
+     45.4,
+     216.2,
+     56.6,
+     228.0
+    ],
+    "D": [
+     45.4,
+     233.4,
+     56.6,
+     245.2
+    ],
+    "E": [
+     45.4,
+     250.7,
+     56.0,
+     262.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     179.7,
+     284.7,
+     197.9
+    ],
+    "B": [
+     43.4,
+     196.9,
+     284.7,
+     215.2
+    ],
+    "C": [
+     43.4,
+     214.2,
+     284.7,
+     232.4
+    ],
+    "D": [
+     43.4,
+     231.4,
+     284.7,
+     249.7
+    ],
+    "E": [
+     43.4,
+     248.7,
+     284.7,
+     278.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "Psikolojide Temel Kavramlar",
+   "ders_kod": "A",
+   "konu": "Başarı ve yetersizlik",
+   "z": 2,
+   "resim": false,
+   "metin": "Dördüncü sınıftaki Selin karnesini getirdiğinde babası “Amcanın kızı hepsinden 5 almış, sen niye alamıyorsun?” der. Öğretmeni de onun hazırladığı projeleri sınıfta hiç göstermez. Selin artık proje ödevlerine başlamak istemez ve “Ben ne yapsam olmuyor” der.",
+   "oncul": [],
+   "kok": "Buna göre, Erikson'a göre Selin'in yaşadığı güçlük aşağıdaki evrelerden hangisiyle ilişkilidir?",
+   "siklar": [
+    "Kimliğe karşı rol karmaşası",
+    "Girişimciliğe karşı suçluluk",
+    "Özerkliğe karşı kuşku ve utanç",
+    "Başarılı olmaya karşı yetersizlik",
+    "Yakınlığa karşı yalıtılmışlık"
+   ],
+   "aciklama": {
+    "neden": "Selin dördüncü sınıfta, yani ilkokul çağında. Yaptığı projeler görülmüyor, notları başkasıyla kıyaslanıyor ve “Ben ne yapsam olmuyor” diyor. Bu, Erikson'un başarılı olmaya (çalışkanlığa) karşı yetersizlik evresinin olumsuz sonucudur.",
+    "siklar": [
+     "Kimliğe karşı rol karmaşası olurdu: ergen “Ben kimim?” sorusuyla uğraşır; Selin'in derdi “Başarabilir miyim?”.",
+     "Girişimciliğe karşı suçluluk olurdu: 3-6 yaşta çocuğun başlattığı iş cezalandırılır; Selin'in sorunu ürününün kıyaslanması ve görülmemesi.",
+     "Özerkliğe karşı kuşku ve utanç olurdu: erken çocuklukta kendi başına yapmasına izin verilmeyen çocukta görülür; Selin okul çağında.",
+     "Doğru: ilkokul çağında ürettikleri takdir görmeyen Selin yetersizlik duygusu geliştiriyor.",
+     "Yakınlığa karşı yalıtılmışlık olurdu: genç yetişkinin yakın ilişki kurmasıyla ilgilidir; vakadaki çocuk ilkokulda."
+    ],
+    "tuzak": "Selin'in projelere başlamak istememesi “girişim” sözcüğünü çağırır ve girişimciliğe karşı suçluluk seçilebilir. Ama yaş ilkokul ve sorun suçluluk değil “yapamıyorum” duygusu; bu yetersizliktir.",
+    "sifre": "İlkokul + “Ben ne yapsam olmuyor” = başarıya karşı YETERSİZLİK",
+    "ozet": "<b>4. Başarılı olmaya karşı yetersizlik (6-12)</b>: İlgiler oyundan **akademik ve sosyal konulara** kayar; çocuk **başarılı olmak** ister. · Yaptığı işle takdir edilen, ilgi ve yeteneğine uygun sorumluluk verilen çocukta **başarı duygusu** gelişir. · Sürekli yüksek beklenti, takdir görmeme ve **başkalarıyla kıyaslanma** yetersizlik duygusu doğurur.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 7,
+   "id": "u16-q06",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    279.2,
+    284.7,
+    492.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     408.9,
+     56.6,
+     420.7
+    ],
+    "B": [
+     45.4,
+     426.2,
+     56.6,
+     438.0
+    ],
+    "C": [
+     45.4,
+     443.4,
+     56.6,
+     455.2
+    ],
+    "D": [
+     45.4,
+     460.7,
+     56.6,
+     472.5
+    ],
+    "E": [
+     45.4,
+     477.2,
+     56.0,
+     489.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     406.9,
+     284.7,
+     425.2
+    ],
+    "B": [
+     43.4,
+     424.2,
+     284.7,
+     442.4
+    ],
+    "C": [
+     43.4,
+     441.4,
+     284.7,
+     459.7
+    ],
+    "D": [
+     43.4,
+     458.7,
+     284.7,
+     476.2
+    ],
+    "E": [
+     43.4,
+     475.2,
+     284.7,
+     492.0
+    ]
+   },
+   "dogru": "A",
+   "ders": "Psikolojide Temel Kavramlar",
+   "ders_kod": "A",
+   "konu": "Kapıyı yüzüne çarpma",
+   "z": 2,
+   "resim": false,
+   "metin": "Er Ali, bölük komutanından on günlük izin ister ve komutan bu isteği hemen reddeder. Ali bunun üzerine “O zaman yalnız hafta sonu iki gün çıkabilir miyim?” der ve komutan bu isteği kabul eder. Ali arkadaşlarına, baştan beri asıl istediğinin iki günlük izin olduğunu anlatır.",
+   "oncul": [],
+   "kok": "Buna göre, Ali'nin izin alma biçimi aşağıdaki tekniklerden hangisine örnektir?",
+   "siklar": [
+    "Kapıyı yüzüne çarpma",
+    "Bilgisel etki",
+    "Otoriteye itaat",
+    "Sosyal kolaylaştırma",
+    "Ayağı kapıya koyma"
+   ],
+   "aciklama": {
+    "neden": "Ali önce reddedileceğini bildiği büyük bir istekte (on gün izin) bulunuyor, ret alınca asıl istediği küçük izni istiyor. Büyükten küçüğe inen bu sıra kapıyı yüzüne çarpma tekniğidir. Ali'nin “asıl istediğim iki gündü” demesi tekniğin bilinçli kullanıldığını gösteriyor.",
+    "siklar": [
+     "Doğru: büyük istek reddedildikten sonra küçük asıl istek kabul ettiriliyor.",
+     "Bilgisel etki olurdu: kişi doğru bilgiye ulaşmak için başkalarının görüşüne uyar; burada bir istek pazarlığı var.",
+     "Otoriteye itaat olurdu: kişi yetkilinin emrine uyar; burada komutan emir vermiyor, isteği kabul ediyor.",
+     "Sosyal kolaylaştırma olurdu: başkalarının varlığında basit işlerde performans artar; vakada performans yok.",
+     "Ayağı kapıya koyma olurdu: önce küçük bir istek kabul ettirilir, büyük istek sonra gelir; Ali'de sıra tersidir."
+    ],
+    "tuzak": "Ayağı kapıya koyma ile karışır; ikisi de iki aşamalı istek tekniğidir. Sıraya bakılır: küçük → büyük ise ayak kapıda, büyük → küçük ise kapı yüze çarpar.",
+    "sifre": "Önce BÜYÜK ret, sonra küçük evet = kapıyı yüzüne çarpma",
+    "ozet": "<b>Kapıyı yüzüne çarpma: önce büyük iste</b>: Önce reddedileceği bilinen **büyük** bir istek yapılır, sonra **küçük** asıl istek gelir. · Karşı taraf “O tavizi verdi, ben de vereyim” diye küçük isteği kabul eder. · Sıra: büyük (ret) → küçük (kabul). Ayağı kapıya koymanın tersidir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 8,
+   "id": "u15-q15",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    389.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     196.7,
+     327.4,
+     208.5
+    ],
+    "B": [
+     316.2,
+     228.2,
+     327.4,
+     240.0
+    ],
+    "C": [
+     316.2,
+     260.4,
+     327.4,
+     272.2
+    ],
+    "D": [
+     316.2,
+     291.9,
+     327.4,
+     303.7
+    ],
+    "E": [
+     316.2,
+     323.4,
+     326.8,
+     335.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     194.7,
+     561.0,
+     227.2
+    ],
+    "B": [
+     314.2,
+     226.2,
+     561.0,
+     259.4
+    ],
+    "C": [
+     314.2,
+     258.4,
+     561.0,
+     290.9
+    ],
+    "D": [
+     314.2,
+     289.9,
+     561.0,
+     322.4
+    ],
+    "E": [
+     314.2,
+     321.4,
+     561.0,
+     389.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Psikolojide Temel Kavramlar",
+   "ders_kod": "A",
+   "konu": "Olağan ayrılık kaygısı ve danışman bilgisi",
+   "z": 3,
+   "resim": false,
+   "metin": "Anasınıfı öğretmeni, 3 yaşındaki Ece'nin okula başlayalı iki hafta olduğunu, annesi giderken her sabah ağladığını anlatır. Ece annesi gittikten yaklaşık yarım saat sonra oyunlara katılmakta, akşam annesi gelince ona sevinçle koşmaktadır. Öğretmen “Bu çocukta ciddi bir sorun var mı, aileye söyleyelim mi?” diye sorar.",
+   "oncul": [],
+   "kok": "Buna göre, okul psikolojik danışmanının öğretmene vereceği bilgilerden hangisi <b><u>uygun değildir</u></b>?",
+   "siklar": [
+    "Ağlaması kaçınan bağlanmanın açık bir kanıtıdır, aile uyarılmalıdır.",
+    "Ayrılırken ağlaması bu yaş için olağan bir tepki olabilir.",
+    "Annesi gidince oyuna katılması uyumun başladığını gösterebilir.",
+    "Annesini akşam sevinçle karşılaması güvenli bağlanmayla tutarlıdır.",
+    "Küçük yaşta ayrılık kaygısı belirtileri hemen bozukluk sayılmamalıdır."
+   ],
+   "aciklama": {
+    "neden": "Ece ayrılırken ağlıyor ama yarım saatte oyuna katılıyor ve akşam annesine sevinçle koşuyor. Bu tablo kaçınan bağlanmaya değil, olağan ayrılık tepkisine ve güvenli bağlanmaya uyar. Kaçınan bağlanan çocuk ayrılıkta pek tepki vermez, dönen anneyi görmezden gelir; bu yüzden “kaçınan bağlanmanın kanıtı” demek uygun değildir.",
+    "siklar": [
+     "Doğru: uygun olmayan bilgi budur; kaçınan çocuk ayrılıkta pek tepki vermez ve dönen anneyi görmezden gelir, Ece ise annesini sevinçle karşılıyor.",
+     "Uygun bir bilgidir: 3 yaşında ayrılırken ağlamak gelişimsel olarak olağan bir tepkidir.",
+     "Uygun bir bilgidir: anne gidince kısa sürede oyuna katılmak uyumun başladığını gösterir.",
+     "Uygun bir bilgidir: dönen anneyi sevinçle karşılamak güvenli bağlanmayla tutarlıdır.",
+     "Uygun bir bilgidir: küçük çocukta ayrılık kaygısı belirtileri hemen bozukluk sayılmaz."
+    ],
+    "tuzak": "Ağlama sorun belirtisi gibi göründüğü için “aile uyarılmalı” diyen ifade mantıklı gelebilir. Kaçınan bağlanmada ağlama değil ilgisizlik görülür; ağlayıp dönüşte sevinen çocuk güvenli bağlanmıştır.",
+    "sifre": "Ayrılışta ağlar + dönüşte sevinir = güvenli; tepkisiz + görmezden gelir = kaçınan",
+    "ozet": "<b>Olağan ayrılık kaygısı mı, bozukluk mu?</b>: Olağan seyirde ayrılık kaygısı **6. aydan sonra** başlar, **2 yaşta** zirve yapar, **3 yaştan sonra** azalır. · Bu yüzden **4-5 yaştan küçük** çocukta kaygı belirtileri olağan karşılanır. · Bozukluk: **gelişimsel olarak uygun olmayan**, aşırı korku. Tanı ölçütleri u57'de.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 9,
+   "id": "u18-q01",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    390.9,
+    561.0,
+    604.5
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     520.7,
+     327.4,
+     532.5
+    ],
+    "B": [
+     316.2,
+     537.9,
+     327.4,
+     549.7
+    ],
+    "C": [
+     316.2,
+     555.2,
+     327.4,
+     567.0
+    ],
+    "D": [
+     316.2,
+     572.4,
+     327.4,
+     584.2
+    ],
+    "E": [
+     316.2,
+     589.7,
+     326.8,
+     601.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     518.7,
+     561.0,
+     536.9
+    ],
+    "B": [
+     314.2,
+     535.9,
+     561.0,
+     554.2
+    ],
+    "C": [
+     314.2,
+     553.2,
+     561.0,
+     571.4
+    ],
+    "D": [
+     314.2,
+     570.4,
+     561.0,
+     588.7
+    ],
+    "E": [
+     314.2,
+     587.7,
+     561.0,
+     604.5
+    ]
+   },
+   "dogru": "C",
+   "ders": "Psikolojik Danışma Kuramları",
+   "ders_kod": "B",
+   "konu": "İd ve haz ilkesi",
+   "z": 1,
+   "resim": false,
+   "metin": "Ortaokul öğrencisi Arda, kantin kuyruğunda sırası gelmeden önündekileri iterek tezgâha ulaşır ve “Ben açım, şimdi istiyorum!” diye bağırır. Nöbetçi öğretmenin uyarısını da kuyruktaki arkadaşlarının tepkisini de umursamaz.",
+   "oncul": [],
+   "kok": "Buna göre, psikanalitik kurama göre Arda'nın bu davranışında baskın olan yapı ve çalıştığı ilke aşağıdakilerin hangisinde birlikte verilmiştir?",
+   "siklar": [
+    "Ego – Gerçeklik ilkesi",
+    "Süperego – Ahlak ilkesi",
+    "İd – Haz ilkesi",
+    "Ego – Haz ilkesi",
+    "İd – Gerçeklik ilkesi"
+   ],
+   "aciklama": {
+    "neden": "Arda sırasını beklemiyor, kuralı ve uyarıyı umursamıyor, “şimdi istiyorum” diyor. Ertelemeye tahammül etmeyen ve hemen doyum isteyen yapı id'dir; id haz ilkesine göre çalışır. Arda'da koşulları hesaba katan bir erteleme yok.",
+    "siklar": [
+     "Ego – gerçeklik ilkesi olurdu: ego isteği koşullara göre erteler, sırayı beklerdi; Arda beklemiyor.",
+     "Süperego – ahlak ilkesi olurdu: kişi kurala uyar, suçluluk duyardı; Arda kuralı ve uyarıyı umursamıyor.",
+     "Doğru: hemen doyum isteyen id haz ilkesine göre çalışıyor.",
+     "Ego – haz ilkesi yanlış eşleşmedir: ego haz ilkesine değil gerçeklik ilkesine göre çalışır.",
+     "İd – gerçeklik ilkesi yanlış eşleşmedir: id gerçekliği hesaba katmaz, haz ilkesine göre çalışır."
+    ],
+    "tuzak": "Yapıyı doğru bulup ilkeyi karıştırmak tuzaktır; id doğru ama gerçeklik ilkesiyle eşleşen şık çekici olabilir. Eşleşmeler sabittir: id-haz, ego-gerçeklik, süperego-ahlak.",
+    "sifre": "İd: “Hemen!” = haz; Ego: “Sırası gelince” = gerçeklik; Süperego: “Ayıp” = ahlak",
+    "ozet": "<b>Ego: gerçekle pazarlık eden</b>: **Gerçeklik ilkesine** göre çalışır; mantıklı, sağduyulu, düzenleyicidir. · Plan yapma, erteleme, karar verme gibi **ikincil süreçlerle** işler. · İd ile süperego ve dış dünya arasında **uzlaşma** arar; gerekince savunma geliştirir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 10,
+   "id": "u26-q01",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    263.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     167.4,
+     56.6,
+     179.2
+    ],
+    "B": [
+     45.4,
+     184.7,
+     56.6,
+     196.5
+    ],
+    "C": [
+     45.4,
+     201.9,
+     56.6,
+     213.7
+    ],
+    "D": [
+     45.4,
+     219.2,
+     56.6,
+     231.0
+    ],
+    "E": [
+     45.4,
+     235.7,
+     56.0,
+     247.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     165.4,
+     284.7,
+     183.7
+    ],
+    "B": [
+     43.4,
+     182.7,
+     284.7,
+     200.9
+    ],
+    "C": [
+     43.4,
+     199.9,
+     284.7,
+     218.2
+    ],
+    "D": [
+     43.4,
+     217.2,
+     284.7,
+     234.7
+    ],
+    "E": [
+     43.4,
+     233.7,
+     284.7,
+     263.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Psikolojik Danışma Kuramları",
+   "ders_kod": "B",
+   "konu": "Mucize sorusu",
+   "z": 1,
+   "resim": false,
+   "metin": "Psikolojik danışman, sınav kaygısı yaşayan lise öğrencisi Elif'e şu soruyu yöneltir: “Bu gece sen uyurken bir mucize olsa ve kaygın tamamen ortadan kalksa, sabah uyandığında bunu ilk neyden anlardın? Annen senin hakkında neyi farklı fark ederdi?”",
+   "oncul": [],
+   "kok": "Buna göre, psikolojik danışmanın benimsediği yaklaşım aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Öyküsel",
+    "Gestalt",
+    "Gerçeklik",
+    "Çözüm odaklı",
+    "Akılcı duygusal davranışçı"
+   ],
+   "aciklama": {
+    "neden": "Danışman “Gece mucize olsa, sabah ilk neyden anlardın?” diye soruyor. Bu de Shazer'in mucize sorusudur ve çözüm odaklı kısa terapiye aittir. Soru danışanı sorundan çok istenen geleceğe ve o geleceğin somut işaretlerine yöneltir.",
+    "siklar": [
+     "Öyküsel terapi olurdu: sorunu kişiden ayırır, sorunlu öyküyü yeniden yazdırır; vakada istenen gelecek soruluyor.",
+     "Gestalt olurdu: şimdi ve buradaki farkındalığa odaklanır; mucize sorusu kullanmaz.",
+     "Gerçeklik terapisi olurdu: “Ne yapıyorsun, bu işine yarıyor mu?” diye sorar; vakada gelecekteki farklılık soruluyor.",
+     "Doğru: mucize sorusu çözüm odaklı kısa terapinin imza tekniğidir.",
+     "Akılcı duygusal davranışçı terapi olurdu: akıldışı inançları tartışır; danışman bir inancı sorgulamıyor."
+    ],
+    "tuzak": "Öyküsel terapi de kısa ve geleceğe dönük bir yaklaşım olduğu için karışır. Öyküsel sorunu kişiden ayırır; çözüm odaklı ise “sorun olmasaydı ne farklı olurdu?” diye sorar.",
+    "sifre": "“Mucize olsa sabah ne değişirdi?” = çözüm odaklı (de Shazer)",
+    "ozet": "<b>Çözüm odaklı kısa terapi: sorun değil, çözüm</b>: Steve de Shazer, 1970'lerin sonunda; sorunu çözmeye değil doğrudan **çözüme** odaklanır. · Sorunu çözmek için **nedenini bilmek gerekmez**; sorun ile çözüm arasında ilişki yoktur. · Geçmişe ve sorunun araştırılmasına çok az ilgi gösterilir; amaçları danışan belirler.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 11,
+   "id": "c2015-09",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    264.9,
+    284.7,
+    471.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     375.2,
+     56.6,
+     387.0
+    ],
+    "B": [
+     45.4,
+     392.4,
+     56.6,
+     404.2
+    ],
+    "C": [
+     45.4,
+     409.7,
+     56.6,
+     421.5
+    ],
+    "D": [
+     45.4,
+     426.9,
+     56.6,
+     438.7
+    ],
+    "E": [
+     45.4,
+     443.4,
+     56.0,
+     455.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     373.2,
+     284.7,
+     391.4
+    ],
+    "B": [
+     43.4,
+     390.4,
+     284.7,
+     408.7
+    ],
+    "C": [
+     43.4,
+     407.7,
+     284.7,
+     425.9
+    ],
+    "D": [
+     43.4,
+     424.9,
+     284.7,
+     442.4
+    ],
+    "E": [
+     43.4,
+     441.4,
+     284.7,
+     471.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Psikolojik Danışma Kuramları",
+   "ders_kod": "B",
+   "konu": "Jung: arketip (anima-animus) · 📄 ÖABT 2015 · soru 9",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "“Kadın ve erkeği birbirine çeken şey, aslında kendi içlerindeki kadınsı ve erkeksi yanları bir eşe yansıtmış olmalarıdır. Diğer bir ifadeyle insanlar aradıkları kadın ve erkeğin bilinçaltı imgesine sahiptirler.” görüşünü öne süren kişilik kuramcısı ve bu görüşle ilgili kavram aşağıdakilerin hangisinde birlikte verilmiştir?",
+   "siklar": [
+    "Adler – Üstünlük çabası",
+    "Erikson – Yakınlık",
+    "Horney – İnsanlara doğru yönelmek",
+    "Sullivan – Kişileştirme",
+    "Jung – Arketip"
+   ],
+   "aciklama": {
+    "neden": "Erkeğin bilinçdışındaki kadınsı yanı anima, kadının erkeksi yanı animus olarak adlandırılır. Kişi bu imgeyi karşı cinsten birine yansıtır ve ona çekilir. Anima ve animus Jung'un kolektif bilinçdışındaki arketiplerdendir.",
+    "siklar": [
+     "Adler – üstünlük çabası olurdu: yetersizlik duygusunu aşma isteğidir; karşı cinsin bilinçdışı imgesiyle ilgisi yoktur.",
+     "Erikson – yakınlık olurdu: genç yetişkinin yakın ilişki kurma evresidir; bilinçdışı kadınsı/erkeksi yanı anlatmaz.",
+     "Horney – insanlara doğru yönelmek olurdu: kaygıyla baş etmek için sevgi ve onay arama eğilimidir; içteki karşı cins imgesi değildir.",
+     "Sullivan – kişileştirme olurdu: kişinin yaşantılarından kendine ve başkalarına dair oluşturduğu imgelerdir; herkeste ortak bir arketip değildir.",
+     "Doğru: içteki kadınsı (anima) ve erkeksi (animus) imge Jung'un arketipidir."
+    ],
+    "tuzak": "Sullivan'ın kişileştirmesi de bir “imge” olduğu için çekicidir. Ama kişileştirme kişisel yaşantılardan doğar; anima-animus kolektif bilinçdışındaki ortak arketiptir.",
+    "sifre": "İçimdeki karşı cins = anima/animus = Jung'un ARKETİPİ",
+    "ozet": "<b>Kaynak:</b> ÖABT 2015 · soru 9 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 12,
+   "id": "c2025-11",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    472.7,
+    284.7,
+    788.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     704.4,
+     56.6,
+     716.2
+    ],
+    "B": [
+     45.4,
+     721.7,
+     56.6,
+     733.5
+    ],
+    "C": [
+     45.4,
+     738.9,
+     56.6,
+     750.7
+    ],
+    "D": [
+     45.4,
+     756.2,
+     56.6,
+     768.0
+    ],
+    "E": [
+     45.4,
+     773.4,
+     56.0,
+     785.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     702.4,
+     284.7,
+     720.7
+    ],
+    "B": [
+     43.4,
+     719.7,
+     284.7,
+     737.9
+    ],
+    "C": [
+     43.4,
+     736.9,
+     284.7,
+     755.2
+    ],
+    "D": [
+     43.4,
+     754.2,
+     284.7,
+     772.4
+    ],
+    "E": [
+     43.4,
+     771.4,
+     284.7,
+     788.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "Psikolojik Danışma Kuramları",
+   "ders_kod": "B",
+   "konu": "Varoluşçu teknik: paradoksal niyet · 📄 AGS 2025 (ÖABT PDR) · soru 11",
+   "z": 2,
+   "resim": false,
+   "metin": "Varoluşçu Yaklaşım'ı benimsemiş bir psikolojik danışman, danışanının nevrotik korkuyla baş etmeye çalıştığını gözlemlediğinde bu tekniği kullanabilir. Bu teknikte psikolojik danışman, danışanı yaşadığı nevrotik korkuyu ve kendisine sıkıntı veren bir semptomu veya yaşantıyı sonuna kadar yaşaması için onu cesaretlendirir. Korkunun veya sıkıntının sonuna kadar deneyimlenmesi bir süre sonra bu korku veya sıkıntının danışanın gözünde küçülmesi ve semptomdan uzaklaşmasıyla sonuçlanır. Aslında bu teknik, danışanın yaşadığı korkunun ve sıkıntının gerçek anlamının danışan tarafından anlaşılmasına olanak sağlar.",
+   "oncul": [],
+   "kok": "Bu parçada söz edilen teknik aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Rüya analizi",
+    "Paradoksal niyet",
+    "Yönlendirilmiş fantezi",
+    "Kendini açığa vurma",
+    "Paranteze alma"
+   ],
+   "aciklama": {
+    "neden": "Danışan korktuğu belirtiyi sonuna kadar yaşamaya cesaretlendiriliyor; böylece korku küçülüyor ve danışan belirtiden uzaklaşıyor. Bu, Frankl'ın logoterapisindeki paradoksal niyet tekniğidir. Varoluşçu yaklaşımda nevrotik korkuyla çalışırken kullanılır.",
+    "siklar": [
+     "Rüya analizi olurdu: rüyadaki bilinçdışı anlamları yorumlamaya dayanır, psikanalitik bir tekniktir; korkuyu yaşatmaz.",
+     "Doğru: korkulan belirtiyi bilerek istemek ve sonuna kadar yaşamak paradoksal niyettir.",
+     "Yönlendirilmiş fantezi olurdu: danışan imgelemde bir sahneye götürülür, Gestalt'ta kullanılır; burada gerçek belirti yaşatılıyor.",
+     "Kendini açma olurdu: danışman kendi yaşantısını paylaşır; parçada danışmanın paylaşımı yok.",
+     "Paranteze alma olurdu: danışman kendi varsayımlarını askıya alır; teknik danışmana değil danışanın korkusuna yöneliyor."
+    ],
+    "tuzak": "Paranteze alma da varoluşçu-fenomenolojik bir kavram olduğu için çekicidir. Ama paranteze almayı danışman kendine uygular; paradoksal niyette danışan korkusunu bilerek ister.",
+    "sifre": "Korkulan belirtiyi bilerek İSTEMEK = paradoksal niyet (Frankl)",
+    "ozet": "<b>Kaynak:</b> AGS 2025 (ÖABT PDR) · soru 11 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 13,
+   "id": "u28-q04",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    200.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     104.4,
+     327.4,
+     116.2
+    ],
+    "B": [
+     316.2,
+     121.7,
+     327.4,
+     133.5
+    ],
+    "C": [
+     316.2,
+     138.9,
+     327.4,
+     150.7
+    ],
+    "D": [
+     316.2,
+     155.4,
+     327.4,
+     167.2
+    ],
+    "E": [
+     316.2,
+     172.7,
+     326.8,
+     184.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     102.4,
+     561.0,
+     120.7
+    ],
+    "B": [
+     314.2,
+     119.7,
+     561.0,
+     137.9
+    ],
+    "C": [
+     314.2,
+     136.9,
+     561.0,
+     154.4
+    ],
+    "D": [
+     314.2,
+     153.4,
+     561.0,
+     171.7
+    ],
+    "E": [
+     314.2,
+     170.7,
+     561.0,
+     200.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Psikolojik Danışma Kuramları",
+   "ders_kod": "B",
+   "konu": "İlişkisel kültürel kuram: beş iyi şey",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "İlişkisel kültürel kurama göre, gelişimi destekleyen ilişkilerin göstergesi olan “beş iyi şey” arasında aşağıdakilerden hangisi <b><u>yer almaz</u></b>?",
+   "siklar": [
+    "Canlılık ve enerji",
+    "Değer duygusu",
+    "Tam bağımsızlık",
+    "Üretkenlik",
+    "Daha fazla bağ arzusu"
+   ],
+   "aciklama": {
+    "neden": "İlişkisel kültürel kurama göre beş iyi şey canlılık-enerji, değer duygusu, berraklık, üretkenlik ve daha fazla bağ arzusudur. Kuram olgunlaşmanın temelinde ayrışma ve bağımsızlığı değil karşılıklılığı görür. Bu yüzden tam bağımsızlık beş iyi şeyden biri değildir.",
+    "siklar": [
+     "Beş iyi şeyden biridir: sağlıklı ilişkiden sonra kişi kendini canlı ve enerjik hisseder.",
+     "Beş iyi şeyden biridir: kişi ilişkide “Ben de bir işe yarıyorum” diyerek değer duygusu kazanır.",
+     "Doğru: tam bağımsızlık beş iyi şey arasında yoktur; kuram bağımsızlığı değil karşılıklılığı vurgular.",
+     "Beş iyi şeyden biridir: destekleyici ilişki kişiyi daha üretken kılar.",
+     "Beş iyi şeyden biridir: iyi ilişki kişide daha fazla bağ kurma isteği doğurur."
+    ],
+    "tuzak": "Bağımsızlık pek çok gelişim anlayışında olgunluk ölçütü olduğu için olumlu bir şey gibi görünür. Bu kuram ise bağ ve karşılıklılığı olgunluk sayar.",
+    "sifre": "Beş iyi şey: Canlılık-Değer-Berraklık-Üretkenlik-Bağ arzusu; bağımsızlık YOK",
+    "ozet": "<b>Beş iyi şey: sağlıklı ilişkinin işareti</b>: 1) **Canlılık ve enerji** 2) **Değer duygusu** 3) **Berraklık** (kendini ve diğerini doğru görme) · 4) **Üretkenlik** 5) **Daha fazla bağ arzusu**. · Bunlar yaşanmazsa kişi kendini yalnız, cansız ve değersiz hisseder, duygularından kopar.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 14,
+   "id": "c2019-11",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    201.9,
+    561.0,
+    561.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     477.2,
+     327.4,
+     489.0
+    ],
+    "B": [
+     316.2,
+     494.4,
+     327.4,
+     506.2
+    ],
+    "C": [
+     316.2,
+     511.7,
+     327.4,
+     523.5
+    ],
+    "D": [
+     316.2,
+     528.9,
+     327.4,
+     540.7
+    ],
+    "E": [
+     316.2,
+     546.2,
+     326.8,
+     558.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     475.2,
+     561.0,
+     493.4
+    ],
+    "B": [
+     314.2,
+     492.4,
+     561.0,
+     510.7
+    ],
+    "C": [
+     314.2,
+     509.7,
+     561.0,
+     527.9
+    ],
+    "D": [
+     314.2,
+     526.9,
+     561.0,
+     545.2
+    ],
+    "E": [
+     314.2,
+     544.2,
+     561.0,
+     561.0
+    ]
+   },
+   "dogru": "B",
+   "ders": "Psikolojik Danışma Kuramları",
+   "ders_kod": "B",
+   "konu": "Adler: yaşam stili · 📄 ÖABT 2019 · soru 11",
+   "z": 3,
+   "resim": false,
+   "metin": "Psikolojik danışman Hüseyin Bey, danışanı Yusuf Bey'in anlattıklarından, erken çocukluk döneminde ihmal edildiği, yoğun bir şekilde yetersizlik duygusu yaşadığı, yaşantıları sonucunda dünyayı karmaşık ve acımasız bir yer olarak algıladığı sonucuna varmıştır. Yusuf Bey'in çocukluk dönemi yaşantıları sonucunda, çarpık hedef ve idealler geliştirdiğini; kendine ilişkin olumsuz tutumlar içinde olduğunu gözlemlemiştir. Yusuf Bey ısrarla kendisinin değil, bu dünyanın, diğer insanların değişmesi gerektiğini ifade etmektedir. Hüseyin Bey, danışanının tüm bu tutumlarının etrafındaki koşullara uyum sağlamasının bir yolu olduğunu değerlendirmektedir.",
+   "oncul": [],
+   "kok": "Buna göre, aşağıdaki Bireysel Psikoloji temel kavramlarından hangisi Hüseyin Bey'in danışanı hakkındaki düşüncelerini <b><u>en kapsamlı</u></b> şekilde açıklar?",
+   "siklar": [
+    "Sosyal ilgi",
+    "Yaşam stili",
+    "Temel hatalar",
+    "Temel görevler",
+    "Üstünlük kompleksi"
+   ],
+   "aciklama": {
+    "neden": "Hüseyin Bey; erken ihmal, yetersizlik duygusu, dünyayı acımasız algılama, çarpık hedefler, kendine ilişkin tutumlar ve bunların çevreye uyum yolu olması üzerinde duruyor. Bu ögelerin hepsini birlikte kapsayan Adler kavramı yaşam stilidir. Soru “en kapsamlı” kavramı istiyor.",
+    "siklar": [
+     "Sosyal ilgi olurdu: kişinin topluma katkı ve başkalarıyla işbirliği isteğidir; vakanın yalnız bir parçasına dokunur.",
+     "Doğru: algılar, hedefler, tutumlar ve uyum yolu birlikte yaşam stilini oluşturur.",
+     "Temel hatalar olurdu: yaşam stilinin içindeki çarpık inançlardır; dünyayı acımasız görmek bir parçadır, bütün değildir.",
+     "Temel görevler olurdu: iş, arkadaşlık ve sevgi gibi yaşam görevleridir; vakada bu görevler ele alınmıyor.",
+     "Üstünlük kompleksi olurdu: yetersizliği abartılı üstünlükle örtmektir; tabloyu yalnız kısmen açıklar."
+    ],
+    "tuzak": "“Çarpık hedef ve idealler” temel hataları çağırır. Ama temel hatalar yaşam stilinin bir ögesidir; kök “en kapsamlı” dediği için bütünü kapsayan yaşam stili seçilir.",
+    "sifre": "Algı + hedef + tutum + uyum yolu = YAŞAM STİLİ (temel hatalar onun parçası)",
+    "ozet": "<b>Kaynak:</b> ÖABT 2019 · soru 11 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 15,
+   "id": "c2017-13",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    331.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     234.9,
+     56.6,
+     246.7
+    ],
+    "B": [
+     45.4,
+     252.2,
+     56.6,
+     264.0
+    ],
+    "C": [
+     45.4,
+     269.4,
+     56.6,
+     281.2
+    ],
+    "D": [
+     45.4,
+     286.7,
+     56.6,
+     298.5
+    ],
+    "E": [
+     45.4,
+     303.9,
+     56.0,
+     315.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     232.9,
+     284.7,
+     251.2
+    ],
+    "B": [
+     43.4,
+     250.2,
+     284.7,
+     268.4
+    ],
+    "C": [
+     43.4,
+     267.4,
+     284.7,
+     285.7
+    ],
+    "D": [
+     43.4,
+     284.7,
+     284.7,
+     302.9
+    ],
+    "E": [
+     43.4,
+     301.9,
+     284.7,
+     331.4
+    ]
+   },
+   "dogru": "E",
+   "ders": "PD İlke ve Teknikleri",
+   "ders_kod": "C",
+   "konu": "Danışman özelliği: saydamlık · 📄 ÖABT 2017 · soru 13",
+   "z": 1,
+   "resim": false,
+   "metin": "Psikolojik Danışman Halil Bey; danışma sürecinin son oturumunda, danışanından süreci değerlendirmesini ister. Danışan, \"İlk başlarda oturumlara gelmekte isteksizdim ama samimi olmanız değişmeye olan inancımı artırdı. Ayrıca terapist rolündeki biri gibi değil, doğal bir insan olarak tepki vermeniz oturumlarda kendimi daha rahat hissetmemi sağladı.\" der.",
+   "oncul": [],
+   "kok": "Buna göre danışan, psikolojik danışmanın aşağıdaki özelliklerinin hangisinden söz etmektedir?",
+   "siklar": [
+    "Saygı",
+    "Koşulsuz kabul",
+    "Empati",
+    "Kendini açma",
+    "Saydamlık"
+   ],
+   "aciklama": {
+    "neden": "Danışan, danışmanın samimi olmasından ve terapist rolüne bürünmeden doğal bir insan olarak tepki vermesinden söz ediyor. İçi ile dışının tutarlı olması, rol yapmaması saydamlıktır (içtenlik, kongrüans). Vakada danışmanın kendi yaşantısını anlattığına dair bir ipucu yok.",
+    "siklar": [
+     "Saygı olurdu: danışanı değerli bir birey olarak görmektir; danışan ise danışmanın doğallığından söz ediyor.",
+     "Koşulsuz kabul olurdu: danışanı yargılamadan, olduğu gibi kabul etmektir; vurgu danışanın kabulünde değil danışmanın içtenliğinde.",
+     "Empati olurdu: danışanın iç dünyasını onun gözünden anlamaktır; danışan anlaşılmaktan değil samimiyetten söz ediyor.",
+     "Kendini açma olurdu: danışman kendi yaşantısını paylaşır; vakada böyle bir paylaşım anlatılmıyor.",
+     "Doğru: rol yapmadan, doğal ve samimi tepki vermek saydamlıktır."
+    ],
+    "tuzak": "Kendini açma da danışmanın “insan olarak görünmesi” olduğu için karışır. Kendini açmada bir yaşantı paylaşılır; saydamlıkta danışman rol yapmadan olduğu gibi davranır.",
+    "sifre": "Rol yok, maske yok, samimi = SAYDAMLIK (kongrüans)",
+    "ozet": "<b>Kaynak:</b> ÖABT 2017 · soru 13 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 16,
+   "id": "u30-q17",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    332.4,
+    284.7,
+    646.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     477.2,
+     56.6,
+     489.0
+    ],
+    "B": [
+     45.4,
+     508.7,
+     56.6,
+     520.5
+    ],
+    "C": [
+     45.4,
+     540.2,
+     56.6,
+     552.0
+    ],
+    "D": [
+     45.4,
+     572.4,
+     56.6,
+     584.2
+    ],
+    "E": [
+     45.4,
+     603.9,
+     56.0,
+     615.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     475.2,
+     284.7,
+     507.7
+    ],
+    "B": [
+     43.4,
+     506.7,
+     284.7,
+     539.2
+    ],
+    "C": [
+     43.4,
+     538.2,
+     284.7,
+     571.4
+    ],
+    "D": [
+     43.4,
+     570.4,
+     284.7,
+     602.9
+    ],
+    "E": [
+     43.4,
+     601.9,
+     284.7,
+     646.4
+    ]
+   },
+   "dogru": "C",
+   "ders": "PD İlke ve Teknikleri",
+   "ders_kod": "C",
+   "konu": "İlişkiyi başlatma - yakından ilgilenme",
+   "z": 1,
+   "resim": false,
+   "metin": "Psikolojik danışman ile Er Tolga arasında ilk görüşmenin başında şu konuşma geçer:\nPsikolojik danışman: Hoş geldin, ben Aylin. Otur lütfen.\nEr Tolga: Sağ olun komutanım. Nöbetten yeni çıktım, biraz uykusuzum kusura bakmayın.",
+   "oncul": [],
+   "kok": "Buna göre psikolojik danışmanın vereceği aşağıdaki tepkilerden hangisi ilişkiyi başlatıcı niteliktedir?",
+   "siklar": [
+    "Önemli değil, vaktimiz kısıtlı; hemen buraya neden geldiğini konuşalım.",
+    "Uykusuz olman bir bahane olmasın, burada dikkatini toplaman gerekiyor.",
+    "Nöbetten yeni çıkmışsın. Bu aralar seni yoran başka şeyler de var mı?",
+    "Uykusuzluğu bir kenara bırakalım, asıl sorunlarını anlatman daha iyi olur.",
+    "Herkes nöbet tutuyor; birkaç hafta sonra buna alışırsın, merak etme."
+   ],
+   "aciklama": {
+    "neden": "İlişkiyi başlatırken danışman yakından ilgilenme göstermeli ve danışanın ilk sözünden tutarak giriş yapmalıdır. “Nöbetten yeni çıkmışsın. Bu aralar seni yoran başka şeyler de var mı?” tepkisi Tolga'nın yorgunluğunu kabul ediyor ve konuşmaya kapı aralıyor. Diğer tepkiler ya acele ettiriyor, ya suçluyor, ya da geçiştiriyor.",
+    "siklar": [
+     "Acele ettirmedir: “vaktimiz kısıtlı, hemen konuya gelelim” demek danışanın ilk sözünü dinlemeden asıl konuya zorlar.",
+     "Suçlamadır: uykusuzluğu “bahane” saymak danışanı yargılar ve ilişkiyi ilk dakikada zedeler.",
+     "Doğru: danışanın sözünü yansıtıp yorgunluğunu kabul ediyor ve kapı aralayan bir soru soruyor.",
+     "Geçiştirme ve zorlamadır: danışanın paylaştığı yorgunluğu “bir kenara bırakıp” asıl soruna yönlendirir.",
+     "Yersiz güvencedir: “herkes tutuyor, alışırsın” demek duyguyu küçümser ve konuşmayı kapatır."
+    ],
+    "tuzak": "Asıl konuya geçmeyi öneren tepkiler “amaca odaklı” göründüğü için profesyonel gelebilir. Ama ilk dakikalarda öncelik ilişkidir; danışanın kendi sözünden başlamak güveni kurar.",
+    "sifre": "İlk söz = ilk kapı: önce o söz yansıtılır, sonra kapı aralanır",
+    "ozet": "<b>İlişkiyi başlatmak: danışanın sözünden tut</b>: İlişkiyi başlatırken danışman **yakından ilgilenme** becerisini gösterir. · Danışanın ilk cümlesi “gereksiz” görünse de **kırmadan** oradan giriş yapılır. · “Asıl konuya gelelim” demek ilk dakikada ilişkiyi zedeler.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 17,
+   "id": "u33-q18",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    647.4,
+    284.7,
+    783.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     684.9,
+     56.6,
+     696.7
+    ],
+    "B": [
+     45.4,
+     701.4,
+     56.6,
+     713.2
+    ],
+    "C": [
+     45.4,
+     733.7,
+     56.6,
+     745.5
+    ],
+    "D": [
+     45.4,
+     750.9,
+     56.6,
+     762.7
+    ],
+    "E": [
+     45.4,
+     768.2,
+     56.0,
+     780.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     682.9,
+     284.7,
+     700.4
+    ],
+    "B": [
+     43.4,
+     699.4,
+     284.7,
+     732.7
+    ],
+    "C": [
+     43.4,
+     731.7,
+     284.7,
+     749.9
+    ],
+    "D": [
+     43.4,
+     748.9,
+     284.7,
+     767.2
+    ],
+    "E": [
+     43.4,
+     766.2,
+     284.7,
+     783.0
+    ]
+   },
+   "dogru": "B",
+   "ders": "PD İlke ve Teknikleri",
+   "ders_kod": "C",
+   "konu": "Kapı aralayıcılar",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi kapı aralayıcı bir ifade <b><u>değildir</u></b>?",
+   "siklar": [
+    "Bu konuda düşüncelerini merak ediyorum.",
+    "Bunu sonra konuşuruz, şimdi dersine bak lütfen.",
+    "Bana bir örnek verir misin?",
+    "Şu anda aklından neler geçiyor?",
+    "Neler olup bitti, öğrenmek istiyorum."
+   ],
+   "aciklama": {
+    "neden": "Kapı aralayıcılar kişiyi daha ayrıntılı konuşmaya ve kendini açmaya davet eden ifadelerdir. “Bunu sonra konuşuruz, şimdi dersine bak” ise konuşmayı erteleyip yönlendirir; kapıyı kapatır. Bu emir-yönlendirme türünde bir iletişim engelidir.",
+    "siklar": [
+     "Kapı aralayıcıdır: karşısındakinin düşüncesini merak ettiğini söyleyerek konuşmaya davet eder.",
+     "Doğru: konuşmayı erteleyip derse yönlendirmek kapıyı kapatan bir emir-yönlendirmedir.",
+     "Kapı aralayıcıdır: örnek istemek kişiyi daha ayrıntılı ve somut konuşmaya çağırır.",
+     "Kapı aralayıcıdır: o anki düşünceleri sormak kişiyi kendini açmaya davet eder.",
+     "Kapı aralayıcıdır: olup biteni öğrenmek istediğini belirterek anlatmaya alan açar."
+    ],
+    "tuzak": "Sondaki “lütfen” sözcüğü ifadeyi kibar gösterir ve kapı aralayıcı sanılabilir. Ölçüt kibarlık değil, konuşmaya davet edip etmediğidir; bu ifade konuşmayı kesiyor.",
+    "sifre": "Kapı aralayıcı = “Anlat, merak ediyorum”; “Sonra konuşuruz” = kapı kapatıcı",
+    "ozet": "<b>Kapı aralayıcılar (Gordon)</b>: **Konuşmaya açık davet**: konuyu açan ya da soru yerine geçen düz cümle. · Kişinin daha ayrıntılı konuşmasını ve **kendini açmasını** sağlar. · Etkin dinlemeyle birlikte kullanılırsa iletişim daha açık olur.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 18,
+   "id": "u29-q07",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    278.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     138.2,
+     327.4,
+     150.0
+    ],
+    "B": [
+     316.2,
+     169.7,
+     327.4,
+     181.5
+    ],
+    "C": [
+     316.2,
+     186.9,
+     327.4,
+     198.7
+    ],
+    "D": [
+     316.2,
+     219.2,
+     327.4,
+     231.0
+    ],
+    "E": [
+     316.2,
+     235.7,
+     326.8,
+     247.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     136.2,
+     561.0,
+     168.7
+    ],
+    "B": [
+     314.2,
+     167.7,
+     561.0,
+     185.9
+    ],
+    "C": [
+     314.2,
+     184.9,
+     561.0,
+     218.2
+    ],
+    "D": [
+     314.2,
+     217.2,
+     561.0,
+     234.7
+    ],
+    "E": [
+     314.2,
+     233.7,
+     561.0,
+     278.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "PD İlke ve Teknikleri",
+   "ders_kod": "C",
+   "konu": "Amaç oluşturma",
+   "z": 2,
+   "resim": false,
+   "metin": "Bir psikolojik danışman, “Okulu sevmek istiyorum” diyen danışanıyla bu isteği “Bu dönem bir kulübe katılmak” ve “Bu hafta kulüp sorumlusuyla konuşmak” gibi adımlara ayırıyor.",
+   "oncul": [],
+   "kok": "Danışmanın bu davranışı aşağıdakilerden hangisiyle ilgilidir?",
+   "siklar": [
+    "Danışanın önceki başarısız yöntemlerini öğrenme",
+    "Danışanın kültürel geçmişini anlama",
+    "Danışanın sözlerini başka sözcüklerle yeniden ifade etme",
+    "Danışanı sonlandırmaya hazırlama",
+    "Genel, ara ve kısa vadeli hedefleri birbirinden ayırma"
+   ],
+   "aciklama": {
+    "neden": "Danışan “Okulu sevmek istiyorum” diyerek genel bir hedef koyuyor. Danışman bunu “bu dönem kulübe katılmak” (ara hedef) ve “bu hafta sorumluyla konuşmak” (kısa vadeli hedef) diye basamaklara ayırıyor. Bu, amaç oluşturmada genel, ara ve kısa vadeli hedefleri ayırma becerisidir.",
+    "siklar": [
+     "Önceki girişimleri öğrenme olurdu: danışanın daha önce neyi denediğini sormaktır; danışman geçmişi değil gelecek adımları konuşuyor.",
+     "Kültürel geçmişi anlama olurdu: danışanın değerlerini ve yaşadığı çevreyi tanımaktır; vakada hedef bölme yapılıyor.",
+     "Yeniden ifade etme (içerik yansıtma) olurdu: danışanın sözü başka sözcüklerle geri verilir; burada yeni adımlar oluşturuluyor.",
+     "Sonlandırmaya hazırlık olurdu: sürecin sonuna yaklaşıldığında yapılır; vakada hedefler yeni kuruluyor.",
+     "Doğru: genel hedef ara ve kısa vadeli adımlara bölünüyor."
+    ],
+    "tuzak": "Danışman danışanın isteğini başka sözcüklerle söylediği için yeniden ifade etme sanılabilir. Ama yeniden ifade aynı anlamı geri verir; burada genel istek somut ve zamanlı adımlara dönüşüyor.",
+    "sifre": "Genel (okulu sevmek) → ara (kulüp) → kısa vadeli (bu hafta konuş)",
+    "ozet": "<b>Amaç oluşturma</b>: Amaçlar danışman ve danışanın **ortak noktada buluşmasıyla** oluşur; değişmez değildir. · 3 beceri: açıklayıcı beceriler; **genel, ara ve kısa vadeli** hedefleri ayırma; danışana **gerçekçi düşünmeyi** öğretme. · Amaçlar, sürecin doğru gidip gitmediğinin ve ne zaman biteceğinin **göstergesidir**.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 19,
+   "id": "u31-q14",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    279.2,
+    561.0,
+    490.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     393.9,
+     327.4,
+     405.7
+    ],
+    "B": [
+     316.2,
+     411.2,
+     327.4,
+     423.0
+    ],
+    "C": [
+     316.2,
+     428.4,
+     327.4,
+     440.2
+    ],
+    "D": [
+     316.2,
+     445.7,
+     327.4,
+     457.5
+    ],
+    "E": [
+     316.2,
+     462.9,
+     326.8,
+     474.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     391.9,
+     561.0,
+     410.2
+    ],
+    "B": [
+     314.2,
+     409.2,
+     561.0,
+     427.4
+    ],
+    "C": [
+     314.2,
+     426.4,
+     561.0,
+     444.7
+    ],
+    "D": [
+     314.2,
+     443.7,
+     561.0,
+     461.9
+    ],
+    "E": [
+     314.2,
+     460.9,
+     561.0,
+     490.4
+    ]
+   },
+   "dogru": "A",
+   "ders": "PD İlke ve Teknikleri",
+   "ders_kod": "C",
+   "konu": "Empatik olmayan yanıtlar",
+   "z": 2,
+   "resim": false,
+   "metin": "Ertesi gün ameliyata girecek olan danışan, “Çok korkuyorum, ya bir şey olursa?” der. Psikolojik danışman, “Üzülme, hiçbir şey olmaz, aldırma, çabucak geçer.” diye karşılık verir.",
+   "oncul": [],
+   "kok": "Buna göre, danışmanın bu tepkisi aşağıdaki iletişimi güçleştiren tutumlardan hangisine örnektir?",
+   "siklar": [
+    "Yersiz yere güven verme",
+    "Pasiflik",
+    "Aşırı samimiyet gösterme",
+    "Otoriter tutum",
+    "Duygusal konulardan kaçınma"
+   ],
+   "aciklama": {
+    "neden": "Danışan ameliyat korkusunu söylüyor; danışman elinde hiçbir dayanak yokken “Üzülme, hiçbir şey olmaz” diyor. Sırf teselli için verilen bu güvence yersiz yere güven vermedir. Danışanı ve korkusunu hafife alır.",
+    "siklar": [
+     "Doğru: dayanaksız “hiçbir şey olmaz” güvencesi yersiz yere güven vermedir.",
+     "Pasiflik olurdu: danışman sözel ya da sözel olmayan tepki vermekten kaçınır; burada danışman tepki veriyor.",
+     "Aşırı samimiyet olurdu: danışman kendi başından geçenleri anlatarak güven kazanmaya çalışır; vakada böyle bir anlatım yok.",
+     "Otoriter tutum olurdu: danışman üstten, konferans verir gibi kesin yargılar ve akıl verir; burada amaç teselli etmek.",
+     "Duygusal konulardan kaçınma olurdu: danışman konuyu değiştirir ya da duygulu konuya hiç girmez; burada konu açık ama duygu geçiştiriliyor."
+    ],
+    "tuzak": "Danışman korkuyu ciddiye almadığı için duygusal konulardan kaçınma da akla gelir. Ayrım: kaçınmada konu değiştirilir; burada konu kalıyor ama dayanaksız “geçecek” güvencesi veriliyor.",
+    "sifre": "“Üzülme, bir şey olmaz” (dayanaksız) = YERSİZ GÜVENCE",
+    "ozet": "<b>Empatik olmayan yanıtlar</b>: **Yersiz güven verme:** “Üzülme, geçecek, aldırma” gibi sözler danışanı ve sorununu **hafife almak** demektir. · **Duygusal konulardan kaçınma:** mesafe kaygısıyla yoğun duygulu konulara girmemek ilişkiyi engeller. · **Otoriter tutum:** dinlemeden yargılamak, akıl vermek öfke ya da hayal kırıklığı uyandırır.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 20,
+   "id": "u33-q13",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    491.4,
+    561.0,
+    705.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     621.2,
+     327.4,
+     633.0
+    ],
+    "B": [
+     316.2,
+     638.4,
+     327.4,
+     650.2
+    ],
+    "C": [
+     316.2,
+     655.7,
+     327.4,
+     667.5
+    ],
+    "D": [
+     316.2,
+     672.9,
+     327.4,
+     684.7
+    ],
+    "E": [
+     316.2,
+     690.2,
+     326.8,
+     702.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     619.2,
+     561.0,
+     637.4
+    ],
+    "B": [
+     314.2,
+     636.4,
+     561.0,
+     654.7
+    ],
+    "C": [
+     314.2,
+     653.7,
+     561.0,
+     671.9
+    ],
+    "D": [
+     314.2,
+     670.9,
+     561.0,
+     689.2
+    ],
+    "E": [
+     314.2,
+     688.2,
+     561.0,
+     705.0
+    ]
+   },
+   "dogru": "C",
+   "ders": "PD İlke ve Teknikleri",
+   "ders_kod": "C",
+   "konu": "Johnson: çatışma stratejileri",
+   "z": 2,
+   "resim": false,
+   "metin": "Emre deniz kenarında, arkadaşı Burak ise dağda tatil yapmak istemektedir. Emre bir süre tartıştıktan sonra “Ne sen tam istediğini yap ne ben; üç gün denizde, üç gün dağda kalalım” der. İkisi de bu öneriyi biraz isteksizce kabul eder.",
+   "oncul": [],
+   "kok": "Johnson ve Johnson'a göre, Emre'nin kullandığı çatışma çözme stratejisi aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Kaplumbağa",
+    "Köpek balığı",
+    "Tilki",
+    "Ayıcık",
+    "Baykuş"
+   ],
+   "aciklama": {
+    "neden": "Emre ve Burak'ın her biri isteğinden biraz vazgeçiyor: üç gün deniz, üç gün dağ. İkisi de çözümü biraz isteksizce kabul ediyor. Amacın ve ilişkinin orta derecede önemli olduğu bu uzlaşma Johnson ve Johnson'a göre tilki stratejisidir.",
+    "siklar": [
+     "Kaplumbağa olurdu: kişi çatışmadan geri çekilir, ne amacını ne ilişkiyi savunur; Emre tartışıp öneri getiriyor.",
+     "Köpek balığı olurdu: amaç çok önemlidir, kişi karşısındakini zorlayarak kendi istediğini yaptırır; Emre kendisi de vazgeçiyor.",
+     "Doğru: iki taraf da biraz vazgeçerek ortada buluşuyor; bu uzlaşmadır.",
+     "Ayıcık olurdu: ilişki çok önemlidir, kişi alttan alıp tamamen karşısındakinin istediğini yapar; burada iki taraf da yarı yarıya kazanıyor.",
+     "Baykuş olurdu: amaç ve ilişki çok önemlidir; kimse vazgeçmeden iki tarafı tam doyuran çözüm aranır. Burada ikisi de isteksiz kabul ediyor."
+    ],
+    "tuzak": "Ortak çözüm bulunduğu için baykuş seçilebilir. Ayrım isteksizliktedir: baykuşta iki taraf da tam doyar; tilkide herkes biraz kaybeder, “yarım” kazanır.",
+    "sifre": "Herkes biraz vazgeçer = TİLKİ; kimse vazgeçmez, ikisi de kazanır = BAYKUŞ",
+    "ozet": "<b>Johnson: beş hayvan, beş çatışma stratejisi</b>: **Kaplumbağa:** geri çekilir. **Köpek balığı:** amaç önemli, zorlar. **Ayıcık:** ilişki önemli, alttan alır. · **Tilki:** ikisi orta önemde, uzlaşır. **Baykuş:** ikisi çok önemli, **yüzleşir** ve ikisini de kazanır. · Seçim iki ölçüte bağlıdır: **amacın önemi** ve **ilişkinin önemi**.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 21,
+   "id": "u32-q18",
+   "sayfa": 6,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    383.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     262.7,
+     56.6,
+     274.5
+    ],
+    "B": [
+     45.4,
+     279.9,
+     56.6,
+     291.7
+    ],
+    "C": [
+     45.4,
+     297.2,
+     56.6,
+     309.0
+    ],
+    "D": [
+     45.4,
+     314.4,
+     56.6,
+     326.2
+    ],
+    "E": [
+     45.4,
+     331.7,
+     56.0,
+     343.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     260.7,
+     284.7,
+     278.9
+    ],
+    "B": [
+     43.4,
+     277.9,
+     284.7,
+     296.2
+    ],
+    "C": [
+     43.4,
+     295.2,
+     284.7,
+     313.4
+    ],
+    "D": [
+     43.4,
+     312.4,
+     284.7,
+     330.7
+    ],
+    "E": [
+     43.4,
+     329.7,
+     284.7,
+     383.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "PD İlke ve Teknikleri",
+   "ders_kod": "C",
+   "konu": "Geri bildirim",
+   "z": 3,
+   "resim": false,
+   "metin": "Grup arkadaşlarının kendisini dışladığından yakınan Er Umut'a psikolojik danışman şöyle der: “Bu oturumda üç kez sözümü kestin; ben de bir an dinlenmediğimi hissettim.” Umut şaşırır: “Hiç fark etmemiştim.”\n\nBuna göre, psikolojik danışmanın tepkisiyle ilgili",
+   "oncul": [
+    "I. Danışanın iki sözü arasındaki çelişkiyi gösteren bir yüzleştirmedir.",
+    "II. Danışanın kör alanını küçültmeye yönelik bir geri bildirimdir.",
+    "III. Danışanın kişiliğini değil, belirli bir davranışını ele almaktadır."
+   ],
+   "kok": "ifadelerinden hangileri doğrudur?",
+   "siklar": [
+    "Yalnız I",
+    "Yalnız III",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "aciklama": {
+    "neden": "I yanlıştır: danışman Umut'un iki sözü arasında bir çelişki göstermiyor, bu yüzden yüzleştirme değildir. II doğrudur: Umut'un fark etmediği ama danışmanın gördüğü bir davranış paylaşılıyor; bu kör alanı küçülten geri bildirimdir. III doğrudur: “sen kabasın” gibi bir etiket değil, “üç kez sözümü kestin” diye belirli bir davranış ele alınıyor.",
+    "siklar": [
+     "Yalnız I olamaz: I yanlıştır; vakada iki söz arasında gösterilen bir çelişki yok, yüzleştirme yapılmıyor.",
+     "Yalnız III eksiktir: III doğru ama II de doğrudur; danışman Umut'un fark etmediği bir davranışı gösteriyor.",
+     "I ve II olamaz: II doğru ama I yanlıştır; geri bildirim yüzleştirme ile aynı şey değildir.",
+     "I ve III olamaz: III doğru ama I yanlıştır; çelişki gösterilmediği için yüzleştirme yok.",
+     "Doğru: II ve III doğrudur; kör alanı küçülten, davranışa yönelik bir geri bildirim verilmiştir."
+    ],
+    "tuzak": "“Sözümü kestin” demek doğrudan ve rahatsız edici olduğu için yüzleştirme sanılır. Yüzleştirmede danışanın iki söyleyişi ya da sözü ile davranışı arasındaki tutarsızlık gösterilir; burada yalnız bir davranış ve etkisi paylaşılıyor.",
+    "sifre": "Fark edilmeyen davranışı göstermek = geri bildirim; iki sözün çelişkisi = yüzleştirme",
+    "ozet": "<b>Amaç ile davranış çelişirse</b>: Danışanın **danışmaya gelme amacı** ile oturumdaki davranışı da çelişebilir. · Danışman gözlemini somut verir, sonra “**Sen ne düşünüyorsun?**” diye sorar. · Öncelik yorum ya da çözüm değil, **tutarsızlığı fark ettirmektir**.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 22,
+   "id": "u36-q03",
+   "sayfa": 6,
+   "kutu": [
+    34.0,
+    384.2,
+    284.7,
+    532.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     421.7,
+     56.6,
+     433.5
+    ],
+    "B": [
+     45.4,
+     438.9,
+     56.6,
+     450.7
+    ],
+    "C": [
+     45.4,
+     456.2,
+     56.6,
+     468.0
+    ],
+    "D": [
+     45.4,
+     487.7,
+     56.6,
+     499.5
+    ],
+    "E": [
+     45.4,
+     504.9,
+     56.0,
+     516.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     419.7,
+     284.7,
+     437.9
+    ],
+    "B": [
+     43.4,
+     436.9,
+     284.7,
+     455.2
+    ],
+    "C": [
+     43.4,
+     454.2,
+     284.7,
+     486.7
+    ],
+    "D": [
+     43.4,
+     485.7,
+     284.7,
+     503.9
+    ],
+    "E": [
+     43.4,
+     502.9,
+     284.7,
+     532.4
+    ]
+   },
+   "dogru": "E",
+   "ders": "Grupla Psikolojik Danışma",
+   "ders_kod": "D",
+   "konu": "Zor üye davranışları",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi grup sürecini zorlaştıran üye davranışlarından biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Diğer üyelere sürekli öğüt vermek",
+    "Paylaşılan acıyı hemen geçiştirip yatıştırmak",
+    "Başkasının sorununu kendi hikâyesine çevirmek",
+    "Alaycı şakalarla diğer üyeleri hedef almak",
+    "Şimdi ve burada yaşadığı duyguyu paylaşmak"
+   ],
+   "aciklama": {
+    "neden": "Öğüt vermek, acıyı hemen yatıştırmak (kurtarıcılık), sorunu kendi hikâyesine çevirmek (tekelcilik) ve alaycı şakalar grup sürecini zorlaştırır. Şimdi ve burada yaşanan duyguyu paylaşmak ise grubun istediği, terapötik bir davranıştır. Bu yüzden zorlaştıran davranış değildir.",
+    "siklar": [
+     "Zorlaştıran davranıştır: sürekli öğüt vermek üyelerin kendi çözümünü bulmasını engeller ve yüzeysel bir yardım sunar.",
+     "Zorlaştıran davranıştır: paylaşılan acıyı hemen yatıştırmak kurtarıcılıktır; üyenin duygusunu yaşamasını keser.",
+     "Zorlaştıran davranıştır: başkasının sorununu kendi hikâyesine çevirmek ilgiyi tekeline almaktır.",
+     "Zorlaştıran davranıştır: alaycı şakalarla üyeleri hedef almak düşmanca bir tutumdur, güveni bozar.",
+     "Doğru: şimdi ve burada duygu paylaşmak grubun istediği terapötik bir davranıştır, zorlaştırmaz."
+    ],
+    "tuzak": "Acıyı yatıştırmak iyi niyetli göründüğü için “zorlaştırmaz” sanılabilir. Ama erken yatıştırma kurtarıcılıktır; asıl terapötik olan duyguyu şimdi ve burada paylaşmaktır.",
+    "sifre": "Öğüt, kurtarıcılık, tekel, alay = zor üye; şimdi-burada duygu = iyi üye",
+    "ozet": "<b>Ağlayan üye ve gizliliği bozan üyeler</b>: Ağlayana: mendil uzatmak, duyguyu yansıtmak, paylaşmak isteyip istemediğini ya da oturum sonu konuşmayı sormak uygun. · Ağlayanı **dışarı çıkarmak** duygunun grupta kabul edilmediği mesajını verir; güveni zedeler. · Gizlilik bozulunca lider konuyu **grubun gündemine** getirir; nedenini ve etkisini konuşur. Cezalandırmaz, grubu kapatmaz.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 23,
+   "id": "u38-q01",
+   "sayfa": 6,
+   "kutu": [
+    34.0,
+    533.4,
+    284.7,
+    732.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     648.9,
+     56.6,
+     660.7
+    ],
+    "B": [
+     45.4,
+     666.2,
+     56.6,
+     678.0
+    ],
+    "C": [
+     45.4,
+     682.7,
+     56.6,
+     694.5
+    ],
+    "D": [
+     45.4,
+     699.9,
+     56.6,
+     711.7
+    ],
+    "E": [
+     45.4,
+     717.2,
+     56.0,
+     729.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     646.9,
+     284.7,
+     665.2
+    ],
+    "B": [
+     43.4,
+     664.2,
+     284.7,
+     681.7
+    ],
+    "C": [
+     43.4,
+     680.7,
+     284.7,
+     698.9
+    ],
+    "D": [
+     43.4,
+     697.9,
+     284.7,
+     716.2
+    ],
+    "E": [
+     43.4,
+     715.2,
+     284.7,
+     732.0
+    ]
+   },
+   "dogru": "B",
+   "ders": "Grupla Psikolojik Danışma",
+   "ders_kod": "D",
+   "konu": "Büyük grup rehberliği",
+   "z": 1,
+   "resim": false,
+   "metin": "Lisede görev yapan psikolojik danışman Selin Hanım, rehberlik saatlerinde 11. sınıf şubelerine tek tek girerek üniversite bölümleri, taban puanlar ve burs olanakları hakkında bilgi verir; ardından öğrencilerin sorularını yanıtlar.",
+   "oncul": [],
+   "kok": "Buna göre, Selin Hanım'ın yürüttüğü çalışma aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Grupla psikolojik danışma",
+    "Büyük grup rehberliği",
+    "Destek grubu",
+    "Etkileşim grubu",
+    "Kendine yardım grubu"
+   ],
+   "aciklama": {
+    "neden": "Selin Hanım sınıfların tamamına ortak bir konuda (bölümler, taban puanlar, burslar) bilgi veriyor ve soruları yanıtlıyor. Odakta konu vardır ve süreç bilişseldir; bu büyük grup rehberliğidir. Üyelerin kişisel duygularını paylaştığı bir süreç yoktur.",
+    "siklar": [
+     "Grupla psikolojik danışma olurdu: küçük bir grupta üyeler kişisel sorunlarını ve duygularını paylaşır; burada bilgi aktarılıyor.",
+     "Doğru: tüm sınıfa ortak bir konuda bilgi vermek büyük grup rehberliğidir.",
+     "Destek grubu olurdu: benzer bir sorunu yaşayan kişiler birbirine duygusal destek verir; vakada ortak bir sorun yaşantısı yok.",
+     "Etkileşim grubu olurdu: üyelerin birbirleriyle etkileşimi ve kişisel paylaşımı süreçtir; burada danışman anlatıp sorular yanıtlıyor.",
+     "Kendine yardım grubu olurdu: aynı sorunu yaşayanlar uzman olmadan bir araya gelir; burada uzman bilgi veriyor."
+    ],
+    "tuzak": "Rehberlik saatinde yapıldığı için grupla psikolojik danışma sanılabilir. Ölçüt içeriktir: ortak bilgi ve büyük grup = rehberlik; kişisel duygu ve küçük grup = danışma.",
+    "sifre": "Bilgi + tüm sınıf = büyük grup rehberliği; duygu + küçük grup = grupla danışma",
+    "ozet": "<b>Zihinsel mi, duygusal mı? Kim yürütür?</b>: Grup rehberliği **zihinsel**, grupla psikolojik danışma **duyuşsal** bir süreçtir. · Grup rehberliğini **öğretmen** de yürütebilir; grupla PD ancak bu alanda yetişmiş bir uzmanca yürütülür. · Grupla PD'de üyelerin etkileşime **bizzat katılması şarttır**; büyük grupta bazıları dışarıda kalabilir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 24,
+   "id": "u37-q09",
+   "sayfa": 6,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    344.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     248.4,
+     327.4,
+     260.2
+    ],
+    "B": [
+     316.2,
+     265.7,
+     327.4,
+     277.5
+    ],
+    "C": [
+     316.2,
+     282.9,
+     327.4,
+     294.7
+    ],
+    "D": [
+     316.2,
+     300.2,
+     327.4,
+     312.0
+    ],
+    "E": [
+     316.2,
+     316.7,
+     326.8,
+     328.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     246.4,
+     561.0,
+     264.7
+    ],
+    "B": [
+     314.2,
+     263.7,
+     561.0,
+     281.9
+    ],
+    "C": [
+     314.2,
+     280.9,
+     561.0,
+     299.2
+    ],
+    "D": [
+     314.2,
+     298.2,
+     561.0,
+     315.7
+    ],
+    "E": [
+     314.2,
+     314.7,
+     561.0,
+     344.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Grupla Psikolojik Danışma",
+   "ders_kod": "D",
+   "konu": "Şimdi ve burada",
+   "z": 2,
+   "resim": false,
+   "metin": "Grup lideri Ahmet Bey, oturumların tamamını yalnızca grupta o an yaşananlara ayırıyor; üyelerin okulda ve evde yaşadıkları sorunları gündeme getirmesine izin vermiyor.",
+   "oncul": [
+    "I. Üyeler okul ve evdeki sorunlarını konuşmaktan kaçmanın yolunu bulabilir.",
+    "II. Grup, üyelerin gerçek yaşamından kopuk bir dünyaya dönüşebilir.",
+    "III. Üyeler arası etkileşimin duygusal yoğunluğu azalır."
+   ],
+   "kok": "ifadelerinden hangileri Ahmet Bey'in bu tutumunun grup sürecine olası olumsuz etkileri arasında yer alır?",
+   "siklar": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "aciklama": {
+    "neden": "I doğrudur: oturumlar yalnız o ana ayrılırsa üyeler okul ve evdeki sorunlarını konuşmaktan kaçabilir. II doğrudur: grup üyelerin gerçek yaşamından kopuk bir dünyaya dönüşebilir. III yanlıştır: şimdi ve burada odaklı paylaşım etkileşimin duygusal yoğunluğunu azaltmaz, tersine artırır.",
+    "siklar": [
+     "Yalnız I eksiktir: I doğru ama II de doğrudur; grup gerçek yaşamdan kopabilir.",
+     "Yalnız II eksiktir: II doğru ama I de doğrudur; üyeler sorunlarından kaçmanın yolunu bulabilir.",
+     "Doğru: I ve II olası olumsuz etkilerdir; III ise şimdi ve buranın etkisini tersine çevirir.",
+     "I ve III olamaz: III yanlıştır; şimdi ve burada odak duygusal yoğunluğu artırır.",
+     "II ve III olamaz: III yanlıştır; ayrıca I de olumsuz etkiler arasındadır."
+    ],
+    "tuzak": "Aşırı şimdi ve burada odağı olumsuz görüldüğü için her olumsuz ifade doğru sanılabilir. Ama şimdi ve buranın asıl etkisi duygusal yoğunluğu artırmaktır; III bu yüzden elenir.",
+    "sifre": "Aşırı şimdi-burada: kopukluk + kaçış; ama duygusal yoğunluk ARTAR",
+    "ozet": "<b>Şimdi ve burada: yararı ve sınırı</b>: En etkili paylaşım şimdi ve buraya dönük olandır; yakınlığı, güveni ve duygusal yoğunluğu artırır. · Grup geçmiş hikâyelere kayınca lider grubu o ana getirir: “Bunu anlatırken şu an ne hissediyorsun?” · Aşırıya kaçarsa grup gerçek yaşamdan kopar, üyeler gündelik sorunlarından kaçabilir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 25,
+   "id": "u37-q11",
+   "sayfa": 6,
+   "kutu": [
+    310.2,
+    345.9,
+    561.0,
+    566.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     397.7,
+     327.4,
+     409.5
+    ],
+    "B": [
+     316.2,
+     429.2,
+     327.4,
+     441.0
+    ],
+    "C": [
+     316.2,
+     461.4,
+     327.4,
+     473.2
+    ],
+    "D": [
+     316.2,
+     492.9,
+     327.4,
+     504.7
+    ],
+    "E": [
+     316.2,
+     525.2,
+     326.8,
+     537.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     395.7,
+     561.0,
+     428.2
+    ],
+    "B": [
+     314.2,
+     427.2,
+     561.0,
+     460.4
+    ],
+    "C": [
+     314.2,
+     459.4,
+     561.0,
+     491.9
+    ],
+    "D": [
+     314.2,
+     490.9,
+     561.0,
+     524.2
+    ],
+    "E": [
+     314.2,
+     523.2,
+     561.0,
+     566.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Grupla Psikolojik Danışma",
+   "ders_kod": "D",
+   "konu": "Etkinlik kullanımı",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Grupla psikolojik danışmada etkinlik (alıştırma) kullanımıyla ilgili aşağıdakilerden hangisi <b><u>yanlıştır</u></b>?",
+   "siklar": [
+    "Etkinlikler üyelerin farkındalığını artırmak ve değişimi sağlamak için kullanılabilir.",
+    "Grup süreci, uygulanan herhangi bir etkinlikten daha önemlidir.",
+    "İlk oturumda tanışma için ikili çalışma yerine tüm grubun önünde uzun tanıtım seçilmelidir.",
+    "Sonlandırmadaki etkinlikler grup yaşantısının gözden geçirilmesine yardım eder.",
+    "Yaşam yolu haritası, üyenin kendine dair farkındalığını artırmayı amaçlar."
+   ],
+   "aciklama": {
+    "neden": "Etkinlikler farkındalık ve değişim sağlar, sonlandırmada yaşantıyı gözden geçirtir; yine de grup süreci etkinlikten önemlidir. Başlangıçta ikili-üçlü küçük çalışmalar kaygıyı azalttığı için tanışmada tercih edilir. Tüm grubun önünde uzun tanıtım ilk kaygıyı artırır; bu yüzden bu ifade yanlıştır.",
+    "siklar": [
+     "Yerinde bir ifadedir: etkinlikler üyelerin farkındalığını artırmak ve değişimi desteklemek için kullanılır.",
+     "Yerinde bir ifadedir: etkinlik bir araçtır; asıl önemli olan grup sürecidir.",
+     "Doğru: yanlış olan ifade budur; ilk oturumda ikili çalışma kaygıyı azaltır, tüm grubun önünde uzun tanıtım kaygıyı artırır.",
+     "Yerinde bir ifadedir: sonlandırma etkinlikleri grup yaşantısının gözden geçirilmesine yardım eder.",
+     "Yerinde bir ifadedir: yaşam yolu haritası üyenin kendine dair farkındalığını artırmayı amaçlar."
+    ],
+    "tuzak": "“Grup süreci etkinlikten önemlidir” ifadesi etkinliği küçümsüyor gibi göründüğü için yanlış sanılabilir. Oysa bu temel bir ilkedir; yanlış olan, ilk oturumda üyeleri tüm grubun önünde uzun konuşmaya zorlamaktır.",
+    "sifre": "İlk oturum: önce ikili-üçlü, sonra tüm grup; etkinlik araç, süreç amaç",
+    "ozet": "<b>Etkinlik grubun aracıdır, amacı değil</b>: Etkinlik farkındalık ve değişim sağlar; sorunlu davranışı görünür kılar. · Grup süreci, yapılan herhangi bir etkinlikten daha önemlidir. · Tanışmada ikili-üçlü küçük çalışmalar kaygıyı azaltır; sonda etkinlik yaşantıyı gözden geçirtir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 26,
+   "id": "c2015-48",
+   "sayfa": 6,
+   "kutu": [
+    310.2,
+    567.9,
+    561.0,
+    732.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     648.9,
+     327.4,
+     660.7
+    ],
+    "B": [
+     316.2,
+     666.2,
+     327.4,
+     678.0
+    ],
+    "C": [
+     316.2,
+     683.4,
+     327.4,
+     695.2
+    ],
+    "D": [
+     316.2,
+     700.7,
+     327.4,
+     712.5
+    ],
+    "E": [
+     316.2,
+     717.9,
+     326.8,
+     729.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     646.9,
+     561.0,
+     665.2
+    ],
+    "B": [
+     314.2,
+     664.2,
+     561.0,
+     682.4
+    ],
+    "C": [
+     314.2,
+     681.4,
+     561.0,
+     699.7
+    ],
+    "D": [
+     314.2,
+     698.7,
+     561.0,
+     716.9
+    ],
+    "E": [
+     314.2,
+     715.9,
+     561.0,
+     732.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "Grupla Psikolojik Danışma",
+   "ders_kod": "D",
+   "konu": "Grup rehberliği planlaması · 📄 ÖABT 2015 · soru 48",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Yıl içerisinde yapacağı grup rehberliği etkinliklerini dönem başında planlamak isteyen bir okul psikolojik danışmanının, aşağıdakilerden hangisini göz önünde bulundurması <b><u>beklenmez</u></b>?",
+   "siklar": [
+    "Çalıştığı okulun türü",
+    "Öğretmenlerin mesleki deneyimleri",
+    "Öğrencilerin gelişim özellikleri",
+    "Yönetici, veli ve öğretmen görüşleri",
+    "Öğrencilerin sosyokültürel düzeyleri"
+   ],
+   "aciklama": {
+    "neden": "Grup rehberliği etkinlikleri planlanırken okulun türü, öğrencilerin gelişim özellikleri ve sosyokültürel düzeyleri ile yönetici, öğretmen ve veli görüşleri dikkate alınır. Bunların hepsi öğrencinin ihtiyacını belirler. Öğretmenlerin mesleki deneyim süresi ise etkinliklerin içeriğini belirleyen bir ölçüt değildir.",
+    "siklar": [
+     "Göz önünde bulundurulur: okulun türü (ör. meslek lisesi ya da ortaokul) öğrencilerin ihtiyaçlarını belirler.",
+     "Doğru: öğretmenlerin mesleki deneyimi etkinlik içeriğini belirleyen bir ölçüt değildir.",
+     "Göz önünde bulundurulur: öğrencilerin gelişim özellikleri ve gelişim görevleri etkinliklerin konusunu belirler.",
+     "Göz önünde bulundurulur: yönetici, veli ve öğretmen görüşleri ihtiyaç belirlemenin bir parçasıdır.",
+     "Göz önünde bulundurulur: öğrencilerin sosyokültürel düzeyi hangi konuların gerekli olduğunu etkiler."
+    ],
+    "tuzak": "Öğretmen görüşü göz önünde bulundurulduğu için öğretmenin deneyimi de önemliymiş gibi görünür. Ayrım: öğretmenin ne düşündüğü ihtiyaç bilgisidir; kaç yıllık olduğu değildir.",
+    "sifre": "Planlamanın merkezi ÖĞRENCİ ve okul; öğretmenin kıdemi değil",
+    "ozet": "<b>Kaynak:</b> ÖABT 2015 · soru 48 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 27,
+   "id": "c2017-45",
+   "sayfa": 7,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    455.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     372.2,
+     56.6,
+     384.0
+    ],
+    "B": [
+     45.4,
+     389.4,
+     56.6,
+     401.2
+    ],
+    "C": [
+     45.4,
+     406.7,
+     56.6,
+     418.5
+    ],
+    "D": [
+     45.4,
+     423.9,
+     56.6,
+     435.7
+    ],
+    "E": [
+     45.4,
+     440.4,
+     56.0,
+     452.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     370.2,
+     284.7,
+     388.4
+    ],
+    "B": [
+     43.4,
+     387.4,
+     284.7,
+     405.7
+    ],
+    "C": [
+     43.4,
+     404.7,
+     284.7,
+     422.9
+    ],
+    "D": [
+     43.4,
+     421.9,
+     284.7,
+     439.4
+    ],
+    "E": [
+     43.4,
+     438.4,
+     284.7,
+     455.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "Grupla Psikolojik Danışma",
+   "ders_kod": "D",
+   "konu": "Yardımcı liderlik modelleri · 📄 ÖABT 2017 · soru 45",
+   "z": 3,
+   "resim": false,
+   "metin": "Bir lisede psikolojik danışman olarak görev yapan Önder Bey ve Aslı Hanım, grupla psikolojik danışma oturumlarını lider ve yardımcı lider olarak birlikte yürütmektedirler. İki uzman yürüttükleri iki farklı gruba hazırlık yaparken aralarında aşağıdaki konuşma geçer:\nÖnder Bey: \"Bu hafta grup 1’le yapacağımız oturumu, geçen hafta konuşulanların özetini yaparak ben açayım. Sonra, bu hafta gruba gelme amacı doğrultusunda kimin konuşmak istediğini sorarım. Konuşan kişinin paylaşımlarına sen yansıtma yaparsın ve grubun diğer üyelerinden ilgili yaşantıları olanlar varsa anlatmalarını istersin.\"\nAslı Hanım: \"Grup 2'yle yapacağımız oturumda da gruptaki müdahaleleri birlikte yürütelim. Hangimiz uygunsa grup üyelerinin anlattıklarına yansıtmayı o yapar veya sorulacak soruları o yanıtlar. Diğeriyse bu sırada grubu gözlemler.\"",
+   "oncul": [],
+   "kok": "Buna göre, iki uzman Grup 1 ve Grup 2’yi yürütürken sırasıyla aşağıdaki yardımcı liderlik modellerinden hangilerini kullanmayı planlamışlardır?",
+   "siklar": [
+    "Değişimli – Çıraklık",
+    "Değişimli – Paylaşımlı",
+    "Paylaşımlı – Değişimli",
+    "Çıraklık – Paylaşımlı",
+    "Paylaşımlı – Çıraklık"
+   ],
+   "aciklama": {
+    "neden": "Grup 1'de görevler sırayla bölünüyor: Önder Bey açılış ve soruyu, Aslı Hanım yansıtma ve bağlantı kurmayı yapıyor; bu değişimli (dönüşümlü) modeldir. Grup 2'de iki lider eşit sorumlulukla çalışıyor, kim uygunsa o müdahale ediyor, öteki gözlüyor; bu paylaşımlı modeldir. İkisi de deneyimli olduğu için çıraklık modeli yoktur.",
+    "siklar": [
+     "Değişimli – çıraklık olamaz: Grup 1 doğru ama Grup 2'de kimse ötekini yetiştirmiyor; iki uzman eşit sorumlulukta.",
+     "Doğru: Grup 1'de görevler bölüşülüyor (değişimli), Grup 2'de eşit sorumlulukla kim uygunsa o müdahale ediyor (paylaşımlı).",
+     "Paylaşımlı – değişimli ters sıralamadır: önceden belirlenmiş görev bölümü Grup 1'de, “hangimiz uygunsa” esnekliği Grup 2'dedir.",
+     "Çıraklık – paylaşımlı olamaz: çıraklıkta deneyimli lider deneyimsizi yetiştirir; Grup 1'de iki uzman görev bölüşüyor.",
+     "Paylaşımlı – çıraklık olamaz: Grup 1'de görevler önceden bölünmüş, Grup 2'de yetiştirme ilişkisi yok."
+    ],
+    "tuzak": "İki model de “birlikte yürütme” içerdiği için sıra karıştırılır. Ayırt etmek için: önceden kim ne yapacak belliyse değişimli; “hangimiz uygunsa” esnekliği varsa paylaşımlı.",
+    "sifre": "Görev önceden bölünmüş = değişimli; “kim uygunsa o” = paylaşımlı; usta-çırak = çıraklık",
+    "ozet": "<b>Kaynak:</b> ÖABT 2017 · soru 45 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 28,
+   "id": "c2017-26",
+   "sayfa": 7,
+   "kutu": [
+    310.2,
+    61.7,
+    561.0,
+    404.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     308.4,
+     327.4,
+     320.2
+    ],
+    "B": [
+     316.2,
+     325.7,
+     327.4,
+     337.5
+    ],
+    "C": [
+     316.2,
+     342.9,
+     327.4,
+     354.7
+    ],
+    "D": [
+     316.2,
+     360.2,
+     327.4,
+     372.0
+    ],
+    "E": [
+     316.2,
+     376.7,
+     326.8,
+     388.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     306.4,
+     561.0,
+     324.7
+    ],
+    "B": [
+     314.2,
+     323.7,
+     561.0,
+     341.9
+    ],
+    "C": [
+     314.2,
+     340.9,
+     561.0,
+     359.2
+    ],
+    "D": [
+     314.2,
+     358.2,
+     561.0,
+     375.7
+    ],
+    "E": [
+     314.2,
+     374.7,
+     561.0,
+     404.9
+    ]
+   },
+   "dogru": "E",
+   "ders": "Bireyi Tanıma Teknikleri",
+   "ders_kod": "E",
+   "konu": "Sosyometri · 📄 ÖABT 2017 · soru 26",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir lisedeki öğretmenler, okul psikolojik danışmanıyla yaptıkları görüşmede; 11-B sınıfında çok fazla sorun yaşadıklarını, öğrencilerin birbirleriyle geçinemediklerini ve bir grup öğrencinin her derste birbiriyle yüksek sesle tartıştıklarını anlatırlar. Sınıf içinde oluşan gruplaşmalar nedeniyle bazı öğrencilerin dışlandıklarını, hiçbir etkinliğe dâhil olmadıklarını, bazı öğrencilerin de her etkinlikte yer almak istediklerini söylerler. Bu farklılaşma nedeniyle sınıfta ders anlatmanın pek mümkün olmadığını, bu konuda desteğe ihtiyaç duyduklarını ifade ederler.",
+   "oncul": [],
+   "kok": "Buna göre okul psikolojik danışmanı, öğrencilere, aşağıdaki bireyi tanıma tekniklerinden öncelikle hangisini uygulamalıdır?",
+   "siklar": [
+    "Otobiyografi",
+    "Anket",
+    "İstek listesi",
+    "Vak’a kaydı",
+    "Sosyometri"
+   ],
+   "aciklama": {
+    "neden": "Sınıfta gruplaşma, dışlanma ve çatışma var; bazı öğrenciler hiçbir etkinliğe katılmıyor, bazıları hep öne çıkıyor. Grup içi ilişkileri, yıldızları, dışlananları ve klikleri belirlemenin teknik adı sosyometridir. Sorun bir bireyde değil sınıfın ilişki ağında olduğu için önce sosyometri uygulanır.",
+    "siklar": [
+     "Otobiyografi olurdu: öğrenci kendi yaşamını yazar; bireysel bilgi verir, sınıftaki ilişki ağını göstermez.",
+     "Anket olurdu: öğrencilerden belirli konularda bilgi toplar; kimin kimi seçip kimi dışladığını haritalamaz.",
+     "İstek listesi olurdu: öğrencinin ihtiyaç ve sorunlarını belirler; grup içi ilişkileri ortaya koymaz.",
+     "Vaka kaydı olurdu: tek bir öğrencinin uzun süreli, ayrıntılı kaydıdır; sınıfın ilişki ağını göstermez.",
+     "Doğru: gruplaşma, dışlanma ve klikleri belirlemek için ilk başvurulacak teknik sosyometridir."
+    ],
+    "tuzak": "Anket bir sınıfın tamamına uygulanabildiği için çekicidir. Ama anket bilgi toplar; “kim kimi seçiyor, kim yalnız” sorusunu yalnız sosyometri yanıtlar.",
+    "sifre": "Gruplaşma + dışlanma + yıldız = SOSYOMETRİ",
+    "ozet": "<b>Kaynak:</b> ÖABT 2017 · soru 26 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 29,
+   "id": "c2025-47",
+   "sayfa": 7,
+   "kutu": [
+    310.2,
+    405.9,
+    561.0,
+    602.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     506.4,
+     327.4,
+     518.2
+    ],
+    "B": [
+     316.2,
+     522.9,
+     327.4,
+     534.7
+    ],
+    "C": [
+     316.2,
+     540.2,
+     327.4,
+     552.0
+    ],
+    "D": [
+     316.2,
+     557.4,
+     327.4,
+     569.2
+    ],
+    "E": [
+     316.2,
+     574.7,
+     326.8,
+     586.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     504.4,
+     561.0,
+     521.9
+    ],
+    "B": [
+     314.2,
+     520.9,
+     561.0,
+     539.2
+    ],
+    "C": [
+     314.2,
+     538.2,
+     561.0,
+     556.4
+    ],
+    "D": [
+     314.2,
+     555.4,
+     561.0,
+     573.7
+    ],
+    "E": [
+     314.2,
+     572.7,
+     561.0,
+     602.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Bireyi Tanıma Teknikleri",
+   "ders_kod": "E",
+   "konu": "Ölçmenin standart hatası ve güven aralığı · 📄 AGS 2025 (ÖABT PDR) · soru 47",
+   "z": 2,
+   "resim": false,
+   "metin": "Bir lisede öğrencilere uygulanan genel yetenek testinden elde edilen puanlara ait standart hatanın 2 olduğu hesaplanmıştır.",
+   "oncul": [],
+   "kok": "Buna göre testten 128 puan alan bir öğrencinin gerçek puanı %95 olasılıkla hangi değerler arasındadır?",
+   "siklar": [
+    "110 - 122",
+    "120 - 122",
+    "124 - 132",
+    "133 - 137",
+    "140 - 156"
+   ],
+   "aciklama": {
+    "neden": "Gerçek puan, gözlenen puanın çevresinde ölçmenin standart hatası kullanılarak kestirilir. %95 olasılık için yaklaşık ±2 standart hata alınır. 128 ± 2 × 2 = 124 ile 132 arası olur.",
+    "siklar": [
+     "110-122 olamaz: bu aralık gözlenen puan 128'i içermiyor; gerçek puan aralığı gözlenen puanın çevresinde kurulur.",
+     "120-122 olamaz: aralık hem çok dar hem de 128'i içermiyor.",
+     "Doğru: 128 ± (2 × 2) = 124-132.",
+     "133-137 olamaz: aralık 128'in üstünde kalıyor, gözlenen puanı içermiyor.",
+     "140-156 olamaz: aralık 128'den çok uzakta ve gözlenen puanı içermiyor."
+    ],
+    "tuzak": "Yalnız ±1 standart hata alınırsa 126-130 bulunur ve şıklarda olmadığı için kafa karışır. %95 için ±2 standart hata kullanılır; %68 için ±1.",
+    "sifre": "Gerçek puan = gözlenen ± z × SH; %68 → ±1 SH, %95 → ±2 SH",
+    "ozet": "<b>Kaynak:</b> AGS 2025 (ÖABT PDR) · soru 47 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 30,
+   "id": "u39-q04",
+   "sayfa": 7,
+   "kutu": [
+    310.2,
+    603.2,
+    561.0,
+    797.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     640.7,
+     327.4,
+     652.5
+    ],
+    "B": [
+     316.2,
+     672.2,
+     327.4,
+     684.0
+    ],
+    "C": [
+     316.2,
+     704.4,
+     327.4,
+     716.2
+    ],
+    "D": [
+     316.2,
+     735.9,
+     327.4,
+     747.7
+    ],
+    "E": [
+     316.2,
+     768.2,
+     326.8,
+     780.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     638.7,
+     561.0,
+     671.2
+    ],
+    "B": [
+     314.2,
+     670.2,
+     561.0,
+     703.4
+    ],
+    "C": [
+     314.2,
+     702.4,
+     561.0,
+     734.9
+    ],
+    "D": [
+     314.2,
+     733.9,
+     561.0,
+     767.2
+    ],
+    "E": [
+     314.2,
+     766.2,
+     561.0,
+     797.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Bireyi Tanıma Teknikleri",
+   "ders_kod": "E",
+   "konu": "Güvenirlik ve geçerlik kanıtları",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi bir ölçme aracının güvenirliğine ilişkin bir kanıt <b><u>değildir</u></b>?",
+   "siklar": [
+    "İki hafta arayla yapılan iki uygulamanın puanları arasında 0,85 korelasyon",
+    "İki eşdeğer formdan alınan puanlar arasında yüksek ilişki bulunması",
+    "Tek ve çift numaralı maddelerin puanları arasında yüksek ilişki",
+    "İki puanlayıcının açık uçlu yanıtlara verdiği puanların tutarlı olması",
+    "Depresyonu olan ve olmayanların puanlarının belirgin farklılaşması"
+   ],
+   "aciklama": {
+    "neden": "Depresyonu olan ve olmayan grupların puanlarının ayrışması, bilinen gruplar yöntemiyle elde edilen bir yapı geçerliği kanıtıdır. Ölçme aracının ölçtüğünü iddia ettiği özelliği ölçtüğünü gösterir, tutarlılığını değil. Diğer dört kanıt güvenirlik kanıtlarıdır.",
+    "siklar": [
+     "Güvenirlik kanıtıdır: iki hafta arayla aynı testi uygulayıp puanları karşılaştırmak test-tekrar test güvenirliğidir.",
+     "Güvenirlik kanıtıdır: iki eşdeğer formun puanları arasındaki ilişki eşdeğer formlar güvenirliğidir.",
+     "Güvenirlik kanıtıdır: tek ve çift maddeler arasındaki ilişki testi yarılama yöntemidir.",
+     "Güvenirlik kanıtıdır: iki puanlayıcının tutarlı puan vermesi puanlayıcılar arası güvenirliktir.",
+     "Doğru: bilinen grupları ayırt etmek güvenirlik değil, yapı geçerliği kanıtıdır."
+    ],
+    "tuzak": "Puanlayıcılar arası tutarlılık “testin değil insanın” tutarlılığı gibi göründüğü için güvenirlik dışı sanılabilir. Ama tutarlılık her biçimiyle güvenirliktir; geçerlik ise doğru özelliği ölçüp ölçmediğidir.",
+    "sifre": "Tutarlı mı? = güvenirlik; doğru şeyi mi ölçüyor (grupları ayırıyor mu)? = geçerlik",
+    "ozet": "<b>Geçerlik: amaca hizmet</b>: Geçerlik, ölçme aracının **ölçmek istediği özelliği** başka özellik karıştırmadan ölçme derecesidir. · Güvenirlik geçerliğin ön koşuludur: tutarsız ölçen araç geçerli olamaz. · Ama güvenilir her araç geçerli değildir: tutarlı biçimde yanlış şeyi ölçebilir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 31,
+   "id": "c2016-23",
+   "sayfa": 8,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    293.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     196.7,
+     56.6,
+     208.5
+    ],
+    "B": [
+     45.4,
+     213.9,
+     56.6,
+     225.7
+    ],
+    "C": [
+     45.4,
+     231.2,
+     56.6,
+     243.0
+    ],
+    "D": [
+     45.4,
+     248.4,
+     56.6,
+     260.2
+    ],
+    "E": [
+     45.4,
+     264.9,
+     56.0,
+     276.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     194.7,
+     284.7,
+     212.9
+    ],
+    "B": [
+     43.4,
+     211.9,
+     284.7,
+     230.2
+    ],
+    "C": [
+     43.4,
+     229.2,
+     284.7,
+     247.4
+    ],
+    "D": [
+     43.4,
+     246.4,
+     284.7,
+     263.9
+    ],
+    "E": [
+     43.4,
+     262.9,
+     284.7,
+     293.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "Bireyi Tanıma Teknikleri",
+   "ders_kod": "E",
+   "konu": "Kişilik testlerinde yanıltma · 📄 ÖABT 2016 · soru 23",
+   "z": 2,
+   "resim": false,
+   "metin": "Bir kurum, kurumun özelliklerine uygun kişileri belirlemek amacıyla adaylara kişilik testi uygulamıştır. Ancak test uygulaması yapılmadan önce bazı adaylar kurumun yapısı ve aradığı kişilik özellikleri hakkında bilgi edinmişlerdir. Test uygulamasında, sorulara önceden edindikleri bu bilgilere uygun cevaplar vermişlerdir.",
+   "oncul": [],
+   "kok": "Buna göre kurumun uyguladığı kişilik testi sonuçlarına aşağıdaki hatalardan hangisi karışmıştır?",
+   "siklar": [
+    "Sosyal kabul",
+    "Yanıltma",
+    "Cevapların kalıplaşması",
+    "Orta yol cevap verme",
+    "Toto oynama"
+   ],
+   "aciklama": {
+    "neden": "Adaylar kurumun aradığı kişilik özelliklerini önceden öğrenip yanıtlarını buna göre ayarlamış. Kendini olduğundan farklı göstermeye bilinçli olarak çalışmak yanıltmadır (sahte iyi görünme). Vakadaki ipucu belirli bir kuruma ait bilgiye göre yanıt vermektir.",
+    "siklar": [
+     "Sosyal kabul olurdu: kişi toplumca beğenilen yanıtı verme eğilimindedir; belirli bir kurum bilgisine dayanmaz.",
+     "Doğru: kurumun aradığı özellikleri öğrenip yanıtları buna göre ayarlamak yanıltmadır.",
+     "Cevapların kalıplaşması olurdu: kişi içeriğe bakmadan hep aynı seçeneği işaretler; adaylar içeriği bilerek yanıtlıyor.",
+     "Orta yol cevap verme olurdu: kişi hep “kararsızım” gibi orta seçeneği işaretler; vakada bilinçli bir yönlendirme var.",
+     "Toto oynama olurdu: kişi rastgele işaretler; adaylar ise bilerek, hedefe göre yanıt veriyor."
+    ],
+    "tuzak": "Sosyal kabul de “iyi görünme” içerdiği için çok çekicidir. Ayrım: sosyal kabulde ölçüt toplumun beğenisidir; yanıltmada kişi belirli bir hedefin (kurumun) beklentisine göre bilerek yanıt verir.",
+    "sifre": "Toplumun beğenisi = sosyal kabul; KURUMUN beklentisini bilip oynamak = yanıltma",
+    "ozet": "<b>Kaynak:</b> ÖABT 2016 · soru 23 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 32,
+   "id": "c2019-33",
+   "sayfa": 8,
+   "kutu": [
+    34.0,
+    294.2,
+    284.7,
+    569.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     473.4,
+     56.6,
+     485.2
+    ],
+    "B": [
+     45.4,
+     490.7,
+     56.6,
+     502.5
+    ],
+    "C": [
+     45.4,
+     507.9,
+     56.6,
+     519.7
+    ],
+    "D": [
+     45.4,
+     525.2,
+     56.6,
+     537.0
+    ],
+    "E": [
+     45.4,
+     542.4,
+     56.0,
+     554.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     471.4,
+     284.7,
+     489.7
+    ],
+    "B": [
+     43.4,
+     488.7,
+     284.7,
+     506.9
+    ],
+    "C": [
+     43.4,
+     505.9,
+     284.7,
+     524.2
+    ],
+    "D": [
+     43.4,
+     523.2,
+     284.7,
+     541.4
+    ],
+    "E": [
+     43.4,
+     540.4,
+     284.7,
+     569.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Bireyi Tanıma Teknikleri",
+   "ders_kod": "E",
+   "konu": "Bireyi tanıma ilkeleri: süreklilik ve geçerlik · 📄 ÖABT 2019 · soru 33",
+   "z": 2,
+   "resim": false,
+   "metin": "Bir okul psikolojik danışmanı öğrenciler için yapılan eğitsel, mesleki ve kişisel yönlendirmelere, öğrencilere ilişkin toplanan bilgilerin;",
+   "oncul": [
+    "I. geçmişte sadece bir döneme ait olması,",
+    "II. gerçeği yansıtmadığı ve bireysel kanıtlara dayalı olması"
+   ],
+   "kok": "durumlarını gerekçe göstererek karşı çıkmıştır. Buna göre psikolojik danışmanın yönlendirmelere karşı çıkmasına dayanak sağlayan bireyi tanıma ilkeleri, aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+   "siklar": [
+    "Süreklilik – Geçerlik",
+    "Geçerlik – Takım çalışması",
+    "Bütünsellik – Süreklilik",
+    "Bütünsellik – Paylaşım",
+    "Takım çalışması – Paylaşım"
+   ],
+   "aciklama": {
+    "neden": "I'deki durum, yani bilginin geçmişte tek bir döneme ait olması, bireyi tanımanın zamana yayılması gerektiğini söyleyen süreklilik ilkesine aykırıdır. II'deki durum, yani bilginin gerçeği yansıtmaması ve kanıta dayanmaması, bilginin geçerli olması gerektiğini söyleyen geçerlik ilkesine aykırıdır. Sıra süreklilik – geçerliktir.",
+    "siklar": [
+     "Doğru: tek döneme ait bilgi süreklilik, gerçeği yansıtmayan bilgi geçerlik ilkesine aykırıdır.",
+     "Geçerlik – takım çalışması olamaz: I'deki sorun bilginin doğruluğu değil zamana yayılmamasıdır; takım çalışması bilgiyi ilgili kişilerle birlikte toplamaktır.",
+     "Bütünsellik – süreklilik olamaz: bütünsellik bireyi tüm yönleriyle ele almaktır; I'de eksik yön değil eksik zaman var.",
+     "Bütünsellik – paylaşım olamaz: I'deki sorun zaman, II'deki sorun doğruluktur; ne bütünlük ne paylaşım konusu var.",
+     "Takım çalışması – paylaşım olamaz: iki gerekçe de bilgiyi toplayan kişilerle değil, bilginin zamanı ve doğruluğuyla ilgilidir."
+    ],
+    "tuzak": "Bütünsellik “eksik bilgi” çağrışımı yaptığı için I'e uygun görünebilir. Ama I'de eksik olan bireyin bir yönü değil, zamandır; tek dönemlik bilgi = süreklilik ihlali.",
+    "sifre": "Tek dönem = süreklilik yok; gerçeği yansıtmıyor = geçerlik yok",
+    "ozet": "<b>Kaynak:</b> ÖABT 2019 · soru 33 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 33,
+   "id": "c2020-34",
+   "sayfa": 8,
+   "kutu": [
+    34.0,
+    570.9,
+    284.7,
+    798.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     700.7,
+     56.6,
+     712.5
+    ],
+    "B": [
+     45.4,
+     717.9,
+     56.6,
+     729.7
+    ],
+    "C": [
+     45.4,
+     749.4,
+     56.6,
+     761.2
+    ],
+    "D": [
+     45.4,
+     766.7,
+     56.6,
+     778.5
+    ],
+    "E": [
+     45.4,
+     783.9,
+     56.0,
+     795.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     698.7,
+     284.7,
+     716.9
+    ],
+    "B": [
+     43.4,
+     715.9,
+     284.7,
+     748.4
+    ],
+    "C": [
+     43.4,
+     747.4,
+     284.7,
+     765.7
+    ],
+    "D": [
+     43.4,
+     764.7,
+     284.7,
+     782.9
+    ],
+    "E": [
+     43.4,
+     781.9,
+     284.7,
+     798.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Bireyi Tanıma Teknikleri",
+   "ders_kod": "E",
+   "konu": "Kendini değerlendirme envanteri: profil yorumu · 📄 ÖABT 2020 · soru 34",
+   "z": 3,
+   "resim": false,
+   "metin": "Lisede görev yapan bir psikolojik danışman, 10. sınıf öğrencisi İrem'e, Kendini Değerlendirme Envanteri'ni uygulamıştır. Psikolojik danışman, İrem'in üç yetenek ve on bir ilgi alanının hepsinde %90'lık dilimin üstünde yer aldığı sonucuna ulaşmıştır.",
+   "oncul": [],
+   "kok": "Buna göre İrem için aşağıdakilerden hangisi <b><u>söylenemez</u></b>?",
+   "siklar": [
+    "Yüksek düz bir profile sahiptir.",
+    "Yetenek ve ilgi alanları arasında uyuşmalar vardır.",
+    "Çoklu yetenek ve ilgiye sahiptir.",
+    "Yetenek ve ilgileri çok iyi ayrışmıştır.",
+    "Güçlü yetenek ve ilgilere sahiptir."
+   ],
+   "aciklama": {
+    "neden": "İrem üç yetenek ve on bir ilgi alanının hepsinde %90'lık dilimin üstünde. Bu yüksek ve düz bir profildir: çoklu ve güçlü yetenek-ilgisi vardır, yetenekleriyle ilgileri arasında uyuşma vardır. Tüm alanlar aynı yükseklikte olduğu için yetenek ve ilgiler birbirinden belirgin biçimde ayrışmamıştır.",
+    "siklar": [
+     "Söylenebilir: tüm alanların aynı düzeyde yüksek olması yüksek düz profildir.",
+     "Söylenebilir: yetenekleri de ilgileri de yüksek olduğu için ikisi arasında uyuşma vardır.",
+     "Söylenebilir: pek çok alanda yüksek olduğu için çoklu yetenek ve ilgiye sahiptir.",
+     "Doğru: söylenemeyen budur; hepsi aynı yükseklikte olduğu için ayrışma yoktur, profil düzdür.",
+     "Söylenebilir: tüm alanlarda %90'ın üstünde olması güçlü yetenek ve ilgilere işaret eder."
+    ],
+    "tuzak": "Yüksek puanlar “olumlu tablo” olduğu için her olumlu ifade doğru sanılır. Ayrışma için bazı alanların öne çıkması gerekir; her şey eşit yüksekse profil düzdür ve ayrışmamıştır.",
+    "sifre": "Her şey eşit yüksek = YÜKSEK DÜZ profil = ayrışma YOK",
+    "ozet": "<b>Kaynak:</b> ÖABT 2020 · soru 34 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 34,
+   "id": "u46-q03",
+   "sayfa": 8,
+   "kutu": [
+    310.2,
+    61.7,
+    561.0,
+    272.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     176.4,
+     327.4,
+     188.2
+    ],
+    "B": [
+     316.2,
+     193.7,
+     327.4,
+     205.5
+    ],
+    "C": [
+     316.2,
+     210.9,
+     327.4,
+     222.7
+    ],
+    "D": [
+     316.2,
+     228.2,
+     327.4,
+     240.0
+    ],
+    "E": [
+     316.2,
+     245.4,
+     326.8,
+     257.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     174.4,
+     561.0,
+     192.7
+    ],
+    "B": [
+     314.2,
+     191.7,
+     561.0,
+     209.9
+    ],
+    "C": [
+     314.2,
+     208.9,
+     561.0,
+     227.2
+    ],
+    "D": [
+     314.2,
+     226.2,
+     561.0,
+     244.4
+    ],
+    "E": [
+     314.2,
+     243.4,
+     561.0,
+     272.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Mesleki Rehberlik ve Kariyer",
+   "ders_kod": "F",
+   "konu": "Okula konuşmacı davet etme",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir ortaokulda görev yapan psikolojik danışman Aslı Hanım; okulun mezunu olan bir hemşireyi, bir yazılım uzmanını ve bir astsubayı okula davet eder. Konuklar 8. sınıf öğrencilerine mesleklerini, eğitim yollarını ve bir iş günlerinin nasıl geçtiğini anlatır.",
+   "oncul": [],
+   "kok": "Buna göre Aslı Hanım’ın bu çalışması aşağıdaki rehberlik hizmetlerinden hangisine örnektir?",
+   "siklar": [
+    "Yöneltme ve yerleştirme",
+    "Bilgi toplama ve yayma",
+    "Müşavirlik (konsültasyon)",
+    "Oryantasyon",
+    "İzleme ve değerlendirme"
+   ],
+   "aciklama": {
+    "neden": "Aslı Hanım farklı meslekten konukları okula çağırıyor; konuklar meslekleri, eğitim yolları ve iş günleri hakkında bilgi veriyor. Öğrencilere meslekler hakkında bilgi sunmak bilgi toplama ve yayma (bilgi verme) hizmetidir. Vakada bir öğrenciyi bir yere yerleştirme ya da öğretmene danışmanlık yok.",
+    "siklar": [
+     "Yöneltme ve yerleştirme olurdu: öğrenci ilgi ve yeteneğine uygun bir programa, kursa ya da okula yönlendirilip yerleştirilir; burada yalnız bilgi veriliyor.",
+     "Doğru: meslek tanıtmak için konuşmacı davet etmek bilgi toplama ve yayma hizmetidir.",
+     "Müşavirlik olurdu: psikolojik danışman öğretmen ya da veliye danışmanlık yapar; burada hizmet doğrudan öğrencilere bilgi sunmaktır.",
+     "Oryantasyon olurdu: öğrencinin yeni bir ortama (okula, sınıfa) uyumu desteklenir; 8. sınıflara meslek tanıtımı uyum çalışması değildir.",
+     "İzleme ve değerlendirme olurdu: yapılan hizmetin sonuçları ya da öğrencinin sonraki durumu takip edilir; vakada takip yok."
+    ],
+    "tuzak": "Meslek seçimiyle ilgili olduğu için yöneltme ve yerleştirme çekicidir. Ama yerleştirmede öğrenci bir yere yönlendirilir; burada öğrenci yalnızca bilgilendiriliyor.",
+    "sifre": "Konuk konuşmacı, meslek tanıtımı = BİLGİ verme; okula/programa yönlendirme = yerleştirme",
+    "ozet": "<b>Okula konuşmacı ve mezun daveti</b>: Öğrencilerin ilgilendikleri okulların yöneticileri, mezunlar ya da meslek sahipleri davet edilir. · Kendi okullarını ya da mesleklerini öğrencilere tanıtırlar. · Bu, **bilgi sunma** (bilgi toplama ve yayma) hizmetine örnektir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 35,
+   "id": "c2025-39",
+   "sayfa": 8,
+   "kutu": [
+    310.2,
+    273.9,
+    561.0,
+    568.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     325.7,
+     327.4,
+     337.5
+    ],
+    "B": [
+     316.2,
+     387.2,
+     327.4,
+     399.0
+    ],
+    "C": [
+     316.2,
+     447.9,
+     327.4,
+     459.7
+    ],
+    "D": [
+     316.2,
+     480.2,
+     327.4,
+     492.0
+    ],
+    "E": [
+     316.2,
+     511.7,
+     326.8,
+     523.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     323.7,
+     561.0,
+     386.2
+    ],
+    "B": [
+     314.2,
+     385.2,
+     561.0,
+     446.9
+    ],
+    "C": [
+     314.2,
+     445.9,
+     561.0,
+     479.2
+    ],
+    "D": [
+     314.2,
+     478.2,
+     561.0,
+     510.7
+    ],
+    "E": [
+     314.2,
+     509.7,
+     561.0,
+     568.4
+    ]
+   },
+   "dogru": "C",
+   "ders": "Mesleki Rehberlik ve Kariyer",
+   "ders_kod": "F",
+   "konu": "Meslek seçiminde yetenek · 📄 AGS 2025 (ÖABT PDR) · soru 39",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Kariyer gelişim sürecini etkileyen faktörlerden biri olan yetenek ile ilgili aşağıdaki ifadelerden hangisi <b><u>yanlıştır</u></b>?",
+   "siklar": [
+    "Yetenek; bir iş, görev ya da faaliyeti diğer insanlara göre daha başarılı ve daha hızlı bir şekilde yapabilme yetisi veya öğrenme gücü olarak tanımlanabilir.",
+    "Yetenek herhangi bir davranışı öğrenebilmek için doğuştan sahip olunan gizil gücün, farklı etkenlerle etkileşimi sonucu yeni öğrenmeler için hazır hâle getirilmiş kısmıdır.",
+    "Yetenek, bireyin çevresel koşulların etkisiyle değişmeyen bir özelliğidir.",
+    "Yetenek alanları, alan yazında birçok şekilde sınıflandırılmaktadır.",
+    "Bireyin sahip olduğu yeteneğin türü ve düzeyi, onun meslek seçimini etkileyen en önemli faktörlerdendir."
+   ],
+   "aciklama": {
+    "neden": "Yetenek bir işi diğerlerinden daha başarılı ve hızlı yapabilme gücüdür ve doğuştan gelen gizil gücün çevreyle etkileşim sonucunda gelişmesidir. Alanyazında farklı biçimlerde sınıflanır ve meslek seçimini en çok etkileyen etkenlerdendir. “Çevresel koşullarla değişmez” ifadesi yanlıştır; yetenek eğitim ve yaşantıyla gelişir.",
+    "siklar": [
+     "Yerinde bir ifadedir: yetenek bir işi başkalarına göre daha başarılı ve hızlı yapabilme gücüdür.",
+     "Yerinde bir ifadedir: yetenek doğuştan gizil gücün çevreyle etkileşimle öğrenmeye hazır hâle gelmiş kısmıdır.",
+     "Doğru: yanlış olan budur; yetenek çevre, eğitim ve yaşantıyla gelişir, değişmez bir özellik değildir.",
+     "Yerinde bir ifadedir: yetenek alanları alanyazında farklı biçimlerde sınıflandırılır.",
+     "Yerinde bir ifadedir: yeteneğin türü ve düzeyi meslek seçimini etkileyen en önemli etkenlerdendir."
+    ],
+    "tuzak": "“Doğuştan sahip olunan gizil güç” ifadesi yeteneği sabit bir şey gibi gösterir ve yanlış sanılabilir. Ama aynı ifade çevreyle etkileşimi de söyler; yanlış olan, çevrenin etkisini tamamen reddeden ifadedir.",
+    "sifre": "Yetenek = doğuştan gizil güç × çevre; “değişmez” dendi mi yanlış",
+    "ozet": "<b>Kaynak:</b> AGS 2025 (ÖABT PDR) · soru 39 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 36,
+   "id": "c2018-32",
+   "sayfa": 8,
+   "kutu": [
+    310.2,
+    569.4,
+    561.0,
+    763.5
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     636.2,
+     327.4,
+     648.0
+    ],
+    "B": [
+     316.2,
+     653.4,
+     327.4,
+     665.2
+    ],
+    "C": [
+     316.2,
+     684.9,
+     327.4,
+     696.7
+    ],
+    "D": [
+     316.2,
+     717.2,
+     327.4,
+     729.0
+    ],
+    "E": [
+     316.2,
+     748.7,
+     326.8,
+     760.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     634.2,
+     561.0,
+     652.4
+    ],
+    "B": [
+     314.2,
+     651.4,
+     561.0,
+     683.9
+    ],
+    "C": [
+     314.2,
+     682.9,
+     561.0,
+     716.2
+    ],
+    "D": [
+     314.2,
+     715.2,
+     561.0,
+     747.7
+    ],
+    "E": [
+     314.2,
+     746.7,
+     561.0,
+     763.5
+    ]
+   },
+   "dogru": "D",
+   "ders": "Mesleki Rehberlik ve Kariyer",
+   "ders_kod": "F",
+   "konu": "Mesleki olgunluk · 📄 ÖABT 2018 · soru 32",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Öğrencilerine mesleki olgunluk kavramının ne olduğunu anlatmak isteyen sınıf rehber öğretmeni, aşağıdaki açıklamalardan hangisini yapmalıdır?",
+   "siklar": [
+    "Mesleğinizde ulaştığınız en yüksek noktadır.",
+    "Mesleki becerilerinizin en üst düzeyde gelişmesidir.",
+    "Mesleğinizde çok deneyimli bir hâle gelmenizdir.",
+    "Mesleki gelişiminizin özelliklerine göre hareket etmenizdir.",
+    "Mesleğinizi yeterli bir şekilde yapabilmenizdir."
+   ],
+   "aciklama": {
+    "neden": "Super'e göre mesleki olgunluk, kişinin yaşına ve içinde bulunduğu gelişim evresine uygun mesleki gelişim görevlerini yerine getirmesidir. Yani kişi mesleki gelişiminin özelliklerine göre hareket eder. Bu bir zirve ya da deneyim ölçüsü değil, yaşa uygunluk ölçüsüdür.",
+    "siklar": [
+     "Meslekte zirve olurdu: en yüksek noktaya ulaşmak başarıdır; mesleki olgunluk her yaşta, o yaşın görevine göre ölçülür.",
+     "Beceri düzeyi olurdu: becerinin en üst düzeyde gelişmesi ustalıktır; mesleki olgunluk ise evreye uygun davranmaktır.",
+     "Deneyim olurdu: yıllarca çalışmak deneyimdir; bir lise öğrencisi de yaşına uygun keşif görevlerini yapıyorsa meslekî olarak olgundur.",
+     "Doğru: mesleki gelişim evresinin gerektirdiği görevlere göre hareket etmek mesleki olgunluktur.",
+     "Mesleki yeterlik olurdu: işi yeterli yapabilmek iş başarısıdır; olgunluk yaş ve evreye uygunlukla ilgilidir."
+    ],
+    "tuzak": "Günlük dilde “olgun” en ileri, en deneyimli anlamına geldiği için zirve ya da deneyim seçenekleri çekicidir. Super'de ölçüt yaşıtlara ve evreye göre uygunluktur.",
+    "sifre": "Mesleki olgunluk = YAŞINA/EVRENE uygun meslek görevini yapmak (Super)",
+    "ozet": "<b>Kaynak:</b> ÖABT 2018 · soru 32 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 37,
+   "id": "u43-q15",
+   "sayfa": 9,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    336.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     181.7,
+     56.6,
+     193.5
+    ],
+    "B": [
+     45.4,
+     213.9,
+     56.6,
+     225.7
+    ],
+    "C": [
+     45.4,
+     245.4,
+     56.6,
+     257.2
+    ],
+    "D": [
+     45.4,
+     277.7,
+     56.6,
+     289.5
+    ],
+    "E": [
+     45.4,
+     309.2,
+     56.0,
+     321.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     179.7,
+     284.7,
+     212.9
+    ],
+    "B": [
+     43.4,
+     211.9,
+     284.7,
+     244.4
+    ],
+    "C": [
+     43.4,
+     243.4,
+     284.7,
+     276.7
+    ],
+    "D": [
+     43.4,
+     275.7,
+     284.7,
+     308.2
+    ],
+    "E": [
+     43.4,
+     307.2,
+     284.7,
+     336.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Mesleki Rehberlik ve Kariyer",
+   "ders_kod": "F",
+   "konu": "Myers-Briggs tipleri",
+   "z": 3,
+   "resim": false,
+   "metin": "Kariyer değişikliği düşünen Yüzbaşı Ahu'ya Myers-Briggs Tip Envanteri uygulanmıştır. Sonuçta Ahu'nun yalnız kalarak enerji topladığı, ayrıntıdan çok olasılık ve hayallerle ilgilendiği, kararlarında insanlara ve değerlere önem verdiği, planlara bağlanmak yerine esnek ve açık uçlu kalmayı sevdiği görülmüştür.",
+   "oncul": [],
+   "kok": "Buna göre Ahu'nun kişilik tipi aşağıdakilerden hangisidir?",
+   "siklar": [
+    "İçe dönük / Duyumsal / Düşünce odaklı / Yargılayıcı",
+    "Dışa dönük / Sezgisel / Duygu odaklı / Algılayıcı",
+    "Dışa dönük / Duyumsal / Duygu odaklı / Yargılayıcı",
+    "İçe dönük / Sezgisel / Düşünce odaklı / Yargılayıcı",
+    "İçe dönük / Sezgisel / Duygu odaklı / Algılayıcı"
+   ],
+   "aciklama": {
+    "neden": "Ahu yalnız kalarak enerji topluyor: içe dönük. Ayrıntıdan çok olasılık ve hayallerle ilgileniyor: sezgisel. Kararda insanları ve değerleri gözetiyor: duygu odaklı. Plana bağlanmak yerine esnek kalıyor: algılayıcı.",
+    "siklar": [
+     "İçe dönük / duyumsal / düşünce / yargılayıcı olamaz: Ahu ayrıntı değil olasılık sever (sezgisel), mantık değil değer gözetir (duygu), plan değil esneklik ister (algılayıcı).",
+     "Dışa dönük / sezgisel / duygu / algılayıcı olamaz: son üç boyut doğru ama Ahu enerjiyi yalnız kalarak topluyor; bu içe dönüklüktür.",
+     "Dışa dönük / duyumsal / duygu / yargılayıcı olamaz: Ahu içe dönük, olasılıkçı ve esnek; yalnız duygu boyutu tutuyor.",
+     "İçe dönük / sezgisel / düşünce / yargılayıcı olamaz: Ahu kararda mantığı değil insanları gözetiyor ve planlara bağlanmıyor.",
+     "Doğru: içe dönük, sezgisel, duygu odaklı ve algılayıcı."
+    ],
+    "tuzak": "En güçlü çeldirici, yalnız ilk boyutu farklı olan dışa dönük seçenektir. Enerji ölçütüne bakılır: insanlarla şarj olmak dışa dönük, yalnız kalarak şarj olmak içe dönük.",
+    "sifre": "Enerji: yalnız=İçe; bilgi: hayal=Sezgi; karar: değer=Duygu; yaşam: esnek=Algı",
+    "ozet": "<b>Myers-Briggs: dört boyut, on altı tip</b>: **Dışa dönük - İçe dönük:** fiziksel ve sözel olarak aktif mi, içe kapalı mı? · **Duyumsal - Sezgisel:** detay ve somut veri mi, hayal ve olasılık mı? · **Düşünce - Duygu:** nesnel analiz mi, değer ve ilişki mi? **Yargılayıcı - Algılayıcı:** hızlı karar ve uygulama mı, esneklik mi?",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 38,
+   "id": "u45-q09",
+   "sayfa": 9,
+   "kutu": [
+    34.0,
+    337.7,
+    284.7,
+    558.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     475.7,
+     56.6,
+     487.5
+    ],
+    "B": [
+     45.4,
+     492.2,
+     56.6,
+     504.0
+    ],
+    "C": [
+     45.4,
+     509.4,
+     56.6,
+     521.2
+    ],
+    "D": [
+     45.4,
+     526.7,
+     56.6,
+     538.5
+    ],
+    "E": [
+     45.4,
+     543.9,
+     56.0,
+     555.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     473.7,
+     284.7,
+     491.2
+    ],
+    "B": [
+     43.4,
+     490.2,
+     284.7,
+     508.4
+    ],
+    "C": [
+     43.4,
+     507.4,
+     284.7,
+     525.7
+    ],
+    "D": [
+     43.4,
+     524.7,
+     284.7,
+     542.9
+    ],
+    "E": [
+     43.4,
+     541.9,
+     284.7,
+     558.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Mesleki Rehberlik ve Kariyer",
+   "ders_kod": "F",
+   "konu": "Bilişsel bilgi işleme: piramit",
+   "z": 3,
+   "resim": false,
+   "metin": "Bilişsel bilgi işleme yaklaşımıyla ilgili",
+   "oncul": [
+    "I. Kendini bilme ve meslek bilgisi, piramidin temelini oluşturur.",
+    "II. Kariyer kararı, tek seferlik ve geri dönülmez bir eşleştirmedir.",
+    "III. Kişinin kendi düşünme sürecini izlemesi, piramidin tepesinde yer alır."
+   ],
+   "kok": "ifadelerinden hangileri doğrudur?",
+   "siklar": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "aciklama": {
+    "neden": "I doğrudur: bilişsel bilgi işleme piramidinin temelini kendini bilme ve meslek bilgisi oluşturur. II yanlıştır: yaklaşım kararı tek seferlik bir eşleştirme olarak değil, CASVE döngüsü olarak görür. III doğrudur: piramidin tepesinde yürütücü işlem alanı, yani kişinin kendi düşünme sürecini izlemesi vardır.",
+    "siklar": [
+     "Yalnız I eksiktir: I doğru ama III de doğrudur; tepede düşünme sürecini izleme yer alır.",
+     "Yalnız II olamaz: II yanlıştır; karar verme bir döngüdür, tek seferlik eşleştirme değildir.",
+     "I ve II olamaz: I doğru ama II yanlıştır; tek seferlik eşleştirme klasik özellik-faktör bakışına yakındır, bu yaklaşıma değil.",
+     "Doğru: I ve III doğrudur; temelde bilgi, tepede düşünme sürecini izleme vardır.",
+     "I, II ve III olamaz: II yanlış olduğu için üçü birlikte doğru olamaz."
+    ],
+    "tuzak": "Piramit tabanında bilgi olduğu için yaklaşım eşleştirme kuramı gibi görünebilir ve II doğru sanılabilir. Ama yaklaşımın ayırt edici yanı döngüsel CASVE ve tepedeki üstbiliştir.",
+    "sifre": "Piramit: taban = kendini ve meslekleri bilme; orta = CASVE; tepe = düşünmeyi izleme",
+    "ozet": "<b>Bilgi işleme piramidi</b>: Taban: **bilgi alanı**: kendini bilme (ilgi, değer, beceri) + meslek bilgisi. · Orta: **karar verme becerileri alanı**: CASVE döngüsü. · Tepe: **yürütücü işlem alanı**: üstbiliş; öz konuşma, öz farkındalık, izleme ve denetim.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 39,
+   "id": "u47-q03",
+   "sayfa": 9,
+   "kutu": [
+    310.2,
+    61.7,
+    561.0,
+    287.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     191.4,
+     327.4,
+     203.2
+    ],
+    "B": [
+     316.2,
+     208.7,
+     327.4,
+     220.5
+    ],
+    "C": [
+     316.2,
+     225.9,
+     327.4,
+     237.7
+    ],
+    "D": [
+     316.2,
+     243.2,
+     327.4,
+     255.0
+    ],
+    "E": [
+     316.2,
+     259.7,
+     326.8,
+     271.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     189.4,
+     561.0,
+     207.7
+    ],
+    "B": [
+     314.2,
+     206.7,
+     561.0,
+     224.9
+    ],
+    "C": [
+     314.2,
+     223.9,
+     561.0,
+     242.2
+    ],
+    "D": [
+     314.2,
+     241.2,
+     561.0,
+     258.7
+    ],
+    "E": [
+     314.2,
+     257.7,
+     561.0,
+     287.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Rehberlik Temelleri ve Programlar",
+   "ders_kod": "G",
+   "konu": "İlke: herkese açıklık",
+   "z": 1,
+   "resim": false,
+   "metin": "Yeni atanan okul müdürü, rehberlik servisine yalnız disiplin kuruluna sevk edilen öğrencilerin gönderildiğini fark eder. Öğretmenler kurulunda “Başarılı, uyumlu öğrencilerimizin de bu servisten yararlanması gerekir” diyerek bu uygulamayı değiştirir.",
+   "oncul": [],
+   "kok": "Buna göre müdür, rehberliğin aşağıdaki ilkelerinden hangisini vurgulamaktadır?",
+   "siklar": [
+    "Rehberlik hizmetlerinde gizlilik esastır.",
+    "Rehberlik birey adına karar vermez.",
+    "Rehberlik sürekli bir süreçtir.",
+    "Rehberlik tüm bireylere açık bir hizmettir.",
+    "Rehberlik okulun ihtiyacına göre şekillenir."
+   ],
+   "aciklama": {
+    "neden": "Rehberlik servisinden yalnız disiplin kuruluna sevk edilen öğrenciler yararlanıyor. Müdür başarılı ve uyumlu öğrencilerin de yararlanması gerektiğini söylüyor. Bu, rehberliğin yalnız sorunlu öğrencilere değil tüm bireylere açık bir hizmet olduğu ilkesidir.",
+    "siklar": [
+     "Gizlilik ilkesi olurdu: danışanın paylaştıkları izinsiz başkalarına aktarılmaz; müdür kimin hizmet alacağını konuşuyor, bilginin korunmasını değil.",
+     "Birey adına karar vermeme ilkesi olurdu: kararı danışanın kendisi verir; vakada bir öğrencinin kararı söz konusu değil.",
+     "Süreklilik ilkesi olurdu: rehberlik okul yılları boyunca kesintisiz sürer; vakada süre değil kapsam genişletiliyor.",
+     "Doğru: hizmetin yalnız sorunlulara değil tüm öğrencilere açık olduğu vurgulanıyor.",
+     "İhtiyaca göre şekillenme olurdu: hizmetler okulun ve öğrencilerin ihtiyaçlarına göre düzenlenir; müdürün vurgusu kimin yararlanacağı."
+    ],
+    "tuzak": "Süreklilik ve ihtiyaca göre şekillenme de gerçek ilkeler olduğu için çekicidir. Vakadaki tek ipucu yararlananların kapsamı (sorunlu → herkes); bu herkese açıklıktır.",
+    "sifre": "Yalnız “sorunlu” değil HERKES = rehberlik herkese açıktır",
+    "ozet": "<b>İlke 5: Herkese açıklık</b>: Rehberlik **tüm bireylere** açık bir hizmettir; yalnız sorunlu öğrencilere değil. · Başarılı, uyumlu, “sorunsuz” öğrenci de rehberlikten yararlanır. · Kapsamlı PDR **ayrım yapmaksızın tüm öğrencilere** yöneliktir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 40,
+   "id": "u52-q11",
+   "sayfa": 9,
+   "kutu": [
+    310.2,
+    288.9,
+    561.0,
+    514.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     389.4,
+     327.4,
+     401.2
+    ],
+    "B": [
+     316.2,
+     405.9,
+     327.4,
+     417.7
+    ],
+    "C": [
+     316.2,
+     438.2,
+     327.4,
+     450.0
+    ],
+    "D": [
+     316.2,
+     455.4,
+     327.4,
+     467.2
+    ],
+    "E": [
+     316.2,
+     486.9,
+     326.8,
+     498.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     387.4,
+     561.0,
+     404.9
+    ],
+    "B": [
+     314.2,
+     403.9,
+     561.0,
+     437.2
+    ],
+    "C": [
+     314.2,
+     436.2,
+     561.0,
+     454.4
+    ],
+    "D": [
+     314.2,
+     453.4,
+     561.0,
+     485.9
+    ],
+    "E": [
+     314.2,
+     484.9,
+     561.0,
+     514.4
+    ]
+   },
+   "dogru": "B",
+   "ders": "Rehberlik Temelleri ve Programlar",
+   "ders_kod": "G",
+   "konu": "Benliğin farklılaşması",
+   "z": 2,
+   "resim": false,
+   "metin": "Psikolojik danışman, Bowen'in aile sistemleri kuramını temel alarak danışanlarının benlik farklılaşma düzeyini değerlendirmektedir.",
+   "oncul": [],
+   "kok": "Buna göre, aşağıdakilerden hangisi benlik farklılaşması düşük olan bir bireyin özelliklerinden biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Ortamdaki duygusal havaya kolayca kapılmak",
+    "Duygusal yoğunlukta bile düşünerek karar verebilmek",
+    "Kararlarını anlık duygularına göre vermek",
+    "Ebeveynlerinin görüşleri doğrultusunda hareket etmek",
+    "Kendi ilkelerini geliştirmekte zorlanmak"
+   ],
+   "aciklama": {
+    "neden": "Bowen'e göre benlik farklılaşması düşük birey ortamdaki duygusal havaya kapılır, anlık duygularla karar verir, kendi ilkelerini geliştiremez ve ebeveyn görüşleriyle hareket eder. Duygusal yoğunluk içinde bile düşünceyle duyguyu ayırıp karar verebilmek yüksek farklılaşmanın göstergesidir. Bu yüzden düşük farklılaşmanın özelliği değildir.",
+    "siklar": [
+     "Düşük farklılaşmanın özelliğidir: kişi ortamdaki duygusal havaya kolayca kapılır, kendini ondan ayıramaz.",
+     "Doğru: duygusal yoğunlukta bile düşünerek karar vermek yüksek farklılaşmanın işaretidir.",
+     "Düşük farklılaşmanın özelliğidir: düşünce ile duygu ayrışmadığı için karar anlık duyguya göre verilir.",
+     "Düşük farklılaşmanın özelliğidir: kişi kendi görüşünü oluşturamadığı için ebeveynlerinin görüşleriyle hareket eder.",
+     "Düşük farklılaşmanın özelliğidir: kişi kendi ilkelerini geliştirmekte zorlanır, başkalarının görüşüne yaslanır."
+    ],
+    "tuzak": "“Ebeveyn görüşleriyle hareket etmek” saygılı ve uyumlu göründüğü için olumlu sanılabilir. Bowen'de bu, ayrışamamanın işaretidir; olumlu olan, duygu yoğunken de düşünerek karar verebilmektir.",
+    "sifre": "Yüksek farklılaşma = duygu yoğunken de DÜŞÜNEBİLMEK; düşük = duyguya kapılmak",
+    "ozet": "<b>Bowen: benliğin farklılaşması</b>: Kişinin **duygusal** ve **düşünsel** işleyişini ayırabilmesi; kendi ilkeleriyle karar verebilmesi. · Düşük farklılaşma: duygusal havaya kolayca kapılır, anlık duyguyla düşünür, ebeveyn görüşüyle hareket eder. · Yüksek farklılaşma: ilişkide yakın kalırken **kendisi olarak** kalabilir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 41,
+   "id": "u52-q16",
+   "sayfa": 9,
+   "kutu": [
+    310.2,
+    515.4,
+    561.0,
+    736.5
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     653.4,
+     327.4,
+     665.2
+    ],
+    "B": [
+     316.2,
+     670.7,
+     327.4,
+     682.5
+    ],
+    "C": [
+     316.2,
+     687.2,
+     327.4,
+     699.0
+    ],
+    "D": [
+     316.2,
+     704.4,
+     327.4,
+     716.2
+    ],
+    "E": [
+     316.2,
+     721.7,
+     326.8,
+     733.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     651.4,
+     561.0,
+     669.7
+    ],
+    "B": [
+     314.2,
+     668.7,
+     561.0,
+     686.2
+    ],
+    "C": [
+     314.2,
+     685.2,
+     561.0,
+     703.4
+    ],
+    "D": [
+     314.2,
+     702.4,
+     561.0,
+     720.7
+    ],
+    "E": [
+     314.2,
+     719.7,
+     561.0,
+     736.5
+    ]
+   },
+   "dogru": "D",
+   "ders": "Rehberlik Temelleri ve Programlar",
+   "ders_kod": "G",
+   "konu": "Aile sistemleri bakışı",
+   "z": 3,
+   "resim": false,
+   "metin": "Aile sistemleri yaklaşımıyla ilgili",
+   "oncul": [
+    "I. Sistemdeki bir üyede olan değişiklik diğer üyeleri de etkiler.",
+    "II. Aile sorunları tek yönlü, doğrusal neden-sonuç ilişkisiyle açıklanır.",
+    "III. Aile, alışılmış dengesini korumaya yönelik bir eğilim gösterir."
+   ],
+   "kok": "ifadelerinden hangileri doğrudur?",
+   "siklar": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "aciklama": {
+    "neden": "I doğrudur: sistem bakışına göre bir üyedeki değişiklik diğer üyeleri de etkiler. III doğrudur: aile alışılmış dengesini korumaya çalışır. II yanlıştır: sorunlar tek yönlü, doğrusal neden-sonuçla değil, üyelerin birbirini beslediği döngüsel etkileşimle açıklanır.",
+    "siklar": [
+     "Yalnız I eksiktir: I doğru ama III de doğrudur; aile dengesini korumaya yönelir.",
+     "Yalnız II olamaz: II yanlıştır; sistem bakışı doğrusal değil döngüsel nedensellik kullanır.",
+     "I ve II olamaz: I doğru ama II yanlıştır; “tek suçlu, tek neden” bakışı sistem yaklaşımına aykırıdır.",
+     "Doğru: I ve III sistem bakışının temel varsayımlarıdır.",
+     "II ve III olamaz: III doğru ama II yanlıştır; sorunlar döngüsel etkileşimle açıklanır."
+    ],
+    "tuzak": "Doğrusal neden-sonuç günlük düşünceye çok uygun olduğu için II doğru sanılabilir. Sistem yaklaşımının ayırt edici özelliği döngüselliktir: herkes hem neden hem sonuçtur.",
+    "sifre": "Aile sistemi: biri değişirse hepsi değişir + denge korunur; neden DÖNGÜSEL",
+    "ozet": "<b>Döngüsellik: tavuk mu yumurta mı?</b>: Doğrusal bakış: “A, B'ye neden olur.” Döngüsel bakış: **A ve B birbirini besler**. · Aile sorunları çoğu zaman tek bir nedenle değil, **tekrarlayan etkileşim döngüsüyle** sürer. · Döngü kırılırsa sorun da gevşer (alan yazını).",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 42,
+   "id": "u54-q02",
+   "sayfa": 10,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    258.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     162.2,
+     56.6,
+     174.0
+    ],
+    "B": [
+     45.4,
+     179.4,
+     56.6,
+     191.2
+    ],
+    "C": [
+     45.4,
+     196.7,
+     56.6,
+     208.5
+    ],
+    "D": [
+     45.4,
+     213.9,
+     56.6,
+     225.7
+    ],
+    "E": [
+     45.4,
+     230.4,
+     56.0,
+     242.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     160.2,
+     284.7,
+     178.4
+    ],
+    "B": [
+     43.4,
+     177.4,
+     284.7,
+     195.7
+    ],
+    "C": [
+     43.4,
+     194.7,
+     284.7,
+     212.9
+    ],
+    "D": [
+     43.4,
+     211.9,
+     284.7,
+     229.4
+    ],
+    "E": [
+     43.4,
+     228.4,
+     284.7,
+     258.7
+    ]
+   },
+   "dogru": "A",
+   "ders": "Araştırma ve İstatistik",
+   "ders_kod": "H",
+   "konu": "Ortalama, ortanca, tepe değer",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir bölükte yedi erin bir dakikada çektiği şınav sayıları şöyledir:\n12, 15, 15, 18, 20, 22, 38",
+   "oncul": [],
+   "kok": "Buna göre, bu dağılımın ortalaması, ortancası ve tepe değeri sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+   "siklar": [
+    "20 – 18 – 15",
+    "18 – 20 – 15",
+    "20 – 15 – 18",
+    "15 – 18 – 20",
+    "20 – 18 – 38"
+   ],
+   "aciklama": {
+    "neden": "Toplam 140, er sayısı 7; ortalama 140 / 7 = 20'dir. Puanlar zaten sıralı; ortadaki (4.) puan 18 ortancadır. En sık tekrar eden puan 15 (iki kez) tepe değerdir; sıra 20 – 18 – 15'tir.",
+    "siklar": [
+     "Doğru: ortalama 20, ortanca 18, tepe değer 15.",
+     "18 – 20 – 15 olamaz: ortalama ile ortanca yer değiştirmiş; ortadaki puan 18, toplam/kişi 20'dir.",
+     "20 – 15 – 18 olamaz: ortanca ile tepe değer yer değiştirmiş; en sık tekrar eden 15, ortadaki 18'dir.",
+     "15 – 18 – 20 olamaz: sıra tersine çevrilmiş; 15 tepe değerdir, ortalama değildir.",
+     "20 – 18 – 38 olamaz: 38 tepe değer değil, bir kez geçen uç değerdir; en sık tekrar eden 15'tir."
+    ],
+    "tuzak": "Uç değer 38 dikkat çektiği için tepe değer sanılabilir. Tepe değer en büyük değil en sık tekrar eden puandır; 38 ise ortalamayı ortancanın üstüne çeken uç değerdir.",
+    "sifre": "Ortalama = toplam/kişi; ortanca = ortadaki; tepe değer = en SIK olan",
+    "ozet": "<b>Ortanca (medyan): tam ortadaki puan</b>: Puanlar küçükten büyüğe dizilir; dağılımı **ortadan ikiye bölen** değerdir. · Puan sayısı çiftse ortadaki iki puanın ortalaması alınır. · Merkezi eğilim ölçüsüdür, **değişkenlik ölçüsü değildir**.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 43,
+   "id": "u54-q07",
+   "sayfa": 10,
+   "kutu": [
+    34.0,
+    259.7,
+    284.7,
+    497.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     325.7,
+     56.6,
+     337.5
+    ],
+    "B": [
+     45.4,
+     372.2,
+     56.6,
+     384.0
+    ],
+    "C": [
+     45.4,
+     404.4,
+     56.6,
+     416.2
+    ],
+    "D": [
+     45.4,
+     435.9,
+     56.6,
+     447.7
+    ],
+    "E": [
+     45.4,
+     468.2,
+     56.0,
+     480.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     323.7,
+     284.7,
+     371.2
+    ],
+    "B": [
+     43.4,
+     370.2,
+     284.7,
+     403.4
+    ],
+    "C": [
+     43.4,
+     402.4,
+     284.7,
+     434.9
+    ],
+    "D": [
+     43.4,
+     433.9,
+     284.7,
+     467.2
+    ],
+    "E": [
+     43.4,
+     466.2,
+     284.7,
+     497.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "Araştırma ve İstatistik",
+   "ders_kod": "H",
+   "konu": "Çarpıklığın nedenleri",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Bir ölçme aracından elde edilen puanların normal dağılımdan sapmasına (çarpılmasına) yol açan durumlardan biri olarak aşağıdakilerden hangisi <b><u>gösterilemez</u></b>?",
+   "siklar": [
+    "Başarı testinin, uygulandığı öğrenci grubu için çok zor ve ayırt edici olmayan maddelerden oluşması",
+    "Yalnız seçilmiş, çok başarılı öğrencilerden oluşan bir gruba test uygulanması",
+    "Katılımcıların maddeleri sosyal beğenirlik kaygısıyla hep olumlu yönde yanıtlaması",
+    "Ölçeğin, ölçülen özellikte birbirinden çok farklı düzeylerdeki geniş bir gruba uygulanması",
+    "Maddelerin neredeyse herkesin yüksek puan alabileceği kadar kolay olması"
+   ],
+   "aciklama": {
+    "neden": "Testin çok zor ya da çok kolay olması, grubun ölçülen özellikte seçilmiş ve üstün olması ve sosyal beğenirlikle hep aynı yönde yanıt verilmesi puanları bir uçta yığar ve dağılımı çarpıtır. Grubun farklı düzeylerden (heterojen) oluşması ise puanların geniş bir aralığa yayılmasını sağlar. Bu tek başına çarpıklık nedeni değildir.",
+    "siklar": [
+     "Çarpıklık nedenidir: çok zor test puanları alt uçta yığar, sağa çarpık dağılım oluşur.",
+     "Çarpıklık nedenidir: seçilmiş, çok başarılı bir grupta puanlar üst uçta toplanır.",
+     "Çarpıklık nedenidir: sosyal beğenirlikle hep olumlu yanıt vermek puanları bir uca iter.",
+     "Doğru: heterojen bir grup puanları geniş aralığa yayar; tek başına çarpıklık nedeni değildir.",
+     "Çarpıklık nedenidir: çok kolay maddeler puanları üst uçta yığar, sola çarpık dağılım oluşur."
+    ],
+    "tuzak": "“Birbirinden çok farklı düzeyler” düzensizlik çağrışımı yaptığı için çarpıklık nedeni sanılabilir. Oysa çarpıklığı yaratan yığılmadır; farklılık puanları yayar, yığmaz.",
+    "sifre": "Çarpıklık = bir uçta YIĞILMA (çok zor/kolay, seçkin grup); heterojen grup = yayılma",
+    "ozet": "<b>Dağılımı kim çarpıtır?</b>: Testin grup için çok zor (sağa) ya da çok kolay (sola) olması. · Grubun ölçülen özellikte çok üstün olması; sosyal beğenirlikle hep aynı yönde yanıt verilmesi. · Grubun **farklı düzeylerden (heterojen)** oluşması tek başına çarpıklık nedeni değildir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 44,
+   "id": "u55-q12",
+   "sayfa": 10,
+   "kutu": [
+    310.2,
+    61.7,
+    561.0,
+    346.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     162.2,
+     327.4,
+     174.0
+    ],
+    "B": [
+     316.2,
+     193.7,
+     327.4,
+     205.5
+    ],
+    "C": [
+     316.2,
+     240.2,
+     327.4,
+     252.0
+    ],
+    "D": [
+     316.2,
+     272.4,
+     327.4,
+     284.2
+    ],
+    "E": [
+     316.2,
+     303.9,
+     326.8,
+     315.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     160.2,
+     561.0,
+     192.7
+    ],
+    "B": [
+     314.2,
+     191.7,
+     561.0,
+     239.2
+    ],
+    "C": [
+     314.2,
+     238.2,
+     561.0,
+     271.4
+    ],
+    "D": [
+     314.2,
+     270.4,
+     561.0,
+     302.9
+    ],
+    "E": [
+     314.2,
+     301.9,
+     561.0,
+     346.4
+    ]
+   },
+   "dogru": "D",
+   "ders": "Meslek Etiği ve Yasal Konular",
+   "ders_kod": "I",
+   "konu": "Başka uzmanla çalışan danışan",
+   "z": 2,
+   "resim": false,
+   "metin": "Özel danışmanlık merkezinde çalışan Gökhan Bey, danışanı Pınar Hanım'ın aynı sorun için başka bir psikolojik danışmanla da görüşmeye devam ettiğini üçüncü oturumda öğrenir.",
+   "oncul": [],
+   "kok": "Buna göre Gökhan Bey'in etik kurallara göre yapması gereken aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Diğer danışmanı arayıp Pınar Hanım'ın kendi danışanı olduğunu bildirerek uyarmak",
+    "Pınar Hanım'a diğer görüşmeleri hemen kesmezse ödediği ücretleri iade etmeyeceğini söylemek",
+    "Durumu görmezden gelip iki danışmanın aynı anda çalışmasını sürdürmek",
+    "Diğer danışmanın iznini almak; Pınar Hanım onu bırakmazsa ilişkiyi sonlandırmak",
+    "Pınar Hanım'ın onayını almadan diğer danışmanla vaka hakkında ayrıntılı bilgi paylaşmak"
+   ],
+   "aciklama": {
+    "neden": "Türk PDR-DER etik kurallarına göre danışmanın, danışanın başka bir danışma ilişkisinde olduğunu öğrenmesi durumunda diğer meslektaşın izni alınır. Danışan diğer danışmanla ilişkiyi kesmek istemezse danışman ilişkiyi sonlandırır. Ücretle baskı ya da izinsiz bilgi paylaşımı gönüllülüğü ve gizliliği çiğner.",
+    "siklar": [
+     "Sahiplenme olurdu: danışanı “kendi danışanı” sayıp meslektaşı uyarmak izin istemek değildir; karar danışanındır.",
+     "Ücretle baskı olurdu: ücret iadesini koşula bağlamak danışanı zorlamaktır, gönüllülük ilkesine aykırıdır.",
+     "Görmezden gelme olurdu: aynı sorun için iki danışmanın habersiz çalışması etik kurala aykırıdır; durum ele alınmalıdır.",
+     "Doğru: diğer danışmanın izni alınır; danışan onu bırakmazsa ilişki sonlandırılır.",
+     "Gizlilik ihlali olurdu: danışanın onayı olmadan vaka bilgisi paylaşmak gizliliği çiğner."
+    ],
+    "tuzak": "Diğer danışmanı aramak doğru adıma benzediği için çekicidir. Ama doğru adım izin istemektir; “benim danışanım” diye uyarmak sahiplenmedir ve danışanın onayı da alınmamıştır.",
+    "sifre": "Başka danışmanı var → meslektaştan İZİN; bırakmazsa SONLANDIR",
+    "ozet": "<b>Gönüllülük ve başka uzmanla çalışan danışan</b>: Danışma ilişkisi ancak **danışanın gönüllülüğü** ile olanaklıdır; danışan girip girmemekte serbesttir. · Danışan başka bir uzmanla çalışıyorsa danışman **o uzmanın onayını almadan** ilişkiye girmez. · Sonradan öğrenirse meslektaşın iznini alır; danışan ötekini bırakmazsa ilişkiyi **sonlandırır**.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 45,
+   "id": "u56-q16",
+   "sayfa": 10,
+   "kutu": [
+    310.2,
+    347.4,
+    561.0,
+    633.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     477.2,
+     327.4,
+     489.0
+    ],
+    "B": [
+     316.2,
+     508.7,
+     327.4,
+     520.5
+    ],
+    "C": [
+     316.2,
+     540.2,
+     327.4,
+     552.0
+    ],
+    "D": [
+     316.2,
+     572.4,
+     327.4,
+     584.2
+    ],
+    "E": [
+     316.2,
+     603.9,
+     326.8,
+     615.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     475.2,
+     561.0,
+     507.7
+    ],
+    "B": [
+     314.2,
+     506.7,
+     561.0,
+     539.2
+    ],
+    "C": [
+     314.2,
+     538.2,
+     561.0,
+     571.4
+    ],
+    "D": [
+     314.2,
+     570.4,
+     561.0,
+     602.9
+    ],
+    "E": [
+     314.2,
+     601.9,
+     561.0,
+     633.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Meslek Etiği ve Yasal Konular",
+   "ders_kod": "I",
+   "konu": "Bildirim yükümlülüğü ve kurum baskısı",
+   "z": 3,
+   "resim": false,
+   "metin": "Ortaokul öğrencisi Elif, okul psikolojik danışmanına üvey babasının kendisine uzun süredir cinsel istismarda bulunduğunu ayrıntılarıyla anlatır. Danışman okul müdürüyle görüşüp emniyeti bilgilendirmek ister. Müdür ise “Okulun adı çıkar; aileyi çağırıp konuyu kendi aramızda kapatalım” der.",
+   "oncul": [],
+   "kok": "Buna göre psikolojik danışmanın <b><u>öncelikle</u></b> yapması gereken aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Müdürün kararına uyup aileyle ortak bir görüşme planlamak",
+    "Üvey babayı okula çağırıp aile terapisi önermek",
+    "Elif'e yaşadıklarını şimdilik hiç kimseye anlatmamasını söylemek",
+    "Okul aile birliğini toplayıp konuyu velilerle değerlendirmek",
+    "Müdürün itirazına karşın durumu emniyet ve diğer yetkili kurumlara bildirmek"
+   ],
+   "aciklama": {
+    "neden": "Elif cinsel istismarı ayrıntılarıyla anlatıyor; bu bir suç durumudur ve bildirim yasal zorunluluktur. Danışman bireye olduğu kadar topluma karşı da sorumludur; müdürün örtbas isteği bu yükümlülüğü kaldırmaz. Görevi sırasında suç belirtisiyle karşılaşıp bildirmeyen ya da geciktiren sorumlu olur (TCK 280).",
+    "siklar": [
+     "Örtbasa ortak olmak olurdu: müdürün kararına uymak bildirimi geciktirir ve çocuğu istismarcıyla aynı ortamda bırakır.",
+     "Faile terapi önermek olurdu: istismarı aile içi bir iletişim sorunu gibi ele alır ve çocuğu tehlikede bırakır.",
+     "Susturmak olurdu: çocuğa anlatmamasını söylemek istismarın sürmesine yol açar ve danışmanın koruma görevine aykırıdır.",
+     "Gizlilik ihlali olurdu: konuyu okul aile birliğinde velilerle konuşmak çocuğun mahremiyetini çiğner ve bildirim yerine geçmez.",
+     "Doğru: müdürün itirazına karşın emniyet ve yetkili kurumlara bildirim yapılır; bu yasal zorunluluktur."
+    ],
+    "tuzak": "Müdürün kararına uymak kurum içi hiyerarşiye saygı gibi göründüğü için çekicidir. Ama suç bildirimi yasal yükümlülüktür ve hiçbir amir bunu kaldıramaz.",
+    "sifre": "İstismar = HEMEN bildir; müdür “kapatalım” dese de (TCK 280)",
+    "ozet": "<b>Okulda istismar: Adım adım</b>: Danışman **sır tutma sözü vermez**; çocuğu dinler, güvende hissettirir. · **Okul müdürü** bilgilendirilir ve **adli makamlara** (savcılık, emniyet) bildirim yapılır. · Babayla yüzleştirmek, kanıt aramak, öğretmenlere sormak, **yalnız aileyi** ya da **yalnız RAM**'ı aramak yetmez.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 46,
+   "id": "u65-q03",
+   "sayfa": 11,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    254.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     99.2,
+     56.6,
+     111.0
+    ],
+    "B": [
+     45.4,
+     130.7,
+     56.6,
+     142.5
+    ],
+    "C": [
+     45.4,
+     162.9,
+     56.6,
+     174.7
+    ],
+    "D": [
+     45.4,
+     194.4,
+     56.6,
+     206.2
+    ],
+    "E": [
+     45.4,
+     225.9,
+     56.0,
+     237.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     97.2,
+     284.7,
+     129.7
+    ],
+    "B": [
+     43.4,
+     128.7,
+     284.7,
+     161.9
+    ],
+    "C": [
+     43.4,
+     160.9,
+     284.7,
+     193.4
+    ],
+    "D": [
+     43.4,
+     192.4,
+     284.7,
+     224.9
+    ],
+    "E": [
+     43.4,
+     223.9,
+     284.7,
+     254.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Davranış Bozuklukları ve Özel Eğitim",
+   "ders_kod": "J",
+   "konu": "Otizm spektrum bozukluğunun özellikleri",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Otizm spektrum bozukluğuyla ilgili aşağıdakilerden hangisi <b><u>söylenemez</u></b>?",
+   "siklar": [
+    "Tanı için zihinsel yetersizliğin de bulunması gerekir.",
+    "Sosyal iletişim ve etkileşimde süregen yetersizlik vardır.",
+    "Kısıtlı, yineleyici davranış, ilgi ve etkinlikler görülür.",
+    "Seslere ve acıya aşırı ya da az duyarlılık olabilir.",
+    "Belirtiler gelişimin erken döneminde başlar."
+   ],
+   "aciklama": {
+    "neden": "Otizm spektrum bozukluğunda belirtiler gelişimin erken döneminde başlar. Sosyal iletişim ve etkileşimde süregen yetersizlik ile kısıtlı, yineleyici davranışlar birlikte bulunur; duyusal uyaranlara aşırı ya da az duyarlılık görülebilir. Zihinsel yetersizlik eşlik edebilir ama tanı için şart değildir.",
+    "siklar": [
+     "Doğru: söylenemeyen budur; zihinsel yetersizlik eşlik edebilir ama tanı için gerekmez.",
+     "Söylenebilir: sosyal iletişim ve etkileşimde süregen yetersizlik tanının ilk temel alanıdır.",
+     "Söylenebilir: kısıtlı, yineleyici davranış, ilgi ve etkinlikler tanının ikinci temel alanıdır.",
+     "Söylenebilir: seslere ya da acıya aşırı veya az duyarlılık yineleyici örüntü alanında yer alır.",
+     "Söylenebilir: belirtiler gelişimin erken döneminde başlar."
+    ],
+    "tuzak": "Duyusal duyarlılık sosyal iletişimle ilgisiz göründüğü için “söylenemez” sanılabilir. DSM-5'te duyusal aşırı ya da az duyarlılık kısıtlı-yineleyici örüntülerin içinde sayılır.",
+    "sifre": "OSB = sosyal iletişim + kısıtlı/yineleyici; zihinsel yetersizlik şart DEĞİL",
+    "ozet": "<b>Otizm spektrum bozukluğu: iki temel alan</b>: **A. Sosyal iletişim ve etkileşimde** birçok ortamda süregen yetersizlik. · **B. Kısıtlı, yineleyici** davranış, ilgi ve etkinlikler. · İki alan birlikte gerekir; belirtiler erken başlar ve işlevselliği bozar.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 47,
+   "id": "c2019-26",
+   "sayfa": 11,
+   "kutu": [
+    34.0,
+    255.2,
+    284.7,
+    629.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     545.4,
+     56.6,
+     557.2
+    ],
+    "B": [
+     45.4,
+     562.7,
+     56.6,
+     574.5
+    ],
+    "C": [
+     45.4,
+     579.9,
+     56.6,
+     591.7
+    ],
+    "D": [
+     45.4,
+     597.2,
+     56.6,
+     609.0
+    ],
+    "E": [
+     45.4,
+     614.4,
+     56.0,
+     626.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     543.4,
+     284.7,
+     561.7
+    ],
+    "B": [
+     43.4,
+     560.7,
+     284.7,
+     578.9
+    ],
+    "C": [
+     43.4,
+     577.9,
+     284.7,
+     596.2
+    ],
+    "D": [
+     43.4,
+     595.2,
+     284.7,
+     613.4
+    ],
+    "E": [
+     43.4,
+     612.4,
+     284.7,
+     629.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Davranış Bozuklukları ve Özel Eğitim",
+   "ders_kod": "J",
+   "konu": "Sınırda (borderline) kişilik bozukluğu · 📄 ÖABT 2019 · soru 26",
+   "z": 2,
+   "resim": false,
+   "metin": "On dört yaşındaki Emre'nin kolunda derin olmayan ancak izi kalmış kesikler göze çarpmaktadır. Bu kesikler onun birkaç kez özkıyım girişiminde bulunduğunu düşündürmektedir. Emre'nin kişiler arası ilişkilerinde de tutarsızlıklar oldukça belirgindir. Kimi zaman yakın arkadaşlarının ne kadar müthiş insanlar olduklarından bahsederken kimi zaman onlardan nefret ettiğinden, hepsinin işe yaramaz insanlar olduğundan söz etmektedir. Çok yakın iki arkadaşı Emre'nin bu tutarsız davranışlarından sıkılıp onunla görüşmemeye karar verdiklerinde Emre onları yeniden kazanmak için büyük çaba göstermektedir. Bu olağanüstü çaba Emre'nin yalnız kalmaktan, terk edilmekten çok korktuğunun bir göstergesi olarak değerlendirilmektedir.",
+   "oncul": [],
+   "kok": "Buna göre Emre, aşağıdaki kişilik bozukluklarından hangisinin belirtilerini göstermektedir?",
+   "siklar": [
+    "Sınırda kişilik bozukluğu",
+    "Antisosyal kişilik bozukluğu",
+    "Obsesif kompulsif kişilik bozukluğu",
+    "Şizotipal kişilik bozukluğu",
+    "Narsisistik kişilik bozukluğu"
+   ],
+   "aciklama": {
+    "neden": "Emre kendine zarar veriyor (kesikler), özkıyım girişimleri var. Arkadaşlarını bir idealleştiriyor bir değersizleştiriyor ve terk edilmekten aşırı korkup bunu önlemek için büyük çaba gösteriyor. Bunlar sınırda kişilik bozukluğunun ölçütleridir.",
+    "siklar": [
+     "Doğru: kendine zarar verme, idealleştirme-değersizleştirme ve terk edilme korkusu sınırda kişiliği gösterir.",
+     "Antisosyal kişilik bozukluğu olurdu: başkalarının haklarını çiğneme ve kural ihlali öne çıkar; Emre'nin sorunu terk edilme korkusu.",
+     "Obsesif kompulsif kişilik bozukluğu olurdu: düzen, kusursuzluk ve denetim uğraşı öne çıkar; vakada bunlar yok.",
+     "Şizotipal kişilik bozukluğu olurdu: tuhaf düşünce, algı ve davranış ile yakın ilişkide rahatsızlık öne çıkar; Emre ilişkiyi kaybetmemek için çabalıyor.",
+     "Narsisistik kişilik bozukluğu olurdu: büyüklenmecilik ve hayranlık ihtiyacı öne çıkar; Emre'nin çabası terk edilmemek içindir."
+    ],
+    "tuzak": "Arkadaşlarını “işe yaramaz” diye küçümsemesi narsisistik kişiliği çağırabilir. Ama sınırda kişilikte küçümseme idealleştirmeyle gidip gelir ve altında terk edilme korkusu vardır.",
+    "sifre": "Kendine zarar + “müthiş/işe yaramaz” gidip gelme + terk korkusu = SINIRDA",
+    "ozet": "<b>Kaynak:</b> ÖABT 2019 · soru 26 — gerçek ÖSYM sorusu, metin ve şıklar aynen.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 48,
+   "id": "u57-q10",
+   "sayfa": 11,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    380.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     210.9,
+     327.4,
+     222.7
+    ],
+    "B": [
+     316.2,
+     243.2,
+     327.4,
+     255.0
+    ],
+    "C": [
+     316.2,
+     274.7,
+     327.4,
+     286.5
+    ],
+    "D": [
+     316.2,
+     306.9,
+     327.4,
+     318.7
+    ],
+    "E": [
+     316.2,
+     338.4,
+     326.8,
+     350.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     208.9,
+     561.0,
+     242.2
+    ],
+    "B": [
+     314.2,
+     241.2,
+     561.0,
+     273.7
+    ],
+    "C": [
+     314.2,
+     272.7,
+     561.0,
+     305.9
+    ],
+    "D": [
+     314.2,
+     304.9,
+     561.0,
+     337.4
+    ],
+    "E": [
+     314.2,
+     336.4,
+     561.0,
+     380.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Davranış Bozuklukları ve Özel Eğitim",
+   "ders_kod": "J",
+   "konu": "Olağan ayrılık kaygısı",
+   "z": 3,
+   "resim": false,
+   "metin": "3,5 yaşındaki Ada, kreşe başlayalı altı hafta olmuştur. Annesi onu her sabah bırakıp giderken Ada ağlamakta, annesine sarılmaktadır; annesi gittikten bir süre sonra sakinleşip oyuna katılmaktadır. Annesi, belirtilerin dört haftayı geçtiğini internette okuduğunu ve kızında ayrılma kaygısı bozukluğu olduğunu düşündüğünü söylemektedir.",
+   "oncul": [],
+   "kok": "Buna göre, psikolojik danışmanın yapacağı en uygun değerlendirme aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Dört hafta aşıldığı için ayrılma kaygısı bozukluğu tanısı düşünülmelidir.",
+    "Belirtiler altı aya ulaşmadığı için şimdilik izlenmelidir.",
+    "Bu yaşta ayrılık tepkisi gelişimsel olarak olağan sayılmalı, bozukluk düşünülmemelidir.",
+    "Annesi gidince sakinleşmesi seçici konuşmazlığa işaret eder.",
+    "Sarılma ve ağlama özgül fobiye işaret ettiği için sevk gerekir."
+   ],
+   "aciklama": {
+    "neden": "Olağan gelişimde ayrılık kaygısı 6. aydan sonra başlar, 2 yaşta en üst düzeye çıkar ve 3 yaştan sonra azalmaya başlar. 3,5 yaşındaki Ada'nın ağlayıp bir süre sonra sakinleşmesi bu yaş için olağandır. 4-5 yaştan küçük çocuklarda bu belirtiler olağan karşılanmalı, bozukluk düşünülmemelidir.",
+    "siklar": [
+     "Süre tuzağı olurdu: dört hafta ölçütü tek başına yetmez; Ada'nın yaşı ve sakinleşebilmesi tablonun olağan olduğunu gösterir.",
+     "Yanlış süre olurdu: altı ay ölçütü yetişkinler içindir; ayrıca Ada'nın tepkisi zaten gelişimsel olarak olağandır.",
+     "Doğru: 3,5 yaşında ayrılıkta ağlayıp sonra oyuna katılmak gelişimsel olarak olağandır.",
+     "Seçici konuşmazlık olurdu: konuşabilen çocuk belirli ortamlarda hiç konuşmaz; Ada'nın sakinleşmesi konuşmamakla ilgili değildir.",
+     "Özgül fobi olurdu: belirli bir nesne ya da duruma (köpek, yükseklik) yoğun korku vardır; Ada'nın tepkisi anneden ayrılmaya."
+    ],
+    "tuzak": "Annenin “dört haftayı geçti” bilgisi çocuklar için süre ölçütünü hatırlattığı için tanı seçeneği çekicidir. Ama önce yaşa bakılır: bu yaşta ayrılık tepkisi olağandır, süre tek başına tanı koydurmaz.",
+    "sifre": "Önce YAŞ: 4-5 yaş altında ayrılık ağlaması olağan; çocukta 4 hafta, yetişkinde 6 ay",
+    "ozet": "<b>Normal ayrılık kaygısı: tanı koyma!</b>: Olağan gelişimde ayrılık kaygısı **6. aydan sonra** başlar, **2 yaşta** zirve yapar, **3 yaştan sonra** azalır. · Bu yüzden **4-5 yaştan küçük** çocuklarda kaygı belirtileri olağan karşılanmalı, bozukluk düşünülmemelidir. · Değerlendirmede sorunun **okulla mı, ana babadan ayrılmayla mı** ilgili olduğu araştırılır.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 49,
+   "id": "u64-q16",
+   "sayfa": 11,
+   "kutu": [
+    310.2,
+    381.9,
+    561.0,
+    696.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     540.2,
+     327.4,
+     552.0
+    ],
+    "B": [
+     316.2,
+     572.4,
+     327.4,
+     584.2
+    ],
+    "C": [
+     316.2,
+     603.9,
+     327.4,
+     615.7
+    ],
+    "D": [
+     316.2,
+     636.2,
+     327.4,
+     648.0
+    ],
+    "E": [
+     316.2,
+     667.7,
+     326.8,
+     679.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     538.2,
+     561.0,
+     571.4
+    ],
+    "B": [
+     314.2,
+     570.4,
+     561.0,
+     602.9
+    ],
+    "C": [
+     314.2,
+     601.9,
+     561.0,
+     635.2
+    ],
+    "D": [
+     314.2,
+     634.2,
+     561.0,
+     666.7
+    ],
+    "E": [
+     314.2,
+     665.7,
+     561.0,
+     696.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Davranış Bozuklukları ve Özel Eğitim",
+   "ders_kod": "J",
+   "konu": "SİB ile otizm spektrum bozukluğunun ayırıcı tanısı",
+   "z": 3,
+   "resim": false,
+   "metin": "9 yaşındaki Mete, deyimleri ve şakaları gerçek anlamıyla yorumlamakta, sohbette sırasını beklemeden konuyu kendine çevirmekte ve konuşmasını karşısındaki kişiye göre ayarlayamamaktadır. Psikolojik danışman ayırıcı tanı için aileden ek bilgi istemektedir.",
+   "oncul": [],
+   "kok": "Buna göre, aşağıdaki bilgilerden hangisi eklenirse Mete'nin durumu sosyal (pragmatik) iletişim bozukluğundan çok otizm spektrum bozukluğunu düşündürür?",
+   "siklar": [
+    "Söyledikleri anlaşılmadığında aynı şeyi başka sözcüklerle anlatamaması",
+    "Arkadaşlarıyla konuşurken göz temasını sürdürmekte zorlanması",
+    "Bir sohbeti başlatıp sürdürmekte güçlük çekmesi",
+    "Tren tarifelerine saplantılı ilgi duyup rutin bozulunca ağlaması",
+    "Büyüklerle ve küçüklerle aynı biçimde konuşması"
+   ],
+   "aciklama": {
+    "neden": "İki bozuklukta da sosyal iletişim güçlüğü vardır; otizmi ayıran, kısıtlı ve yineleyici davranış, ilgi ve etkinlik örüntüsüdür. Tren tarifelerine saplantılı ilgi ve rutin bozulunca ağlamak bu örüntünün tipik örneğidir. Bu bilgi eklenirse tablo sosyal (pragmatik) iletişim bozukluğundan otizme kayar.",
+    "siklar": [
+     "Sosyal iletişim alanına girer: anlaşılmayınca yeniden anlatamamak pragmatik dil güçlüğüdür, otizmi ayırmaz.",
+     "Sosyal iletişim alanına girer: göz temasını sürdürme güçlüğü iki bozuklukta da görülebilir, ayırıcı değildir.",
+     "Sosyal iletişim alanına girer: sohbeti başlatıp sürdürme güçlüğü pragmatik bozuklukta da vardır.",
+     "Doğru: saplantılı ilgi ve rutine bağlılık kısıtlı-yineleyici örüntüdür; otizmi ayıran budur.",
+     "Sosyal iletişim alanına girer: konuşmayı dinleyiciye göre ayarlayamamak pragmatik bozukluğun tipik belirtisidir."
+    ],
+    "tuzak": "Göz teması güçlüğü otizmin en bilinen belirtisi olduğu için çok çekicidir. Ama göz teması sosyal iletişim alanındadır; iki bozukluğu ayıran yalnız kısıtlı-yineleyici örüntüdür.",
+    "sifre": "Sosyal iletişim güçlüğü + SAPLANTI/RUTİN = otizm; saplantı yoksa = pragmatik",
+    "ozet": "<b>Sosyal iletişim bozukluğu ile otizm ayrımı</b>: İkisinde de **sosyal iletişim** güçlüğü vardır. · Otizm spektrum bozukluğunda ayrıca **kısıtlı, yineleyici** davranış, ilgi ya da etkinlikler görülür. · Bu örüntü **yoksa** sosyal (pragmatik) iletişim bozukluğu; **varsa** otizm spektrum bozukluğu düşünülür.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 50,
+   "id": "u66-q03",
+   "sayfa": 12,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    246.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     89.4,
+     56.6,
+     101.2
+    ],
+    "B": [
+     45.4,
+     121.7,
+     56.6,
+     133.5
+    ],
+    "C": [
+     45.4,
+     153.2,
+     56.6,
+     165.0
+    ],
+    "D": [
+     45.4,
+     184.7,
+     56.6,
+     196.5
+    ],
+    "E": [
+     45.4,
+     216.9,
+     56.0,
+     228.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     87.4,
+     284.7,
+     120.7
+    ],
+    "B": [
+     43.4,
+     119.7,
+     284.7,
+     152.2
+    ],
+    "C": [
+     43.4,
+     151.2,
+     284.7,
+     183.7
+    ],
+    "D": [
+     43.4,
+     182.7,
+     284.7,
+     215.9
+    ],
+    "E": [
+     43.4,
+     214.9,
+     284.7,
+     246.0
+    ]
+   },
+   "dogru": "A",
+   "ders": "Davranış Bozuklukları ve Özel Eğitim",
+   "ders_kod": "J",
+   "konu": "Alt ıslatma: ölçütler",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdaki çocuklardan hangisinde alt ıslatma bozukluğu (enürezis) ölçütleri karşılanmaktadır?",
+   "siklar": [
+    "Beş yaşındaki Ali dört aydır haftada iki gece yatağını ıslatıyor.",
+    "Altı yaşındaki Can beş aydır ayda bir gece yatağını ıslatıyor.",
+    "Üç yaşındaki Mina beş aydır haftada üç gece yatağını ıslatıyor.",
+    "Yedi yaşındaki Efe üç haftadır her gece yatağını ıslatıyor.",
+    "Sekiz yaşındaki Ada diyabet tedavisi sırasında yatağını ıslatıyor."
+   ],
+   "aciklama": {
+    "neden": "Alt ıslatma bozukluğu (enürezis) için 4 yaşını doldurmuş çocukta en az 3 ay süreyle haftada en az 2 kez idrar kaçırma aranır ve durum fiziksel bir nedenle açıklanmamalıdır. Beş yaşındaki Ali dört aydır haftada iki gece ıslattığı için yaş, sıklık ve süre ölçütlerinin hepsini karşılıyor.",
+    "siklar": [
+     "Doğru: 5 yaş, 4 ay süre ve haftada 2 gece ile üç ölçüt de karşılanıyor.",
+     "Sıklık ölçütü karşılanmıyor: Can'da ayda bir gece ıslatma var; en az haftada 2 kez gerekir.",
+     "Yaş ölçütü karşılanmıyor: Mina üç yaşında; tanı için en az 4 yaşını doldurmak gerekir.",
+     "Süre ölçütü karşılanmıyor: Efe'de belirtiler üç haftadır var; en az 3 ay gerekir.",
+     "Fiziksel neden dışlanmıyor: Ada'nın ıslatması diyabet tedavisiyle açıklanıyor; tıbbi durumla açıklanan ıslatma tanı almaz."
+    ],
+    "tuzak": "Efe her gece ıslattığı için en ağır tablo gibi görünür ve seçilebilir. Ama sıklık tek başına yetmez; süre ölçütü (en az 3 ay) karşılanmıyor.",
+    "sifre": "Enürezis = 4+ yaş, 3+ ay, haftada 2+ kez, tıbbi neden yok (4-3-2)",
+    "ozet": "<b>Alt ıslatma (enürezis): ölçüt</b>: **4 yaşını doldurmuş** çocuğun yatağına ya da giysisine yineleyen biçimde idrar kaçırması. · **En az 3 ay** süreyle **haftada en az 2 kez** olmalı ya da belirgin sıkıntı, işlev bozulması yapmalı. · Nedeni fiziksel (diyabet, böbrek, mesane, parazit) ya da psikolojik olabilir.",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  }
+ ]
+}

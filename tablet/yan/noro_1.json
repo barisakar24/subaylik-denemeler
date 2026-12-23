@@ -1,0 +1,2199 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 1,
+ "tarih": "2026-12-13",
+ "baslik": "Nörobilim Deneme 1",
+ "sure_dk": 30,
+ "sayfa_sayisi": 26,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 7,
+ "kagit_sayfa": 7,
+ "anahtar_sayfa": 8,
+ "cozum_sayfa": 9,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "nC-016",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    360.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     176.4,
+     56.6,
+     188.2
+    ],
+    "B": [
+     45.4,
+     208.7,
+     56.6,
+     220.5
+    ],
+    "C": [
+     45.4,
+     240.2,
+     56.6,
+     252.0
+    ],
+    "D": [
+     45.4,
+     272.4,
+     56.6,
+     284.2
+    ],
+    "E": [
+     45.4,
+     318.2,
+     56.0,
+     330.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     174.4,
+     284.7,
+     207.7
+    ],
+    "B": [
+     43.4,
+     206.7,
+     284.7,
+     239.2
+    ],
+    "C": [
+     43.4,
+     238.2,
+     284.7,
+     271.4
+    ],
+    "D": [
+     43.4,
+     270.4,
+     284.7,
+     317.2
+    ],
+    "E": [
+     43.4,
+     316.2,
+     284.7,
+     360.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z1",
+   "konu": "Hep ya hiç ilkesi ve frekans kodlaması",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir duyusal aksondan kayıt alınırken deriye uygulanan basınç giderek artırılıyor. Basınç arttıkça aksiyon potansiyellerinin sıklığı artıyor; tek tek aksiyon potansiyellerinin genliği ve biçimi ise aynı kalıyor.",
+   "oncul": [],
+   "kok": "Bu kayıtla ilgili aşağıdaki yorumlardan hangisi <b><u>doğru değildir</u></b>?",
+   "siklar": [
+    "Ulaşılabilecek en yüksek ateşleme sıklığı refrakter dönemin uzunluğuyla sınırlanır",
+    "Uyaran şiddeti, aksiyon potansiyellerinin ateşleme sıklığıyla kodlanmaktadır",
+    "Eşiği aşan uyaranlar standart biçimli ve genlikli bir aksiyon potansiyeli doğurur",
+    "Reseptör (jeneratör) potansiyelinin genliği, aksiyon potansiyelinden farklı olarak uyaran şiddetiyle derecelidir",
+    "Daha güçlü bir uyaran, aksonda daha büyük genlikli aksiyon potansiyelleri üretilerek kodlanır"
+   ],
+   "aciklama": {
+    "neden": "Aksiyon potansiyeli hep ya hiç yanıtıdır: eşik aşıldığında genliği ve biçimi uyaran şiddetinden bağımsız olarak aynıdır. Bu nedenle şiddet bilgisi genlikle değil, aksiyon potansiyellerinin sıklığıyla (ve etkinleşen lif sayısıyla) kodlanır. Dereceli olan, aksiyon potansiyelinden önceki reseptör potansiyelidir.",
+    "siklar": [
+     "Refrakter sınır doğru bir yorumdur — iki aksiyon potansiyeli arasında en az refrakter dönem kadar süre geçmesi gerekir.",
+     "Sıklık kodlaması doğru bir yorumdur — kayıtta basınç arttıkça ateşleme sıklığının arttığı görülmektedir.",
+     "Standart yanıt doğru bir yorumdur — eşik aşıldığında aksiyon potansiyeli kendini yineleyen, sabit biçimli bir olaydır.",
+     "Reseptör potansiyeli doğru bir yorumdur — duyusal uçtaki yerel potansiyel derecelidir ve ateşleme sıklığını belirler.",
+     "Doğru — bu yorum yanlıştır: aksiyon potansiyeli hep ya hiç ilkesine uyar; şiddet genlikle değil sıklıkla kodlanır."
+    ],
+    "tuzak": "Yerel (dereceli) potansiyellerle aksiyon potansiyelini karıştırıp şiddetin genlikle kodlandığını düşünmek.",
+    "sifre": "Genlik sabit, sıklık değişken: akson şiddeti hızla anlatır, sesle değil.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 10; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 2",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 2,
+   "id": "nF-018",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    361.7,
+    284.7,
+    575.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     491.4,
+     56.6,
+     503.2
+    ],
+    "B": [
+     45.4,
+     508.7,
+     56.6,
+     520.5
+    ],
+    "C": [
+     45.4,
+     525.9,
+     56.6,
+     537.7
+    ],
+    "D": [
+     45.4,
+     543.2,
+     56.6,
+     555.0
+    ],
+    "E": [
+     45.4,
+     560.4,
+     56.0,
+     572.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     489.4,
+     284.7,
+     507.7
+    ],
+    "B": [
+     43.4,
+     506.7,
+     284.7,
+     524.9
+    ],
+    "C": [
+     43.4,
+     523.9,
+     284.7,
+     542.2
+    ],
+    "D": [
+     43.4,
+     541.2,
+     284.7,
+     559.4
+    ],
+    "E": [
+     43.4,
+     558.4,
+     284.7,
+     575.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z1",
+   "konu": "Gerstmann sendromu ve açısal girus",
+   "z": 1,
+   "resim": false,
+   "metin": "Sağ elini kullanan bir hastada inme sonrası şu dört bulgu birlikte görülüyor: parmaklarını adlandıramama ve ayırt edememe, sağ-sol karışıklığı, yazma bozukluğu ve basit hesap yapamama. Konuşması akıcı, sözlü anlaması büyük ölçüde korunmuş.",
+   "oncul": [],
+   "kok": "Bu dörtlü tablo en çok hangi bölgenin hasarıyla ilişkilidir?",
+   "siklar": [
+    "Sol açısal girus",
+    "Sağ açısal girus",
+    "Sol inferior frontal girus",
+    "Sağ superior temporal girus",
+    "Sol fusiform girus"
+   ],
+   "aciklama": {
+    "neden": "Parmak agnozisi, sağ-sol ayrım bozukluğu, agrafi ve akalkuli dörtlüsü Gerstmann sendromu olarak bilinir ve dominant (çoğunlukla sol) parietal lobun açısal girus bölgesinin hasarıyla ilişkilidir. Bu bölge beden şeması, sayı ve yazılı dil işlemenin kesiştiği heteromodal bir alandır.",
+    "siklar": [
+     "Doğru — dominant yarımkürenin açısal girusu (inferior parietal lob) bu dörtlünün klasik lezyon yeridir.",
+     "Sağ açısal girus yanlış — sağ parietal hasar daha çok ihmal ve görsel-uzamsal bozukluk yapar.",
+     "Sol inferior frontal girus yanlış — Broca bölgesi hasarı akıcı olmayan afazi yapar; burada konuşma akıcı.",
+     "Sağ superior temporal girus yanlış — bu bölge prozodi ve işitsel-uzamsal işlemle ilişkilidir; bu dörtlüyle değil.",
+     "Sol fusiform girus yanlış — hasarı saf aleksi yapabilir, ama parmak agnozisi ve sağ-sol karışıklığını açıklamaz."
+    ],
+    "tuzak": "Yazma bozukluğu nedeniyle frontal dil alanı düşünülür; dörtlünün birlikte görülmesi parietal kökeni işaret eder.",
+    "sifre": "Parmak + sağ-sol + yazı + hesap = sol açısal girus.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kolb ve Whishaw, Fundamentals of Human Neuropsychology, parietal lob bölümü; Kandel ve ark., Principles of Neural Science, 6. bs. (2021)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 3,
+   "id": "nG-018",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    322.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     152.4,
+     327.4,
+     164.2
+    ],
+    "B": [
+     316.2,
+     184.7,
+     327.4,
+     196.5
+    ],
+    "C": [
+     316.2,
+     216.2,
+     327.4,
+     228.0
+    ],
+    "D": [
+     316.2,
+     248.4,
+     327.4,
+     260.2
+    ],
+    "E": [
+     316.2,
+     279.9,
+     326.8,
+     291.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     150.4,
+     561.0,
+     183.7
+    ],
+    "B": [
+     314.2,
+     182.7,
+     561.0,
+     215.2
+    ],
+    "C": [
+     314.2,
+     214.2,
+     561.0,
+     247.4
+    ],
+    "D": [
+     314.2,
+     246.4,
+     561.0,
+     278.9
+    ],
+    "E": [
+     314.2,
+     277.9,
+     561.0,
+     322.4
+    ]
+   },
+   "dogru": "D",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z1",
+   "konu": "İnsula ve tiksinti",
+   "z": 1,
+   "resim": false,
+   "metin": "Sol insula ve putameni etkileyen bir inme geçiren N.K. adlı hasta, yüz ifadelerinde ve seslerde korku, öfke, mutluluk ve üzüntüyü normal düzeyde tanıyor; ancak tiksinti ifadelerini tanımakta belirgin biçimde başarısız. Tiksindirici durumları anlatan senaryolara da kontrollerden daha az tiksinti bildiriyor.",
+   "oncul": [],
+   "kok": "Bu vaka en iyi hangi sonucu destekler?",
+   "siklar": [
+    "Amigdala, olumsuz duyguların tanınması için ortak bir merkez işlevi görür",
+    "Duygu tanıma, yüz kimliğini işleyen fusiform girus devresine bağımlıdır",
+    "Tiksinti tanıma bozukluğu, yüzdeki ağız bölgesine bakmamaktan kaynaklanır",
+    "İnsula-bazal ganglion devresi tiksintinin tanınmasında ve yaşanmasında rol alır",
+    "Sol yarımküre hasarı, genel bir duygusal düzleşmeye ve tepkisizliğe yol açmıştır"
+   ],
+   "aciklama": {
+    "neden": "Tiksinti tanıma ve yaşantısının birlikte ve seçici olarak bozulması, bu duygunun insula ve bazal ganglionları içeren bir devreye dayandığını gösterir. Ön insula, tat ve iç organ duyumlarını işleyen interoseptif bir bölgedir; kendi tiksintimizde ve başkasının tiksintisini gözlemlerken benzer biçimde etkinleşir.",
+    "siklar": [
+     "Amigdala yanlış — hastada korku tanıma normal ve hasar insula-putamendedir; bozukluk tiksintiye özgü.",
+     "Fusiform girus yanlış — diğer duygular yüzden normal tanınıyor; yüz işleme genel olarak sağlam.",
+     "Ağız bölgesine bakmama yanlış — bozukluk ses ifadelerinde de var; görsel tarama sorunu sesli ifadeyi açıklamaz.",
+     "Doğru — insula-putamen hasarıyla hem tiksinti tanımanın hem de tiksinti yaşantısının seçici kaybı bu devrenin rolünü gösterir.",
+     "Genel duygusal düzleşme yanlış — diğer duyguların tanınması normal; kayıp tek bir duyguya seçici."
+    ],
+    "tuzak": "Tüm olumsuz duyguları amigdalaya bağlamak; korku ve tiksinti farklı devrelere dayanır (S.M. ve N.K. çifte ayrışması).",
+    "sifre": "N.K.: insula-putamen gider, tiksinti gider (yüzde, seste ve yaşantıda).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Calder ve ark. (2000), Nature Neuroscience 3:1077-1078; Wicker ve ark. (2003), Neuron 40:655-664",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 4,
+   "id": "nH-003",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    323.4,
+    561.0,
+    638.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     481.7,
+     327.4,
+     493.5
+    ],
+    "B": [
+     316.2,
+     513.9,
+     327.4,
+     525.7
+    ],
+    "C": [
+     316.2,
+     545.4,
+     327.4,
+     557.2
+    ],
+    "D": [
+     316.2,
+     577.7,
+     327.4,
+     589.5
+    ],
+    "E": [
+     316.2,
+     609.2,
+     326.8,
+     621.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     479.7,
+     561.0,
+     512.9
+    ],
+    "B": [
+     314.2,
+     511.9,
+     561.0,
+     544.4
+    ],
+    "C": [
+     314.2,
+     543.4,
+     561.0,
+     576.7
+    ],
+    "D": [
+     314.2,
+     575.7,
+     561.0,
+     608.2
+    ],
+    "E": [
+     314.2,
+     607.2,
+     561.0,
+     638.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z1",
+   "konu": "Monoküler yoksunluk ve kritik dönem",
+   "z": 1,
+   "resim": false,
+   "metin": "Yavru kedilerde yaşamın ilk aylarında bir göz kapağı birkaç hafta dikili tutuluyor. Göz açıldıktan sonra yapılan kayıtlarda primer görme korteksi nöronlarının büyük çoğunluğu açık kalan göze yanıt veriyor; kapatılan gözün retina yanıtları ve LGN'deki tek gözlü yanıtları ise normale yakın. Yetişkin bir kedinin gözü aynı süre kapatıldığında kortikal yanıtlarda önemli bir değişiklik görülmüyor.",
+   "oncul": [],
+   "kok": "Bu bulgulardan aşağıdaki sonuçlardan hangisi <b><u>çıkarılamaz</u></b>?",
+   "siklar": [
+    "Kortikal göz baskınlığı kritik dönemde deneyimle biçimlenir",
+    "Kapatılan gözün kortikal etkisi, yetişkinlikte göz açılınca kendiliğinden düzelir",
+    "Yetişkin korteksi bu yoksunluğa yavru korteksinden daha dirençlidir",
+    "İki gözden gelen girdiler kortikal hedefler için rekabet ediyor olabilir",
+    "Bozukluk retinada değil, kortikal bağlantılar düzeyindedir"
+   ],
+   "aciklama": {
+    "neden": "Hubel ve Wiesel, kritik dönemde tek gözün kapatılmasının kortikal göz baskınlığını açık göz lehine kaydırdığını, retina ve LGN yanıtlarının ise büyük ölçüde korunduğunu gösterdi; aynı yoksunluk yetişkinde etkisizdir. Bu, deneyime bağlı ve rekabete dayalı kortikal bir plastisite penceresine işaret eder. Kritik dönem kapandıktan sonra kendiliğinden düzelme ise bu verilerden çıkarılamaz; tersine, ambliyopi kalıcı olabilir ve erken tedavi gerektirir.",
+    "siklar": [
+     "Deneyimle biçimlenme çıkarılabilir — yavrularda kapatma göz baskınlığını belirgin biçimde kaydırıyor.",
+     "Doğru — çıkarılamayan sonuç budur; veriler düzelme hakkında bilgi vermez, klinikte kritik dönem sonrası düzelme sınırlıdır.",
+     "Yetişkinin direnci çıkarılabilir — yetişkinde aynı kapatma kortikal yanıtları önemli ölçüde değiştirmiyor.",
+     "Rekabet çıkarılabilir — bir gözün kaybı diğer gözün kortikal temsilini genişletiyor; bu rekabet düşüncesine uyar.",
+     "Kortikal düzey çıkarılabilir — retina ve LGN yanıtları normale yakın, değişim kortekste."
+    ],
+    "tuzak": "Gözün kendisinin hasar gördüğünü düşünmek; retina sağlamdır, kaybolan gözün kortekse etkisidir.",
+    "sifre": "Kritik dönemde göz kapanırsa korteks onu 'unutur'; yetişkinde aynı kapatma iz bırakmaz.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Wiesel ve Hubel (1963), Journal of Neurophysiology 26:1003-1017; Kandel ve ark., Principles of Neural Science, 6. bs. (2021), deneyim ve kritik dönemler bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 5,
+   "id": "nI-005",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    293.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     108.9,
+     56.6,
+     120.7
+    ],
+    "B": [
+     45.4,
+     140.4,
+     56.6,
+     152.2
+    ],
+    "C": [
+     45.4,
+     172.7,
+     56.6,
+     184.5
+    ],
+    "D": [
+     45.4,
+     219.2,
+     56.6,
+     231.0
+    ],
+    "E": [
+     45.4,
+     250.7,
+     56.0,
+     262.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     106.9,
+     284.7,
+     139.4
+    ],
+    "B": [
+     43.4,
+     138.4,
+     284.7,
+     171.7
+    ],
+    "C": [
+     43.4,
+     170.7,
+     284.7,
+     218.2
+    ],
+    "D": [
+     43.4,
+     217.2,
+     284.7,
+     249.7
+    ],
+    "E": [
+     43.4,
+     248.7,
+     284.7,
+     293.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z1",
+   "konu": "Melanopsinli retina hücreleri ve melatonin",
+   "z": 1,
+   "resim": false,
+   "metin": "Görme keskinliği ileri derecede bozulmuş bir kişide uyku-uyanıklık ritminin gün ışığına düzenli olarak uyum sağladığı görülüyor.",
+   "oncul": [],
+   "kok": "Bu uyumu en iyi açıklayan yol hangisidir?",
+   "siklar": [
+    "Koklear çekirdekten hipotalamusa giden işitsel uyarı yolu",
+    "Birincil görme korteksinden suprakiazmatik çekirdeğe inen geri besleme yolu",
+    "Melanopsin taşıyan retina ganglion hücrelerinden suprakiazmatik çekirdeğe giden doğrudan yol",
+    "Epifiz bezinden retinaya giden ve ışık bilgisini melatonin aracılığıyla geri bildirdiği varsayılan yol",
+    "Koni hücrelerinden lateral genikulat çekirdeğe giden klasik görme yolu"
+   ],
+   "aciklama": {
+    "neden": "Melanopsin içeren içsel ışığa duyarlı retina ganglion hücreleri görüntü oluşturmaz, ortam ışığının miktarını ölçer ve retinohipotalamik yol üzerinden doğrudan suprakiazmatik çekirdeğe projekte olur. Görüntü oluşturan yollar bozulsa bile bu yol korunduğunda ışık saati sürüklemeye devam eder; suprakiazmatik çekirdek de epifizden melatonin salgısını baskılar.",
+    "siklar": [
+     "İşitsel girdi zayıf bir zaman verici olabilir ama ışığa uyumu açıklamaz.",
+     "Görme korteksinden inen böyle bir sürükleme yolu ritmin kaynağı değildir ve görme bozulunca işlemezdi.",
+     "Doğru — melanopsinli ganglion hücrelerinin retinohipotalamik yolu görüntüden bağımsız ışık ölçümü sağlar.",
+     "Melatonin epifizden kana salınır; retinaya ışık bilgisi taşıyan bir geri bildirim yolu değildir.",
+     "Koni yolu görüntü için çalışır; keskinlik ileri derecede bozulmuşken ritmi sürüklemesi beklenmez."
+    ],
+    "tuzak": "Işığa uyum için görüntü görmenin şart olduğu sanılır; ışık ölçümü ayrı bir hücre sınıfının işidir.",
+    "sifre": "Melanopsin ışığı ölçer, görüntü kurmaz: retina → suprakiazmatik çekirdek.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018); Kandel ve ark., Principles of Neural Science, 6. bs. (2021)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 6,
+   "id": "nK-003",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    294.2,
+    284.7,
+    572.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     379.7,
+     56.6,
+     391.5
+    ],
+    "B": [
+     45.4,
+     411.2,
+     56.6,
+     423.0
+    ],
+    "C": [
+     45.4,
+     443.4,
+     56.6,
+     455.2
+    ],
+    "D": [
+     45.4,
+     474.9,
+     56.6,
+     486.7
+    ],
+    "E": [
+     45.4,
+     506.4,
+     56.0,
+     518.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     377.7,
+     284.7,
+     410.2
+    ],
+    "B": [
+     43.4,
+     409.2,
+     284.7,
+     442.4
+    ],
+    "C": [
+     43.4,
+     441.4,
+     284.7,
+     473.9
+    ],
+    "D": [
+     43.4,
+     472.9,
+     284.7,
+     505.4
+    ],
+    "E": [
+     43.4,
+     504.4,
+     284.7,
+     572.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nörogörüntüleme ve Yöntemler",
+   "ders_kod": "z1",
+   "konu": "Hemodinamik yanıt ve gecikme",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir fMRI deneyinde yarım saniye süren görsel uyaran sunuluyor; ölçülen sinyal ise uyarandan birkaç saniye sonra tepe yapıyor ve yavaşça taban düzeyine dönüyor.",
+   "oncul": [],
+   "kok": "Bu gecikmenin nedeni hangisidir?",
+   "siklar": [
+    "Sinirsel etkinliğin kendisinin birkaç saniye gecikmeyle başlaması",
+    "Sinyalin etkinliği kan akımı değişikliği üzerinden dolaylı ölçmesi",
+    "Tarayıcının görüntü alma hızının saniyeler düzeyinde sınırlı kalması",
+    "Sinyalin hücre dışı potasyum birikimini doğrudan ölçmesi",
+    "Uyaranın algısal işlenmesinin birkaç saniye sürmesi"
+   ],
+   "aciklama": {
+    "neden": "BOLD sinyali sinirsel etkinliği doğrudan değil, nöro-vasküler eşleşme yoluyla ortaya çıkan kan akımı ve oksijenlenme değişikliği üzerinden ölçer; bu damar yanıtı yavaştır ve genellikle uyarandan 4-6 saniye sonra tepe yapar. Sinirsel etkinlik milisaniyeler içinde başladığı için gecikme damar yanıtının süzgeçleme etkisidir.",
+    "siklar": [
+     "Sinirsel etkinlik milisaniyeler içinde başlar, saniyelerce gecikmez.",
+     "Doğru — ölçüm damar yanıtı üzerinden dolaylı olduğu için gecikme ortaya çıkar.",
+     "Görüntü alma hızı sınırlayıcı olabilir ama yanıtın biçimini damar yanıtı belirler.",
+     "BOLD hücre dışı potasyumu doğrudan ölçmez.",
+     "Algısal işleme çok daha hızlıdır; gecikmeyi açıklayan şey damar yanıtıdır."
+    ],
+    "tuzak": "BOLD gecikmesi beynin yavaş çalıştığı anlamına gelmez; yavaş olan ölçülen damar yanıtıdır.",
+    "sifre": "BOLD damarı ölçer: tepe 4-6 saniyede.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Huettel, Song ve McCarthy, Functional Magnetic Resonance Imaging, 3. bs. (2014), Böl. 7",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 7,
+   "id": "nA-024",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    573.9,
+    284.7,
+    743.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     660.2,
+     56.6,
+     672.0
+    ],
+    "B": [
+     45.4,
+     676.7,
+     56.6,
+     688.5
+    ],
+    "C": [
+     45.4,
+     693.9,
+     56.6,
+     705.7
+    ],
+    "D": [
+     45.4,
+     711.2,
+     56.6,
+     723.0
+    ],
+    "E": [
+     45.4,
+     728.4,
+     56.0,
+     740.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     658.2,
+     284.7,
+     675.7
+    ],
+    "B": [
+     43.4,
+     674.7,
+     284.7,
+     692.9
+    ],
+    "C": [
+     43.4,
+     691.9,
+     284.7,
+     710.2
+    ],
+    "D": [
+     43.4,
+     709.2,
+     284.7,
+     727.4
+    ],
+    "E": [
+     43.4,
+     726.4,
+     284.7,
+     743.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nöroanatomi",
+   "ders_kod": "z2",
+   "konu": "Sınır bölge (watershed) enfarktı",
+   "z": 2,
+   "resim": false,
+   "metin": "Kalp durmasından sonra uzun süre düşük tansiyon yaşayan bir hasta iki kolunu omuzdan kaldıramıyor; el ve yüz kasları ile bacaklar görece korunmuş ('fıçıdaki adam' görünümü).",
+   "oncul": [],
+   "kok": "Bu tablo en iyi hangi mekanizmayla açıklanır?",
+   "siklar": [
+    "İki yanlı iç kapsül arka bacağında lakün",
+    "Baziler arterin tepesine yerleşen emboli",
+    "Orta serebral arterin ana gövdesinde tıkanma",
+    "İki yanlı anterior serebral arter tıkanması",
+    "ACA-MCA sınır bölgelerinde iki yanlı iskemi"
+   ],
+   "aciklama": {
+    "neden": "Genel perfüzyon basıncı düştüğünde ilk etkilenen yerler, iki büyük arterin dallarının en uçta buluştuğu sınır (watershed) bölgelerdir. Anterior ve orta serebral arterlerin sınır bölgesi, motor korteksin homunkulus üzerinde kol ve omuz temsilinin bulunduğu dorsolateral şeridine denk gelir. İki yarıkürede birden bu şerit etkilenince proksimal kol kasları güçsüzleşir, yüz-el (MCA merkezi) ve bacak (ACA merkezi) görece korunur.",
+    "siklar": [
+     "Lakünler yüz-kol-bacağı birlikte tutar ve küçük damar hastalığıyla ilişkilidir; iki yanlı ve proksimal kola sınırlı tablo beklenmez.",
+     "Baziler tepe embolisi talamus, orta beyin ve oksipital loblarda bilinç ve görme bozukluğu yapar; iki yanlı proksimal kol güçsüzlüğü yapmaz.",
+     "MCA gövde tıkanması tek yarıkürede karşı tarafta yüz-kol ağırlıklı güçsüzlük ve afazi ya da ihmal yapar; iki yanlı değildir.",
+     "İki yanlı ACA tıkanması bacak ağırlıklı güçsüzlük ve abuli yapar; bu hastada bacaklar görece korunmuştur.",
+     "Doğru — hipotansiyonda iki yanlı ACA-MCA sınır bölgeleri iskemiye uğrar; bu şerit omuz ve proksimal kol temsiline denk gelir."
+    ],
+    "tuzak": "Her inmeyi tek damarın tıkanması sanmak; global hipoperfüzyon damar merkezlerini değil, arterler arası sınır bölgeleri vurur.",
+    "sifre": "Düşük tansiyon + iki yanlı omuz/kol güçsüzlüğü = ACA-MCA sınır bölgesi ('fıçıdaki adam').",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Blumenfeld, Neuroanatomy through Clinical Cases, 2. bs. (2010), Böl. 10; Purves ve ark., Neuroscience, 6. bs. (2018), Ek",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 8,
+   "id": "nB-019",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    351.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     181.7,
+     327.4,
+     193.5
+    ],
+    "B": [
+     316.2,
+     213.9,
+     327.4,
+     225.7
+    ],
+    "C": [
+     316.2,
+     245.4,
+     327.4,
+     257.2
+    ],
+    "D": [
+     316.2,
+     277.7,
+     327.4,
+     289.5
+    ],
+    "E": [
+     316.2,
+     309.2,
+     326.8,
+     321.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     179.7,
+     561.0,
+     212.9
+    ],
+    "B": [
+     314.2,
+     211.9,
+     561.0,
+     244.4
+    ],
+    "C": [
+     314.2,
+     243.4,
+     561.0,
+     276.7
+    ],
+    "D": [
+     314.2,
+     275.7,
+     561.0,
+     308.2
+    ],
+    "E": [
+     314.2,
+     307.2,
+     561.0,
+     351.7
+    ]
+   },
+   "dogru": "C",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z2",
+   "konu": "Yavaş akson taşınımı ve sitoiskelet",
+   "z": 2,
+   "resim": false,
+   "metin": "Bir hayvanın dorsal kök ganglionuna radyoaktif amino asit enjekte ediliyor ve siyatik sinir boyunca radyoaktivitenin ilerleyişi haftalar boyunca izleniyor. Bir radyoaktif dalga günde yüzlerce milimetreyle ilerlerken, protein kütlesi bakımından daha büyük ikinci bir dalga günde ancak birkaç milimetre ilerliyor.",
+   "oncul": [],
+   "kok": "Yavaş ilerleyen dalgada taşınan proteinler en iyi hangisidir?",
+   "siklar": [
+    "Sinaptik vezikül zar proteinleri ve salgılanacak peptitler",
+    "Mitokondriler ve zar kanallarını taşıyan taşıyıcı veziküller",
+    "Nörofilaman, tübülin, aktin ve sitozolik glikolitik enzimler",
+    "Akson ucundan alınan nörotrofin içeren sinyal endozomları",
+    "Yıkıma gönderilen yanlış katlanmış proteinler ve otofagozomlar"
+   ],
+   "aciklama": {
+    "neden": "Hızlı anterograd taşınım zarla çevrili organelleri (sinaptik vezikül öncülleri, mitokondriler, zar proteini taşıyan veziküller) kinezinlerle mikrotübüller boyunca taşır. Yavaş taşınım ise sitoiskelet bileşenlerini (nörofilaman, tübülin, aktin) ve sitozolik proteinleri taşır; bu proteinler aslında hızlı motorlarla kısa sıçramalar yapar, ancak sık duraklamalar nedeniyle ortalama hız çok düşüktür. Taşınan protein kütlesinin büyük kısmı bu yavaş bileşendedir.",
+    "siklar": [
+     "Sinaptik vezikül zar proteinleri zarlı veziküllerle hızlı anterograd taşınır; yavaş dalgaya ait değildir.",
+     "Mitokondriler ve zar proteini taşıyan veziküller hızlı taşınımla ilerler; günde birkaç milimetreyle değil.",
+     "Doğru — sitoiskelet bileşenleri ve sitozolik enzimler yavaş taşınımla ilerler; dalganın büyük kütlesi bunlardır.",
+     "Nörotrofin endozomları dinein ile hızlı retrograd taşınır; deney gövdeden uzaklaşan yeni sentezlenmiş proteinleri izliyor.",
+     "Otofagozomlar ve yıkılacak proteinler dinein ile retrograd yönde taşınır; gövdeden uzaklaşan dalgada yer almaz."
+    ],
+    "tuzak": "Yavaş taşınımı ayrı 'yavaş motorlarla' açıklamak; motorlar hızlıdır, ortalama hız duraklamalar yüzünden düşüktür.",
+    "sifre": "Hızlı = zarlı organeller; yavaş = iskelet ve sitozol ('dur-kalk' yolculuğu).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 7 (sinir sisteminin hücreleri)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 9,
+   "id": "nD-010",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    352.7,
+    561.0,
+    609.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     452.4,
+     327.4,
+     464.2
+    ],
+    "B": [
+     316.2,
+     484.7,
+     327.4,
+     496.5
+    ],
+    "C": [
+     316.2,
+     516.2,
+     327.4,
+     528.0
+    ],
+    "D": [
+     316.2,
+     548.4,
+     327.4,
+     560.2
+    ],
+    "E": [
+     316.2,
+     579.9,
+     326.8,
+     591.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     450.4,
+     561.0,
+     483.7
+    ],
+    "B": [
+     314.2,
+     482.7,
+     561.0,
+     515.2
+    ],
+    "C": [
+     314.2,
+     514.2,
+     561.0,
+     547.4
+    ],
+    "D": [
+     314.2,
+     546.4,
+     561.0,
+     578.9
+    ],
+    "E": [
+     314.2,
+     577.9,
+     561.0,
+     609.0
+    ]
+   },
+   "dogru": "D",
+   "ders": "Nörokimya ve Nörofarmakoloji",
+   "ders_kod": "z2",
+   "konu": "Kan-beyin bariyeri ve P-glikoprotein",
+   "z": 2,
+   "resim": false,
+   "metin": "İki ilaç karşılaştırılıyor. Her ikisi de yağda iyi çözünüyor ve küçük molekül ağırlığına sahip; buna karşın birinin beyin-plazma derişim oranı çok düşük çıkıyor. P-glikoprotein geni silinmiş farelerde bu ilacın beyin derişimi belirgin yükseliyor.",
+   "oncul": [],
+   "kok": "Bu bulgulara dayanarak hangisi <b><u>beklenmez</u></b>?",
+   "siklar": [
+    "Endotel hücrelerinin sıkı bağlantıları hücreler arası geçişi kısıtlar ve geçiş hücre içinden olur",
+    "Yağda çözünürlük yüksek olsa da dışa atım pompası ilacın beyinde birikmesini sınırlayabilir",
+    "P-glikoprotein engelleyicisi verilmesi bu ilacın beyin derişimini yükseltebilir",
+    "Yağda çözünürlüğü yüksek bir ilacın beyin derişimi plazma derişimine yaklaşmak zorundadır",
+    "Glukoz ve büyük nötr aminoasitler bariyeri kolaylaştırılmış taşıyıcılarla geçer"
+   ],
+   "aciklama": {
+    "neden": "Kan-beyin bariyerinde pasif geçişi lipofilik olma ve küçük boyut kolaylaştırır, ancak endotelde ATP kullanan dışa atım pompaları (P-glikoprotein, BCRP) bazı lipofilik molekülleri geri kana pompalar. Bu yüzden lipofiliklik tek başına beyne geçişi güvenceye almaz; pompa geni silinince ya da engellenince aynı ilacın beyin derişimi yükselir.",
+    "siklar": [
+     "Sıkı bağlantılar doğru bir ifade — bariyerin temeli hücreler arası yolun kapanmasıdır, geçiş hücre içinden olur.",
+     "Dışa atım pompası doğru bir ifade — deneyde lipofilik ilacın düşük beyin oranı tam bu nedenle açıklanıyor.",
+     "Pompa engellemesi doğru bir ifade — farmakolojik engelleme gen silinmesiyle aynı yöne, derişim artışına götürür.",
+     "Doğru seçim — lipofiliklik geçişi kolaylaştırsa da dışa atım pompası varken beyin derişimi düşük kalabilir.",
+     "Taşıyıcıyla geçiş doğru bir ifade — GLUT1 ve LAT1 gibi taşıyıcılar bariyerde yerleşik biçimde çalışır."
+    ],
+    "tuzak": "'Yağda çözünen her ilaç beyne geçer' kestirmesi; taşıyıcı aracılı dışa atım bu kuralı bozar.",
+    "sifre": "Bariyerde iki engel var: kapalı kapı (sıkı bağlantı) ve kapıcı pompa (P-gp) geri atıyor.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Katzung, Basic and Clinical Pharmacology, 15. bs. (2021), ilaç dağılımı ve kan-beyin bariyeri bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 10,
+   "id": "nE-020",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    301.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     138.2,
+     56.6,
+     150.0
+    ],
+    "B": [
+     45.4,
+     172.7,
+     56.6,
+     184.5
+    ],
+    "C": [
+     45.4,
+     192.9,
+     56.6,
+     204.7
+    ],
+    "D": [
+     45.4,
+     227.4,
+     56.6,
+     239.2
+    ],
+    "E": [
+     45.4,
+     258.9,
+     56.0,
+     270.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     136.2,
+     284.7,
+     171.7
+    ],
+    "B": [
+     43.4,
+     170.7,
+     284.7,
+     191.9
+    ],
+    "C": [
+     43.4,
+     190.9,
+     284.7,
+     226.4
+    ],
+    "D": [
+     43.4,
+     225.4,
+     284.7,
+     257.9
+    ],
+    "E": [
+     43.4,
+     256.9,
+     284.7,
+     301.4
+    ]
+   },
+   "dogru": "A",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z2",
+   "konu": "Fototransdüksiyon ve karanlık akımı",
+   "z": 2,
+   "resim": false,
+   "metin": "Karanlıkta tutulan bir çubuk hücresinden kayıt alınıyor; zar potansiyeli yaklaşık −40 mV ve dış segmentten içeri sürekli bir 'karanlık akımı' akıyor. Işık verildiğinde hücre hiperpolarize oluyor.",
+   "oncul": [],
+   "kok": "Işığın bu etkisinin en doğrudan nedeni hangisidir?",
+   "siklar": [
+    "cGMP düşüşüyle katyon kanallarının kapanması",
+    "Işığın voltaj kapılı K<sup>+</sup> kanallarını açması",
+    "cAMP düzeyinin artmasıyla Cl<sup>−</sup> kanallarının açılması",
+    "Rodopsinin doğrudan iyon kanalı gibi K<sup>+</sup> geçirmesi",
+    "Glutamat salınımının artıp otoreseptörleri uyarması"
+   ],
+   "aciklama": {
+    "neden": "Karanlıkta fotoreseptörlerde cGMP düzeyi yüksektir ve dış segmentteki cGMP kapılı katyon kanalları açıktır; Na<sup>+</sup> ve Ca<sup>2+</sup> girişi karanlık akımını oluşturur ve hücre görece depolarizedir. Işık rodopsini etkinleştirir; transdusin aracılığıyla fosfodiesteraz uyarılır, cGMP yıkılır, kanallar kapanır ve hücre hiperpolarize olur. Sonuçta fotoreseptör ışıkta glutamat salınımını azaltır.",
+    "siklar": [
+     "Doğru — ışık fosfodiesteraz yoluyla cGMP'yi düşürür; cGMP kapılı kanallar kapanınca karanlık akımı kesilir.",
+     "Hiperpolarizasyonun ana nedeni K<sup>+</sup> kanallarının açılması değil, içeri katyon akımının durmasıdır.",
+     "Fototransdüksiyonun ikinci habercisi cAMP değil cGMP'dir ve süreç Cl<sup>−</sup> kanallarının açılmasına dayanmaz.",
+     "Rodopsin bir G proteine bağlı reseptördür; kendisi iyon kanalı değildir.",
+     "Işıkta glutamat salınımı artmaz, azalır; hiperpolarize olan hücre daha az nörotransmitter salar."
+    ],
+    "tuzak": "Fotoreseptörlerin ışıkla depolarize olduğunu sanmak; omurgalı fotoreseptörü ışıkta hiperpolarize olur ve salınımı azaltır.",
+    "sifre": "Karanlıkta açık, ışıkta kapalı: ışık → transdusin → PDE → cGMP ↓ → kanal kapanır → hiperpolarizasyon.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 11; Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 22",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 11,
+   "id": "nF-019",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    302.4,
+    284.7,
+    618.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     461.4,
+     56.6,
+     473.2
+    ],
+    "B": [
+     45.4,
+     492.9,
+     56.6,
+     504.7
+    ],
+    "C": [
+     45.4,
+     524.4,
+     56.6,
+     536.2
+    ],
+    "D": [
+     45.4,
+     556.7,
+     56.6,
+     568.5
+    ],
+    "E": [
+     45.4,
+     588.2,
+     56.0,
+     600.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     459.4,
+     284.7,
+     491.9
+    ],
+    "B": [
+     43.4,
+     490.9,
+     284.7,
+     523.4
+    ],
+    "C": [
+     43.4,
+     522.4,
+     284.7,
+     555.7
+    ],
+    "D": [
+     43.4,
+     554.7,
+     284.7,
+     587.2
+    ],
+    "E": [
+     43.4,
+     586.2,
+     284.7,
+     618.0
+    ]
+   },
+   "dogru": "B",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z2",
+   "konu": "Görsel akımlar: algı için görme ve eylem için görme",
+   "z": 2,
+   "resim": false,
+   "metin": "Karbonmonoksit zehirlenmesi sonrası iki yanlı lateral oksipital hasarı olan D.F. adlı hasta, bir mektup yarığının açısını sözel olarak söyleyemiyor; elindeki kartı yarığın açısına göre çevirerek eşlemesi istendiğinde başarısı şans düzeyinde kalıyor. Ancak kartı yarıktan 'postalaması' istendiğinde, elini hareket sırasında doğru açıya çevirerek kartı sorunsuz sokuyor.",
+   "oncul": [],
+   "kok": "Bu ayrışma hangi görüşü en güçlü biçimde destekler?",
+   "siklar": [
+    "Ventral akım nesnenin konumunu, dorsal akım ise kimliğini kodlar",
+    "Ventral akım bilinçli algıya, dorsal akım eylemin görsel denetimine hizmet eder",
+    "Açı bilgisi V1'e ulaşmadığı için hareket bilinçsiz tahminle yapılır",
+    "Motor korteks görsel girdi olmadan propriosepsiyonla bilek açısını ayarlar",
+    "Hasar ağırlıkla dorsal akımdadır; algının bozulması bundan kaynaklanır"
+   ],
+   "aciklama": {
+    "neden": "Milner ve Goodale'e göre ventral akım (oksipitotemporal) bilinçli nesne algısını, dorsal akım (oksipitoparietal) ise eylemin anlık görsel yönlendirmesini sağlar. D.F.'de ventral akım hasarlı olduğu için yarığın açısı bilinçli olarak algılanamaz; sağlam dorsal akım ise bilek açısını hareket sırasında doğru ayarlar. Optik ataksideki ters örüntü bu ayrımı çifte ayrışmaya tamamlar.",
+    "siklar": [
+     "Konum-kimlik ayrımı yanlış — ifade ters çevrilmiş; klasik modelde ventral akım 'ne', dorsal akım 'nerede/nasıl' bilgisini taşır.",
+     "Doğru — algısal ayrım bozukken görsel güdümlü eylemin korunması, algı ve eylem için ayrı görsel akımları destekler.",
+     "V1'e ulaşmama yanlış — D.F.'nin V1'i büyük ölçüde sağlam; açı bilgisi dorsal akım tarafından kullanılabiliyor.",
+     "Propriosepsiyon yanlış — yarığın açısı görsel bir bilgidir; propriosepsiyon dışarıdaki yarığın yönelimini bildiremez.",
+     "Dorsal hasar yanlış — D.F.'nin hasarı lateral oksipital (ventral) bölgededir; dorsal akım sağlam olduğu için eylem korunmuş."
+    ],
+    "tuzak": "'Nerede' ve 'ne' ayrımına takılıp dorsal akımı yalnız konumla sınırlamak; Milner-Goodale modelinde dorsal akım eylemin nasıl yapılacağını yönlendirir.",
+    "sifre": "D.F. göremez ama postalar: ventral = algı, dorsal = eylem.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Goodale ve Milner (1992), Trends in Neurosciences; Milner ve Goodale, The Visual Brain in Action (1995)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 12,
+   "id": "nH-009",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    406.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     216.9,
+     327.4,
+     228.7
+    ],
+    "B": [
+     316.2,
+     251.4,
+     327.4,
+     263.2
+    ],
+    "C": [
+     316.2,
+     282.9,
+     327.4,
+     294.7
+    ],
+    "D": [
+     316.2,
+     329.4,
+     327.4,
+     341.2
+    ],
+    "E": [
+     316.2,
+     363.9,
+     326.8,
+     375.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     214.9,
+     561.0,
+     250.4
+    ],
+    "B": [
+     314.2,
+     249.4,
+     561.0,
+     281.9
+    ],
+    "C": [
+     314.2,
+     280.9,
+     561.0,
+     328.4
+    ],
+    "D": [
+     314.2,
+     327.4,
+     561.0,
+     362.9
+    ],
+    "E": [
+     314.2,
+     361.9,
+     561.0,
+     406.4
+    ]
+   },
+   "dogru": "A",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z2",
+   "konu": "Uzun süreli baskılanma (LTD) mekanizması",
+   "z": 2,
+   "resim": false,
+   "metin": "CA1'de Schaffer kollateralleri 15 dakika boyunca 1 Hz ile uyarılınca sinaptik yanıt saatlerce küçük kalıyor; bu kalıcı zayıflamaya uzun süreli baskılanma, kısaca LTD, deniyor. Bu etki NMDA reseptör antagonisti AP5 ile ya da hücre içine Ca<sup>2+</sup> şelatörü BAPTA verilmesiyle önleniyor; kalsinörin ve protein fosfataz 1 inhibitörleri de LTD'yi engelliyor. Aynı sinapslarda önceden oluşturulmuş LTP, bu düşük frekanslı uyarımla geri döndürülebiliyor.",
+   "oncul": [],
+   "kok": "Bu bulgulardan aşağıdaki sonuçlardan hangisi <b><u>çıkarılamaz</u></b>?",
+   "siklar": [
+    "LTD, LTP'den farklı olarak hücre içi Ca<sup>2+</sup> artışı olmadan gerçekleşir",
+    "Ca<sup>2+</sup> sinyalinin büyüklüğü ve zamanlaması plastisitenin yönünü belirleyebilir",
+    "LTD, fosfatazlar aracılığıyla AMPA reseptörlerinin defosforilasyonunu ve uzaklaşmasını içerebilir",
+    "Sinaptik ağırlıklar iki yönlü değişebilir; LTP kalıcı bir tavan değildir",
+    "LTD de LTP gibi NMDA reseptörüne bağlı Ca<sup>2+</sup> girişini gerektirir"
+   ],
+   "aciklama": {
+    "neden": "Hem LTP hem LTD NMDA reseptörü üzerinden Ca<sup>2+</sup> girişine bağlıdır; fark Ca<sup>2+</sup> sinyalinin niteliğindedir. Yüksek frekanslı uyarımın yarattığı büyük ve hızlı Ca<sup>2+</sup> artışı kinazları (CaMKII), düşük frekanslı uyarımın yarattığı ılımlı ve uzun süreli artış ise fosfatazları (kalsinörin, PP1) etkinleştirir. BAPTA'nın LTD'yi önlemesi, LTD'nin Ca<sup>2+</sup> artışı gerektirdiğini doğrudan gösterir.",
+    "siklar": [
+     "Doğru — çıkarılamayan sonuç budur; BAPTA ile Ca<sup>2+</sup> tamponlanınca LTD oluşmuyor.",
+     "Ca<sup>2+</sup> sinyalinin yönü belirlemesi çıkarılabilir — aynı reseptör ve iyon, farklı uyarım desenleriyle zıt sonuç doğuruyor.",
+     "Fosfataz aracılığı çıkarılabilir — kalsinörin ve PP1 inhibitörleri LTD'yi engelliyor.",
+     "İki yönlü değişim çıkarılabilir — önceden oluşturulmuş LTP düşük frekanslı uyarımla geri döndürülebiliyor.",
+     "NMDA-Ca<sup>2+</sup> gereksinimi çıkarılabilir — AP5 ve BAPTA LTD'yi önlüyor."
+    ],
+    "tuzak": "LTD'yi Ca<sup>2+</sup> girişinin olmaması sanmak; LTD de Ca<sup>2+</sup> ister, ama ılımlı ve uzun süreli bir sinyal ister.",
+    "sifre": "Çok ve hızlı Ca<sup>2+</sup> → kinaz → LTP; az ve uzun Ca<sup>2+</sup> → fosfataz → LTD.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Dudek ve Bear (1992), PNAS 89:4363-4367; Mulkey ve Malenka (1992), Neuron 9:967-975; Kandel ve ark., Principles of Neural Science, 6. bs. (2021)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 13,
+   "id": "nJ-013",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    407.4,
+    561.0,
+    664.5
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     522.2,
+     327.4,
+     534.0
+    ],
+    "B": [
+     316.2,
+     554.4,
+     327.4,
+     566.2
+    ],
+    "C": [
+     316.2,
+     585.9,
+     327.4,
+     597.7
+    ],
+    "D": [
+     316.2,
+     617.4,
+     327.4,
+     629.2
+    ],
+    "E": [
+     316.2,
+     649.7,
+     326.8,
+     661.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     520.2,
+     561.0,
+     553.4
+    ],
+    "B": [
+     314.2,
+     552.4,
+     561.0,
+     584.9
+    ],
+    "C": [
+     314.2,
+     583.9,
+     561.0,
+     616.4
+    ],
+    "D": [
+     314.2,
+     615.4,
+     561.0,
+     648.7
+    ],
+    "E": [
+     314.2,
+     647.7,
+     561.0,
+     664.5
+    ]
+   },
+   "dogru": "D",
+   "ders": "Klinik Nöroloji ve Nöropsikiyatri",
+   "ders_kod": "z2",
+   "konu": "Korsakoff tablosu",
+   "z": 2,
+   "resim": false,
+   "metin": "Uzun süreli ağır alkol kullanımı ve yetersiz beslenme öyküsü olan hastada yeni bilgileri kaydetme güçlüğü, geçmişe doğru uzanan bellek boşlukları ve boşlukları tutarlı anlatılarla doldurma eğilimi bulunuyor. İşlem belleği görevleri ve dil işlevleri görece korunmuş durumda.",
+   "oncul": [],
+   "kok": "Bu tablo için hangisi <b><u>söylenemez</u></b>?",
+   "siklar": [
+    "Tiamin eksikliğinin temel nedensel etken olduğu",
+    "Mamiller cisimler ve talamusun medial çekirdeklerinin etkilenebileceği",
+    "Boşlukların uydurma anlatılarla doldurulmasının tabloya eşlik edebileceği",
+    "Birincil lezyon yerleşiminin iki yanlı oksipital korteks olduğu",
+    "Beceri öğrenmesinin görece korunabileceği"
+   ],
+   "aciklama": {
+    "neden": "Korsakoff tablosu tiamin eksikliğine bağlıdır; patoloji başta mamiller cisimler, talamusun medial çekirdekleri ve çevre yapılarda yerleşir. Bildirilen bulgular bildirimsel belleğin bozulması, uydurma anlatılar ve beceri öğrenmesinin korunmasıdır; iki yanlı oksipital korteks yerleşimi bu tabloyu açıklamaz.",
+    "siklar": [
+     "Tiamin eksikliğinin nedensel rolü yerleşik bilgidir.",
+     "Mamiller cisimler ve medial talamik çekirdeklerin tutulumu tanımlayıcıdır.",
+     "Uydurma anlatıların eşlik etmesi klasik olarak bildirilmiştir.",
+     "Doğru — birincil yerleşimin oksipital korteks olduğu söylenemez; etkilenen yapılar diensefalondadır.",
+     "Beceri öğrenmesinin korunması bildirimsel olmayan belleğin ayrı işlediğini gösterir."
+    ],
+    "tuzak": "Bellek bozukluğu görülünce doğrudan hipokampus düşünülür; diensefalik yapıların hasarı da benzer tablo yapar.",
+    "sifre": "Tiamin yoksa mamiller cisim ve medial talamus susar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Squire ve ark., Fundamental Neuroscience, 4. bs. (2013), bellek bölümü; Ropper ve Samuels, 11. bs. (2019)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 14,
+   "id": "nK-019",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    278.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     138.2,
+     56.6,
+     150.0
+    ],
+    "B": [
+     45.4,
+     155.4,
+     56.6,
+     167.2
+    ],
+    "C": [
+     45.4,
+     186.9,
+     56.6,
+     198.7
+    ],
+    "D": [
+     45.4,
+     204.2,
+     56.6,
+     216.0
+    ],
+    "E": [
+     45.4,
+     235.7,
+     56.0,
+     247.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     136.2,
+     284.7,
+     154.4
+    ],
+    "B": [
+     43.4,
+     153.4,
+     284.7,
+     185.9
+    ],
+    "C": [
+     43.4,
+     184.9,
+     284.7,
+     203.2
+    ],
+    "D": [
+     43.4,
+     202.2,
+     284.7,
+     234.7
+    ],
+    "E": [
+     43.4,
+     233.7,
+     284.7,
+     278.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörogörüntüleme ve Yöntemler",
+   "ders_kod": "z2",
+   "konu": "Anlamsal ve sözdizimsel ihlallerin karşılığı",
+   "z": 2,
+   "resim": false,
+   "metin": "Bir cümlede son sözcük anlam bakımından beklenmedik seçiliyor; başka bir cümlede ise sözcük dizilişi dilbilgisi kurallarına aykırı kuruluyor. İki koşulda farklı bileşenler öne çıkıyor.",
+   "oncul": [],
+   "kok": "Bu iki ihlalin karşılığı hangi seçenekte doğru verilmiştir?",
+   "siklar": [
+    "Anlamsal ihlalde N170, dilbilgisi ihlalinde N400",
+    "Anlamsal ihlalde daha geç bir pozitif bileşen, dilbilgisi ihlalinde N400",
+    "İki ihlalde de N170 bileşeninin büyümesi",
+    "İki ihlalde de uyumsuzluk negatifliğinin büyümesi",
+    "Anlamsal ihlalde N400, dilbilgisi ihlalinde daha geç bir pozitif bileşen"
+   ],
+   "aciklama": {
+    "neden": "Anlamsal beklentinin bozulması uyarandan yaklaşık 400 ms sonra tepe yapan negatif bileşeni büyütür; dilbilgisi ihlalleri ise daha geç ortaya çıkan pozitif bir bileşenle ilişkilendirilir. Bu ayrışma, dil işlemenin anlam ve yapı bileşenlerinin farklı zaman seyirleri izlediğini gösterir.",
+    "siklar": [
+     "Anlamsal ihlalin karşılığı N170 değildir.",
+     "Karşılıklar ters verilmiş; N400 anlamsal ihlalin bileşenidir.",
+     "N170 yüz işleme ile ilişkilidir, dil ihlallerinin karşılığı değildir.",
+     "Uyumsuzluk negatifliği işitsel sapma yanıtıdır, dilbilgisi ihlalinin karşılığı değildir.",
+     "Doğru — anlamsal ihlal N400'ü, dilbilgisi ihlali daha geç pozitif bileşeni büyütür."
+    ],
+    "tuzak": "Dil ihlalleri tek bir bileşenle izlenebilir sanılır; anlam ve yapı farklı bileşenlerde ayrışır.",
+    "sifre": "Anlam bozulursa N400, yapı bozulursa daha geç pozitiflik.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Luck, An Introduction to the Event-Related Potential Technique, 2. bs. (2014); Gazzaniga ve ark., Cognitive Neuroscience, 5. bs. (2019)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 15,
+   "id": "nL-020",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    279.2,
+    284.7,
+    500.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     379.7,
+     56.6,
+     391.5
+    ],
+    "B": [
+     45.4,
+     396.9,
+     56.6,
+     408.7
+    ],
+    "C": [
+     45.4,
+     414.2,
+     56.6,
+     426.0
+    ],
+    "D": [
+     45.4,
+     431.4,
+     56.6,
+     443.2
+    ],
+    "E": [
+     45.4,
+     447.9,
+     56.0,
+     459.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     377.7,
+     284.7,
+     395.9
+    ],
+    "B": [
+     43.4,
+     394.9,
+     284.7,
+     413.2
+    ],
+    "C": [
+     43.4,
+     412.2,
+     284.7,
+     430.4
+    ],
+    "D": [
+     43.4,
+     429.4,
+     284.7,
+     446.9
+    ],
+    "E": [
+     43.4,
+     445.9,
+     284.7,
+     500.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z2",
+   "konu": "Sosyal beyin hipotezi",
+   "z": 2,
+   "resim": false,
+   "metin": "Primat türleri arasında neokorteks oranı (neokorteks hacmi / beynin geri kalanı) ile türe özgü sosyal grup büyüklüğü arasında güçlü pozitif ilişki bulunuyor; beslenme türü ve yaşam alanı büyüklüğü ile ilişki daha zayıf kalıyor.",
+   "oncul": [],
+   "kok": "Bu bulgu en çok hangi hipotezi destekler?",
+   "siklar": [
+    "Pahalı doku hipotezi",
+    "Pişirme hipotezi",
+    "Sosyal beyin hipotezi",
+    "Ekolojik (besin arama) zekâ hipotezi",
+    "Radyal birim hipotezi"
+   ],
+   "aciklama": {
+    "neden": "Dunbar'ın sosyal beyin hipotezine göre primat neokorteksinin büyümesini sağlayan başlıca seçilim baskısı, büyük gruplarda çok sayıda ilişkiyi izleme, ittifak kurma ve başkalarının davranışını öngörme gereksinimidir. Grup büyüklüğünün neokorteks oranını ekolojik değişkenlerden daha iyi öngörmesi bu hipotezi destekler. Daha sonraki geniş örneklemli çalışmaların beslenmenin de güçlü bir öngörücü olabileceğini bulması tartışmayı sürdürmektedir.",
+    "siklar": [
+     "Pahalı doku hipotezi beyin büyümesinin bağırsak küçülmesiyle enerji dengelemesini açıklar; grup büyüklüğü ilişkisini öngörmez.",
+     "Pişirme hipotezi beyin büyümesinin enerji kaynağını açıklar; sosyal grup büyüklüğüyle ilişkiyi öngörmez.",
+     "Doğru — neokorteks oranının grup büyüklüğüyle ilişkisi sosyal karmaşıklığın seçilim baskısı olduğunu destekler.",
+     "Ekolojik zekâ hipotezi beslenme ve yaşam alanıyla güçlü ilişki öngörür; bu veride ilişki zayıftır.",
+     "Radyal birim hipotezi korteksin gelişimsel olarak nasıl genişlediğini açıklar; neden seçildiğini açıklamaz."
+    ],
+    "tuzak": "Gelişimsel mekanizma (nasıl büyüdü) ile seçilim nedeni (neden büyüdü) hipotezlerini karıştırmak.",
+    "sifre": "Grup büyüdükçe neokorteks büyür: Dunbar'ın sosyal beyni.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Dunbar, 1998, Evolutionary Anthropology; Striedter, Principles of Brain Evolution, 1. bs. (2005), Böl. 10",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 16,
+   "id": "nE-025",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    501.2,
+    284.7,
+    758.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     601.7,
+     56.6,
+     613.5
+    ],
+    "B": [
+     45.4,
+     633.2,
+     56.6,
+     645.0
+    ],
+    "C": [
+     45.4,
+     664.7,
+     56.6,
+     676.5
+    ],
+    "D": [
+     45.4,
+     696.9,
+     56.6,
+     708.7
+    ],
+    "E": [
+     45.4,
+     728.4,
+     56.0,
+     740.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     599.7,
+     284.7,
+     632.2
+    ],
+    "B": [
+     43.4,
+     631.2,
+     284.7,
+     663.7
+    ],
+    "C": [
+     43.4,
+     662.7,
+     284.7,
+     695.9
+    ],
+    "D": [
+     43.4,
+     694.9,
+     284.7,
+     727.4
+    ],
+    "E": [
+     43.4,
+     726.4,
+     284.7,
+     758.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z3",
+   "konu": "İşitme yolunun iki yanlı temsili",
+   "z": 3,
+   "resim": false,
+   "metin": "Sol temporal lobda birincil işitme korteksini (Heschl girusu) içine alan bir inme geçiren hastanın saf ses odyometrisinde iki kulakta da işitme eşikleri normale yakın bulunuyor.",
+   "oncul": [],
+   "kok": "Tek kulakta sağırlık gelişmemesinin en iyi açıklaması hangisidir?",
+   "siklar": [
+    "Sol işitme korteksinin sağ kulaktan hiç girdi almaması",
+    "Koklear çekirdeğin işitme korteksine doğrudan iki yanlı çıkış vermesi",
+    "Üst oliveden itibaren her kulağın iki yanlı temsil edilmesi",
+    "Medial genikulatın kortekse gerek duymadan bilinçli işitme sağlaması",
+    "İşitme korteksinin hasardan hemen sonra karşı tarafa taşınması"
+   ],
+   "aciklama": {
+    "neden": "Her kulaktan gelen bilgi aynı taraf koklear çekirdeklere ulaşır; ancak üst olive kompleksinden itibaren iki kulağın bilgisi birleşir ve yukarı (lateral lemniskus, inferior kollikulus, medial genikulat, işitme korteksi) iki yanlı taşınır. Bu nedenle tek taraflı işitme korteksi lezyonu tek kulakta sağırlık yapmaz; daha çok karşı uzayda ses yerelleştirme ve karmaşık seslerin işlenmesinde bozukluk yapar. Tek kulakta sağırlık koklea, işitme siniri ya da koklear çekirdek düzeyinde lezyonu düşündürür.",
+    "siklar": [
+     "Her işitme korteksi iki kulaktan girdi alır, karşı kulak baskın olsa da; ayrıca bu durum sağ kulakta kayba yol açardı.",
+     "Koklear çekirdekler kortekse doğrudan projeksiyon yapmaz; bilgi beyin sapı, orta beyin ve talamus istasyonlarından geçer.",
+     "Doğru — üst oliveden itibaren iki kulağın bilgisi iki yanlı taşındığı için tek taraf kortikal lezyon tek kulakta sağırlık yapmaz.",
+     "Medial genikulat bilgiyi kortekse aktarır; normal bilinçli işitme algısının açıklaması iki yanlı kortikal temsildir.",
+     "İşlevin hızla karşı tarafa taşınması gerekmez; iki yanlı temsil zaten baştan beri vardır."
+    ],
+    "tuzak": "İşitmeyi görme gibi tam çaprazlaşan bir sistem sanmak; işitme yolu beyin sapının erken bir düzeyinde iki yanlı hâle gelir.",
+    "sifre": "Tek kulakta sağırlık = koklea/sinir/koklear çekirdek; korteks lezyonu sağırlık değil yerelleştirme bozukluğu yapar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 13; Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 28",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 17,
+   "id": "nG-013",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    380.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     210.9,
+     327.4,
+     222.7
+    ],
+    "B": [
+     316.2,
+     243.2,
+     327.4,
+     255.0
+    ],
+    "C": [
+     316.2,
+     274.7,
+     327.4,
+     286.5
+    ],
+    "D": [
+     316.2,
+     306.9,
+     327.4,
+     318.7
+    ],
+    "E": [
+     316.2,
+     338.4,
+     326.8,
+     350.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     208.9,
+     561.0,
+     242.2
+    ],
+    "B": [
+     314.2,
+     241.2,
+     561.0,
+     273.7
+    ],
+    "C": [
+     314.2,
+     272.7,
+     561.0,
+     305.9
+    ],
+    "D": [
+     314.2,
+     304.9,
+     561.0,
+     337.4
+    ],
+    "E": [
+     314.2,
+     336.4,
+     561.0,
+     380.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z3",
+   "konu": "Prelimbik ve infralimbik korteksin korku ve sönmedeki karşıt rolleri",
+   "z": 3,
+   "resim": false,
+   "metin": "Sıçanlarda ton-şok koşullanmasından sonra iki ayrı medial prefrontal bölge farmakolojik olarak geçici susturuluyor. Prelimbik korteks susturulunca tona donma azalıyor; ancak ertesi gün ilaçsız test edildiğinde korku ve sönme belleği normal. İnfralimbik korteks susturularak sönme eğitimi verildiğinde tona donma ifadesi etkilenmiyor, ama ertesi günkü ilaçsız testte sönme hatırlaması bozuluyor.",
+   "oncul": [],
+   "kok": "Bu çifte ayrışmanın en uygun yorumu hangisidir?",
+   "siklar": [
+    "Prelimbik korteks korku ifadesini, infralimbik korteks sönme belleğinin oluşumunu destekler",
+    "Prelimbik korteks sönme belleğinin oluşumunu, infralimbik korteks ise korku ifadesini destekler",
+    "İki bölge de korkuyu artırır; sönme amigdala içinde kendiliğinden gerçekleşir",
+    "İnfralimbik susturma amigdalayı da bozarak öğrenmeyi genel olarak engeller",
+    "Prelimbik susturma, hayvanın tonu duymasını engelleyerek donmayı azaltır"
+   ],
+   "aciklama": {
+    "neden": "Kemirgen medial prefrontal korteksinde prelimbik bölge bazolateral amigdala ile etkileşerek koşullu korkunun ifadesini desteklerken, infralimbik bölge (insanda vmPFC'nin karşılığı) sönme belleğinin pekişmesi ve çağrılmasıyla amigdaladaki korku çıkışını ketler. Prelimbik susturmanın yalnız o anki ifadeyi azaltması, infralimbik susturmanın ise ifadeyi değiştirmeden sönme belleğini bozması bu iş bölümünü gösterir.",
+    "siklar": [
+     "Doğru — prelimbik korteks korkunun ifadesini, infralimbik korteks sönme belleğinin oluşumunu ve çağrılmasını destekler.",
+     "Ters eşleştirme yanlış — prelimbik susturma donmayı azaltıyor (ifade), infralimbik susturma sönme hatırlamasını bozuyor (sönme belleği).",
+     "İkisinin de korkuyu artırması yanlış — infralimbik susturma korkuyu artırmıyor, sönme hatırlamasını bozuyor; sönme prefrontal katkı gerektiriyor.",
+     "Genel öğrenme bozukluğu yanlış — infralimbik susturmada donma ifadesi normal; etki sönme belleğine özgü.",
+     "Tonu duymama yanlış — ertesi gün korku belleği normal; ton algılanıp öğrenilmiş, yalnız o anki ifade azalmış."
+    ],
+    "tuzak": "Medial prefrontal korteksi tek bir 'fren' olarak düşünmek; prelimbik ve infralimbik alt bölgeler korkuyu zıt yönlerde düzenler.",
+    "sifre": "PL korkuyu açar, IL sönmeyi kaydeder (insanda vmPFC).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Sierra-Mercado, Padilla-Coreano ve Quirk (2011), Neuropsychopharmacology 36:529-538; Kandel ve ark., Principles of Neural Science, 6. bs. (2021)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 18,
+   "id": "nI-025",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    381.9,
+    561.0,
+    667.5
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     496.7,
+     327.4,
+     508.5
+    ],
+    "B": [
+     316.2,
+     528.2,
+     327.4,
+     540.0
+    ],
+    "C": [
+     316.2,
+     560.4,
+     327.4,
+     572.2
+    ],
+    "D": [
+     316.2,
+     591.9,
+     327.4,
+     603.7
+    ],
+    "E": [
+     316.2,
+     623.4,
+     326.8,
+     635.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     494.7,
+     561.0,
+     527.2
+    ],
+    "B": [
+     314.2,
+     526.2,
+     561.0,
+     559.4
+    ],
+    "C": [
+     314.2,
+     558.4,
+     561.0,
+     590.9
+    ],
+    "D": [
+     314.2,
+     589.9,
+     561.0,
+     622.4
+    ],
+    "E": [
+     314.2,
+     621.4,
+     561.0,
+     667.5
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z3",
+   "konu": "Denetlenebilirlik ve prefrontal koruma",
+   "z": 3,
+   "resim": false,
+   "metin": "Eşleştirilmiş iki hayvan aynı sayıda ve aynı şiddette elektrik şoku alıyor. Bir hayvan şoku bir davranışla sonlandırabiliyor, ikincisi aynı şokları kendi davranışından bağımsız olarak alıyor. Haftalar sonra yeni bir stres uygulandığında yalnız denetim sahibi hayvanın korunduğu görülüyor.",
+   "oncul": [],
+   "kok": "Bu farkın en iyi açıklaması hangisidir?",
+   "siklar": [
+    "Denetimin etkisinin prefrontal korteksten bağımsız biçimde omurilikte oluşması",
+    "Denetim sahibi hayvanın daha az sayıda ve daha hafif şok almış olması",
+    "Denetim deneyiminin yalnız o oturumda etkili olup sonraki streslere taşınmaması",
+    "İki hayvan arasındaki farkın adrenal bez büyüklüğüyle belirlenmesi",
+    "Denetim deneyiminin prefrontal denetimi devreye sokup beyin sapı stres çekirdeklerini frenlemesi"
+   ],
+   "aciklama": {
+    "neden": "Şok sayısı ve şiddeti eşleştirildiği için fark yalnız denetlenebilirlikten doğar. Denetim deneyimi medial prefrontal korteksin, beyin sapındaki serotonerjik ve stres ilişkili çekirdekler üzerindeki baskılayıcı etkisini devreye sokar; bu öğrenilmiş denetim izi sonraki stres karşılaşmalarında da koruma sağlar.",
+    "siklar": [
+     "Korumanın prefrontal korteks bağımlı olduğu deneysel olarak gösterilmiştir.",
+     "Şok sayısı ve şiddeti eşleştirildiği için bu açıklama tasarımla bağdaşmaz.",
+     "Etkinin sonraki streslerde de sürmesi bu seçeneği dışlar.",
+     "Adrenal bez büyüklüğü denetlenebilirlik farkının kaynağı olarak gösterilmemiştir.",
+     "Doğru — prefrontal denetimin beyin sapı stres çekirdeklerini frenlemesi ve bu izin kalıcı olması farkı açıklar."
+    ],
+    "tuzak": "Zararı belirleyen şeyin stresin şiddeti olduğu sanılır; eşleştirilmiş tasarım belirleyicinin denetlenebilirlik olduğunu gösterir.",
+    "sifre": "Aynı şok, farklı sonuç: denetim prefrontal freni açar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Maier ve Seligman, Learned helplessness at fifty, Psychol Rev (2016), doi:10.1037/rev0000033",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 19,
+   "id": "nJ-025",
+   "sayfa": 6,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    236.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     152.4,
+     56.6,
+     164.2
+    ],
+    "B": [
+     45.4,
+     169.7,
+     56.6,
+     181.5
+    ],
+    "C": [
+     45.4,
+     186.9,
+     56.6,
+     198.7
+    ],
+    "D": [
+     45.4,
+     204.2,
+     56.6,
+     216.0
+    ],
+    "E": [
+     45.4,
+     221.4,
+     56.0,
+     233.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     150.4,
+     284.7,
+     168.7
+    ],
+    "B": [
+     43.4,
+     167.7,
+     284.7,
+     185.9
+    ],
+    "C": [
+     43.4,
+     184.9,
+     284.7,
+     203.2
+    ],
+    "D": [
+     43.4,
+     202.2,
+     284.7,
+     220.4
+    ],
+    "E": [
+     43.4,
+     219.4,
+     284.7,
+     236.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "Klinik Nöroloji ve Nöropsikiyatri",
+   "ders_kod": "z3",
+   "konu": "Yan medüller sendrom",
+   "z": 3,
+   "resim": false,
+   "metin": "Ani baş dönmesi, yutma güçlüğü ve ses kısıklığıyla gelen hastada sağ yüz yarısında ağrı ve ısı duyusu azlığı, gövde ve ekstremitelerde ise sol tarafta ağrı ve ısı duyusu azlığı saptanıyor. Kas gücü korunmuş, sağ gözde küçük gözbebeği ve hafif kapak düşüklüğü dikkat çekiyor.",
+   "oncul": [],
+   "kok": "Bu bulgu kümesi hangi yerleşimle uyumludur?",
+   "siklar": [
+    "Sol ponsun taban bölümü",
+    "Sol medulla oblongatanın yan bölümü",
+    "Sağ medulla oblongatanın orta hat bölümü",
+    "Sağ medulla oblongatanın yan bölümü",
+    "Sağ orta beyin tegmentumu"
+   ],
+   "aciklama": {
+    "neden": "Yüzde aynı taraf, gövdede karşı taraf ağrı-ısı kaybı, trigeminal inen yolun lezyonla aynı tarafta, spinotalamik yolun ise çaprazlanmış olmasından doğar; bu çaprazlanmış duyu örüntüsü yan medüller yerleşimin imzasıdır. Yutma ve ses bulguları vagal çekirdek ve çevresinin, küçük gözbebeği ile kapak düşüklüğü ise inen sempatik yolun tutulumunu gösterir; kas gücünün korunması piramidal yolun orta hatta kalmasıyla uyumludur.",
+    "siklar": [
+     "Pons tabanı lezyonunda kuvvet kaybı ağırlıklı bir tablo beklenir.",
+     "Sol yerleşimde yüz bulgusu solda, gövde bulgusu sağda beklenirdi.",
+     "Orta hat medüller lezyonda kuvvet kaybı ve dil bulguları öne çıkar.",
+     "Doğru — yüzde aynı taraf, gövdede karşı taraf ağrı-ısı kaybı yan medüller yerleşimi gösterir.",
+     "Orta beyin tegmentumu tutulumunda göz hareket bulguları öne çıkar."
+    ],
+    "tuzak": "Yüz ile gövde bulgusunun farklı taraflarda olması iki lezyon sanılır; tek bir yan medüller lezyon bu örüntüyü yapar.",
+    "sifre": "Yüzde aynı taraf, gövdede karşı taraf: yan medulla.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Ropper ve Samuels, Adams and Victor's Principles of Neurology, 11. bs. (2019), beyin sapı sendromları",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 20,
+   "id": "nL-014",
+   "sayfa": 6,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    338.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     181.7,
+     327.4,
+     193.5
+    ],
+    "B": [
+     316.2,
+     213.9,
+     327.4,
+     225.7
+    ],
+    "C": [
+     316.2,
+     245.4,
+     327.4,
+     257.2
+    ],
+    "D": [
+     316.2,
+     277.7,
+     327.4,
+     289.5
+    ],
+    "E": [
+     316.2,
+     309.2,
+     326.8,
+     321.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     179.7,
+     561.0,
+     212.9
+    ],
+    "B": [
+     314.2,
+     211.9,
+     561.0,
+     244.4
+    ],
+    "C": [
+     314.2,
+     243.4,
+     561.0,
+     276.7
+    ],
+    "D": [
+     314.2,
+     275.7,
+     561.0,
+     308.2
+    ],
+    "E": [
+     314.2,
+     307.2,
+     561.0,
+     338.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z3",
+   "konu": "Primatlarda trikromasi evrimi",
+   "z": 3,
+   "resim": false,
+   "metin": "Eski Dünya maymunlarında ve insanda X kromozomunda yan yana iki opsin geni (L ve M) bulunuyor ve bireylerin çoğu üç renkli (trikromat) görüyor. Yeni Dünya maymunlarının çoğunda X'te tek bir opsin lokusu var, ama bu lokusun farklı dalga boylarına duyarlı alelleri bulunuyor; bu türlerde bazı dişiler trikromat, erkekler ise dikromat.",
+   "oncul": [],
+   "kok": "Yeni Dünya maymunlarındaki bu tablo en iyi nasıl açıklanır?",
+   "siklar": [
+    "Dişiler üçüncü opsini otozomal bir genden kazanarak trikromat olur",
+    "Heterozigot dişilerde X inaktivasyonu iki farklı koni tipi oluşturur",
+    "Erkekler L ve M genlerini taşır, ama X'e bağlı susturma nedeniyle ifade edemez",
+    "Trikromasi kısa dalga (S) opsininin kaybıyla ortaya çıkar",
+    "Trikromasi retinada değil, görme korteksi düzeyinde oluşur"
+   ],
+   "aciklama": {
+    "neden": "Yeni Dünya maymunlarında X'teki tek opsin lokusunun farklı alelleri vardır. İki farklı alel taşıyan (heterozigot) dişilerde X inaktivasyonu rastgele olduğu için bazı koniler bir alelin, bazıları ötekinin opsinini ifade eder; otozomal S opsiniyle birlikte üç koni tipi oluşur. Erkeklerin tek X'i olduğundan yalnız bir uzun dalga opsini ifade edebilirler ve dikromattırlar. Eski Dünya soyunda ise X'teki gen duplikasyonu iki ayrı geni sabitlemiş ve trikromasi iki cinsiyette yaygınlaşmıştır.",
+    "siklar": [
+     "Üçüncü opsin otozomal değil X'e bağlı lokustan gelir; otozomal olsaydı erkekler de trikromat olabilirdi.",
+     "Doğru — iki farklı X aleli taşıyan dişide rastgele X inaktivasyonu iki ayrı uzun dalga konisi üretir.",
+     "Yeni Dünya maymunlarında X'te iki ayrı gen yoktur; tek lokus ve alel çeşitliliği vardır.",
+     "S opsini otozomaldir ve korunmuştur; trikromasinin üçüncü bileşenidir, kaybı renk görmeyi daha da azaltırdı.",
+     "Trikromasi için retinada üç ayrı koni tipi gerekir; korteks tek başına yeni renk kanalı oluşturamaz."
+    ],
+    "tuzak": "Trikromasinin primatlarda tek bir yoldan evrimleştiğini sanmak; Yeni Dünya'da alel polimorfizmi, Eski Dünya'da gen duplikasyonu vardır.",
+    "sifre": "Yeni Dünya: tek X lokusu + iki alel + X inaktivasyonu = trikromat dişi; Eski Dünya: gen duplikasyonu.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 11; Jacobs, 2009, Philosophical Transactions of the Royal Society B",
+   "tekrar": null,
+   "derin": null
+  }
+ ]
+}

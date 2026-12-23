@@ -1,0 +1,2199 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 8,
+ "tarih": "2026-12-20",
+ "baslik": "Nörobilim Deneme 8",
+ "sure_dk": 30,
+ "sayfa_sayisi": 18,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 4,
+ "kagit_sayfa": 4,
+ "anahtar_sayfa": 5,
+ "cozum_sayfa": 6,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "nA-505",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    195.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     99.2,
+     56.6,
+     111.0
+    ],
+    "B": [
+     45.4,
+     116.4,
+     56.6,
+     128.2
+    ],
+    "C": [
+     45.4,
+     133.7,
+     56.6,
+     145.5
+    ],
+    "D": [
+     45.4,
+     150.9,
+     56.6,
+     162.7
+    ],
+    "E": [
+     45.4,
+     167.4,
+     56.0,
+     179.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     97.2,
+     284.7,
+     115.4
+    ],
+    "B": [
+     43.4,
+     114.4,
+     284.7,
+     132.7
+    ],
+    "C": [
+     43.4,
+     131.7,
+     284.7,
+     149.9
+    ],
+    "D": [
+     43.4,
+     148.9,
+     284.7,
+     166.4
+    ],
+    "E": [
+     43.4,
+     165.4,
+     284.7,
+     195.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nöroanatomi",
+   "ders_kod": "z0",
+   "konu": "Beyincik ve denge",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Denge ve hareketlerin koordinasyonunda en belirgin rolü olan yapı hangisidir?",
+   "siklar": [
+    "Hipotalamus",
+    "Beyincik",
+    "Hipokampus",
+    "Amigdala",
+    "Corpus callosum"
+   ],
+   "aciklama": {
+    "neden": "Beyincik, hareket komutlarını bedenden gelen bilgilerle karşılaştırarak düzeltir; bu yüzden hasarında sarsak yürüme ve denge bozukluğu görülür.",
+    "siklar": [
+     "Hipotalamus yanlış — açlık, susama ve vücut ısısı gibi iç dengeyle ilgilidir.",
+     "Doğru — beyincik hareketlerin zamanlamasını, akıcılığını ve dengeyi düzenler.",
+     "Hipokampus yanlış — yeni anıların oluşmasında görev alır.",
+     "Amigdala yanlış — korku ve duygusal tepkilerle ilgilidir.",
+     "Corpus callosum yanlış — iki yarımküreyi birbirine bağlayan lif demetidir."
+    ],
+    "tuzak": "Hipotalamusun da bir denge (homeostaz) merkezi olarak anılması, beden dengesiyle karıştırılmasına yol açar.",
+    "sifre": "Beyincik = hareketin ince ayarı; sarhoş yürüyüşü beyinciği düşündürür.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), hareket bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 2,
+   "id": "nA-511",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    196.7,
+    284.7,
+    329.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     233.4,
+     56.6,
+     245.2
+    ],
+    "B": [
+     45.4,
+     250.7,
+     56.6,
+     262.5
+    ],
+    "C": [
+     45.4,
+     267.9,
+     56.6,
+     279.7
+    ],
+    "D": [
+     45.4,
+     285.2,
+     56.6,
+     297.0
+    ],
+    "E": [
+     45.4,
+     302.4,
+     56.0,
+     314.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     231.4,
+     284.7,
+     249.7
+    ],
+    "B": [
+     43.4,
+     248.7,
+     284.7,
+     266.9
+    ],
+    "C": [
+     43.4,
+     265.9,
+     284.7,
+     284.2
+    ],
+    "D": [
+     43.4,
+     283.2,
+     284.7,
+     301.4
+    ],
+    "E": [
+     43.4,
+     300.4,
+     284.7,
+     329.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Nöroanatomi",
+   "ders_kod": "z0",
+   "konu": "MSS ve ÇSS ayrımı",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi merkezî sinir sisteminin bir parçası <b><u>değildir</u></b>?",
+   "siklar": [
+    "Beyincik",
+    "Omurilik",
+    "Siyatik sinir",
+    "Talamus",
+    "Beyin sapı"
+   ],
+   "aciklama": {
+    "neden": "Merkezî sinir sistemi beyin ve omurilikten oluşur; bunların dışında kalan, bedene dağılan sinirler (ör. siyatik sinir) çevresel sinir sistemine aittir.",
+    "siklar": [
+     "Beyincik yanlış seçim — beynin bir parçası olarak merkezî sinir sistemindedir.",
+     "Omurilik yanlış seçim — beyinle birlikte merkezî sinir sistemini oluşturur.",
+     "Doğru — siyatik sinir bacağa giden bir çevresel (periferik) sinirdir.",
+     "Talamus yanlış seçim — beynin ortasındaki bir yapı olarak merkezî sistemdedir.",
+     "Beyin sapı yanlış seçim — beynin bir bölümüdür, merkezî sistemde yer alır."
+    ],
+    "tuzak": "Omuriliğin 'sinir' gibi görünmesi onun çevresel sayılmasına yol açar; oysa omurilik merkezî sistemdedir.",
+    "sifre": "MSS = beyin + omurilik; geri kalan her sinir çevresel.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), sinir sisteminin yapısı bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 3,
+   "id": "nB-512",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    330.9,
+    284.7,
+    464.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     368.4,
+     56.6,
+     380.2
+    ],
+    "B": [
+     45.4,
+     385.7,
+     56.6,
+     397.5
+    ],
+    "C": [
+     45.4,
+     402.9,
+     56.6,
+     414.7
+    ],
+    "D": [
+     45.4,
+     420.2,
+     56.6,
+     432.0
+    ],
+    "E": [
+     45.4,
+     437.4,
+     56.0,
+     449.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     366.4,
+     284.7,
+     384.7
+    ],
+    "B": [
+     43.4,
+     383.7,
+     284.7,
+     401.9
+    ],
+    "C": [
+     43.4,
+     400.9,
+     284.7,
+     419.2
+    ],
+    "D": [
+     43.4,
+     418.2,
+     284.7,
+     436.4
+    ],
+    "E": [
+     43.4,
+     435.4,
+     284.7,
+     464.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Uyarıcı nörotransmitter",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Beyindeki başlıca uyarıcı (eksitatör) nörotransmitter hangisidir?",
+   "siklar": [
+    "GABA",
+    "Glisin",
+    "Melatonin",
+    "Glutamat",
+    "Endorfin"
+   ],
+   "aciklama": {
+    "neden": "Glutamat alıcı nöronu ateşlemeye yaklaştıran başlıca uyarıcı nörotransmitterdir; GABA ise frene basan başlıca ketleyici nörotransmitterdir.",
+    "siklar": [
+     "GABA yanlış — beynin başlıca ketleyici (inhibitör) nörotransmitteridir.",
+     "Glisin yanlış — özellikle omurilikte ketleyici etki yapar.",
+     "Melatonin yanlış — uyku-uyanıklık döngüsünü düzenleyen bir hormondur.",
+     "Doğru — glutamat, beyindeki uyarıcı sinapsların çoğunda kullanılan habercidir.",
+     "Endorfin yanlış — ağrıyı azaltan, vücudun kendi morfin benzeri maddesidir."
+    ],
+    "tuzak": "Glutamat ile GABA'nın rollerini ters çevirmek; glutamat gaz, GABA fren.",
+    "sifre": "Glutamat = gaz pedalı; GABA = fren.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), nörotransmitter sistemleri bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 4,
+   "id": "nB-518",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    465.9,
+    284.7,
+    584.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     488.4,
+     56.6,
+     500.2
+    ],
+    "B": [
+     45.4,
+     505.7,
+     56.6,
+     517.5
+    ],
+    "C": [
+     45.4,
+     522.9,
+     56.6,
+     534.7
+    ],
+    "D": [
+     45.4,
+     540.2,
+     56.6,
+     552.0
+    ],
+    "E": [
+     45.4,
+     557.4,
+     56.0,
+     569.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     486.4,
+     284.7,
+     504.7
+    ],
+    "B": [
+     43.4,
+     503.7,
+     284.7,
+     521.9
+    ],
+    "C": [
+     43.4,
+     520.9,
+     284.7,
+     539.2
+    ],
+    "D": [
+     43.4,
+     538.2,
+     284.7,
+     556.4
+    ],
+    "E": [
+     43.4,
+     555.4,
+     284.7,
+     584.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Nöronda sinyalin yönü",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Tipik bir nöronda sinyal hangi sırayla ilerler?",
+   "siklar": [
+    "Dendrit → gövde → akson → akson ucu",
+    "Akson ucu → akson → gövde → dendrit",
+    "Akson → gövde → dendrit → akson ucu",
+    "Gövde → dendrit → akson ucu → akson",
+    "Dendrit → akson ucu → gövde → akson"
+   ],
+   "aciklama": {
+    "neden": "Nöronda bilgi tek yönlü akar: dendritler alır, hücre gövdesi birleştirir, akson iletir ve akson ucu bir sonraki hücreye aktarır.",
+    "siklar": [
+     "Doğru — sinyal dendritte alınır, gövdede toplanır, aksonla taşınır ve akson ucundan iletilir.",
+     "Akson ucundan başlayan sıra yanlış — bu, sinyalin tam tersi yönüdür.",
+     "Akson ile başlayan sıra yanlış — akson sinyali alan değil, ileten uzantıdır.",
+     "Gövdeden dendrite giden sıra yanlış — dendrit sinyali gövdeye getirir, gövdeden almaz.",
+     "Dendritten doğrudan akson ucuna giden sıra yanlış — sinyal önce gövdeden ve aksondan geçer."
+    ],
+    "tuzak": "Aksonu sinyali alan uç sanmak; akson her zaman gönderen taraftır.",
+    "sifre": "Al (dendrit) → topla (gövde) → taşı (akson) → ver (uç).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), nöron yapısı bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 5,
+   "id": "nC-505",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    585.9,
+    284.7,
+    735.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     640.7,
+     56.6,
+     652.5
+    ],
+    "B": [
+     45.4,
+     660.2,
+     56.6,
+     672.0
+    ],
+    "C": [
+     45.4,
+     680.4,
+     56.6,
+     692.2
+    ],
+    "D": [
+     45.4,
+     699.9,
+     56.6,
+     711.7
+    ],
+    "E": [
+     45.4,
+     720.2,
+     56.0,
+     732.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     638.7,
+     284.7,
+     659.2
+    ],
+    "B": [
+     43.4,
+     658.2,
+     284.7,
+     679.4
+    ],
+    "C": [
+     43.4,
+     678.4,
+     284.7,
+     698.9
+    ],
+    "D": [
+     43.4,
+     697.9,
+     284.7,
+     719.2
+    ],
+    "E": [
+     43.4,
+     718.2,
+     284.7,
+     735.0
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z0",
+   "konu": "Repolarizasyonda K+ çıkışı",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aksiyon potansiyelinden sonra zarın yeniden negatif olmasını esas olarak hangi iyonun hücre dışına çıkışı sağlar?",
+   "siklar": [
+    "Na<sup>+</sup>",
+    "Ca<sup>2+</sup>",
+    "Cl<sup>−</sup>",
+    "H<sup>+</sup>",
+    "K<sup>+</sup>"
+   ],
+   "aciklama": {
+    "neden": "Tepe noktasından sonra sodyum kanalları kapanır, potasyum kanalları açılır; pozitif yüklü K<sup>+</sup> dışarı çıktıkça zarın içi yeniden negatif olur (repolarizasyon).",
+    "siklar": [
+     "Na<sup>+</sup> yanlış — sodyum içeri girerek yükselişi sağlar, inişi değil.",
+     "Ca<sup>2+</sup> yanlış — kalsiyum daha çok nörotransmitter salınımıyla ilgilidir.",
+     "Cl<sup>−</sup> yanlış — klorun dışarı çıkışı zarı negatifleştirmez, temel iniş mekanizması değildir.",
+     "H<sup>+</sup> yanlış — hidrojen iyonu aksiyon potansiyelinin temel iyonu değildir.",
+     "Doğru — potasyum kanalları açılır, K<sup>+</sup> dışarı çıkar ve zarın içi yeniden negatifleşir."
+    ],
+    "tuzak": "Repolarizasyonu sodyumun geri çıkmasına bağlamak; inişi potasyum çıkışı sağlar.",
+    "sifre": "Na<sup>+</sup> içeri = yükseliş; K<sup>+</sup> dışarı = iniş.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), aksiyon potansiyeli bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 6,
+   "id": "nC-516",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    171.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     75.2,
+     327.4,
+     87.0
+    ],
+    "B": [
+     316.2,
+     92.4,
+     327.4,
+     104.2
+    ],
+    "C": [
+     316.2,
+     109.7,
+     327.4,
+     121.5
+    ],
+    "D": [
+     316.2,
+     126.2,
+     327.4,
+     138.0
+    ],
+    "E": [
+     316.2,
+     143.4,
+     326.8,
+     155.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     73.2,
+     561.0,
+     91.4
+    ],
+    "B": [
+     314.2,
+     90.4,
+     561.0,
+     108.7
+    ],
+    "C": [
+     314.2,
+     107.7,
+     561.0,
+     125.2
+    ],
+    "D": [
+     314.2,
+     124.2,
+     561.0,
+     142.4
+    ],
+    "E": [
+     314.2,
+     141.4,
+     561.0,
+     171.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z0",
+   "konu": "Aksiyon potansiyelinin başladığı yer",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aksiyon potansiyeli tipik bir nöronda genellikle hangi bölgede başlar?",
+   "siklar": [
+    "Dendrit uçları",
+    "Akson ucu",
+    "Sinaptik aralık",
+    "Hücre çekirdeği",
+    "Akson tepeciği"
+   ],
+   "aciklama": {
+    "neden": "Akson tepeciği, hücre gövdesinin aksona dönüştüğü bölgedir; sodyum kanalları burada çok yoğun olduğundan toplanan sinyaller eşiği en kolay burada aşar.",
+    "siklar": [
+     "Dendrit uçları yanlış — burada genellikle dereceli sinaptik potansiyeller oluşur.",
+     "Akson ucu yanlış — sinyal buraya varır ve nörotransmitter salınır, başlamaz.",
+     "Sinaptik aralık yanlış — iki nöron arasındaki boşluktur, nöronun bir bölgesi değildir.",
+     "Hücre çekirdeği yanlış — genetik malzemeyi taşır, elektriksel sinyal başlatmaz.",
+     "Doğru — akson tepeciğinde sodyum kanalları yoğundur, bu yüzden ateşleme genellikle burada başlar."
+    ],
+    "tuzak": "Aksiyon potansiyelinin dendritlerde başladığını sanmak; dendritler daha çok dereceli sinyal toplar.",
+    "sifre": "Akson tepeciği = karar masası; 'ateş' kararı burada verilir.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), aksiyon potansiyeli bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 7,
+   "id": "nD-510",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    172.7,
+    561.0,
+    320.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     224.4,
+     327.4,
+     236.2
+    ],
+    "B": [
+     316.2,
+     241.7,
+     327.4,
+     253.5
+    ],
+    "C": [
+     316.2,
+     258.9,
+     327.4,
+     270.7
+    ],
+    "D": [
+     316.2,
+     276.2,
+     327.4,
+     288.0
+    ],
+    "E": [
+     316.2,
+     292.7,
+     326.8,
+     304.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     222.4,
+     561.0,
+     240.7
+    ],
+    "B": [
+     314.2,
+     239.7,
+     561.0,
+     257.9
+    ],
+    "C": [
+     314.2,
+     256.9,
+     561.0,
+     275.2
+    ],
+    "D": [
+     314.2,
+     274.2,
+     561.0,
+     291.7
+    ],
+    "E": [
+     314.2,
+     290.7,
+     561.0,
+     320.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nörokimya ve Nörofarmakoloji",
+   "ders_kod": "z0",
+   "konu": "Geri alım",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Sinaptik aralığa salınan nörotransmitterin salgılandığı nörona yeniden alınmasına ne ad verilir?",
+   "siklar": [
+    "Geri alım",
+    "Depolarizasyon",
+    "Sinaptik budama",
+    "Miyelinleşme",
+    "Ekzositoz"
+   ],
+   "aciklama": {
+    "neden": "Salınan nörotransmitterin etkisi, büyük ölçüde salgılandığı nöronun onu taşıyıcılarla geri almasıyla sona erer; birçok ilaç bu geri alımı engelleyerek habercinin sinapsta kalmasını uzatır.",
+    "siklar": [
+     "Doğru — geri alımla nörotransmitter sinapstan temizlenir ve yeniden kullanılabilir.",
+     "Depolarizasyon yanlış — zar potansiyelinin daha az negatif hâle gelmesidir.",
+     "Sinaptik budama yanlış — gelişimde az kullanılan sinapsların ortadan kaldırılmasıdır.",
+     "Miyelinleşme yanlış — aksonun yalıtkan kılıfla sarılmasıdır.",
+     "Ekzositoz yanlış — nörotransmitterin veziküllerden sinapsa salınmasıdır, geri alınması değil."
+    ],
+    "tuzak": "Ekzositoz ile geri alım karıştırılır: biri dışarı salma, öteki geri toplama sürecidir.",
+    "sifre": "Geri alım = sinapsın elektrikli süpürgesi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), sinaptik iletim bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 8,
+   "id": "nE-518",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    321.9,
+    561.0,
+    440.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     344.4,
+     327.4,
+     356.2
+    ],
+    "B": [
+     316.2,
+     361.7,
+     327.4,
+     373.5
+    ],
+    "C": [
+     316.2,
+     378.9,
+     327.4,
+     390.7
+    ],
+    "D": [
+     316.2,
+     396.2,
+     327.4,
+     408.0
+    ],
+    "E": [
+     316.2,
+     412.7,
+     326.8,
+     424.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     342.4,
+     561.0,
+     360.7
+    ],
+    "B": [
+     314.2,
+     359.7,
+     561.0,
+     377.9
+    ],
+    "C": [
+     314.2,
+     376.9,
+     561.0,
+     395.2
+    ],
+    "D": [
+     314.2,
+     394.2,
+     561.0,
+     411.7
+    ],
+    "E": [
+     314.2,
+     410.7,
+     561.0,
+     440.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z0",
+   "konu": "İstemli hareket ve refleks ayrımı",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi bir refleks <b><u>değildir</u></b>?",
+   "siklar": [
+    "Diz kapağı tepkisi",
+    "Sıcaktan eli çekmek",
+    "Işıkta göz bebeğinin küçülmesi",
+    "Kalemle yazı yazmak",
+    "Öksürmek"
+   ],
+   "aciklama": {
+    "neden": "Refleksler belirli bir uyarana otomatik, hızlı ve istemsiz tepkilerdir; yazı yazmak ise bilinçli olarak planlanan ve öğrenilen bir harekettir.",
+    "siklar": [
+     "Diz kapağı tepkisi bir reflekstir — vurunca bacak kendiliğinden sıçrar.",
+     "Sıcaktan eli çekmek bir reflekstir — düşünmeden, hızlı ve otomatik olur.",
+     "Işıkta göz bebeğinin küçülmesi bir reflekstir — istemsiz bir tepkidir.",
+     "Doğru — yazı yazmak öğrenilmiş, istemli bir harekettir.",
+     "Öksürmek bir reflekstir — hava yolundaki tahrişe karşı kendiliğinden ortaya çıkar."
+    ],
+    "tuzak": "Çok alışılmış hareketler otomatikleşse de refleks değildir; refleks öğrenilmeden, uyaranla kendiliğinden çıkar.",
+    "sifre": "Refleks = uyaran gelir, tepki kendiliğinden.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), omurilik ve kas kontrolü bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 9,
+   "id": "nF-522",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    441.9,
+    561.0,
+    590.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     493.7,
+     327.4,
+     505.5
+    ],
+    "B": [
+     316.2,
+     510.9,
+     327.4,
+     522.7
+    ],
+    "C": [
+     316.2,
+     528.2,
+     327.4,
+     540.0
+    ],
+    "D": [
+     316.2,
+     545.4,
+     327.4,
+     557.2
+    ],
+    "E": [
+     316.2,
+     561.9,
+     326.8,
+     573.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     491.7,
+     561.0,
+     509.9
+    ],
+    "B": [
+     314.2,
+     508.9,
+     561.0,
+     527.2
+    ],
+    "C": [
+     314.2,
+     526.2,
+     561.0,
+     544.4
+    ],
+    "D": [
+     314.2,
+     543.4,
+     561.0,
+     560.9
+    ],
+    "E": [
+     314.2,
+     559.9,
+     561.0,
+     590.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Kör görme",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görme korteksi hasarlı bir kişinin görmediğini söylediği nesnenin yerini doğru gösterebilmesine ne ad verilir?",
+   "siklar": [
+    "Prosopagnozi",
+    "İhmal sendromu",
+    "Kör görme",
+    "Halüsinasyon",
+    "Renk körlüğü"
+   ],
+   "aciklama": {
+    "neden": "Kör görme, bilinçli görme olmadan da beynin bazı görsel bilgileri kullanabildiğini gösterir; bu nedenle bilinç araştırmalarında önemli bir örnektir.",
+    "siklar": [
+     "Prosopagnozi yanlış — yüzleri tanıyamama durumudur.",
+     "İhmal sendromu yanlış — genellikle parietal hasara bağlı dikkat sorunudur.",
+     "Doğru — kör görmede görsel bilgi bilince ulaşmadan davranışı yönlendirebilir.",
+     "Halüsinasyon yanlış — gerçekte olmayan bir şeyi algılamaktır.",
+     "Renk körlüğü yanlış — bazı renkleri ayırt edememektir."
+    ],
+    "tuzak": "Kişi 'görmüyorum' dediği için tahminin şans eseri olduğu sanılır; oysa performans şansın belirgin üzerindedir.",
+    "sifre": "Kör görme: bilinç görmüyor, beyin görüyor.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), bilinç bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 10,
+   "id": "nG-506",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    591.2,
+    561.0,
+    726.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     642.9,
+     327.4,
+     654.7
+    ],
+    "B": [
+     316.2,
+     660.2,
+     327.4,
+     672.0
+    ],
+    "C": [
+     316.2,
+     677.4,
+     327.4,
+     689.2
+    ],
+    "D": [
+     316.2,
+     694.7,
+     327.4,
+     706.5
+    ],
+    "E": [
+     316.2,
+     711.2,
+     326.8,
+     723.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     640.9,
+     561.0,
+     659.2
+    ],
+    "B": [
+     314.2,
+     658.2,
+     561.0,
+     676.4
+    ],
+    "C": [
+     314.2,
+     675.4,
+     561.0,
+     693.7
+    ],
+    "D": [
+     314.2,
+     692.7,
+     561.0,
+     710.2
+    ],
+    "E": [
+     314.2,
+     709.2,
+     561.0,
+     726.0
+    ]
+   },
+   "dogru": "B",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z0",
+   "konu": "Ventral tegmental alan",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Ödül sistemine dopamin gönderen nöronların bulunduğu orta beyin bölgesi hangisidir?",
+   "siklar": [
+    "Locus coeruleus",
+    "Ventral tegmental alan",
+    "Süperior kollikulus",
+    "Rafe çekirdekleri",
+    "Suprakiazmatik çekirdek"
+   ],
+   "aciklama": {
+    "neden": "Ventral tegmental alandaki dopamin nöronları nucleus accumbens ve prefrontal kortekse uzanır; ödül ve motivasyonun ana kaynağı bu bölgedir.",
+    "siklar": [
+     "Locus coeruleus yanlış — noradrenalin nöronlarının bulunduğu bölgedir.",
+     "Doğru — ventral tegmental alan (VTA) ödül yollarının dopamin kaynağıdır.",
+     "Süperior kollikulus yanlış — göz hareketleri ve görsel yönelimle ilgilidir.",
+     "Rafe çekirdekleri yanlış — serotonin nöronlarının bulunduğu bölgedir.",
+     "Suprakiazmatik çekirdek yanlış — hipotalamusta yer alan biyolojik saattir."
+    ],
+    "tuzak": "Her nörotransmitterin kendine özgü bir kaynak çekirdeği vardır; dopamin–VTA, noradrenalin–locus coeruleus, serotonin–rafe.",
+    "sifre": "VTA = ödülün dopamin pınarı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), motivasyon bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 11,
+   "id": "nG-521",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    185.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     89.4,
+     56.6,
+     101.2
+    ],
+    "B": [
+     45.4,
+     106.7,
+     56.6,
+     118.5
+    ],
+    "C": [
+     45.4,
+     123.9,
+     56.6,
+     135.7
+    ],
+    "D": [
+     45.4,
+     141.2,
+     56.6,
+     153.0
+    ],
+    "E": [
+     45.4,
+     158.4,
+     56.0,
+     170.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     87.4,
+     284.7,
+     105.7
+    ],
+    "B": [
+     43.4,
+     104.7,
+     284.7,
+     122.9
+    ],
+    "C": [
+     43.4,
+     121.9,
+     284.7,
+     140.2
+    ],
+    "D": [
+     43.4,
+     139.2,
+     284.7,
+     157.4
+    ],
+    "E": [
+     43.4,
+     156.4,
+     284.7,
+     185.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z0",
+   "konu": "Temel duygular",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi kültürler arası evrensel kabul edilen temel duygulardan biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Korku",
+    "Tiksinti",
+    "Öfke",
+    "Kıskançlık",
+    "Şaşkınlık"
+   ],
+   "aciklama": {
+    "neden": "Mutluluk, üzüntü, korku, öfke, tiksinti ve şaşkınlık yüz ifadeleri farklı kültürlerde büyük ölçüde benzer tanınır; kıskançlık ise daha karmaşık, sosyal bir duygudur.",
+    "siklar": [
+     "Korku yanlış — evrensel yüz ifadesine sahip temel duygulardandır.",
+     "Tiksinti yanlış — evrensel olarak tanınan temel duygulardandır.",
+     "Öfke yanlış — farklı kültürlerde benzer biçimde tanınan temel duygulardandır.",
+     "Doğru — kıskançlık sosyal ve karmaşık bir duygudur; temel duygular arasında sayılmaz.",
+     "Şaşkınlık yanlış — klasik temel duygular listesinde yer alır."
+    ],
+    "tuzak": "Yaygın her duygunun temel duygu olduğu sanılır; temel duygular evrensel yüz ifadesiyle tanımlanır.",
+    "sifre": "Temel altılı: mutluluk, üzüntü, korku, öfke, tiksinti, şaşkınlık.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), duygu bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 12,
+   "id": "nH-507",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    186.9,
+    284.7,
+    320.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     224.4,
+     56.6,
+     236.2
+    ],
+    "B": [
+     45.4,
+     241.7,
+     56.6,
+     253.5
+    ],
+    "C": [
+     45.4,
+     258.9,
+     56.6,
+     270.7
+    ],
+    "D": [
+     45.4,
+     276.2,
+     56.6,
+     288.0
+    ],
+    "E": [
+     45.4,
+     292.7,
+     56.0,
+     304.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     222.4,
+     284.7,
+     240.7
+    ],
+    "B": [
+     43.4,
+     239.7,
+     284.7,
+     257.9
+    ],
+    "C": [
+     43.4,
+     256.9,
+     284.7,
+     275.2
+    ],
+    "D": [
+     43.4,
+     274.2,
+     284.7,
+     291.7
+    ],
+    "E": [
+     43.4,
+     290.7,
+     284.7,
+     320.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z0",
+   "konu": "LTP ve öğrenme",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Uzun süreli güçlenme (LTP) en çok hangi süreçle ilişkilendirilir?",
+   "siklar": [
+    "Uyku-uyanıklık ritmi",
+    "Vücut ısısının düzenlenmesi",
+    "Öğrenme ve bellek",
+    "Hormon salgılanması",
+    "Kas tonusunun korunması"
+   ],
+   "aciklama": {
+    "neden": "LTP'de yoğun ya da eşzamanlı uyarılan bir sinapsın gücü saatler-günler boyu artar; ilk olarak hipokampusta gösterilen bu süreç, öğrenme ve belleğin hücresel temeli olarak görülür.",
+    "siklar": [
+     "Uyku-uyanıklık ritmi yanlış — bu ritim biyolojik saat ve hipotalamusla ilişkilidir.",
+     "Vücut ısısının düzenlenmesi yanlış — bu, hipotalamusun işlevidir.",
+     "Doğru — LTP, sinapsların kalıcı olarak güçlenmesidir ve öğrenmenin hücresel temeli sayılır.",
+     "Hormon salgılanması yanlış — bu, hipotalamus-hipofiz sistemiyle ilgilidir.",
+     "Kas tonusunun korunması yanlış — bu, omurilik refleksleri ve motor sistemle ilgilidir."
+    ],
+    "tuzak": "LTP'nin bir hareket ya da kas olgusu olduğu sanılabilir; LTP sinapsların güçlenmesidir.",
+    "sifre": "LTP = sinapsın kalıcı sesinin açılması = öğrenme.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), öğrenme ve belleğin moleküler mekanizmaları bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 13,
+   "id": "nH-517",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    321.9,
+    284.7,
+    455.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     358.7,
+     56.6,
+     370.5
+    ],
+    "B": [
+     45.4,
+     375.9,
+     56.6,
+     387.7
+    ],
+    "C": [
+     45.4,
+     393.2,
+     56.6,
+     405.0
+    ],
+    "D": [
+     45.4,
+     410.4,
+     56.6,
+     422.2
+    ],
+    "E": [
+     45.4,
+     427.7,
+     56.0,
+     439.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     356.7,
+     284.7,
+     374.9
+    ],
+    "B": [
+     43.4,
+     373.9,
+     284.7,
+     392.2
+    ],
+    "C": [
+     43.4,
+     391.2,
+     284.7,
+     409.4
+    ],
+    "D": [
+     43.4,
+     408.4,
+     284.7,
+     426.7
+    ],
+    "E": [
+     43.4,
+     425.7,
+     284.7,
+     455.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z0",
+   "konu": "Apoptoz",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Gelişim sırasında fazla üretilen nöronların programlı biçimde ölmesine ne ad verilir?",
+   "siklar": [
+    "Nekroz",
+    "Nörogenez",
+    "Nöron göçü",
+    "Miyelinleşme",
+    "Apoptoz"
+   ],
+   "aciklama": {
+    "neden": "Gelişimde gerekenden fazla nöron üretilir; yeterli bağlantı ve destek alamayanlar apoptozla düzenli biçimde ölür ve devreler böylece incelikle ayarlanır.",
+    "siklar": [
+     "Nekroz yanlış — hasar ya da zehirlenmeyle oluşan düzensiz hücre ölümüdür.",
+     "Nörogenez yanlış — yeni nöronların üretilmesidir.",
+     "Nöron göçü yanlış — nöronların doğdukları yerden son konumlarına hareketidir.",
+     "Miyelinleşme yanlış — aksonların yalıtkan kılıfla sarılmasıdır.",
+     "Doğru — apoptoz, hücrenin kendi programını çalıştırarak düzenli biçimde ölmesidir."
+    ],
+    "tuzak": "Apoptoz ile nekroz karıştırılır: apoptoz programlı ve düzenli, nekroz hasara bağlı ve düzensizdir.",
+    "sifre": "Apoptoz = planlı veda; nekroz = kaza.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), nöron sağkalımı bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 14,
+   "id": "nI-521",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    456.2,
+    284.7,
+    590.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     493.7,
+     56.6,
+     505.5
+    ],
+    "B": [
+     45.4,
+     510.9,
+     56.6,
+     522.7
+    ],
+    "C": [
+     45.4,
+     528.2,
+     56.6,
+     540.0
+    ],
+    "D": [
+     45.4,
+     545.4,
+     56.6,
+     557.2
+    ],
+    "E": [
+     45.4,
+     561.9,
+     56.0,
+     573.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     491.7,
+     284.7,
+     509.9
+    ],
+    "B": [
+     43.4,
+     508.9,
+     284.7,
+     527.2
+    ],
+    "C": [
+     43.4,
+     526.2,
+     284.7,
+     544.4
+    ],
+    "D": [
+     43.4,
+     543.4,
+     284.7,
+     560.9
+    ],
+    "E": [
+     43.4,
+     559.9,
+     284.7,
+     590.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z0",
+   "konu": "Kortizolde negatif geri bildirim",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Kanda kortizol arttığında hipotalamus ve hipofizin salgısını azaltmasına ne ad verilir?",
+   "siklar": [
+    "Negatif geri bildirim",
+    "Pozitif geri bildirim",
+    "Sinaptik budama",
+    "Uzun süreli güçlenme",
+    "Alışma (habituasyon)"
+   ],
+   "aciklama": {
+    "neden": "Kortizol yükselince hipotalamus ve hipofiz bunu algılar ve salgılarını kısar; böylece stres tepkisi kendini sınırlar, tıpkı bir termostat gibi.",
+    "siklar": [
+     "Doğru — artan ürün, kendi üretimini başlatan basamakları frenler.",
+     "Pozitif geri bildirim yanlış — ürünün kendi salgısını daha da artırmasıdır.",
+     "Sinaptik budama yanlış — gelişimde kullanılmayan sinapsların ayıklanmasıdır.",
+     "Uzun süreli güçlenme yanlış — sinapsların öğrenmeyle güçlenmesidir.",
+     "Alışma yanlış — tekrarlanan zararsız uyarana tepkinin azalmasıdır."
+    ],
+    "tuzak": "'Negatif' sözcüğü zararlı bir şey gibi algılanır; burada yalnız 'ters yönde düzeltme' anlamındadır.",
+    "sifre": "Kortizol çok → fren basılır (termostat gibi).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), hipotalamus ve endokrin sistem bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 15,
+   "id": "nI-522",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    591.2,
+    284.7,
+    711.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     627.9,
+     56.6,
+     639.7
+    ],
+    "B": [
+     45.4,
+     645.2,
+     56.6,
+     657.0
+    ],
+    "C": [
+     45.4,
+     662.4,
+     56.6,
+     674.2
+    ],
+    "D": [
+     45.4,
+     679.7,
+     56.6,
+     691.5
+    ],
+    "E": [
+     45.4,
+     696.9,
+     56.0,
+     708.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     625.9,
+     284.7,
+     644.2
+    ],
+    "B": [
+     43.4,
+     643.2,
+     284.7,
+     661.4
+    ],
+    "C": [
+     43.4,
+     660.4,
+     284.7,
+     678.7
+    ],
+    "D": [
+     43.4,
+     677.7,
+     284.7,
+     695.9
+    ],
+    "E": [
+     43.4,
+     694.9,
+     284.7,
+     711.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z0",
+   "konu": "Genel uyum sendromu",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Selye'nin genel uyum sendromunda, stres çok uzun sürünce ulaşılan son evre hangisidir?",
+   "siklar": [
+    "Alarm",
+    "Tükenme",
+    "Direnç",
+    "Toparlanma",
+    "Uyarılma"
+   ],
+   "aciklama": {
+    "neden": "Genel uyum sendromu alarm, direnç ve tükenme evrelerinden oluşur; stres sürerse vücut direnci tükenir ve hastalıklara açık hâle gelir.",
+    "siklar": [
+     "Alarm yanlış — stresin ilk anındaki ani tepki evresidir.",
+     "Doğru — uzun süren streste kaynaklar azalır ve hastalıklara yatkınlık artar.",
+     "Direnç yanlış — vücudun strese uyum sağlayıp dayandığı orta evredir.",
+     "Toparlanma yanlış — bu modelin evrelerinden biri değildir.",
+     "Uyarılma yanlış — modelde ayrı bir evre olarak yer almaz."
+    ],
+    "tuzak": "Direnç evresinde her şey yolunda görünür; asıl yıpranmanın tükenme evresinde ortaya çıktığı gözden kaçar.",
+    "sifre": "Alarm → Direnç → Tükenme.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), stres ve sağlık bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 16,
+   "id": "nJ-502",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    171.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     75.2,
+     327.4,
+     87.0
+    ],
+    "B": [
+     316.2,
+     92.4,
+     327.4,
+     104.2
+    ],
+    "C": [
+     316.2,
+     109.7,
+     327.4,
+     121.5
+    ],
+    "D": [
+     316.2,
+     126.2,
+     327.4,
+     138.0
+    ],
+    "E": [
+     316.2,
+     143.4,
+     326.8,
+     155.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     73.2,
+     561.0,
+     91.4
+    ],
+    "B": [
+     314.2,
+     90.4,
+     561.0,
+     108.7
+    ],
+    "C": [
+     314.2,
+     107.7,
+     561.0,
+     125.2
+    ],
+    "D": [
+     314.2,
+     124.2,
+     561.0,
+     142.4
+    ],
+    "E": [
+     314.2,
+     141.4,
+     561.0,
+     171.7
+    ]
+   },
+   "dogru": "C",
+   "ders": "Klinik Nöroloji ve Nöropsikiyatri",
+   "ders_kod": "z0",
+   "konu": "Alzheimer ve bellek",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Alzheimer hastalığının en erken ve en belirgin belirtisi çoğunlukla hangisidir?",
+   "siklar": [
+    "Ellerde dinlenme titremesi",
+    "Vücudun tek yarısında felç",
+    "Yakın olayları unutma",
+    "Tekrarlayan ani nöbetler",
+    "Sesler duyma ve sanrılar"
+   ],
+   "aciklama": {
+    "neden": "Alzheimer hastalığı bellekle ilişkili hipokampus çevresinden başlar; bu nedenle ilk belirti çoğunlukla yeni öğrenilen bilgileri ve yakın olayları hatırlayamamaktır.",
+    "siklar": [
+     "Ellerde dinlenme titremesi yanlış — bu Parkinson hastalığının tipik belirtisidir.",
+     "Vücudun tek yarısında felç yanlış — bu daha çok inmede görülür.",
+     "Doğru — Alzheimer çoğunlukla yakın geçmişi ve yeni öğrenilenleri unutmayla başlar.",
+     "Tekrarlayan ani nöbetler yanlış — bu epilepsinin temel belirtisidir.",
+     "Sesler duyma ve sanrılar yanlış — bunlar daha çok şizofreniyle ilişkilidir."
+    ],
+    "tuzak": "Titreme yaşlılıkla ilişkilendirildiği için Alzheimer sanılır; titreme Parkinson'un belirtisidir.",
+    "sifre": "Alzheimer önce dünü siler, eski anılar daha uzun kalır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), öğrenme ve bellek bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 17,
+   "id": "nK-513",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    172.7,
+    561.0,
+    320.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     224.4,
+     327.4,
+     236.2
+    ],
+    "B": [
+     316.2,
+     241.7,
+     327.4,
+     253.5
+    ],
+    "C": [
+     316.2,
+     258.9,
+     327.4,
+     270.7
+    ],
+    "D": [
+     316.2,
+     276.2,
+     327.4,
+     288.0
+    ],
+    "E": [
+     316.2,
+     292.7,
+     326.8,
+     304.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     222.4,
+     561.0,
+     240.7
+    ],
+    "B": [
+     314.2,
+     239.7,
+     561.0,
+     257.9
+    ],
+    "C": [
+     314.2,
+     256.9,
+     561.0,
+     275.2
+    ],
+    "D": [
+     314.2,
+     274.2,
+     561.0,
+     291.7
+    ],
+    "E": [
+     314.2,
+     290.7,
+     561.0,
+     320.9
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörogörüntüleme ve Yöntemler",
+   "ders_kod": "z0",
+   "konu": "Çift kör desen",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Hem katılımcının hem de araştırmacının kimin gerçek tedaviyi aldığını bilmediği desene ne ad verilir?",
+   "siklar": [
+    "Tek kör desen",
+    "Açık etiketli desen",
+    "Vaka çalışması",
+    "Çapraz desen",
+    "Çift kör desen"
+   ],
+   "aciklama": {
+    "neden": "Çift kör desende ne katılımcı ne de onu değerlendiren araştırmacı kimin gerçek tedavi, kimin plasebo aldığını bilir; böylece beklentiler sonucu çarpıtamaz.",
+    "siklar": [
+     "Tek kör desen yanlış — orada yalnız katılımcı hangi grupta olduğunu bilmez.",
+     "Açık etiketli desen yanlış — herkes hangi tedavinin verildiğini bilir.",
+     "Vaka çalışması yanlış — tek bir kişinin ayrıntılı incelenmesidir.",
+     "Çapraz desen yanlış — aynı katılımcıların sırayla iki koşulu da almasıdır.",
+     "Doğru — çift kör desen hem katılımcı hem araştırmacı beklentisinin etkisini azaltır."
+    ],
+    "tuzak": "Tek kör ile çift kör karıştırılır; çift körde araştırmacı da bilmez.",
+    "sifre": "Çift kör = iki taraf da gözü kapalı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Breedlove ve Watson, Behavioral Neuroscience, 8. bs. (2016), araştırma yöntemleri konusu",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 18,
+   "id": "nK-518",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    321.9,
+    561.0,
+    455.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     358.7,
+     327.4,
+     370.5
+    ],
+    "B": [
+     316.2,
+     375.9,
+     327.4,
+     387.7
+    ],
+    "C": [
+     316.2,
+     393.2,
+     327.4,
+     405.0
+    ],
+    "D": [
+     316.2,
+     410.4,
+     327.4,
+     422.2
+    ],
+    "E": [
+     316.2,
+     427.7,
+     326.8,
+     439.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     356.7,
+     561.0,
+     374.9
+    ],
+    "B": [
+     314.2,
+     373.9,
+     561.0,
+     392.2
+    ],
+    "C": [
+     314.2,
+     391.2,
+     561.0,
+     409.4
+    ],
+    "D": [
+     314.2,
+     408.4,
+     561.0,
+     426.7
+    ],
+    "E": [
+     314.2,
+     425.7,
+     561.0,
+     455.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "Nörogörüntüleme ve Yöntemler",
+   "ders_kod": "z0",
+   "konu": "DTI ve ak madde",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Ak madde liflerinin yönünü ve izlediği yolları gösteren MRI tekniği hangisidir?",
+   "siklar": [
+    "BOLD fMRI",
+    "Pozitron emisyon tomografisi",
+    "Elektroensefalografi",
+    "Difüzyon tensör görüntüleme",
+    "Manyetoensefalografi"
+   ],
+   "aciklama": {
+    "neden": "Su molekülleri ak madde liflerinin içinde, lif boyunca daha kolay hareket eder. Difüzyon tensör görüntüleme (DTI) bu yönlü hareketi ölçerek beyindeki bağlantı yollarının haritasını çıkarır.",
+    "siklar": [
+     "BOLD fMRI yanlış — kan oksijenine bağlı etkinlik değişimlerini ölçer.",
+     "Pozitron emisyon tomografisi (PET) yanlış — radyoaktif izleyicinin dağılımını görüntüler.",
+     "Elektroensefalografi yanlış — kafa derisinden elektriksel etkinliği kaydeder.",
+     "Doğru — DTI, suyun lifler boyunca yayılmasından ak madde yollarını çıkarır.",
+     "Manyetoensefalografi yanlış — beynin manyetik alanlarını ölçer."
+    ],
+    "tuzak": "Bağlantı haritası denince fMRI akla gelir; yapısal bağlantıyı (lif yollarını) DTI gösterir.",
+    "sifre": "DTI = beynin kablo haritası.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), yöntemler bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 19,
+   "id": "nL-504",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    456.2,
+    561.0,
+    590.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     493.7,
+     327.4,
+     505.5
+    ],
+    "B": [
+     316.2,
+     510.9,
+     327.4,
+     522.7
+    ],
+    "C": [
+     316.2,
+     528.2,
+     327.4,
+     540.0
+    ],
+    "D": [
+     316.2,
+     545.4,
+     327.4,
+     557.2
+    ],
+    "E": [
+     316.2,
+     561.9,
+     326.8,
+     573.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     491.7,
+     561.0,
+     509.9
+    ],
+    "B": [
+     314.2,
+     508.9,
+     561.0,
+     527.2
+    ],
+    "C": [
+     314.2,
+     526.2,
+     561.0,
+     544.4
+    ],
+    "D": [
+     314.2,
+     543.4,
+     561.0,
+     560.9
+    ],
+    "E": [
+     314.2,
+     559.9,
+     561.0,
+     590.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Mutlak beyin büyüklüğü",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Beyni mutlak ağırlık olarak insan beyninden daha büyük olan kara hayvanı hangisidir?",
+   "siklar": [
+    "Fil",
+    "Goril",
+    "At",
+    "Şempanze",
+    "Aslan"
+   ],
+   "aciklama": {
+    "neden": "Filin beyni insanınkinden ağırdır; ama vücut ağırlığına oranlandığında insan beyni çok daha büyüktür. Bu, mutlak ağırlığın tek başına yanıltıcı olduğunu gösterir.",
+    "siklar": [
+     "Doğru — filin beyni insan beyninin yaklaşık üç katı ağırlığındadır, ama vücuduna oranla küçüktür.",
+     "Goril yanlış — vücudu iri olsa da beyni insan beyninden küçüktür.",
+     "At yanlış — beyni insan beyninden belirgin olarak küçüktür.",
+     "Şempanze yanlış — beyni insan beyninin yaklaşık üçte biri kadardır.",
+     "Aslan yanlış — beyni insan beyninden belirgin olarak küçüktür."
+    ],
+    "tuzak": "İri gövdeli olduğu için goril akla gelir; maymunların beyni insandan küçüktür.",
+    "sifre": "Fil beyni ağır, insan beyni oransal olarak büyük.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), beynin evrimi bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 20,
+   "id": "nL-506",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    591.2,
+    561.0,
+    726.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     642.9,
+     327.4,
+     654.7
+    ],
+    "B": [
+     316.2,
+     660.2,
+     327.4,
+     672.0
+    ],
+    "C": [
+     316.2,
+     677.4,
+     327.4,
+     689.2
+    ],
+    "D": [
+     316.2,
+     694.7,
+     327.4,
+     706.5
+    ],
+    "E": [
+     316.2,
+     711.2,
+     326.8,
+     723.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     640.9,
+     561.0,
+     659.2
+    ],
+    "B": [
+     314.2,
+     658.2,
+     561.0,
+     676.4
+    ],
+    "C": [
+     314.2,
+     675.4,
+     561.0,
+     693.7
+    ],
+    "D": [
+     314.2,
+     692.7,
+     561.0,
+     710.2
+    ],
+    "E": [
+     314.2,
+     709.2,
+     561.0,
+     726.0
+    ]
+   },
+   "dogru": "B",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Meyve sineği modeli",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Kısa yaşam döngüsü sayesinde davranış genetiğinde en klasik model olarak kullanılan böcek hangisidir?",
+   "siklar": [
+    "Bal arısı",
+    "Meyve sineği",
+    "Sivrisinek",
+    "Hamamböceği",
+    "Çekirge"
+   ],
+   "aciklama": {
+    "neden": "Meyve sineği hızlı çoğalır, bakımı kolaydır ve genleri kolayca değiştirilebilir; bu yüzden öğrenme, uyku ve sirkadiyen ritim genlerinin keşfinde temel model olmuştur.",
+    "siklar": [
+     "Bal arısı yanlış — öğrenme çalışmalarında kullanılır ama genetik modeli klasik değildir.",
+     "Doğru — meyve sineği (Drosophila) birkaç günde çoğalır ve genleri kolayca değiştirilebilir.",
+     "Sivrisinek yanlış — daha çok hastalık taşıyıcılığı açısından incelenir.",
+     "Hamamböceği yanlış — bazı fizyoloji çalışmalarında kullanılır, klasik genetik modeli değildir.",
+     "Çekirge yanlış — bazı nöron çalışmalarında kullanılır ama genetik modeli değildir."
+    ],
+    "tuzak": "Bal arısı öğrenme çalışmalarıyla ünlü olduğu için karıştırılır; genetik modelin yıldızı meyve sineğidir.",
+    "sifre": "Genetik denince akla sinek gelir: Drosophila.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), model organizmalar konusu",
+   "tekrar": null,
+   "derin": null
+  }
+ ]
+}

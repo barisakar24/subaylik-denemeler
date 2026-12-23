@@ -1,0 +1,2199 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 10,
+ "tarih": "2026-12-22",
+ "baslik": "Nörobilim Deneme 10",
+ "sure_dk": 30,
+ "sayfa_sayisi": 18,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 4,
+ "kagit_sayfa": 4,
+ "anahtar_sayfa": 5,
+ "cozum_sayfa": 6,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "nA-502",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    195.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     99.2,
+     56.6,
+     111.0
+    ],
+    "B": [
+     45.4,
+     116.4,
+     56.6,
+     128.2
+    ],
+    "C": [
+     45.4,
+     133.7,
+     56.6,
+     145.5
+    ],
+    "D": [
+     45.4,
+     150.9,
+     56.6,
+     162.7
+    ],
+    "E": [
+     45.4,
+     167.4,
+     56.0,
+     179.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     97.2,
+     284.7,
+     115.4
+    ],
+    "B": [
+     43.4,
+     114.4,
+     284.7,
+     132.7
+    ],
+    "C": [
+     43.4,
+     131.7,
+     284.7,
+     149.9
+    ],
+    "D": [
+     43.4,
+     148.9,
+     284.7,
+     166.4
+    ],
+    "E": [
+     43.4,
+     165.4,
+     284.7,
+     195.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nöroanatomi",
+   "ders_kod": "z0",
+   "konu": "Oksipital lob ve görme",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görme bilgisinin kortekste ilk işlendiği lob hangisidir?",
+   "siklar": [
+    "Frontal lob",
+    "Oksipital lob",
+    "Temporal lob",
+    "Parietal lob",
+    "İnsula"
+   ],
+   "aciklama": {
+    "neden": "Gözden gelen bilgi talamus üzerinden beynin en arkasındaki oksipital loba ulaşır; birincil görme korteksi burada yer alır.",
+    "siklar": [
+     "Frontal lob yanlış — planlama, karar verme ve istemli hareketle ilgilidir.",
+     "Doğru — birincil görme korteksi beynin arka kısmındaki oksipital lobdadır.",
+     "Temporal lob yanlış — işitme, dilin anlaşılması ve bellekle ilgilidir.",
+     "Parietal lob yanlış — dokunma ve uzamsal dikkatle ilgilidir.",
+     "İnsula yanlış — iç beden duyumları ve tatla ilgili, lateral yarığın derininde kalan bölgedir."
+    ],
+    "tuzak": "Gözler önde olduğu için görmenin frontal lobda işlendiği sanılır; oysa görme korteksi beynin arkasındadır.",
+    "sifre": "Gözler önde, görme arkada: oksipital lob.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), görme bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 2,
+   "id": "nB-505",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    196.7,
+    284.7,
+    329.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     233.4,
+     56.6,
+     245.2
+    ],
+    "B": [
+     45.4,
+     250.7,
+     56.6,
+     262.5
+    ],
+    "C": [
+     45.4,
+     267.9,
+     56.6,
+     279.7
+    ],
+    "D": [
+     45.4,
+     285.2,
+     56.6,
+     297.0
+    ],
+    "E": [
+     45.4,
+     302.4,
+     56.0,
+     314.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     231.4,
+     284.7,
+     249.7
+    ],
+    "B": [
+     43.4,
+     248.7,
+     284.7,
+     266.9
+    ],
+    "C": [
+     43.4,
+     265.9,
+     284.7,
+     284.2
+    ],
+    "D": [
+     43.4,
+     283.2,
+     284.7,
+     301.4
+    ],
+    "E": [
+     43.4,
+     300.4,
+     284.7,
+     329.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Astrositin görevleri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi astrositlerin görevlerinden biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Nöronlara besin desteği vermek",
+    "Kan-beyin bariyerine katkı",
+    "Aksiyon potansiyeli iletmek",
+    "Hücre dışı iyonları dengelemek",
+    "Fazla nörotransmitteri temizlemek"
+   ],
+   "aciklama": {
+    "neden": "Astrositler nöronları besler, sinapsları temizler ve kan-beyin bariyerine destek olur; ancak sinyali aksiyon potansiyeli olarak ileten hücreler nöronlardır.",
+    "siklar": [
+     "Nöronlara besin desteği vermek astrositin görevidir — kan damarlarından nöronlara enerji aktarımına yardım eder.",
+     "Kan-beyin bariyerine katkı astrositin görevidir — uç ayakları damarları sarar.",
+     "Doğru — aksiyon potansiyelini nöronlar iletir; astrositler bu sinyali üretip taşımaz.",
+     "Hücre dışı iyonları dengelemek astrositin görevidir — fazla K<sup>+</sup> iyonunu tamponlar.",
+     "Fazla nörotransmitteri temizlemek astrositin görevidir — sinapstan glutamat gibi kimyasalları geri alır."
+    ],
+    "tuzak": "Gliayı yalnız 'yapıştırıcı' sanmak ya da nöron gibi ateşlediğini düşünmek; glia destekler, nöron iletir.",
+    "sifre": "Astrosit = bakıcı; besler, temizler, korur ama konuşmayı nöron yapar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), nöron ve glia bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 3,
+   "id": "nB-517",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    330.9,
+    284.7,
+    479.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     382.7,
+     56.6,
+     394.5
+    ],
+    "B": [
+     45.4,
+     399.9,
+     56.6,
+     411.7
+    ],
+    "C": [
+     45.4,
+     417.2,
+     56.6,
+     429.0
+    ],
+    "D": [
+     45.4,
+     434.4,
+     56.6,
+     446.2
+    ],
+    "E": [
+     45.4,
+     451.7,
+     56.0,
+     463.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     380.7,
+     284.7,
+     398.9
+    ],
+    "B": [
+     43.4,
+     397.9,
+     284.7,
+     416.2
+    ],
+    "C": [
+     43.4,
+     415.2,
+     284.7,
+     433.4
+    ],
+    "D": [
+     43.4,
+     432.4,
+     284.7,
+     450.7
+    ],
+    "E": [
+     43.4,
+     449.7,
+     284.7,
+     479.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Mikroglia",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Beyinde bağışıklık görevi gören ve hasarlı hücre artıklarını temizleyen glia hücresi hangisidir?",
+   "siklar": [
+    "Oligodendrosit",
+    "Schwann hücresi",
+    "Ependim hücresi",
+    "Mikroglia",
+    "Piramidal hücre"
+   ],
+   "aciklama": {
+    "neden": "Mikroglia, beyin dokusunu sürekli tarayan küçük glia hücreleridir; hasar ya da enfeksiyon olduğunda artıkları ve mikropları yutarak temizler.",
+    "siklar": [
+     "Oligodendrosit yanlış — merkezî sinir sisteminde miyelin yapar.",
+     "Schwann hücresi yanlış — çevresel sinirlerde miyelin yapar.",
+     "Ependim hücresi yanlış — beyin boşluklarını (ventrikülleri) döşer.",
+     "Doğru — mikroglia beynin bağışıklık hücresidir; mikropları ve artıkları yutar.",
+     "Piramidal hücre yanlış — beyin kabuğundaki bir nörondur, glia değildir."
+    ],
+    "tuzak": "Bağışıklık görevini astrosite vermek; beynin asıl temizlikçisi mikrogliadır.",
+    "sifre": "Mikroglia = beynin çöpçüsü ve bekçisi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), nöron ve glia bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 4,
+   "id": "nC-514",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    480.2,
+    284.7,
+    614.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     517.7,
+     56.6,
+     529.5
+    ],
+    "B": [
+     45.4,
+     534.9,
+     56.6,
+     546.7
+    ],
+    "C": [
+     45.4,
+     552.2,
+     56.6,
+     564.0
+    ],
+    "D": [
+     45.4,
+     569.4,
+     56.6,
+     581.2
+    ],
+    "E": [
+     45.4,
+     586.7,
+     56.0,
+     598.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     515.7,
+     284.7,
+     533.9
+    ],
+    "B": [
+     43.4,
+     532.9,
+     284.7,
+     551.2
+    ],
+    "C": [
+     43.4,
+     550.2,
+     284.7,
+     568.4
+    ],
+    "D": [
+     43.4,
+     567.4,
+     284.7,
+     585.7
+    ],
+    "E": [
+     43.4,
+     584.7,
+     284.7,
+     614.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z0",
+   "konu": "IPSP'nin etkisi",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Ketleyici postsinaptik potansiyel (IPSP) alıcı nöronda nasıl bir etki yapar?",
+   "siklar": [
+    "Ateşleme olasılığını azaltır",
+    "Ateşleme olasılığını artırır",
+    "Miyelin kılıfı inceltir",
+    "Refrakter dönemi kaldırır",
+    "Nörotransmitter salgılatır"
+   ],
+   "aciklama": {
+    "neden": "IPSP genellikle zarı daha negatif yapar (hiperpolarizasyon) ve eşikten uzaklaştırır; böylece nöronun ateşlemesi zorlaşır. GABA tipik olarak IPSP oluşturur.",
+    "siklar": [
+     "Doğru — IPSP zarı eşikten uzaklaştırarak nöronun ateşleme olasılığını düşürür.",
+     "Ateşleme olasılığını artırır yanlış — bu, uyarıcı potansiyelin (EPSP) etkisidir.",
+     "Miyelin kılıfı inceltir yanlış — sinaptik potansiyeller miyeline etki etmez.",
+     "Refrakter dönemi kaldırır yanlış — IPSP'nin refrakter dönemle doğrudan ilişkisi yoktur.",
+     "Nörotransmitter salgılatır yanlış — IPSP alıcı nöronda oluşur, salınımı başlatan sinyal değildir."
+    ],
+    "tuzak": "IPSP'yi 'sinyalin kaybolması' sanmak; IPSP de bir sinyaldir, nöronu frenleyen bir sinyal.",
+    "sifre": "IPSP = fren; EPSP = gaz.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), sinaptik iletim bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 5,
+   "id": "nC-518",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    615.2,
+    284.7,
+    735.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     652.7,
+     56.6,
+     664.5
+    ],
+    "B": [
+     45.4,
+     669.2,
+     56.6,
+     681.0
+    ],
+    "C": [
+     45.4,
+     686.4,
+     56.6,
+     698.2
+    ],
+    "D": [
+     45.4,
+     703.7,
+     56.6,
+     715.5
+    ],
+    "E": [
+     45.4,
+     720.9,
+     56.0,
+     732.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     650.7,
+     284.7,
+     668.2
+    ],
+    "B": [
+     43.4,
+     667.2,
+     284.7,
+     685.4
+    ],
+    "C": [
+     43.4,
+     684.4,
+     284.7,
+     702.7
+    ],
+    "D": [
+     43.4,
+     701.7,
+     284.7,
+     719.9
+    ],
+    "E": [
+     43.4,
+     718.9,
+     284.7,
+     735.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z0",
+   "konu": "Kimyasal sinapsın aşamaları",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi kimyasal sinaptik iletimin aşamalarından biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Nörotransmitter salınması",
+    "Keseciğin zarla kaynaşması",
+    "Reseptöre bağlanma",
+    "Geri alım (reuptake)",
+    "Miyelin üretilmesi"
+   ],
+   "aciklama": {
+    "neden": "Kimyasal iletimde kesecikler zarla kaynaşır, nörotransmitter salınır, reseptörlere bağlanır ve sonra geri alımla ya da yıkımla ortadan kaldırılır; miyelin üretimi bu döngünün parçası değildir.",
+    "siklar": [
+     "Nörotransmitter salınması bir aşamadır — kimyasal sinaptik aralığa bırakılır.",
+     "Keseciğin zarla kaynaşması bir aşamadır — kesecik içeriğini dışarı boşaltır.",
+     "Reseptöre bağlanma bir aşamadır — nörotransmitter alıcıdaki reseptöre oturur.",
+     "Geri alım (reuptake) bir aşamadır — nörotransmitter gönderen nörona geri toplanır.",
+     "Doğru — miyelin üretimi glia hücrelerinin işidir, sinaptik iletimin bir aşaması değildir."
+    ],
+    "tuzak": "Geri alımı iletimin dışında saymak; sinyalin sonlanması da sürecin parçasıdır.",
+    "sifre": "Kaynaş → salın → bağlan → geri topla.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), sinaptik iletim bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 6,
+   "id": "nD-503",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    171.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     75.2,
+     327.4,
+     87.0
+    ],
+    "B": [
+     316.2,
+     92.4,
+     327.4,
+     104.2
+    ],
+    "C": [
+     316.2,
+     109.7,
+     327.4,
+     121.5
+    ],
+    "D": [
+     316.2,
+     126.2,
+     327.4,
+     138.0
+    ],
+    "E": [
+     316.2,
+     143.4,
+     326.8,
+     155.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     73.2,
+     561.0,
+     91.4
+    ],
+    "B": [
+     314.2,
+     90.4,
+     561.0,
+     108.7
+    ],
+    "C": [
+     314.2,
+     107.7,
+     561.0,
+     125.2
+    ],
+    "D": [
+     314.2,
+     124.2,
+     561.0,
+     142.4
+    ],
+    "E": [
+     314.2,
+     141.4,
+     561.0,
+     171.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Nörokimya ve Nörofarmakoloji",
+   "ders_kod": "z0",
+   "konu": "GABA: başlıca ketleyici",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Merkezî sinir sisteminin başlıca ketleyici (inhibitör) nörotransmitteri hangisidir?",
+   "siklar": [
+    "Glutamat",
+    "Dopamin",
+    "Asetilkolin",
+    "GABA",
+    "Noradrenalin"
+   ],
+   "aciklama": {
+    "neden": "GABA, bağlandığı nöronun uyarılmasını zorlaştırarak beyindeki etkinliği frenler; beyindeki ketleyici iletimin büyük kısmı GABA ile gerçekleşir.",
+    "siklar": [
+     "Glutamat yanlış — o beynin başlıca uyarıcı habercisidir, ketleyici değildir.",
+     "Dopamin yanlış — o ödül, motivasyon ve hareketle ilişkili düzenleyici bir habercidir.",
+     "Asetilkolin yanlış — o kas kasılması, dikkat ve bellekle ilişkilidir.",
+     "Doğru — GABA nöronların ateşlenme olasılığını azaltan başlıca ketleyici habercidir.",
+     "Noradrenalin yanlış — o uyanıklık ve stres tepkisiyle ilişkilidir."
+    ],
+    "tuzak": "GABA ile glutamat sık karıştırılır: biri fren, öteki gaz pedalıdır.",
+    "sifre": "GABA = fren; glutamat = gaz.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), nörotransmitter sistemleri bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 7,
+   "id": "nD-515",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    172.7,
+    561.0,
+    291.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     195.2,
+     327.4,
+     207.0
+    ],
+    "B": [
+     316.2,
+     212.4,
+     327.4,
+     224.2
+    ],
+    "C": [
+     316.2,
+     229.7,
+     327.4,
+     241.5
+    ],
+    "D": [
+     316.2,
+     246.9,
+     327.4,
+     258.7
+    ],
+    "E": [
+     316.2,
+     263.4,
+     326.8,
+     275.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     193.2,
+     561.0,
+     211.4
+    ],
+    "B": [
+     314.2,
+     210.4,
+     561.0,
+     228.7
+    ],
+    "C": [
+     314.2,
+     227.7,
+     561.0,
+     245.9
+    ],
+    "D": [
+     314.2,
+     244.9,
+     561.0,
+     262.4
+    ],
+    "E": [
+     314.2,
+     261.4,
+     561.0,
+     291.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nörokimya ve Nörofarmakoloji",
+   "ders_kod": "z0",
+   "konu": "Kan-beyin bariyeri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Kan-beyin bariyerinin temel işlevi hangisidir?",
+   "siklar": [
+    "Beyin omurilik sıvısını üretmek",
+    "Zararlı maddelerin beyne geçişini sınırlamak",
+    "Aksonları yalıtıp iletimi hızlandırmak",
+    "Beynin kan akımını artırmak",
+    "Nöronlar arasında sinyal iletmek"
+   ],
+   "aciklama": {
+    "neden": "Beyin kılcal damarlarının hücreleri birbirine sıkıca bağlıdır; bu yapı kandaki birçok zararlı maddenin beyne girişini engellerken oksijen, glikoz ve yağda çözünen maddelerin geçmesine izin verir.",
+    "siklar": [
+     "Beyin omurilik sıvısını üretmek yanlış — bu, ventriküllerdeki koroid pleksusun işidir.",
+     "Doğru — bariyer, kandaki birçok maddenin ve mikrobun beyne geçişini sınırlayarak beyni korur.",
+     "Aksonları yalıtmak yanlış — bu, miyelin kılıfın işlevidir.",
+     "Kan akımını artırmak yanlış — bariyer akımı değil, maddelerin geçişini düzenler.",
+     "Nöronlar arasında sinyal iletmek yanlış — bu, sinapslarda nörotransmitterlerle olur."
+    ],
+    "tuzak": "Bariyerin her şeyi durdurduğu sanılır; alkol, nikotin gibi yağda çözünen maddeler kolayca geçer.",
+    "sifre": "Kan-beyin bariyeri = beynin seçici güvenlik kapısı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), beyin damarları ve BOS bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 8,
+   "id": "nE-502",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    292.7,
+    561.0,
+    425.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     329.4,
+     327.4,
+     341.2
+    ],
+    "B": [
+     316.2,
+     346.7,
+     327.4,
+     358.5
+    ],
+    "C": [
+     316.2,
+     363.9,
+     327.4,
+     375.7
+    ],
+    "D": [
+     316.2,
+     381.2,
+     327.4,
+     393.0
+    ],
+    "E": [
+     316.2,
+     398.4,
+     326.8,
+     410.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     327.4,
+     561.0,
+     345.7
+    ],
+    "B": [
+     314.2,
+     344.7,
+     561.0,
+     362.9
+    ],
+    "C": [
+     314.2,
+     361.9,
+     561.0,
+     380.2
+    ],
+    "D": [
+     314.2,
+     379.2,
+     561.0,
+     397.4
+    ],
+    "E": [
+     314.2,
+     396.4,
+     561.0,
+     425.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z0",
+   "konu": "Konilerin özellikleri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi retinadaki konilerin özelliklerinden biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Renkli görmeyi sağlamaları",
+    "Fovea'da yoğunlaşmaları",
+    "Loş ışıkta en duyarlı olmaları",
+    "Parlak ışıkta çalışmaları",
+    "Ayrıntıyı seçmeleri"
+   ],
+   "aciklama": {
+    "neden": "Koniler gündüz, renkli ve ayrıntılı görmeyi sağlar; çubuklar ise loş ışığa çok duyarlıdır ama renk ayırt etmez.",
+    "siklar": [
+     "Renkli görmeyi sağlamaları konilerin özelliğidir — farklı koni türleri farklı renklere duyarlıdır.",
+     "Fovea'da yoğunlaşmaları konilerin özelliğidir — en keskin görme buradadır.",
+     "Doğru — loş ışıkta en duyarlı fotoreseptörler çubuklardır.",
+     "Parlak ışıkta çalışmaları konilerin özelliğidir — gündüz görmesi konilerle olur.",
+     "Ayrıntıyı seçmeleri konilerin özelliğidir — okuma gibi ince işlerde koniler kullanılır."
+    ],
+    "tuzak": "Çubuk ve koni görevleri ters çevrilerek ezberlenebilir; gece = çubuk, renk = koni.",
+    "sifre": "Koni = renk ve gündüz; çubuk = gece ve loş.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), göz bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 9,
+   "id": "nE-508",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    426.9,
+    561.0,
+    575.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     478.7,
+     327.4,
+     490.5
+    ],
+    "B": [
+     316.2,
+     495.9,
+     327.4,
+     507.7
+    ],
+    "C": [
+     316.2,
+     513.2,
+     327.4,
+     525.0
+    ],
+    "D": [
+     316.2,
+     530.4,
+     327.4,
+     542.2
+    ],
+    "E": [
+     316.2,
+     547.7,
+     326.8,
+     559.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     476.7,
+     561.0,
+     494.9
+    ],
+    "B": [
+     314.2,
+     493.9,
+     561.0,
+     512.2
+    ],
+    "C": [
+     314.2,
+     511.2,
+     561.0,
+     529.4
+    ],
+    "D": [
+     314.2,
+     528.4,
+     561.0,
+     546.7
+    ],
+    "E": [
+     314.2,
+     545.7,
+     561.0,
+     575.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z0",
+   "konu": "Denge: yarım daire kanalları",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Başın dönme hareketlerini algılayarak dengeye katkı veren iç kulak yapıları hangileridir?",
+   "siklar": [
+    "Yarım daire kanalları",
+    "Östaki borusu",
+    "Kulak zarı",
+    "Dış kulak yolu",
+    "Kokleadaki tüy hücreleri"
+   ],
+   "aciklama": {
+    "neden": "İç kulaktaki vestibüler sistemin parçası olan yarım daire kanallarında baş dönünce sıvı hareket eder ve tüy hücreleri bu hareketi beyne bildirir.",
+    "siklar": [
+     "Doğru — sıvı dolu bu kanallar başın dönüşünü algılar.",
+     "Östaki borusu yanlış — orta kulak basıncını dengeler, baş hareketini algılamaz.",
+     "Kulak zarı yanlış — ses dalgalarıyla titreşen zardır, dengeyle ilgili değildir.",
+     "Dış kulak yolu yanlış — sesi kulak zarına ileten kanaldır.",
+     "Kokleadaki tüy hücreleri yanlış — sesi algılar, başın dönüşünü algılamaz."
+    ],
+    "tuzak": "'Basınç dengesi' sağlayan Östaki borusu, beden dengesiyle karıştırılır.",
+    "sifre": "Yarım daire kanalları = içteki su terazisi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), vestibüler sistem konusu",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 10,
+   "id": "nF-509",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    576.2,
+    561.0,
+    696.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     613.7,
+     327.4,
+     625.5
+    ],
+    "B": [
+     316.2,
+     630.9,
+     327.4,
+     642.7
+    ],
+    "C": [
+     316.2,
+     648.2,
+     327.4,
+     660.0
+    ],
+    "D": [
+     316.2,
+     665.4,
+     327.4,
+     677.2
+    ],
+    "E": [
+     316.2,
+     681.9,
+     326.8,
+     693.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     611.7,
+     561.0,
+     629.9
+    ],
+    "B": [
+     314.2,
+     628.9,
+     561.0,
+     647.2
+    ],
+    "C": [
+     314.2,
+     646.2,
+     561.0,
+     664.4
+    ],
+    "D": [
+     314.2,
+     663.4,
+     561.0,
+     680.9
+    ],
+    "E": [
+     314.2,
+     679.9,
+     561.0,
+     696.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Broca alanı",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Hasarında konuşmanın kesik kesik ve zorlukla üretildiği dil alanı hangisidir?",
+   "siklar": [
+    "Wernicke alanı",
+    "Angular girus",
+    "Hipokampus",
+    "Görme korteksi",
+    "Broca alanı"
+   ],
+   "aciklama": {
+    "neden": "Sol frontal lobdaki Broca alanı konuşmanın üretimiyle ilişkilidir; hasarında kişi ne söylemek istediğini bilir ama sözcükleri zorlukla ve kesik kesik çıkarır.",
+    "siklar": [
+     "Wernicke alanı yanlış — hasarında konuşma akıcıdır ama anlamı bozuktur.",
+     "Angular girus yanlış — daha çok okuma-yazma ve sembol işleme ile ilişkilidir.",
+     "Hipokampus yanlış — yeni anıların oluşumuyla ilgilidir, konuşma üretimiyle değil.",
+     "Görme korteksi yanlış — görsel bilginin işlendiği oksipital alandır.",
+     "Doğru — Broca alanı konuşma üretimiyle ilgilidir; hasarında akıcı olmayan konuşma görülür."
+    ],
+    "tuzak": "Broca ve Wernicke karıştırılır: Broca üretim, Wernicke anlama.",
+    "sifre": "Broca = Boğazda kalan söz (üretim).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), dil bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 11,
+   "id": "nF-514",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    185.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     89.4,
+     56.6,
+     101.2
+    ],
+    "B": [
+     45.4,
+     106.7,
+     56.6,
+     118.5
+    ],
+    "C": [
+     45.4,
+     123.9,
+     56.6,
+     135.7
+    ],
+    "D": [
+     45.4,
+     141.2,
+     56.6,
+     153.0
+    ],
+    "E": [
+     45.4,
+     158.4,
+     56.0,
+     170.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     87.4,
+     284.7,
+     105.7
+    ],
+    "B": [
+     43.4,
+     104.7,
+     284.7,
+     122.9
+    ],
+    "C": [
+     43.4,
+     121.9,
+     284.7,
+     140.2
+    ],
+    "D": [
+     43.4,
+     139.2,
+     284.7,
+     157.4
+    ],
+    "E": [
+     43.4,
+     156.4,
+     284.7,
+     185.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Dikkatsizlik körlüğü",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Sağlıklı kişilerin dikkati başka işe odaklıyken göz önündeki beklenmedik nesneyi fark etmemesine ne ad verilir?",
+   "siklar": [
+    "Kör görme (blindsight)",
+    "Dikkatsizlik körlüğü",
+    "Prosopagnozi",
+    "Gece körlüğü",
+    "Renk körlüğü"
+   ],
+   "aciklama": {
+    "neden": "Dikkat sınırlı bir kaynaktır; bir göreve yoğunlaşan kişi, gözünün önünden geçen goril kostümlü biri gibi beklenmedik bir uyaranı hiç fark etmeyebilir.",
+    "siklar": [
+     "Kör görme yanlış — görme korteksi hasarlı kişinin bilinçsizce görsel bilgiye tepki vermesidir.",
+     "Doğru — dikkat başka yerdeyken beklenmedik uyaranın fark edilmemesidir.",
+     "Prosopagnozi yanlış — yüzleri tanıyamama durumudur.",
+     "Gece körlüğü yanlış — loş ışıkta görme güçlüğüdür, dikkatle ilgili değildir.",
+     "Renk körlüğü yanlış — bazı renkleri ayırt edememeye bağlı bir görme farkıdır."
+    ],
+    "tuzak": "Gözün gördüğü her şeyin bilince ulaştığı sanılır; bilinçli algı büyük ölçüde dikkate bağlıdır.",
+    "sifre": "Görmek için bakmak yetmez, dikkat gerekir.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), dikkat bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 12,
+   "id": "nG-503",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    186.9,
+    284.7,
+    335.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     238.7,
+     56.6,
+     250.5
+    ],
+    "B": [
+     45.4,
+     255.9,
+     56.6,
+     267.7
+    ],
+    "C": [
+     45.4,
+     273.2,
+     56.6,
+     285.0
+    ],
+    "D": [
+     45.4,
+     290.4,
+     56.6,
+     302.2
+    ],
+    "E": [
+     45.4,
+     307.7,
+     56.0,
+     319.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     236.7,
+     284.7,
+     254.9
+    ],
+    "B": [
+     43.4,
+     253.9,
+     284.7,
+     272.2
+    ],
+    "C": [
+     43.4,
+     271.2,
+     284.7,
+     289.4
+    ],
+    "D": [
+     43.4,
+     288.4,
+     284.7,
+     306.7
+    ],
+    "E": [
+     43.4,
+     305.7,
+     284.7,
+     335.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z0",
+   "konu": "Sönme",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Koşullu uyaran artık kötü bir sonuçla eşleşmediğinde korku tepkisinin giderek azalmasına ne ad verilir?",
+   "siklar": [
+    "Pekiştirme",
+    "Genelleme",
+    "Ayırt etme",
+    "Sönme",
+    "Duyarlılaşma"
+   ],
+   "aciklama": {
+    "neden": "Sönmede eski öğrenme silinmez; üzerine yeni bir 'artık güvenli' öğrenmesi eklenir. Bu yüzden korku zamanla kendiliğinden geri gelebilir; maruz bırakma terapileri bu ilkeye dayanır.",
+    "siklar": [
+     "Pekiştirme yanlış — bir davranışın sıklığını artıran sonuçtur.",
+     "Genelleme yanlış — benzer uyaranlara da aynı tepkinin verilmesidir.",
+     "Ayırt etme yanlış — benzer uyaranlara farklı tepki vermeyi öğrenmektir.",
+     "Doğru — sönme, eşleşme kesilince koşullu tepkinin zamanla zayıflamasıdır.",
+     "Duyarlılaşma yanlış — tepkinin artmasıdır, azalması değil."
+    ],
+    "tuzak": "Sönme unutma sanılır; oysa eski iz kalır, yeni bir ketleyici öğrenme eklenir.",
+    "sifre": "Sönme = silgi değil, üstüne yeni not.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), öğrenme ve bellek bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 13,
+   "id": "nG-510",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    336.2,
+    284.7,
+    484.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     387.9,
+     56.6,
+     399.7
+    ],
+    "B": [
+     45.4,
+     405.2,
+     56.6,
+     417.0
+    ],
+    "C": [
+     45.4,
+     422.4,
+     56.6,
+     434.2
+    ],
+    "D": [
+     45.4,
+     439.7,
+     56.6,
+     451.5
+    ],
+    "E": [
+     45.4,
+     456.9,
+     56.0,
+     468.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     385.9,
+     284.7,
+     404.2
+    ],
+    "B": [
+     43.4,
+     403.2,
+     284.7,
+     421.4
+    ],
+    "C": [
+     43.4,
+     420.4,
+     284.7,
+     438.7
+    ],
+    "D": [
+     43.4,
+     437.7,
+     284.7,
+     455.9
+    ],
+    "E": [
+     43.4,
+     454.9,
+     284.7,
+     484.4
+    ]
+   },
+   "dogru": "E",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z0",
+   "konu": "Hipotalamus-hipofiz bağlantısı",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Hipofiz bezini denetleyerek sinir sistemi ile hormon sistemini birbirine bağlayan yapı hangisidir?",
+   "siklar": [
+    "Bazal ganglionlar",
+    "Talamus",
+    "Hipokampus",
+    "Beyincik",
+    "Hipotalamus"
+   ],
+   "aciklama": {
+    "neden": "Hipotalamus, hipofize salgıladığı hormonlarla ve sinir bağlantılarıyla onu yönetir; böylece beyin vücudun hormon dengesini denetler.",
+    "siklar": [
+     "Bazal ganglionlar yanlış — hareket seçimi ve alışkanlıklarla ilgilidir.",
+     "Talamus yanlış — duyusal bilgiyi kortekse ileten aktarım merkezidir.",
+     "Hipokampus yanlış — yeni anıların oluşumuyla ilgilidir.",
+     "Beyincik yanlış — hareket koordinasyonuyla ilgilidir.",
+     "Doğru — hipotalamus hipofizi denetleyerek hormon salgısını yönetir."
+    ],
+    "tuzak": "Adları benzediği için talamus ile hipotalamus karıştırılır; hipotalamus talamusun altında yer alır.",
+    "sifre": "Hipotalamus = hormon orkestrasının şefi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), hipotalamus bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 14,
+   "id": "nH-511",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    485.4,
+    284.7,
+    619.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     522.9,
+     56.6,
+     534.7
+    ],
+    "B": [
+     45.4,
+     540.2,
+     56.6,
+     552.0
+    ],
+    "C": [
+     45.4,
+     557.4,
+     56.6,
+     569.2
+    ],
+    "D": [
+     45.4,
+     574.7,
+     56.6,
+     586.5
+    ],
+    "E": [
+     45.4,
+     591.2,
+     56.0,
+     603.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     520.9,
+     284.7,
+     539.2
+    ],
+    "B": [
+     43.4,
+     538.2,
+     284.7,
+     556.4
+    ],
+    "C": [
+     43.4,
+     555.4,
+     284.7,
+     573.7
+    ],
+    "D": [
+     43.4,
+     572.7,
+     284.7,
+     590.2
+    ],
+    "E": [
+     43.4,
+     589.2,
+     284.7,
+     619.4
+    ]
+   },
+   "dogru": "C",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z0",
+   "konu": "Nöral tüpün oluşturduğu yapılar",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Embriyodaki nöral tüp ileride hangi yapıları oluşturur?",
+   "siklar": [
+    "Kalp ve damarlar",
+    "Kas ve iskelet",
+    "Beyin ve omurilik",
+    "Akciğer ve solunum yolu",
+    "Sindirim kanalı"
+   ],
+   "aciklama": {
+    "neden": "Embriyonun dış tabakasından oluşan nöral tüp merkezî sinir sisteminin öncüsüdür; ön ucu genişleyerek beyni, arka kısmı ise omuriliği oluşturur.",
+    "siklar": [
+     "Kalp ve damarlar yanlış — bunlar mezodermden gelişir, nöral tüpten değil.",
+     "Kas ve iskelet yanlış — bunlar mezodermden gelişir.",
+     "Doğru — nöral tüpün ön ucu beyni, geri kalanı omuriliği oluşturur.",
+     "Akciğer ve solunum yolu yanlış — bunlar endodermden gelişir.",
+     "Sindirim kanalı yanlış — bu da endodermden gelişir."
+    ],
+    "tuzak": "Nöral tüpün bütün sinir sistemini oluşturduğu sanılır; çevresel sinirlerin bir kısmı nöral krestten gelir.",
+    "sifre": "Nöral tüp = beyin + omurilik taslağı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), erken beyin gelişimi bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 15,
+   "id": "nH-512",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    620.4,
+    284.7,
+    770.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     657.2,
+     56.6,
+     669.0
+    ],
+    "B": [
+     45.4,
+     674.4,
+     56.6,
+     686.2
+    ],
+    "C": [
+     45.4,
+     706.7,
+     56.6,
+     718.5
+    ],
+    "D": [
+     45.4,
+     723.9,
+     56.6,
+     735.7
+    ],
+    "E": [
+     45.4,
+     755.4,
+     56.0,
+     767.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     655.2,
+     284.7,
+     673.4
+    ],
+    "B": [
+     43.4,
+     672.4,
+     284.7,
+     705.7
+    ],
+    "C": [
+     43.4,
+     704.7,
+     284.7,
+     722.9
+    ],
+    "D": [
+     43.4,
+     721.9,
+     284.7,
+     754.4
+    ],
+    "E": [
+     43.4,
+     753.4,
+     284.7,
+     770.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z0",
+   "konu": "Nöroplastisite örnekleri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi nöroplastisitenin bir örneği <b><u>değildir</u></b>?",
+   "siklar": [
+    "Diz refleksinin doğuştan var olması",
+    "İnmeden sonra komşu alanların işlev üstlenmesi",
+    "Müzisyende parmak temsil alanının büyümesi",
+    "Körlerde görme korteksinin dokunmayla etkinleşmesi",
+    "Yeni beceri öğrenince sinapsların güçlenmesi"
+   ],
+   "aciklama": {
+    "neden": "Nöroplastisite, deneyim, öğrenme ya da hasar sonrasında beynin yeniden düzenlenmesidir; diz refleksi ise deneyim gerektirmeyen, doğuştan kurulu bir devredir.",
+    "siklar": [
+     "Doğru — doğuştan gelen bir refleks deneyimle oluşan bir değişim değildir.",
+     "İnme sonrası işlev üstlenme yanlış — hasar sonrası yeniden düzenlenme plastisite örneğidir.",
+     "Parmak temsil alanının büyümesi yanlış — yoğun pratiğin korteks haritasını değiştirmesi plastisitedir.",
+     "Görme korteksinin dokunmayla etkinleşmesi yanlış — körlerde bu alanın yeni işlev kazanması plastisitedir.",
+     "Sinapsların güçlenmesi yanlış — öğrenmeyle sinapsların güçlenmesi plastisitenin temelidir."
+    ],
+    "tuzak": "Refleksler beynin işi olduğu için plastisite sanılabilir; plastisite deneyimle ortaya çıkan değişimdir.",
+    "sifre": "Plastisite = deneyimle değişim; doğuştan sabit refleks değil.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), gelişim ve plastisite bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 16,
+   "id": "nI-507",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    171.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     75.2,
+     327.4,
+     87.0
+    ],
+    "B": [
+     316.2,
+     92.4,
+     327.4,
+     104.2
+    ],
+    "C": [
+     316.2,
+     109.7,
+     327.4,
+     121.5
+    ],
+    "D": [
+     316.2,
+     126.2,
+     327.4,
+     138.0
+    ],
+    "E": [
+     316.2,
+     143.4,
+     326.8,
+     155.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     73.2,
+     561.0,
+     91.4
+    ],
+    "B": [
+     314.2,
+     90.4,
+     561.0,
+     108.7
+    ],
+    "C": [
+     314.2,
+     107.7,
+     561.0,
+     125.2
+    ],
+    "D": [
+     314.2,
+     124.2,
+     561.0,
+     142.4
+    ],
+    "E": [
+     314.2,
+     141.4,
+     561.0,
+     171.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z0",
+   "konu": "Sempatik sinir sistemi",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Savaş ya da kaç tepkisini yöneten otonom sinir sistemi bölümü hangisidir?",
+   "siklar": [
+    "Parasempatik sistem",
+    "Enterik sistem",
+    "Somatik sistem",
+    "Sempatik sistem",
+    "Merkezî sinir sistemi"
+   ],
+   "aciklama": {
+    "neden": "Otonom sinir sisteminin sempatik kolu tehlike anında kalbi hızlandırır, bronşları genişletir ve böbrek üstü bezinden adrenalin salınımını uyarır.",
+    "siklar": [
+     "Parasempatik sistem yanlış — 'dinlen ve sindir' durumunu yönetir, vücudu sakinleştirir.",
+     "Enterik sistem yanlış — bağırsak duvarındaki sindirim ağıdır.",
+     "Somatik sistem yanlış — iskelet kaslarının istemli hareketini yönetir.",
+     "Doğru — sempatik sistem vücudu harekete ve tehlikeye hazırlar.",
+     "Merkezî sinir sistemi yanlış — beyin ve omuriliktir, otonom sistemin bir bölümü değildir."
+    ],
+    "tuzak": "Sempatik ve parasempatik adları benzer; sempatik 'gaz pedalı', parasempatik 'fren' olarak düşünülebilir.",
+    "sifre": "Sempatik = gaz, parasempatik = fren.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), otonom sinir sistemi bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 17,
+   "id": "nI-516",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    172.7,
+    561.0,
+    305.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     209.4,
+     327.4,
+     221.2
+    ],
+    "B": [
+     316.2,
+     226.7,
+     327.4,
+     238.5
+    ],
+    "C": [
+     316.2,
+     243.9,
+     327.4,
+     255.7
+    ],
+    "D": [
+     316.2,
+     261.2,
+     327.4,
+     273.0
+    ],
+    "E": [
+     316.2,
+     278.4,
+     326.8,
+     290.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     207.4,
+     561.0,
+     225.7
+    ],
+    "B": [
+     314.2,
+     224.7,
+     561.0,
+     242.9
+    ],
+    "C": [
+     314.2,
+     241.9,
+     561.0,
+     260.2
+    ],
+    "D": [
+     314.2,
+     259.2,
+     561.0,
+     277.4
+    ],
+    "E": [
+     314.2,
+     276.4,
+     561.0,
+     305.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z0",
+   "konu": "Hipertiroidi belirtileri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Tiroid hormonu fazlalığında (hipertiroidi) aşağıdakilerden hangisi <b><u>beklenmez</u></b>?",
+   "siklar": [
+    "Sürekli üşüme hissi",
+    "Çarpıntı",
+    "Kilo kaybı",
+    "Sıcağa dayanıksızlık",
+    "Huzursuzluk ve sinirlilik"
+   ],
+   "aciklama": {
+    "neden": "Tiroid hormonu fazlalığında metabolizma hızlanır: kalp hızlanır, kilo kaybedilir, sıcak rahatsız eder; üşüme ise hormon eksikliğinin belirtisidir.",
+    "siklar": [
+     "Doğru — üşüme hormon eksikliğinde (hipotiroidi) görülür, fazlalıkta değil.",
+     "Çarpıntı beklenir — tiroid hormonu fazlası kalbi hızlandırır.",
+     "Kilo kaybı beklenir — metabolizma hızlandığı için enerji fazla harcanır.",
+     "Sıcağa dayanıksızlık beklenir — artan metabolizma vücut ısısını yükseltir.",
+     "Huzursuzluk ve sinirlilik beklenir — hormon fazlası sinir sistemini uyarır."
+    ],
+    "tuzak": "Hipertiroidi ile hipotiroidi belirtileri birbirinin tersidir; adlar karıştırılınca belirtiler de karışır.",
+    "sifre": "Hiper = hızlı ve sıcak; hipo = yavaş ve üşümüş.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), hormonlar konusu",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 18,
+   "id": "nJ-508",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    306.9,
+    561.0,
+    455.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     358.7,
+     327.4,
+     370.5
+    ],
+    "B": [
+     316.2,
+     375.9,
+     327.4,
+     387.7
+    ],
+    "C": [
+     316.2,
+     393.2,
+     327.4,
+     405.0
+    ],
+    "D": [
+     316.2,
+     410.4,
+     327.4,
+     422.2
+    ],
+    "E": [
+     316.2,
+     427.7,
+     326.8,
+     439.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     356.7,
+     561.0,
+     374.9
+    ],
+    "B": [
+     314.2,
+     373.9,
+     561.0,
+     392.2
+    ],
+    "C": [
+     314.2,
+     391.2,
+     561.0,
+     409.4
+    ],
+    "D": [
+     314.2,
+     408.4,
+     561.0,
+     426.7
+    ],
+    "E": [
+     314.2,
+     425.7,
+     561.0,
+     455.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "Klinik Nöroloji ve Nöropsikiyatri",
+   "ders_kod": "z0",
+   "konu": "DEHB belirtileri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi dikkat eksikliği ve hiperaktivite bozukluğunun temel belirtilerinden biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Dikkati sürdürmede güçlük",
+    "Halüsinasyon görme",
+    "Aşırı hareketlilik",
+    "Dürtüsel davranma",
+    "Sırasını beklemekte zorlanma"
+   ],
+   "aciklama": {
+    "neden": "DEHB'nin temel belirtileri dikkatsizlik, aşırı hareketlilik ve dürtüselliktir; halüsinasyon ise gerçeklikle bağın bozulduğu psikotik durumlarda görülür.",
+    "siklar": [
+     "Dikkati sürdürmede güçlük yanlış — DEHB'nin temel belirtilerindendir.",
+     "Doğru — halüsinasyon DEHB'nin belirtisi değildir; psikotik bozukluklarda görülür.",
+     "Aşırı hareketlilik yanlış — DEHB'nin hiperaktivite boyutudur.",
+     "Dürtüsel davranma yanlış — DEHB'nin temel belirtilerindendir.",
+     "Sırasını beklemekte zorlanma yanlış — dürtüselliğin tipik bir görünümüdür."
+    ],
+    "tuzak": "Sırasını beklemekte zorlanma basit bir davranış gibi görünür; aslında dürtüselliğin tipik örneğidir.",
+    "sifre": "DEHB üçlüsü: dikkatsiz, hareketli, dürtüsel.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), dikkat konusu",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 19,
+   "id": "nK-510",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    456.2,
+    561.0,
+    590.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     493.7,
+     327.4,
+     505.5
+    ],
+    "B": [
+     316.2,
+     510.9,
+     327.4,
+     522.7
+    ],
+    "C": [
+     316.2,
+     528.2,
+     327.4,
+     540.0
+    ],
+    "D": [
+     316.2,
+     545.4,
+     327.4,
+     557.2
+    ],
+    "E": [
+     316.2,
+     561.9,
+     326.8,
+     573.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     491.7,
+     561.0,
+     509.9
+    ],
+    "B": [
+     314.2,
+     508.9,
+     561.0,
+     527.2
+    ],
+    "C": [
+     314.2,
+     526.2,
+     561.0,
+     544.4
+    ],
+    "D": [
+     314.2,
+     543.4,
+     561.0,
+     560.9
+    ],
+    "E": [
+     314.2,
+     559.9,
+     561.0,
+     590.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörogörüntüleme ve Yöntemler",
+   "ders_kod": "z0",
+   "konu": "Korelasyon ve nedensellik",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "fMRI'da bir bölgenin görev sırasında etkinleşmesi tek başına neyi gösterir?",
+   "siklar": [
+    "Bölgenin görev için zorunlu olduğunu",
+    "Görevin nedeninin bölge olduğunu",
+    "Hasarında görevin bozulacağını",
+    "Diğer bölgelerin katılmadığını",
+    "Bölgenin görevle ilişkili olduğunu"
+   ],
+   "aciklama": {
+    "neden": "Görüntüleme yöntemleri bir bölgenin görev sırasında etkin olduğunu, yani görevle ilişkili olduğunu gösterir. Bölgenin görev için gerekli olup olmadığını anlamak için o bölgeyi bozan lezyon ya da TMS çalışmaları gerekir.",
+    "siklar": [
+     "Bölgenin görev için zorunlu olduğunu yanlış — bunu göstermek için lezyon ya da TMS gerekir.",
+     "Görevin nedeninin bölge olduğunu yanlış — ilişki tek başına nedensellik kanıtı değildir.",
+     "Hasarında görevin bozulacağını yanlış — bu, ancak lezyon çalışmalarıyla sınanabilir.",
+     "Diğer bölgelerin katılmadığını yanlış — görevlere genellikle geniş ağlar katılır.",
+     "Doğru — etkinleşme bölge ile görev arasında bir ilişki (korelasyon) olduğunu gösterir."
+    ],
+    "tuzak": "'Yanıyorsa sorumludur' düşüncesi; korelasyon nedensellik demek değildir.",
+    "sifre": "Görüntüleme 'birlikte', lezyon 'gerekli' der.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), yöntemler bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 20,
+   "id": "nL-507",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    591.2,
+    561.0,
+    711.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     627.9,
+     327.4,
+     639.7
+    ],
+    "B": [
+     316.2,
+     645.2,
+     327.4,
+     657.0
+    ],
+    "C": [
+     316.2,
+     662.4,
+     327.4,
+     674.2
+    ],
+    "D": [
+     316.2,
+     679.7,
+     327.4,
+     691.5
+    ],
+    "E": [
+     316.2,
+     696.9,
+     326.8,
+     708.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     625.9,
+     561.0,
+     644.2
+    ],
+    "B": [
+     314.2,
+     643.2,
+     561.0,
+     661.4
+    ],
+    "C": [
+     314.2,
+     660.4,
+     561.0,
+     678.7
+    ],
+    "D": [
+     314.2,
+     677.7,
+     561.0,
+     695.9
+    ],
+    "E": [
+     314.2,
+     694.9,
+     561.0,
+     711.7
+    ]
+   },
+   "dogru": "C",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Zebra balığı modeli",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi zebra balığını model organizma yapan özelliklerden biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Saydam embriyosu",
+    "Hızlı gelişmesi",
+    "Akciğerle soluması",
+    "Omurgalı olması",
+    "Çok yumurta bırakması"
+   ],
+   "aciklama": {
+    "neden": "Zebra balığı omurgalıdır, hızlı gelişir, çok yumurta bırakır ve embriyosu saydamdır; böylece gelişen beyin canlı olarak izlenebilir. Balık olduğu için solungaçla soluk alır.",
+    "siklar": [
+     "Saydam embriyosu yanlış — gelişen beynin canlı izlenmesini sağlayan bir avantajdır.",
+     "Hızlı gelişmesi yanlış — birkaç günde sinir sistemi oluştuğu için gerçek bir avantajdır.",
+     "Doğru — zebra balığı solungaçla soluk alır; bu özellik onun bir avantajı değildir.",
+     "Omurgalı olması yanlış — beyni insanınkiyle temel planı paylaştığı için avantajdır.",
+     "Çok yumurta bırakması yanlış — çok sayıda deney hayvanı sağladığı için avantajdır."
+    ],
+    "tuzak": "Avantajlar listesinde 'omurgalı olması' fazla görünebilir; aslında insanla ortak beyin planı için önemlidir.",
+    "sifre": "Zebra balığı = saydam pencere; içinden beyin görünür.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), model organizmalar konusu",
+   "tekrar": null,
+   "derin": null
+  }
+ ]
+}
