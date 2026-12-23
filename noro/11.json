@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 11,
+ "tarih": "2026-12-23",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    13
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    3
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    4,
+    5
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    6,
+    15
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    7,
+    16
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    8,
+    17
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    9,
+    18
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    11,
+    19
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    12,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Görsel: Prekuneus",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nV-141"
+  },
+  {
+   "no": 2,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Ranvier boğumları",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nC-508"
+  },
+  {
+   "no": 3,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Dopaminin işlevleri",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nD-501"
+  },
+  {
+   "no": 4,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Kokleadaki tüy hücreleri",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nE-505"
+  },
+  {
+   "no": 5,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Endorfinler",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nE-513"
+  },
+  {
+   "no": 6,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Çalışma belleği ve prefrontal korteks",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nF-506"
+  },
+  {
+   "no": 7,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Korkunun bedensel belirtileri",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nG-522"
+  },
+  {
+   "no": 8,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Sinaptik budama",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nH-503"
+  },
+  {
+   "no": 9,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Kronik stres ve hipokampus",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nI-519"
+  },
+  {
+   "no": 10,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Epilepsinin temeli",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nJ-503"
+  },
+  {
+   "no": 11,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "TMS ve sanal lezyon",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nK-505"
+  },
+  {
+   "no": 12,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Homolog yapılar",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nL-512"
+  },
+  {
+   "no": 13,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Görsel: cam beyinde striatum",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nV-193"
+  },
+  {
+   "no": 14,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Glutamat-glutamin döngüsü",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nB-018"
+  },
+  {
+   "no": 15,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Görsel: Arka singulat korteks",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nV-145"
+  },
+  {
+   "no": 16,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Beyin içi kendi kendine uyarım",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nG-002"
+  },
+  {
+   "no": 17,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Zenginleştirilmiş çevre ve kortikal yapı",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nH-017"
+  },
+  {
+   "no": 18,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Görsel: Hipotalamus",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nV-062"
+  },
+  {
+   "no": 19,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: fMRI motor haritası (el)",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nV-180"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Beynin enerji maliyeti ve nöron sayısı",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nL-018"
+  }
+ ]
+}
