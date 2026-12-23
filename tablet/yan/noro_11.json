@@ -651,7 +651,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), ağrı konusu",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Endorfinler'dir: Vücudun kendi ürettiği bu opioid peptitler, beyin ve omurilikteki opioid reseptörlerine bağlanarak ağrı sinyalinin iletimini baskılar.\n\n### Neden böyle?\n\"Endorfin\" adı \"endojen morfin\" ifadesinden türetilmiştir. β-endorfin, hipofiz ve hipotalamustaki arkuat çekirdekte POMC (proopiomelanokortin, ACTH ile ortak öncül molekül) adlı büyük bir öncül proteinin parçalanmasıyla üretilir. Enkefalinler ve dinorfinler de aynı endojen opioid ailesinin üyeleridir. Bu peptitler başta μ (mü) olmak üzere δ ve κ opioid reseptörlerine bağlanır. Söz konusu reseptörler Gi/o proteinine bağlıdır (hücre içi sinyali baskılayan G proteinleri). Etkinleştiklerinde adenilil siklazı ketler, potasyum kanallarını açar ve voltaja duyarlı kalsiyum kanallarını kapatır. Sonuçta nöron hiperpolarize olur (zar potansiyeli daha negatif hâle gelir) ve sinaptik salınım azalır.\n\nOmuriliğin dorsal boynuzunda bu mekanizma, nosiseptif (ağrı algılayan) liflerden P maddesi ve glutamat salınımını azaltır. Etkinin ikinci ayağı inen ağrı denetim sistemidir. Opioidler periakuaduktal gri maddede (PAG) GABA'erjik internöronları ketler. Bu \"ketlemenin ketlenmesi\" (disinhibisyon), rostral ventromedial medulla üzerinden omuriliğe uzanan inen yolları serbest bırakır ve ağrı girdisi daha giriş kapısında bastırılır. Yoğun egzersiz, akut stres ve beklenti bu sistemi devreye sokabilir. Opioid antagonisti nalokson bu etkileri büyük ölçüde geri çevirir.\n\n### Çeldiriciler neden yanlış?\n- **Histaminler:** Mast hücrelerinden salınır. Damar geçirgenliğini artırır, kaşıntıya yol açar ve nosiseptörleri duyarlılaştırır; ağrıyı hafifletmez, aksine destekler.\n- **Prostaglandinler:** Siklooksijenaz (COX) yoluyla üretilir. PGE2 nosiseptörlerin eşiğini düşürerek hiperaljeziye (ağrıya aşırı duyarlılık) neden olur. Steroid olmayan antienflamatuvar ilaçlar (NSAİİ) tam da bu sentezi engelleyerek ağrıyı azaltır.\n- **Sitokinler:** IL-1β ve TNF-α gibi proinflamatuvar sitokinler periferik ve merkezi duyarlılaşmayı artırır. Bazı antiinflamatuvar sitokinler dolaylı yoldan yatıştırıcı etki gösterse de sitokinler temel endojen analjezik değildir.\n- **Androjenler:** Testosteron gibi steroid cinsiyet hormonlarıdır. Ağrı duyarlılığındaki cinsiyet farklarını modüle edebilirler, ancak doğrudan ağrı kesici işlev görmezler.\n\n### Araştırmalardan\nPert ve Snyder, radyoaktif işaretli nalokson kullanarak sinir dokusunda özgül opioid bağlanma bölgelerini gösterdi [1]. Bu bulgu, beynin kendi \"anahtarını\" üretiyor olabileceği sorusunu doğurdu. Hughes ve arkadaşları, domuz beyninden opioid agonisti etkisi taşıyan iki pentapeptidi (met- ve leu-enkefalin) yalıttı [2]. Levine, Gordon ve Fields ise diş çekimi sonrası plasebo analjezisinin nalokson ile ortadan kalktığını göstererek beklentiye bağlı ağrı azalmasında endojen opioidlerin rolünü ortaya koydu [3].\n\n### Akılda kalsın\nEndorfin, beynin cebinde taşıdığı \"iç morfin\"dir. Histamin ve prostaglandin ise yangın alarmını çalan zillerdir; biri sesi kısar, öbürleri açar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Pert ve Snyder",
+      "yil": 1973,
+      "baslik": "Opiate Receptor: Demonstration in Nervous Tissue",
+      "dergi": "Science",
+      "doi": "10.1126/science.179.4077.1011",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Hughes ve ark.",
+      "yil": 1975,
+      "baslik": "Identification of two related pentapeptides from the brain with potent opiate agonist activity",
+      "dergi": "Nature",
+      "doi": "10.1038/258577a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Levine ve ark.",
+      "yil": 1978,
+      "baslik": "THE MECHANISM OF PLACEBO ANALGESIA",
+      "dergi": "The Lancet",
+      "doi": "10.1016/s0140-6736(78)92762-9",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-23",
+    "token": [
+     1104,
+     2467
+    ]
+   }
   },
   {
    "no": 6,
