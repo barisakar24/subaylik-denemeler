@@ -1527,7 +1527,44 @@
    },
    "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), yöntemler bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık TMS'dir; sayılan yöntemler içinde yalnız TMS, sağlıklı bir beyinde korteks bölgesinin işleyişine dışarıdan ve geçici olarak müdahale eder. Diğer yöntemler yalnız ölçüm yapar.\n\n### Neden böyle?\nTMS (transkraniyal manyetik uyarım), Faraday'ın elektromanyetik indüksiyon ilkesine dayanır. Kafa derisine yakın tutulan bir bobinden çok kısa süreli, güçlü bir akım geçirilir. Bu akımın oluşturduğu değişken manyetik alan kafatasından engelsiz geçer ve alttaki kortekste ikincil bir elektrik akımı indükler. Sonuçta nöronlar depolarize olur (zar potansiyeli eşiğe yaklaşır ya da eşiği aşar). Motor korteks uyarıldığında karşı eldeki kas seğirmesi, yani motor uyarılmış potansiyel, bunun en somut kanıtıdır.\n\nBilişsel sinirbilim açısından asıl önemli olan sanal lezyon (virtual lesion) mantığıdır. Uyarım, bölgedeki düzenli nöral etkinliğe gürültü ekleyerek o bölgenin işlemesini milisaniyeler ile dakikalar arasında bozar. Bölge bozulduğunda görev performansı düşüyorsa, o bölge görev için nedensel olarak gereklidir. Bu nedenle TMS, fMRI gibi korelasyonel yöntemlerin bıraktığı boşluğu doldurur. Tek atımlı TMS zamanlama (kronometri) sorularını yanıtlamaya elverir. Tekrarlayıcı TMS (rTMS) ve teta-burst protokolleri ise uyarımın bittiği andan sonra da süren etkiler oluşturur.\n\nHasta lezyon çalışmalarıyla karşılaştırıldığında TMS'nin üstünlükleri belirgindir. Etki geri dönüşlüdür ve beynin yeniden yapılanması (plastisite) sonuçları karıştırmaz. Ayrıca aynı kişi kendi kontrolü olarak kullanılabilir. Sınırlılıkları da vardır: derin yapılara ulaşmak güçtür, uzamsal çözünürlük santimetre düzeyindedir ve etki bağlantılı ağlara da yayılabilir.\n\n### Çeldiriciler neden yanlış?\n- **MEG:** Nöronal akımların ürettiği çok zayıf manyetik alanları SQUID ya da OPM algılayıcılarla pasif olarak kaydeder. Manyetiktir ama müdahale etmez.\n- **fMRI:** BOLD sinyali (kanın oksijenlenme düzeyine bağlı sinyal) üzerinden etkinliğin dolaylı bir korelatını ölçer. Nedensellik kurmaz.\n- **EEG:** Kafa derisinden postsinaptik potansiyellerin toplamını kaydeder. Zamansal çözünürlüğü yüksektir ama tamamen gözlemseldir.\n- **PET:** Radyoaktif izleyicilerle metabolizmayı, kan akımını ya da reseptör bağlanmasını görüntüler. Bölgenin işleyişini bozmaz.\n\n### Araştırmalardan\nBarker ve arkadaşları, insan motor korteksinin kafatası dışından ağrısızca manyetik yolla uyarılabildiğini ilk kez göstererek modern TMS'nin doğuşunu sağladı [1]. Cohen ve arkadaşları, doğuştan görme engelli bireylerde oksipital kortekse uygulanan rTMS'nin Braille okumayı bozduğunu buldu. Bu sonuç, çapraz-modal plastisitenin işlevsel olarak gerekli olduğunu sanal lezyonla kanıtladı [2]. Pascual-Leone, Walsh ve Rothwell ise TMS'nin bilişsel sinirbilimdeki üç kullanımını sistemleştirdi: sanal lezyon, kronometri ve işlevsel bağlantısallık [3].\n\n### Akılda kalsın\nfMRI, EEG, MEG ve PET bir makineyi çalışırken dinleyen stetoskoplara benzer; TMS ise bir dişliye kısa süre parmak sokup makinenin durup durmadığına bakmaktır. Kısacası TMS dürter ve bakar, MEG dinler ve kaydeder.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Barker ve ark.",
+      "yil": 1985,
+      "baslik": "NON-INVASIVE MAGNETIC STIMULATION OF HUMAN MOTOR CORTEX",
+      "dergi": "The Lancet",
+      "doi": "10.1016/s0140-6736(85)92413-4",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Cohen ve ark.",
+      "yil": 1997,
+      "baslik": "Functional relevance of cross-modal plasticity in blind humans",
+      "dergi": "Nature",
+      "doi": "10.1038/38278",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Pascual-Leone ve ark.",
+      "yil": 2000,
+      "baslik": "Transcranial magnetic stimulation in cognitive neuroscience – virtual lesion, chronometry, and functional connectivity",
+      "dergi": "Current Opinion in Neurobiology",
+      "doi": "10.1016/s0959-4388(00)00081-7",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-23",
+    "token": [
+     1201,
+     2410
+    ]
+   }
   },
   {
    "no": 12,
