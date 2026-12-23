@@ -1024,7 +1024,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), gelişim ve plastisite bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Sinaptik budama'dır. Gelişim sırasında fazla üretilen ve az kullanılan sinapslar etkinliğe bağlı olarak ortadan kaldırılır; böylece devreler daha seçici ve verimli hâle gelir.\n\n### Neden böyle?\nİnsan beyni erken çocuklukta yetişkinlikte ihtiyaç duyacağından çok daha fazla sinaps kurar. Bu döneme sinaptogenez (yeni sinaps oluşumu) patlaması denir. Ardından sinaps yoğunluğu, bölgeye göre değişen bir takvimle azalır. Görsel korteks bu süreci erken tamamlar. Prefrontal korteksteki budama ise ergenlik boyunca, hatta yirmili yaşlara kadar sürer.\n\nSürecin mantığı Hebbiyen ilkeye dayanır (birlikte ateşlenen nöronlar arasındaki bağların güçlenmesi). Düzenli ve eşzamanlı etkinlik alan sinapslar pekişir. Zayıf ya da uyumsuz etkinlik gösteren sinapslar ise \"eleme için\" işaretlenir. İşaretleme işinde bağışıklık sistemine ait moleküller rol oynar. Klasik kompleman kaskadının (C1q ve C3 gibi proteinlerin oluşturduğu bir zincir) bileşenleri zayıf sinapsları etiketler. Mikroglia (beynin yerleşik bağışıklık hücreleri) da bu etiketli sinapsları fagositoz (hücre tarafından yutulma) yoluyla temizler.\n\nBu nedenle gelişimsel sinaps kaybı bir hasar belirtisi değildir. Tam tersine, sinyal-gürültü oranını artıran bir olgunlaşma adımıdır. Budamanın aşırı ya da yetersiz işlemesi ise nörogelişimsel bozukluklarla ilişkilendirilmektedir. Örneğin şizofreni için aşırı budama hipotezi bu çizgide yer alır.\n\n### Çeldiriciler neden yanlış?\n- **Uzun süreli güçlenme:** Yüksek frekanslı uyarım sonrası sinaptik iletimin kalıcı olarak artmasıdır. Bir öğrenme mekanizmasıdır; sinaps eleme süreci değildir.\n- **Nörogenez:** Yeni nöronların üretilmesidir. Ortadan kaldırmayı değil, oluşumu anlatır.\n- **Miyelinleşme:** Aksonların oligodendrositler tarafından miyelinle sarılmasıdır. İletim hızını artırır ve budamayla eş zamanlı ilerleyebilir, ancak sinaps kaybıyla ilgili değildir.\n- **Nöron göçü:** Yeni doğan nöronların radyal glia boyunca son konumlarına ilerlemesidir. Sinaps oluşumundan önceki bir evredir.\n\n### Araştırmalardan\nHuttenlocher, ölüm sonrası insan frontal korteks dokusunda sinaps yoğunluğunu saydı [1]. Yoğunluğun bebeklikte yetişkin düzeyini aştığını ve sonrasında belirgin biçimde düştüğünü gösterdi. Stevens ve arkadaşları, gelişen görsel sistemde C1q ve C3 eksikliği olan farelerde sinaps elemesinin aksadığını buldu [2]. Bu bulgu kompleman sisteminin budamadaki rolünü ortaya koydu. Schafer ve arkadaşları ise mikroglianın, daha az etkin olan sinaptik girdileri tercihli olarak yuttuğunu ve bu sürecin komplemana bağlı olduğunu gösterdi [3].\n\n### Akılda kalsın\nBeyin, bir bahçıvan gibi önce gür bir çalı yetiştirir, sonra güneş almayan dalları keser. Kesilen dallar kayıp değil, şekil vermenin bedelidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Huttenlocher",
+      "yil": 1979,
+      "baslik": "Synaptic density in human frontal cortex — Developmental changes and effects of aging",
+      "dergi": "Brain Research",
+      "doi": "10.1016/0006-8993(79)90349-4",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Stevens ve ark.",
+      "yil": 2007,
+      "baslik": "The Classical Complement Cascade Mediates CNS Synapse Elimination",
+      "dergi": "Cell",
+      "doi": "10.1016/j.cell.2007.10.036",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Schafer ve ark.",
+      "yil": 2012,
+      "baslik": "Microglia Sculpt Postnatal Neural Circuits in an Activity and Complement-Dependent Manner",
+      "dergi": "Neuron",
+      "doi": "10.1016/j.neuron.2012.03.026",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-23",
+    "token": [
+     1158,
+     2292
+    ]
+   }
   },
   {
    "no": 9,
@@ -1880,7 +1917,44 @@
    },
    "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), Böl. 9 ve 14; Kandel ve ark., 6. bs. (2021), Böl. 54",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **D**: arka singulat korteks (ASK), varsayılan mod ağının (DMN) merkez düğümüdür ve iç odaklı düşünce ile otobiyografik bellekle en güçlü biçimde ilişkilidir.\n\n### Neden böyle?\nArka singulat korteks, korpus kallozumun arka gövdesini ve spleniumunu saran medial kortekstir (Brodmann 23/31). Varsayılan mod ağı (DMN; dışa dönük bir görev yokken etkinleşen, birbirine bağlı beyin bölgeleri kümesi) içinde ASK, en çok bağlantı alan düğümlerden biridir. Medial prefrontal korteks, açısal girus, hipokampal oluşum ve prekuneusla yoğun bağlantıları sayesinde bu bölgeler arasında bir \"kavşak\" işlevi görür. Bu yüzden ASK, kişinin kendi geçmişini hatırlaması, geleceği zihninde canlandırması ve zihin gezinmesi (mind-wandering; dikkatin dış görevden iç düşüncelere kayması) sırasında belirgin biçimde etkinleşir.\n\nASK'nin bir başka özelliği, dikkat durumunu düzenlemesidir. Dışa dönük ve zorlayıcı bir göreve başlandığında ASK etkinliği düşer (görev kaynaklı deaktivasyon). Görev sona erdiğinde ya da dikkat dağıldığında etkinlik yeniden yükselir. Bu nedenle ASK'nin etkinlik düzeyi, dikkatin içe mi dışa mı dönük olduğunun ve bu ikisi arasındaki dengenin bir göstergesi olarak yorumlanır. Komşu retrosplenial korteks ise mekânsal yönelime ve bakış açısı dönüşümlerine katkı sağlar.\n\n### Çeldiriciler neden yanlış?\n- **Epizodik geri getirme imgelemesi, öz-referans; DMN arka merkezi:** Bu tanım daha çok **prekuneusa** uyar. Prekuneus da DMN'ye aittir ve ASK'ye komşudur; ancak sorunun vurguladığı \"merkez düğüm\" işlevi ASK'ye özgüdür.\n- **Çatışma/hata izleme, çaba değerlendirme, ağrının duygusal bileşeni:** Bu işlevler **dorsal ön singulat korteksle** ilişkilidir. Ön singulat dış görevde etkinleşir; ASK ise aynı koşulda çoğunlukla söner.\n- **Okuma, hesap ve çok kipli anlamsal birleştirme:** Bu tanım **açısal girusa** aittir. Açısal girus da DMN'nin bir parçasıdır ama medial yüzeyde değil, lateral parietalde yer alır.\n- **Değer temelli karar verme ve duygusal düzenleme (somatik belirteç):** Bu işlevler **ventromedial prefrontal korteksle** ilişkilidir (Damasio'nun somatik belirteç hipotezi).\n\n### Araştırmalardan\nRaichle ve arkadaşları, PET verilerinde bazı bölgelerin, özellikle ASK/prekuneus ve medial prefrontal korteksin, dinlenimde yüksek metabolizma gösterdiğini ve hedefe yönelik görevlerde tutarlı biçimde deaktive olduğunu gösterdi. Bu bulguya dayanarak \"beynin varsayılan modu\" kavramını önerdiler [1]. Greicius ve arkadaşları dinlenim fMRG'si ile ASK'yi tohum bölge olarak kullandı ve DMN bölgeleri arasında güçlü işlevsel bağlantı saptadı; ASK'nin ağın merkezindeki konumu bu çalışmayla belirginleşti [2]. Leech ve Sharp ise derlemelerinde ASK'nin iç ve dış dikkat dengesini ayarladığını öne sürdü ve bu bölgenin işlev bozukluğunu Alzheimer hastalığı başta olmak üzere çeşitli hastalıklarla ilişkilendirdi [3].\n\n### Akılda kalsın\nArka singulat, DMN'nin kalbidir: insan iç sesine daldığında yanar, dış göreve döndüğünde söner. Ön singulat ise tam tersine, dış dünyadaki çatışmaya bakan bir alarm ışığı gibidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Raichle ve ark.",
+      "yil": 2001,
+      "baslik": "A default mode of brain function",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.98.2.676",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Greicius ve ark.",
+      "yil": 2002,
+      "baslik": "Functional connectivity in the resting brain: A network analysis of the default mode hypothesis",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.0135058100",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Leech ve Sharp",
+      "yil": 2013,
+      "baslik": "The role of the posterior cingulate cortex in cognition and disease",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/awt162",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-23",
+    "token": [
+     1403,
+     2385
+    ]
+   }
   },
   {
    "no": 16,
