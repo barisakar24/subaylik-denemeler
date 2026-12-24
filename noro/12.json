@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 12,
+ "tarih": "2026-12-24",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    13
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2,
+    14
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    3,
+    15
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    4,
+    16
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    5
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    8,
+    17
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    9,
+    18
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    11,
+    19
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    12,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Görsel: V5/MT alanı",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nV-164"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Sinaps kavramı",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nB-507"
+  },
+  {
+   "no": 3,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Sinaptik toplama",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nC-515"
+  },
+  {
+   "no": 4,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Kafein ve adenozin",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nD-511"
+  },
+  {
+   "no": 5,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Beyincik hasarı belirtileri",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nE-522"
+  },
+  {
+   "no": 6,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Bildirimsel bellek örnekleri",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nF-503"
+  },
+  {
+   "no": 7,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Ödül sistemi ve dopamin",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nG-504"
+  },
+  {
+   "no": 8,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Plastisiteyi bozan etken",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nH-514"
+  },
+  {
+   "no": 9,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Hipofiz: ana bez",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nI-503"
+  },
+  {
+   "no": 10,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Depresyon ve serotonin",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nJ-506"
+  },
+  {
+   "no": 11,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: 3B yüzey rekonstrüksiyonu",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nV-177"
+  },
+  {
+   "no": 12,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "C. elegans konektomu",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nL-505"
+  },
+  {
+   "no": 13,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Görsel: cam beyinde medial temporal yapılar",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nV-194"
+  },
+  {
+   "no": 14,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Oligodendrosit ve Schwann hücresi farkları",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nB-002"
+  },
+  {
+   "no": 15,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Na+/K+ pompasının uzun vadeli rolü",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nC-015"
+  },
+  {
+   "no": 16,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Kokainin dopamin taşıyıcısı üzerinden etkisi",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nD-003"
+  },
+  {
+   "no": 17,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Kortikal göç ve içten dışa katmanlaşma",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nH-002"
+  },
+  {
+   "no": 18,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Görsel: Lokus seruleus",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nV-082"
+  },
+  {
+   "no": 19,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: fMRI renk anlamı",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nV-184"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Yakınsak evrim ile homoloji ayrımı",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nL-003"
+  }
+ ]
+}
