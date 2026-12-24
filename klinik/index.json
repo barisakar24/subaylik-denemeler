@@ -1,12 +1,17 @@
 {
  "surum": 1,
  "tur": "klinik",
- "son": 1,
+ "son": 2,
  "denemeler": [
   {
    "no": 1,
    "tarih": "2026-12-23",
    "yol": "klinik/1.json"
+  },
+  {
+   "no": 2,
+   "tarih": "2026-12-24",
+   "yol": "klinik/2.json"
   }
  ]
 }

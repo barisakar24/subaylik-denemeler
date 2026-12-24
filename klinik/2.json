@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 2,
+ "tarih": "2026-12-24",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    3,
+    9
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    4,
+    10
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    5,
+    11
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    12
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    13
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    15
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "vaka",
+   "konu": "DEHB – çocukta birleşik görünüm",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pA-002"
+  },
+  {
+   "no": 2,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "tedavi",
+   "konu": "Akut mani ilk basamak ilaçları",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pC-022"
+  },
+  {
+   "no": 3,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Majör depresyon – melankolik özellikler",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pD-001"
+  },
+  {
+   "no": 4,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Panik bozukluğunun ikinci ölçütü – bir aylık beklenti kaygısı",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pE-012"
+  },
+  {
+   "no": 5,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "OKB – bulaşma obsesyonu ve yıkama kompulsiyonu",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pF-001"
+  },
+  {
+   "no": 6,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "vaka",
+   "konu": "Anoreksiya nervoza – kısıtlayıcı tip",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pH-002"
+  },
+  {
+   "no": 7,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "vaka",
+   "konu": "Alzheimer tipi ağır nörobilişsel bozukluk – tipik sunum",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pJ-002"
+  },
+  {
+   "no": 8,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "noro",
+   "konu": "Şizofreni – NMDA hipofonksiyon hipotezi",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pB-018"
+  },
+  {
+   "no": 9,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "noro",
+   "konu": "Sol DLPFC hipoaktivitesi ve rTMS",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pD-018"
+  },
+  {
+   "no": 10,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "vaka",
+   "konu": "Seçici konuşmazlık",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pE-008"
+  },
+  {
+   "no": 11,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "ayirici",
+   "konu": "OKB içgörü belirleyicileri",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pF-013"
+  },
+  {
+   "no": 12,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Tepkisel bağlanma bozukluğu",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pG-007"
+  },
+  {
+   "no": 13,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "noro",
+   "konu": "Opioid yoksunluğu – lokus seruleus ve klonidin",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pI-019"
+  },
+  {
+   "no": 14,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "ayirici",
+   "konu": "OKKB – OKB ayrımı (egosintonik örüntü, kompulsiyon yok)",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pK-014"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "ayirici",
+   "konu": "Parafili – parafilik bozukluk ayrımı",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pL-013"
+  }
+ ]
+}
