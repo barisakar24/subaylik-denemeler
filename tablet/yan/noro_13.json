@@ -1,0 +1,2199 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 13,
+ "tarih": "2026-12-25",
+ "baslik": "Nörobilim Deneme 13",
+ "sure_dk": 30,
+ "sayfa_sayisi": 23,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 6,
+ "kagit_sayfa": 6,
+ "anahtar_sayfa": 7,
+ "cozum_sayfa": 8,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "nV-131",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    299.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     204.2,
+     56.6,
+     216.0
+    ],
+    "B": [
+     45.4,
+     221.4,
+     56.6,
+     233.2
+    ],
+    "C": [
+     45.4,
+     237.9,
+     56.6,
+     249.7
+    ],
+    "D": [
+     45.4,
+     255.2,
+     56.6,
+     267.0
+    ],
+    "E": [
+     45.4,
+     272.4,
+     56.0,
+     284.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     202.2,
+     284.7,
+     220.4
+    ],
+    "B": [
+     43.4,
+     219.4,
+     284.7,
+     236.9
+    ],
+    "C": [
+     43.4,
+     235.9,
+     284.7,
+     254.2
+    ],
+    "D": [
+     43.4,
+     253.2,
+     284.7,
+     271.4
+    ],
+    "E": [
+     43.4,
+     270.4,
+     284.7,
+     299.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nöroanatomi",
+   "ders_kod": "z0",
+   "konu": "Görsel: Superior parietal lobül",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Üç boyutlu beyin yüzeyinde (üstten bakış; ön taraf yukarıda) sarı-turuncu renkle vurgulanan korteks alanı hangisidir?",
+   "siklar": [
+    "Superior parietal lobül",
+    "Suplementer motor alan",
+    "Supramarjinal girus",
+    "Angular girus",
+    "Prekuneus"
+   ],
+   "aciklama": {
+    "neden": "Vurgulanan yapı Superior parietal lobül: parietal lobun üst-arka kısmında, postsantral girusun arkasında, intraparietal sulkusun üstünde (Brodmann 5/7). Dorsal ('nerede/nasıl') akımın parçası: uzamsal dikkat, görsel-motor dönüşüm (uzanma-kavrama) ve vücut şemasının uzaydaki temsili.",
+    "siklar": [
+     "Doğru — parietal lobun üst-arka kısmında, postsantral girusun arkasında, intraparietal sulkusun üstünde (Brodmann 5/7).",
+     "Suplementer motor alan yanlış — superior frontal girusun medial yüzünde ve üst kenarında, presantral girusun önünde (Brodmann 6 medial); görselde vurgulanan konum bu değil.",
+     "Supramarjinal girus yanlış — inferior parietal lobülün ön parçası, Sylvian yarığının arka ucunu saran girus (Brodmann 40); görselde vurgulanan konum bu değil.",
+     "Angular girus yanlış — inferior parietal lobülün arka parçası, superior temporal sulkusun arka ucunu saran girus (Brodmann 39); görselde vurgulanan konum bu değil.",
+     "Prekuneus yanlış — parietal lobun medial yüzünde, parieto-oksipital sulkusun önünde, arka singulatın üstünde; görselde vurgulanan konum bu değil."
+    ],
+    "tuzak": "Dorsal akım ('nerede') hasarı nesneyi tanımayı değil ona uzanmayı bozar (optik ataksi); ventral akım ('ne') hasarı tam tersidir (agnozi).",
+    "sifre": "Superior parietal = 'nerede/nasıl' yolu; Bálint'te göz bir şeyi görür, el ıskalar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 25 ve 30; Gazzaniga, Ivry ve Mangun, 5. bs. (2019), Böl. 7",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 2,
+   "id": "nB-513",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    300.9,
+    284.7,
+    449.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     353.4,
+     56.6,
+     365.2
+    ],
+    "B": [
+     45.4,
+     370.7,
+     56.6,
+     382.5
+    ],
+    "C": [
+     45.4,
+     387.2,
+     56.6,
+     399.0
+    ],
+    "D": [
+     45.4,
+     404.4,
+     56.6,
+     416.2
+    ],
+    "E": [
+     45.4,
+     421.7,
+     56.0,
+     433.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     351.4,
+     284.7,
+     369.7
+    ],
+    "B": [
+     43.4,
+     368.7,
+     284.7,
+     386.2
+    ],
+    "C": [
+     43.4,
+     385.2,
+     284.7,
+     403.4
+    ],
+    "D": [
+     43.4,
+     402.4,
+     284.7,
+     420.7
+    ],
+    "E": [
+     43.4,
+     419.7,
+     284.7,
+     449.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Duyusal nöron",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Deri ve duyu organlarından gelen bilgiyi merkezî sinir sistemine taşıyan nöronlara ne ad verilir?",
+   "siklar": [
+    "Motor nöron",
+    "Ara nöron",
+    "Duyusal nöron",
+    "Piramidal nöron",
+    "Ayna nöron"
+   ],
+   "aciklama": {
+    "neden": "Duyusal (afferent) nöronlar dokunma, ağrı, ışık gibi uyarıları alır ve bu bilgiyi omuriliğe ve beyne taşır.",
+    "siklar": [
+     "Motor nöron yanlış — komutu merkezden kaslara taşır.",
+     "Ara nöron yanlış — merkezî sinir sistemi içinde nöronları birbirine bağlar.",
+     "Doğru — duyusal (afferent) nöronlar bilgiyi çevreden merkeze taşır.",
+     "Piramidal nöron yanlış — beyin kabuğunda bulunan bir nöron türüdür.",
+     "Ayna nöron yanlış — eylem yaparken ve izlerken etkinleşen kortikal nöronlardır."
+    ],
+    "tuzak": "Duyusal ve motor nöronun yönünü karıştırmak; duyusal içeri, motor dışarı.",
+    "sifre": "Duyusal = Dışarıdan içeri; Motor = Merkezden kasa.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), sinir sistemi bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 3,
+   "id": "nC-507",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    450.2,
+    284.7,
+    584.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     487.7,
+     56.6,
+     499.5
+    ],
+    "B": [
+     45.4,
+     504.9,
+     56.6,
+     516.7
+    ],
+    "C": [
+     45.4,
+     522.2,
+     56.6,
+     534.0
+    ],
+    "D": [
+     45.4,
+     539.4,
+     56.6,
+     551.2
+    ],
+    "E": [
+     45.4,
+     556.7,
+     56.0,
+     568.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     485.7,
+     284.7,
+     503.9
+    ],
+    "B": [
+     43.4,
+     502.9,
+     284.7,
+     521.2
+    ],
+    "C": [
+     43.4,
+     520.2,
+     284.7,
+     538.4
+    ],
+    "D": [
+     43.4,
+     537.4,
+     284.7,
+     555.7
+    ],
+    "E": [
+     43.4,
+     554.7,
+     284.7,
+     584.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z0",
+   "konu": "Akson çapı, miyelin ve hız",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdaki aksonlardan hangisinde sinyal iletimi en hızlıdır?",
+   "siklar": [
+    "İnce ve miyelinsiz",
+    "Kalın ve miyelinli",
+    "İnce ve miyelinli",
+    "Kalın ve miyelinsiz",
+    "Kısa ve miyelinsiz"
+   ],
+   "aciklama": {
+    "neden": "İletim hızını iki özellik artırır: geniş akson çapı ve miyelin kılıf. Kalın ve miyelinli aksonlar, örneğin hızlı kas komutlarını taşıyanlar, en hızlı iletir.",
+    "siklar": [
+     "İnce ve miyelinsiz yanlış — iki hızlandırıcı özellikten de yoksundur, en yavaş iletir.",
+     "Doğru — hem kalın çap hem miyelin iletimi hızlandırır; ikisi birlikte en hızlı iletimi sağlar.",
+     "İnce ve miyelinli yanlış — miyelin hız kazandırır ama ince çap onu sınırlar.",
+     "Kalın ve miyelinsiz yanlış — kalın çap yardımcı olur ama miyelin olmadan daha yavaştır.",
+     "Kısa ve miyelinsiz yanlış — aksonun kısa olması iletim hızını artırmaz."
+    ],
+    "tuzak": "Kısa aksonun 'daha hızlı' olduğunu sanmak; kısa yol sinyali erken ulaştırır ama hızı artırmaz.",
+    "sifre": "Hızın iki anahtarı: kalın kablo + yalıtım.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), aksiyon potansiyelinin yayılması bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 4,
+   "id": "nD-513",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    585.2,
+    284.7,
+    705.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     622.7,
+     56.6,
+     634.5
+    ],
+    "B": [
+     45.4,
+     639.9,
+     56.6,
+     651.7
+    ],
+    "C": [
+     45.4,
+     657.2,
+     56.6,
+     669.0
+    ],
+    "D": [
+     45.4,
+     673.7,
+     56.6,
+     685.5
+    ],
+    "E": [
+     45.4,
+     690.9,
+     56.0,
+     702.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     620.7,
+     284.7,
+     638.9
+    ],
+    "B": [
+     43.4,
+     637.9,
+     284.7,
+     656.2
+    ],
+    "C": [
+     43.4,
+     655.2,
+     284.7,
+     672.7
+    ],
+    "D": [
+     43.4,
+     671.7,
+     284.7,
+     689.9
+    ],
+    "E": [
+     43.4,
+     688.9,
+     284.7,
+     705.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörokimya ve Nörofarmakoloji",
+   "ders_kod": "z0",
+   "konu": "Nikotinin etki noktası",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Nikotin beyinde hangi nörotransmitterin reseptörlerine bağlanarak etki gösterir?",
+   "siklar": [
+    "Dopamin",
+    "Noradrenalin",
+    "GABA",
+    "Serotonin",
+    "Asetilkolin"
+   ],
+   "aciklama": {
+    "neden": "Nikotin, asetilkolin reseptörlerinin nikotinik türüne bağlanarak onları etkinleştirir; bu etki ödül sisteminde dopamin salınımını artırır ve bağımlılığa katkı verir.",
+    "siklar": [
+     "Dopamin yanlış — nikotin dolaylı olarak dopamin salınımını artırır ama dopamin reseptörüne bağlanmaz.",
+     "Noradrenalin yanlış — nikotinin bağlandığı reseptör noradrenalin reseptörü değildir.",
+     "GABA yanlış — GABA reseptörleri alkol ve sakinleştiricilerin etki noktasıdır.",
+     "Serotonin yanlış — nikotinin bağlandığı reseptör serotonin reseptörü değildir.",
+     "Doğru — nikotin, asetilkolin reseptörlerinin bir türüne (nikotinik reseptör) bağlanır."
+    ],
+    "tuzak": "Nikotinin bağımlılık yapması dopaminle açıklandığı için dopamin reseptörüne bağlandığı sanılır.",
+    "sifre": "Nikotin → nikotinik asetilkolin reseptörü → dolaylı dopamin.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), bağımlılık bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 5,
+   "id": "nE-507",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    171.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     75.2,
+     327.4,
+     87.0
+    ],
+    "B": [
+     316.2,
+     92.4,
+     327.4,
+     104.2
+    ],
+    "C": [
+     316.2,
+     109.7,
+     327.4,
+     121.5
+    ],
+    "D": [
+     316.2,
+     126.2,
+     327.4,
+     138.0
+    ],
+    "E": [
+     316.2,
+     143.4,
+     326.8,
+     155.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     73.2,
+     561.0,
+     91.4
+    ],
+    "B": [
+     314.2,
+     90.4,
+     561.0,
+     108.7
+    ],
+    "C": [
+     314.2,
+     107.7,
+     561.0,
+     125.2
+    ],
+    "D": [
+     314.2,
+     124.2,
+     561.0,
+     142.4
+    ],
+    "E": [
+     314.2,
+     141.4,
+     561.0,
+     171.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z0",
+   "konu": "Orta kulak kemikçikleri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Orta kulakta titreşimi kulak zarından iç kulağa taşıyan yapılar hangileridir?",
+   "siklar": [
+    "Yarım daire kanalları",
+    "Koku reseptörleri",
+    "Tüy hücreleri",
+    "Kulakçık kemikleri",
+    "İşitme siniri lifleri"
+   ],
+   "aciklama": {
+    "neden": "Çekiç, örs ve üzengi adlı üç küçük kemik, kulak zarındaki titreşimi güçlendirerek iç kulaktaki kokleaya aktarır.",
+    "siklar": [
+     "Yarım daire kanalları yanlış — iç kulakta baş dönüşlerini algılayan denge yapılarıdır.",
+     "Koku reseptörleri yanlış — burun boşluğunda bulunur, işitmeyle ilgisi yoktur.",
+     "Tüy hücreleri yanlış — kokleada titreşimi sinyale çeviren duyu hücreleridir.",
+     "Doğru — çekiç, örs ve üzengi titreşimi güçlendirerek iç kulağa taşır.",
+     "İşitme siniri lifleri yanlış — sinyali iç kulaktan beyne taşır, orta kulakta değildir."
+    ],
+    "tuzak": "Yarım daire kanalları da kulaktadır ama iç kulakta ve dengeyle ilgilidir, ses iletmez.",
+    "sifre": "Çekiç → örs → üzengi → koklea.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), işitme sistemi bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 6,
+   "id": "nF-524",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    172.7,
+    561.0,
+    305.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     209.4,
+     327.4,
+     221.2
+    ],
+    "B": [
+     316.2,
+     226.7,
+     327.4,
+     238.5
+    ],
+    "C": [
+     316.2,
+     243.9,
+     327.4,
+     255.7
+    ],
+    "D": [
+     316.2,
+     261.2,
+     327.4,
+     273.0
+    ],
+    "E": [
+     316.2,
+     278.4,
+     326.8,
+     290.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     207.4,
+     561.0,
+     225.7
+    ],
+    "B": [
+     314.2,
+     224.7,
+     561.0,
+     242.9
+    ],
+    "C": [
+     314.2,
+     241.9,
+     561.0,
+     260.2
+    ],
+    "D": [
+     314.2,
+     259.2,
+     561.0,
+     277.4
+    ],
+    "E": [
+     314.2,
+     276.4,
+     561.0,
+     305.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Stroop testi ve ketleme",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Renk adlarının farklı renkte yazıldığı Stroop testi esas olarak hangi işlevi ölçer?",
+   "siklar": [
+    "Uzun süreli bellek",
+    "Ketleme (dürtü kontrolü)",
+    "Uzamsal yönelim",
+    "İşitsel ayırt etme",
+    "Renk görme keskinliği"
+   ],
+   "aciklama": {
+    "neden": "'KIRMIZI' sözcüğü mavi yazıldığında rengi söylemek, otomatik okuma tepkisini bastırmayı gerektirir; bu nedenle Stroop testi ketleme ve frontal işlevlerin ölçümünde kullanılır.",
+    "siklar": [
+     "Uzun süreli bellek yanlış — test kalıcı bilgiyi hatırlamayı ölçmez.",
+     "Doğru — okuma eğilimini bastırıp mürekkep rengini söylemek ketleme gerektirir.",
+     "Uzamsal yönelim yanlış — test mekândaki konumu belirlemeyi ölçmez.",
+     "İşitsel ayırt etme yanlış — test görsel uyaranlarla yapılır.",
+     "Renk görme keskinliği yanlış — renkler kolayca görülür; zorluk çatışmadadır."
+    ],
+    "tuzak": "Renklerle ilgili olduğu için renk görmeyi ölçtüğü sanılır; asıl ölçülen otomatik tepkiyi bastırmadır.",
+    "sifre": "Stroop: okuma, rengi söyle — fren testi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), yürütücü işlevler bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 7,
+   "id": "nG-513",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    306.9,
+    561.0,
+    440.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     344.4,
+     327.4,
+     356.2
+    ],
+    "B": [
+     316.2,
+     361.7,
+     327.4,
+     373.5
+    ],
+    "C": [
+     316.2,
+     378.9,
+     327.4,
+     390.7
+    ],
+    "D": [
+     316.2,
+     396.2,
+     327.4,
+     408.0
+    ],
+    "E": [
+     316.2,
+     412.7,
+     326.8,
+     424.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     342.4,
+     561.0,
+     360.7
+    ],
+    "B": [
+     314.2,
+     359.7,
+     561.0,
+     377.9
+    ],
+    "C": [
+     314.2,
+     376.9,
+     561.0,
+     395.2
+    ],
+    "D": [
+     314.2,
+     394.2,
+     561.0,
+     411.7
+    ],
+    "E": [
+     314.2,
+     410.7,
+     561.0,
+     440.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z0",
+   "konu": "REM uykusunun özellikleri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi REM uykusunun özelliklerinden biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Baskın delta dalgaları",
+    "Hızlı göz hareketleri",
+    "Canlı rüyalar",
+    "Uyanıklığa benzeyen EEG",
+    "Kaslarda derin gevşeme"
+   ],
+   "aciklama": {
+    "neden": "REM uykusunda gözler hızla hareket eder, EEG uyanıklığa benzer, rüyalar canlıdır ve vücut kasları gevşer; yavaş delta dalgaları ise derin NREM uykusuna aittir.",
+    "siklar": [
+     "Doğru — yavaş delta dalgaları NREM 3 (derin uyku) evresinin özelliğidir.",
+     "Hızlı göz hareketleri yanlış — REM adını bu özellikten alır.",
+     "Canlı rüyalar yanlış — REM uykusunun tipik özelliğidir.",
+     "Uyanıklığa benzeyen EEG yanlış — REM'de beyin dalgaları uyanıklığa benzer.",
+     "Kaslarda derin gevşeme yanlış — REM'de vücut kaslarının tonusu büyük ölçüde kaybolur."
+    ],
+    "tuzak": "REM 'derin uyku' sanılır; EEG açısından en 'derin' görünen evre NREM 3'tür.",
+    "sifre": "REM: beyin uyanık gibi, beden felçli gibi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), uyku bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 8,
+   "id": "nH-518",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    441.9,
+    561.0,
+    590.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     493.7,
+     327.4,
+     505.5
+    ],
+    "B": [
+     316.2,
+     510.9,
+     327.4,
+     522.7
+    ],
+    "C": [
+     316.2,
+     528.2,
+     327.4,
+     540.0
+    ],
+    "D": [
+     316.2,
+     545.4,
+     327.4,
+     557.2
+    ],
+    "E": [
+     316.2,
+     561.9,
+     326.8,
+     573.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     491.7,
+     561.0,
+     509.9
+    ],
+    "B": [
+     314.2,
+     508.9,
+     561.0,
+     527.2
+    ],
+    "C": [
+     314.2,
+     526.2,
+     561.0,
+     544.4
+    ],
+    "D": [
+     314.2,
+     543.4,
+     561.0,
+     560.9
+    ],
+    "E": [
+     314.2,
+     559.9,
+     561.0,
+     590.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z0",
+   "konu": "Bebeklikte beyin büyümesi",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Doğumdan sonraki ilk yıllarda beynin büyümesine katkı veren süreçlerden hangisi <b><u>değildir</u></b>?",
+   "siklar": [
+    "Dendritlerin dallanması",
+    "Yeni sinapsların kurulması",
+    "Nöron sayısının katlanması",
+    "Glia hücrelerinin çoğalması",
+    "Miyelinleşme"
+   ],
+   "aciklama": {
+    "neden": "Nöronların büyük çoğunluğu doğumdan önce üretilir; doğumdan sonra beyin hacmindeki artış daha çok dendritlerin dallanması, sinaps kurulması, glia ve miyelin artışıyla olur.",
+    "siklar": [
+     "Dendritlerin dallanması yanlış — doğum sonrası beyin büyümesinin başlıca kaynaklarındandır.",
+     "Yeni sinapsların kurulması yanlış — ilk yıllarda sinaps sayısı hızla artar.",
+     "Doğru — nöronların büyük çoğunluğu doğumdan önce üretilir; doğum sonrası büyüme yeni nöronlardan gelmez.",
+     "Glia hücrelerinin çoğalması yanlış — glia doğumdan sonra da çoğalarak büyümeye katkı verir.",
+     "Miyelinleşme yanlış — doğumdan sonra hızlanır ve beyin hacmini artırır."
+    ],
+    "tuzak": "Büyüyen beynin sürekli yeni nöron ürettiği sanılır; asıl artan bağlantılar ve miyelindir.",
+    "sifre": "Bebek beyni yeni nöron değil yeni bağlantı kazanır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), gelişim ve plastisite bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 9,
+   "id": "nI-517",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    591.2,
+    561.0,
+    726.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     642.9,
+     327.4,
+     654.7
+    ],
+    "B": [
+     316.2,
+     660.2,
+     327.4,
+     672.0
+    ],
+    "C": [
+     316.2,
+     677.4,
+     327.4,
+     689.2
+    ],
+    "D": [
+     316.2,
+     694.7,
+     327.4,
+     706.5
+    ],
+    "E": [
+     316.2,
+     711.2,
+     326.8,
+     723.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     640.9,
+     561.0,
+     659.2
+    ],
+    "B": [
+     314.2,
+     658.2,
+     561.0,
+     676.4
+    ],
+    "C": [
+     314.2,
+     675.4,
+     561.0,
+     693.7
+    ],
+    "D": [
+     314.2,
+     692.7,
+     561.0,
+     710.2
+    ],
+    "E": [
+     314.2,
+     709.2,
+     561.0,
+     726.0
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z0",
+   "konu": "Vazopresin (ADH)",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Böbreklerde suyun geri emilimini artırarak idrar miktarını azaltan hipofiz hormonu hangisidir?",
+   "siklar": [
+    "Oksitosin",
+    "Büyüme hormonu",
+    "Prolaktin",
+    "Melatonin",
+    "Vazopresin"
+   ],
+   "aciklama": {
+    "neden": "Vücut su kaybettiğinde hipotalamus bunu fark eder ve arka hipofizden vazopresin salınır; böbrekler daha çok su geri emer, idrar azalır.",
+    "siklar": [
+     "Oksitosin yanlış — doğum, emzirme ve bağlanmayla ilişkilidir.",
+     "Büyüme hormonu yanlış — büyüme ve doku onarımıyla ilgilidir.",
+     "Prolaktin yanlış — esas olarak süt üretimiyle ilişkilidir.",
+     "Melatonin yanlış — pineal bezden salgılanır, uyku zamanlamasıyla ilgilidir.",
+     "Doğru — vazopresin (antidiüretik hormon, ADH) vücutta su tutulmasını sağlar."
+    ],
+    "tuzak": "Oksitosin ve vazopresin aynı yerden (arka hipofiz) salındığı için karıştırılır.",
+    "sifre": "ADH = 'anti-idrar' hormonu, su tutar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), susama ve sıvı dengesi bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 10,
+   "id": "nJ-505",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    171.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     75.2,
+     56.6,
+     87.0
+    ],
+    "B": [
+     45.4,
+     92.4,
+     56.6,
+     104.2
+    ],
+    "C": [
+     45.4,
+     109.7,
+     56.6,
+     121.5
+    ],
+    "D": [
+     45.4,
+     126.2,
+     56.6,
+     138.0
+    ],
+    "E": [
+     45.4,
+     143.4,
+     56.0,
+     155.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     73.2,
+     284.7,
+     91.4
+    ],
+    "B": [
+     43.4,
+     90.4,
+     284.7,
+     108.7
+    ],
+    "C": [
+     43.4,
+     107.7,
+     284.7,
+     125.2
+    ],
+    "D": [
+     43.4,
+     124.2,
+     284.7,
+     142.4
+    ],
+    "E": [
+     43.4,
+     141.4,
+     284.7,
+     171.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Klinik Nöroloji ve Nöropsikiyatri",
+   "ders_kod": "z0",
+   "konu": "MS ve miyelin",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Multipl skleroz (MS) hastalığında temel olarak hangi yapı hasar görür?",
+   "siklar": [
+    "Kas lifleri",
+    "Kemik iliği",
+    "Beyin zarları",
+    "Miyelin kılıf",
+    "İç kulak"
+   ],
+   "aciklama": {
+    "neden": "MS'de bağışıklık sistemi beyin ve omurilikteki miyelin kılıfa saldırır; miyelin bozulunca sinir iletimi yavaşlar ve görme, hareket, duyu sorunları ortaya çıkar.",
+    "siklar": [
+     "Kas lifleri yanlış — kas liflerinin kendi hastalıkları MS'den farklıdır.",
+     "Kemik iliği yanlış — kan hücrelerini üretir, MS'nin hedefi değildir.",
+     "Beyin zarları yanlış — zar iltihabı menenjittir, MS değil.",
+     "Doğru — MS'de bağışıklık sistemi aksonları saran miyelin kılıfa saldırır.",
+     "İç kulak yanlış — işitme ve dengeyle ilgili bir organdır, MS'nin temel hedefi değildir."
+    ],
+    "tuzak": "Kas güçsüzlüğü olduğu için hastalığın kaslarda olduğu sanılır; sorun sinirlerin miyelinindedir.",
+    "sifre": "MS = kablonun yalıtımı soyulur.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), nöronun yapısı ve miyelin konusu",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 11,
+   "id": "nK-512",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    172.7,
+    284.7,
+    305.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     209.4,
+     56.6,
+     221.2
+    ],
+    "B": [
+     45.4,
+     226.7,
+     56.6,
+     238.5
+    ],
+    "C": [
+     45.4,
+     243.9,
+     56.6,
+     255.7
+    ],
+    "D": [
+     45.4,
+     261.2,
+     56.6,
+     273.0
+    ],
+    "E": [
+     45.4,
+     278.4,
+     56.0,
+     290.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     207.4,
+     284.7,
+     225.7
+    ],
+    "B": [
+     43.4,
+     224.7,
+     284.7,
+     242.9
+    ],
+    "C": [
+     43.4,
+     241.9,
+     284.7,
+     260.2
+    ],
+    "D": [
+     43.4,
+     259.2,
+     284.7,
+     277.4
+    ],
+    "E": [
+     43.4,
+     276.4,
+     284.7,
+     305.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Nörogörüntüleme ve Yöntemler",
+   "ders_kod": "z0",
+   "konu": "Kontrol grubu",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Bir deneyde müdahale uygulanmayan ve karşılaştırma için kullanılan gruba ne ad verilir?",
+   "siklar": [
+    "Deney grubu",
+    "Evren",
+    "Örneklem",
+    "Kontrol grubu",
+    "Pilot grup"
+   ],
+   "aciklama": {
+    "neden": "Kontrol grubu deney grubuna benzer ama müdahaleyi almaz; iki grubun sonuçları karşılaştırılarak değişimin müdahaleden mi yoksa başka etkenlerden mi kaynaklandığı anlaşılır.",
+    "siklar": [
+     "Deney grubu yanlış — müdahaleyi alan gruptur.",
+     "Evren yanlış — sonuçların genellenmek istendiği daha geniş topluluktur.",
+     "Örneklem yanlış — araştırmaya katılan kişilerin tümüne verilen addır.",
+     "Doğru — kontrol grubu, müdahalenin etkisini ölçmek için karşılaştırma ölçütüdür.",
+     "Pilot grup yanlış — asıl çalışmadan önce yöntemi denemek için kullanılan küçük gruptur."
+    ],
+    "tuzak": "Deney grubu ile kontrol grubu ters eşlenir; müdahale alan deney, almayan kontrol grubudur.",
+    "sifre": "Kontrol grubu = kıyas çizgisi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Breedlove ve Watson, Behavioral Neuroscience, 8. bs. (2016), araştırma yöntemleri konusu",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 12,
+   "id": "nL-515",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    306.9,
+    284.7,
+    464.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     344.4,
+     56.6,
+     356.2
+    ],
+    "B": [
+     45.4,
+     361.7,
+     56.6,
+     373.5
+    ],
+    "C": [
+     45.4,
+     378.9,
+     56.6,
+     390.7
+    ],
+    "D": [
+     45.4,
+     396.2,
+     56.6,
+     408.0
+    ],
+    "E": [
+     45.4,
+     412.7,
+     56.0,
+     424.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     342.4,
+     284.7,
+     360.7
+    ],
+    "B": [
+     43.4,
+     359.7,
+     284.7,
+     377.9
+    ],
+    "C": [
+     43.4,
+     376.9,
+     284.7,
+     395.2
+    ],
+    "D": [
+     43.4,
+     394.2,
+     284.7,
+     411.7
+    ],
+    "E": [
+     43.4,
+     410.7,
+     284.7,
+     464.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Omurgasız model organizmalar",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi omurgasız bir model organizma <b><u>değildir</u></b>?",
+   "siklar": [
+    "Meyve sineği",
+    "Zebra balığı",
+    "C. elegans",
+    "Deniz salyangozu",
+    "Kalamar"
+   ],
+   "aciklama": {
+    "neden": "Zebra balığı omurgalı bir balıktır; meyve sineği, C. elegans, deniz salyangozu ve kalamar ise nörobilimde sık kullanılan omurgasız modellerdir.",
+    "siklar": [
+     "Meyve sineği yanlış — bir böcektir, yani omurgasızdır.",
+     "Doğru — zebra balığı bir omurgalıdır; diğerleri omurgasızdır.",
+     "C. elegans yanlış — küçük bir solucandır, omurgasızdır.",
+     "Deniz salyangozu yanlış — bir yumuşakçadır, omurgasızdır.",
+     "Kalamar yanlış — bir kafadanbacaklıdır, omurgasızdır."
+    ],
+    "tuzak": "Kalamarın büyük ve karmaşık görünmesi onu omurgalı sandırabilir; kalamar bir yumuşakçadır.",
+    "sifre": "Balık omurgalı; sinek, solucan, salyangoz, kalamar omurgasız.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), model organizmalar konusu",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 13,
+   "id": "nA-017",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    465.9,
+    284.7,
+    649.5
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     566.4,
+     56.6,
+     578.2
+    ],
+    "B": [
+     45.4,
+     582.9,
+     56.6,
+     594.7
+    ],
+    "C": [
+     45.4,
+     600.2,
+     56.6,
+     612.0
+    ],
+    "D": [
+     45.4,
+     617.4,
+     56.6,
+     629.2
+    ],
+    "E": [
+     45.4,
+     634.7,
+     56.0,
+     646.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     564.4,
+     284.7,
+     581.9
+    ],
+    "B": [
+     43.4,
+     580.9,
+     284.7,
+     599.2
+    ],
+    "C": [
+     43.4,
+     598.2,
+     284.7,
+     616.4
+    ],
+    "D": [
+     43.4,
+     615.4,
+     284.7,
+     633.7
+    ],
+    "E": [
+     43.4,
+     632.7,
+     284.7,
+     649.5
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nöroanatomi",
+   "ders_kod": "z1",
+   "konu": "Lomber ponksiyon ve omuriliğin sonlanma düzeyi",
+   "z": 1,
+   "resim": false,
+   "metin": "Menenjit şüphesi olan yetişkin bir hastada beyin omurilik sıvısı almak için iğne orta hattan L3-L4 omurlar arası aralıktan subaraknoid aralığa ilerletiliyor.",
+   "oncul": [],
+   "kok": "İğnenin bu yolda karşılaşması <b><u>beklenmez</u></b> yapı hangisidir?",
+   "siklar": [
+    "Ligamentum flavum",
+    "Dura mater",
+    "Araknoid mater",
+    "Epidural yağ dokusu",
+    "Konus medullaris"
+   ],
+   "aciklama": {
+    "neden": "Yetişkinde omurilik konus medullaris ile yaklaşık L1-L2 düzeyinde sonlanır; daha aşağıda dural kese yalnız kauda ekuina köklerini ve beyin omurilik sıvısını içerir (lomber sistern). Bu yüzden L3-L4 aralığından girilen iğne deri, bağlar, ligamentum flavum, epidural aralık, dura ve araknoidden geçerek omuriliğe zarar vermeden sıvıya ulaşır; yüzen sinir kökleri iğnenin önünden genellikle kayar.",
+    "siklar": [
+     "Ligamentum flavum omur kemerlerini birbirine bağlar; iğne epidural aralığa girmeden önce bu bağı deler.",
+     "Dura mater dural keseyi oluşturur ve lomber düzeyde de vardır; iğne sıvıya ulaşmak için durayı geçer.",
+     "Araknoid duranın hemen iç yüzündedir; subaraknoid aralığa ulaşmak için iğne bu zarı da geçer.",
+     "Epidural aralık ligamentum flavum ile dura arasındadır ve yağ dokusu ile venöz ağ içerir; iğne bu aralıktan geçer.",
+     "Doğru — omurilik L1-L2 düzeyinde sonlandığı için L3-L4'te iğnenin omurilik dokusuyla karşılaşması beklenmez."
+    ],
+    "tuzak": "Omuriliğin omurga boyunca uzandığını sanmak; gelişimde omurga omurilikten hızlı büyüdüğü için omurilik yukarıda biter.",
+    "sifre": "Omurilik L1-L2'de biter; L3-L4'te iğne kauda ekuina sıvısına girer.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), Ek; Blumenfeld, Neuroanatomy through Clinical Cases, 2. bs. (2010), Böl. 5 ve 8",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 14,
+   "id": "nB-015",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    251.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     152.4,
+     327.4,
+     164.2
+    ],
+    "B": [
+     316.2,
+     169.7,
+     327.4,
+     181.5
+    ],
+    "C": [
+     316.2,
+     186.9,
+     327.4,
+     198.7
+    ],
+    "D": [
+     316.2,
+     204.2,
+     327.4,
+     216.0
+    ],
+    "E": [
+     316.2,
+     221.4,
+     326.8,
+     233.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     150.4,
+     561.0,
+     168.7
+    ],
+    "B": [
+     314.2,
+     167.7,
+     561.0,
+     185.9
+    ],
+    "C": [
+     314.2,
+     184.9,
+     561.0,
+     203.2
+    ],
+    "D": [
+     314.2,
+     202.2,
+     561.0,
+     220.4
+    ],
+    "E": [
+     314.2,
+     219.4,
+     561.0,
+     251.7
+    ]
+   },
+   "dogru": "A",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z1",
+   "konu": "Mikroglianın embriyonik kökeni",
+   "z": 1,
+   "resim": false,
+   "metin": "Embriyonik gelişimin erken döneminde yolk kesesindeki miyeloid öncülleri kalıcı olarak işaretleyen bir soy izleme (lineage tracing) deneyinde, erişkin beyinde bir glia tipinin büyük çoğunluğunun işaretli olduğu, diğer glia tiplerinin ise işaretsiz kaldığı görülüyor.",
+   "oncul": [],
+   "kok": "İşaretli glia tipi hangisidir?",
+   "siklar": [
+    "Mikroglia",
+    "Oligodendrosit",
+    "Astrosit",
+    "Ependim hücresi",
+    "Radyal glia"
+   ],
+   "aciklama": {
+    "neden": "Mikroglia, embriyonik yolk kesesindeki ilkel miyeloid öncüllerden köken alır ve gelişimin erken döneminde beyne göç ederek kendini yenileyen yerleşik bir makrofaj topluluğu oluşturur. Astrosit, oligodendrosit, ependim hücreleri ve radyal glia ise nöroepitelden (nöroektoderm) gelir; bu nedenle yolk kesesi işaretini taşımazlar.",
+    "siklar": [
+     "Doğru — mikroglia yolk kesesi kaynaklı miyeloid öncüllerden gelir ve beyne erken embriyonik dönemde yerleşir.",
+     "Oligodendrositler nöroepitelyal öncüllerden (OPC) gelir; yolk kesesi kökenli değildir.",
+     "Astrositler radyal glia ve nöroepitel kökenlidir; miyeloid soy işaretini taşımaz.",
+     "Ependim hücreleri ventrikülleri döşeyen nöroepitel türevi hücrelerdir; miyeloid kökenli değildir.",
+     "Radyal glia nöroepitel hücrelerinden türeyen nöral kök hücrelerdir; miyeloid soy işareti taşımaz."
+    ],
+    "tuzak": "Mikrogliayı kemik iliğinden sürekli yenilenen dolaşım monositleriyle karıştırmak; erişkin mikroglia büyük ölçüde kendini yeniler.",
+    "sifre": "Mikroglia = yolk kesesinden gelen göçmen makrofaj; diğer glia nöroektodermin çocuğu.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 7 (sinir sisteminin hücreleri)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 15,
+   "id": "nC-002",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    252.7,
+    561.0,
+    509.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     309.2,
+     327.4,
+     321.0
+    ],
+    "B": [
+     316.2,
+     343.7,
+     327.4,
+     355.5
+    ],
+    "C": [
+     316.2,
+     381.2,
+     327.4,
+     393.0
+    ],
+    "D": [
+     316.2,
+     430.7,
+     327.4,
+     442.5
+    ],
+    "E": [
+     316.2,
+     479.4,
+     326.8,
+     491.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     307.2,
+     561.0,
+     342.7
+    ],
+    "B": [
+     314.2,
+     341.7,
+     561.0,
+     380.2
+    ],
+    "C": [
+     314.2,
+     379.2,
+     561.0,
+     429.7
+    ],
+    "D": [
+     314.2,
+     428.7,
+     561.0,
+     478.4
+    ],
+    "E": [
+     314.2,
+     477.4,
+     561.0,
+     509.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z1",
+   "konu": "Na+ denge potansiyelinin işareti",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Tipik bir nöronda Na<sup>+</sup> denge potansiyelinin (E<sub>Na</sub>) pozitif bir değer olmasının nedeni hangisidir?",
+   "siklar": [
+    "Dinlenimde zarın Na<sup>+</sup>'ya geçirgenliğinin K<sup>+</sup>'ya göre çok daha yüksek olması",
+    "Na<sup>+</sup>/K<sup>+</sup> pompasının her döngüde hücre içine üç Na<sup>+</sup> iyonu taşıması",
+    "Na<sup>+</sup>'nın hücre dışında çok daha derişik olması; içe difüzyonu dengeleyecek potansiyelin içeride pozitif olması",
+    "Hücre içindeki negatif yüklü proteinlerin Na<sup>+</sup> iyonlarını elektriksel olarak çekip hücre içinde tutması",
+    "Na<sup>+</sup> kanallarının açılınca iyonu derişim farkına karşı hücre içine pompalaması"
+   ],
+   "aciklama": {
+    "neden": "Denge potansiyeli, bir iyonun derişim gradyanından doğan difüzyon eğilimini tam karşılayan elektriksel potansiyeldir. Na<sup>+</sup> dışarıda çok daha derişik olduğundan içeri difüzyon eğilimindedir; bunu durdurmak için hücre içinin pozitif olması gerekir. Bu nedenle E<sub>Na</sub> pozitiftir; değeri geçirgenliğe değil derişim oranına bağlıdır.",
+    "siklar": [
+     "Geçirgenlik yanlış — dinlenimde zar K<sup>+</sup>'ya çok daha geçirgendir; ayrıca denge potansiyeli geçirgenlikten bağımsız olarak derişim oranından hesaplanır.",
+     "Pompa yönü yanlış — pompa üç Na<sup>+</sup>'yı hücre dışına, iki K<sup>+</sup>'yı içeri taşır; gradyanı korur ama denge potansiyelinin işaretini doğrudan belirlemez.",
+     "Doğru — Na<sup>+</sup> gradyanı içeri doğrudur; bu kimyasal itkiyi dengeleyecek elektriksel kuvvet ancak içerisi pozitifken oluşur.",
+     "Negatif proteinler yanlış — içerideki anyonlar Na<sup>+</sup>'yı içeride biriktirmez; Na<sup>+</sup> hücre içinde düşük derişimdedir.",
+     "Kanal pompası yanlış — iyon kanalları pasif yollardır; iyonları elektrokimyasal gradyan yönünde geçirir, gradyana karşı taşımaz."
+    ],
+    "tuzak": "Denge potansiyelini zarın o iyona geçirgenliğiyle karıştırmak; geçirgenlik zar potansiyelini belirler, denge potansiyelini değil.",
+    "sifre": "E_ion = gradyanın aynası: iyon dışarıda çoksa ve katyonsa E pozitiftir (Na⁺, Ca²⁺).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 9; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 2",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 16,
+   "id": "nD-017",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    351.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     152.4,
+     56.6,
+     164.2
+    ],
+    "B": [
+     45.4,
+     184.7,
+     56.6,
+     196.5
+    ],
+    "C": [
+     45.4,
+     216.2,
+     56.6,
+     228.0
+    ],
+    "D": [
+     45.4,
+     262.7,
+     56.6,
+     274.5
+    ],
+    "E": [
+     45.4,
+     309.2,
+     56.0,
+     321.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     150.4,
+     284.7,
+     183.7
+    ],
+    "B": [
+     43.4,
+     182.7,
+     284.7,
+     215.2
+    ],
+    "C": [
+     43.4,
+     214.2,
+     284.7,
+     261.7
+    ],
+    "D": [
+     43.4,
+     260.7,
+     284.7,
+     308.2
+    ],
+    "E": [
+     43.4,
+     307.2,
+     284.7,
+     351.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Nörokimya ve Nörofarmakoloji",
+   "ders_kod": "z1",
+   "konu": "Opioid μ reseptörü ve nalokson",
+   "z": 1,
+   "resim": false,
+   "metin": "Solunum sayısı düşmüş, bilinci kapalı, göz bebekleri ileri derecede küçülmüş bir kişiye damar yolundan nalokson veriliyor. Dakikalar içinde solunum düzeliyor ve bilinç açılıyor; bir süre sonra belirtiler yeniden başlıyor.",
+   "oncul": [],
+   "kok": "Bu yanıt dizisinin farmakolojik açıklaması hangisidir?",
+   "siklar": [
+    "Naloksonun μ reseptörlerinde kısmi agonist olarak etki edip solunumu uyarması",
+    "Naloksonun opioidin karaciğerdeki yıkımını hızlandırarak kandan temizlemesi",
+    "Naloksonun kan-beyin bariyerini geçmeyip yalnız çevresel opioid reseptörlerini geçici biçimde kapatması",
+    "Naloksonun μ reseptöründe yarışmalı antagonist olması ve etki süresinin opioidinkinden kısa olması",
+    "Naloksonun solunum merkezinde karbondioksit duyarlılığını doğrudan yükseltmesi"
+   ],
+   "aciklama": {
+    "neden": "Nalokson μ opioid reseptöründe yarışmalı antagonisttir; agonisti bağlanma yerinden uzaklaştırdığı için solunum baskısı ve miyozis hızla düzelir. Etki süresi uzun etkili opioidlerinkinden kısa olduğundan, nalokson dokudan temizlenince reseptörlere opioid yeniden bağlanır ve belirtiler geri döner; bu nedenle izlem ya da yinelenen doz gerekir.",
+    "siklar": [
+     "Kısmi agonistlik yanlış — nalokson iç etkinliği olmayan bir antagonisttir, solunumu kendisi uyarmaz.",
+     "Yıkımın hızlanması yanlış — nalokson opioidin metabolizmasını değiştirmez, reseptör düzeyinde yarışır.",
+     "Bariyeri geçmemesi yanlış — nalokson merkez sinir sistemine geçer, bilincin açılması bunu gösterir.",
+     "Doğru — yarışmalı blokaj belirtileri kaldırır, antagonistin kısa süresi belirtilerin dönmesini açıklar.",
+     "Karbondioksit duyarlılığının doğrudan yükselmesi yanlış — düzelme reseptör blokajının dolaylı sonucudur."
+    ],
+    "tuzak": "Düzelmeyi kalıcı sanmak; antagonistin kısa yarılanma süresi yeniden baskılanma riskini doğurur.",
+    "sifre": "Nalokson reseptörden iter ama çabuk gider: opioid geri döner, hasta yeniden baskılanır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Katzung, Basic and Clinical Pharmacology, 15. bs. (2021), opioid analjezikler bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 17,
+   "id": "nV-076",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    352.7,
+    284.7,
+    641.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     484.7,
+     56.6,
+     496.5
+    ],
+    "B": [
+     45.4,
+     516.9,
+     56.6,
+     528.7
+    ],
+    "C": [
+     45.4,
+     548.4,
+     56.6,
+     560.2
+    ],
+    "D": [
+     45.4,
+     580.7,
+     56.6,
+     592.5
+    ],
+    "E": [
+     45.4,
+     612.2,
+     56.0,
+     624.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     482.7,
+     284.7,
+     515.9
+    ],
+    "B": [
+     43.4,
+     514.9,
+     284.7,
+     547.4
+    ],
+    "C": [
+     43.4,
+     546.4,
+     284.7,
+     579.7
+    ],
+    "D": [
+     43.4,
+     578.7,
+     284.7,
+     611.2
+    ],
+    "E": [
+     43.4,
+     610.2,
+     284.7,
+     641.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z1",
+   "konu": "Görsel: Superior kollikulus",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görselde vurgulanan yapı aşağıdaki işlevlerden hangisiyle en çok ilişkilidir?",
+   "siklar": [
+    "Sakkadik göz ve baş yönelimi; çok duyulu uzamsal harita",
+    "Hareket zamanlaması, koordinasyon ve hata temelli motor öğrenme",
+    "Retinotopik ilk kortikal görme işlemi (kenar yönelimi, sütunlar)",
+    "Retinadan V1'e görsel röle (magno/parvo katmanlı)",
+    "İnen ağrı baskılama (opioid) ve savunma davranışları (donma/kaçma)"
+   ],
+   "aciklama": {
+    "neden": "Superior kollikulus (orta beynin arka yüzünde (tektum) dört tümsekten üstteki çift): Retina, korteks ve diğer duyulardan gelen uzamsal haritaları birleştirerek göz ve baş hareketlerini (sakkadları) hedefe yöneltir.",
+    "siklar": [
+     "Doğru — Retina, korteks ve diğer duyulardan gelen uzamsal haritaları birleştirerek göz ve baş hareketlerini (sakkadları) hedefe yöneltir.",
+     "Hareket zamanlaması, koordinasyon ve hata temelli motor öğrenme — bu, beyincik için geçerlidir; görselde vurgulanan yapı beyincik değil, superior kollikulus.",
+     "Retinotopik ilk kortikal görme işlemi (kenar yönelimi, sütunlar) — bu, birincil görme korteksi için geçerlidir; görselde vurgulanan yapı birincil görme korteksi değil, superior kollikulus.",
+     "Retinadan V1'e görsel röle (magno/parvo katmanlı) — bu, lateral genikulat çekirdek için geçerlidir; görselde vurgulanan yapı lateral genikulat çekirdek değil, superior kollikulus.",
+     "İnen ağrı baskılama (opioid) ve savunma davranışları (donma/kaçma) — bu, periakuaduktal gri madde için geçerlidir; görselde vurgulanan yapı periakuaduktal gri madde değil, superior kollikulus."
+    ],
+    "tuzak": "Superior kollikulus görme, inferior kollikulus işitme tümseğidir; 'üstteki = göz' diye kodla.",
+    "sifre": "Superior = Sight (görme, sakkad); İnferior = İşitme.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 35; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 20",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 18,
+   "id": "nV-004",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    325.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     170.4,
+     327.4,
+     182.2
+    ],
+    "B": [
+     316.2,
+     201.9,
+     327.4,
+     213.7
+    ],
+    "C": [
+     316.2,
+     234.2,
+     327.4,
+     246.0
+    ],
+    "D": [
+     316.2,
+     251.4,
+     327.4,
+     263.2
+    ],
+    "E": [
+     316.2,
+     282.9,
+     326.8,
+     294.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     168.4,
+     561.0,
+     200.9
+    ],
+    "B": [
+     314.2,
+     199.9,
+     561.0,
+     233.2
+    ],
+    "C": [
+     314.2,
+     232.2,
+     561.0,
+     250.4
+    ],
+    "D": [
+     314.2,
+     249.4,
+     561.0,
+     281.9
+    ],
+    "E": [
+     314.2,
+     280.9,
+     561.0,
+     325.4
+    ]
+   },
+   "dogru": "E",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z1",
+   "konu": "Görsel: Hipokampus",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görselde vurgulanan yapı için aşağıdakilerden hangisi <b><u>söylenemez</u></b>?",
+   "siklar": [
+    "Medial temporal lobda, lateral ventrikülün temporal boynuzu tabanında uzanır",
+    "Yeni epizodik anıların oluşturulmasında merkezî rol oynar",
+    "Yer hücreleri (place cells) bu yapıda bulunur",
+    "H.M. vakasında iki yanlı çıkarılması anterograd amneziye yol açmıştır",
+    "Korku koşullanmasının ve tehdit değerlendirmesinin merkezî yapısıdır"
+   ],
+   "aciklama": {
+    "neden": "'Korku koşullanmasının ve tehdit değerlendirmesinin merkezî yapısıdır' ifadesi amigdala için geçerlidir. Görselde vurgulanan yapı Hipokampus: Yeni bildirimsel (epizodik ve anlamsal) anıların oluşturulması ve mekânsal bellek (yer hücreleri); anıların uzun süreli depolama için pekiştirilmesini başlatır.",
+    "siklar": [
+     "Bu ifade hipokampus için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Bu ifade hipokampus için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Bu ifade hipokampus için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Bu ifade hipokampus için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Doğru — bu özellik amigdala yapısına aittir, hipokampus için söylenemez."
+    ],
+    "tuzak": "Hipokampus hasarı tüm belleği silmez: bozulan yeni bildirimsel anı kazanımıdır; işlemsel beceri öğrenimi (ayna çizimi) ve eski anılar korunur.",
+    "sifre": "Hipokampus = yeni anının kapısı; H.M. kapıyı kaybetti, eski odalar yerinde kaldı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 52-54; Bear, Connors ve Paradiso, Neuroscience, 4. bs. (2016), Böl. 24",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 19,
+   "id": "nV-044",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    326.4,
+    561.0,
+    615.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     458.4,
+     327.4,
+     470.2
+    ],
+    "B": [
+     316.2,
+     490.7,
+     327.4,
+     502.5
+    ],
+    "C": [
+     316.2,
+     522.2,
+     327.4,
+     534.0
+    ],
+    "D": [
+     316.2,
+     554.4,
+     327.4,
+     566.2
+    ],
+    "E": [
+     316.2,
+     585.9,
+     326.8,
+     597.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     456.4,
+     561.0,
+     489.7
+    ],
+    "B": [
+     314.2,
+     488.7,
+     561.0,
+     521.2
+    ],
+    "C": [
+     314.2,
+     520.2,
+     561.0,
+     553.4
+    ],
+    "D": [
+     314.2,
+     552.4,
+     561.0,
+     584.9
+    ],
+    "E": [
+     314.2,
+     583.9,
+     561.0,
+     615.0
+    ]
+   },
+   "dogru": "B",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z1",
+   "konu": "Görsel: Nükleus akkumbens",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görselde vurgulanan yapı için aşağıdakilerden hangisi <b><u>söylenemez</u></b>?",
+   "siklar": [
+    "Kaudat başı ile putamenin ön-alt birleşiminde, ventral striatumdadır",
+    "Striatuma dopamin göndererek hareketin başlatılmasını kolaylaştırır",
+    "Ventral tegmental alandan yoğun dopaminerjik girdi alır",
+    "Bağımlılık yapan maddeler burada hücre dışı dopamini artırır",
+    "Ödül beklentisi ve isteğin (wanting) eyleme dönüşmesinde rol oynar"
+   ],
+   "aciklama": {
+    "neden": "'Striatuma dopamin göndererek hareketin başlatılmasını kolaylaştırır' ifadesi substantia nigra için geçerlidir. Görselde vurgulanan yapı Nükleus akkumbens: VTA'dan gelen dopaminerjik girdiyle ödül beklentisi, pekiştirme öğrenmesi ve motivasyonun (isteğin) hareket planlamasına çevrilmesi.",
+    "siklar": [
+     "Bu ifade nükleus akkumbens için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Doğru — bu özellik substantia nigra yapısına aittir, nükleus akkumbens için söylenemez.",
+     "Bu ifade nükleus akkumbens için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Bu ifade nükleus akkumbens için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Bu ifade nükleus akkumbens için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz."
+    ],
+    "tuzak": "Akkumbens 'haz merkezi' değil 'istek/motivasyon' istasyonudur: dopamin istemeyi (wanting) artırır, hoşlanma (liking) başka sistemlerle ilişkilidir.",
+    "sifre": "Akkumbens = isteğin pedalı; VTA'dan dopamin basınca 'daha fazla' der.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 43; Bear, Connors ve Paradiso, 4. bs. (2016), Böl. 16",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 20,
+   "id": "nL-015",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    221.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     138.2,
+     56.6,
+     150.0
+    ],
+    "B": [
+     45.4,
+     155.4,
+     56.6,
+     167.2
+    ],
+    "C": [
+     45.4,
+     172.7,
+     56.6,
+     184.5
+    ],
+    "D": [
+     45.4,
+     189.9,
+     56.6,
+     201.7
+    ],
+    "E": [
+     45.4,
+     206.4,
+     56.0,
+     218.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     136.2,
+     284.7,
+     154.4
+    ],
+    "B": [
+     43.4,
+     153.4,
+     284.7,
+     171.7
+    ],
+    "C": [
+     43.4,
+     170.7,
+     284.7,
+     188.9
+    ],
+    "D": [
+     43.4,
+     187.9,
+     284.7,
+     205.4
+    ],
+    "E": [
+     43.4,
+     204.4,
+     284.7,
+     221.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z1",
+   "konu": "C. elegans ve tam konektom",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir ekip, bütün nöronları arasındaki sinaps bağlantı haritasının (konektom) bilindiği, hücre soy ağacının bireyden bireye değişmediği ve canlıyken saydam olan bir hayvanda davranışın devre temelini incelemek istiyor.",
+   "oncul": [],
+   "kok": "En uygun model organizma hangisidir?",
+   "siklar": [
+    "Drosophila melanogaster (meyve sineği)",
+    "Aplysia californica (deniz salyangozu)",
+    "Caenorhabditis elegans (nematod)",
+    "Danio rerio (zebra balığı)",
+    "Mus musculus (ev faresi)"
+   ],
+   "aciklama": {
+    "neden": "C. elegans hermafroditinde 302 nöron vardır; bu nöronların tamamının sinaptik bağlantıları 1986'da elektron mikroskobuyla haritalanmıştır ve ilk tam hayvan konektomudur. Embriyodan erişkine bütün hücre bölünmeleri her bireyde aynıdır (değişmez hücre soy ağacı), bu da her nöronun adıyla tanınmasını sağlar. Hayvan saydamdır; genetik olarak kodlanmış kalsiyum göstergeleriyle canlıyken nöron etkinliği izlenebilir.",
+    "siklar": [
+     "Sineğin konektomu son yıllarda büyük ölçüde çıkarılmıştır, ama hücre soy ağacı bireyden bireye değişmez değildir ve erişkin saydam değildir.",
+     "Aplysia'nın tanımlanabilir dev nöronları vardır, ama tam konektomu ve değişmez soy ağacı yoktur.",
+     "Doğru — tam konektom, değişmez hücre soy ağacı ve saydamlık birlikte yalnız bu nematodda bulunur.",
+     "Zebra balığı larvası saydamdır, ama nöron sayısı çok fazladır ve hücre soy ağacı sabit değildir.",
+     "Farenin nöron sayısı on milyonlarcadır; tam konektom ve değişmez soy ağacı söz konusu değildir."
+    ],
+    "tuzak": "Saydamlığı tek ölçüt sanıp zebra balığını seçmek; değişmez soy ağacı ve tam konektom C. elegans'a özgüdür.",
+    "sifre": "C. elegans: 302 nöron, tam konektom, değişmez soy ağacı, saydam.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 2-3; White ve ark., 1986, Philosophical Transactions of the Royal Society B",
+   "tekrar": null,
+   "derin": null
+  }
+ ]
+}

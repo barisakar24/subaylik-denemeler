@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 13,
+ "tarih": "2026-12-25",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    13
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2,
+    14
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    3,
+    15
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    4,
+    16
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    5,
+    17
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    6,
+    18
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    7,
+    19
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    12,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Görsel: Superior parietal lobül",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nV-131"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Duyusal nöron",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nB-513"
+  },
+  {
+   "no": 3,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Akson çapı, miyelin ve hız",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nC-507"
+  },
+  {
+   "no": 4,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Nikotinin etki noktası",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nD-513"
+  },
+  {
+   "no": 5,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Orta kulak kemikçikleri",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nE-507"
+  },
+  {
+   "no": 6,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Stroop testi ve ketleme",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nF-524"
+  },
+  {
+   "no": 7,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "REM uykusunun özellikleri",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nG-513"
+  },
+  {
+   "no": 8,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Bebeklikte beyin büyümesi",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nH-518"
+  },
+  {
+   "no": 9,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Vazopresin (ADH)",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nI-517"
+  },
+  {
+   "no": 10,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "MS ve miyelin",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nJ-505"
+  },
+  {
+   "no": 11,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Kontrol grubu",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nK-512"
+  },
+  {
+   "no": 12,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Omurgasız model organizmalar",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nL-515"
+  },
+  {
+   "no": 13,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Lomber ponksiyon ve omuriliğin sonlanma düzeyi",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nA-017"
+  },
+  {
+   "no": 14,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Mikroglianın embriyonik kökeni",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nB-015"
+  },
+  {
+   "no": 15,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Na+ denge potansiyelinin işareti",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nC-002"
+  },
+  {
+   "no": 16,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Opioid μ reseptörü ve nalokson",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nD-017"
+  },
+  {
+   "no": 17,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Görsel: Superior kollikulus",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nV-076"
+  },
+  {
+   "no": 18,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Görsel: Hipokampus",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nV-004"
+  },
+  {
+   "no": 19,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Görsel: Nükleus akkumbens",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nV-044"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "C. elegans ve tam konektom",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nL-015"
+  }
+ ]
+}

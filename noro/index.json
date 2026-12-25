@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "tur": "noro",
- "son": 12,
+ "son": 13,
  "denemeler": [
   {
    "no": 1,
@@ -62,6 +62,11 @@
    "no": 12,
    "tarih": "2026-12-24",
    "yol": "noro/12.json"
+  },
+  {
+   "no": 13,
+   "tarih": "2026-12-25",
+   "yol": "noro/13.json"
   }
  ]
 }
