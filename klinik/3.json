@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 3,
+ "tarih": "2026-12-25",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    3,
+    12
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    4,
+    13
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    5,
+    14
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    15
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    7
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "noro",
+   "konu": "Şizofreni – pozitif belirtilerin dopamin yolağı",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pB-017"
+  },
+  {
+   "no": 2,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "noro",
+   "konu": "OKB – CSTC döngüsü",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pF-017"
+  },
+  {
+   "no": 3,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Akut stres bozukluğu – ilk ay",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pG-002"
+  },
+  {
+   "no": 4,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "tedavi",
+   "konu": "Süreğen insomnide ilk basamak tedavi (BDT-I)",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pH-022"
+  },
+  {
+   "no": 5,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "noro",
+   "konu": "Ödül devresi – mezolimbik dopamin ortak son yol",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pI-017"
+  },
+  {
+   "no": 6,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "vaka",
+   "konu": "Deliryum – demans ayrımı (akut başlangıç, dalgalanma)",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pJ-001"
+  },
+  {
+   "no": 7,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "ayirici",
+   "konu": "Tourette tanı ölçütleri – eş zamanlılık gerekmez",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pL-012"
+  },
+  {
+   "no": 8,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Özgül öğrenme bozukluğu – kaldırılan zekâ-başarı uyuşmazlığı",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pA-014"
+  },
+  {
+   "no": 9,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Hızlı döngülü belirleyicisinin tanımı",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pC-015"
+  },
+  {
+   "no": 10,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Majör depresyon – atipik özellikler",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pD-006"
+  },
+  {
+   "no": 11,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "vaka",
+   "konu": "Erişkin ayrılma kaygısı bozukluğu",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pE-006"
+  },
+  {
+   "no": 12,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Dissosiyatif amnezi – nörolojik amnezi ayrımı",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pG-015"
+  },
+  {
+   "no": 13,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "vaka",
+   "konu": "ARFID – duyusal kaçınmayla kısıtlı alım",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pH-007"
+  },
+  {
+   "no": 14,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "vaka",
+   "konu": "Benzodiazepin yoksunluğu – nöbet",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pI-007"
+  },
+  {
+   "no": 15,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "vaka",
+   "konu": "Çekingen kişilik bozukluğu – sosyal kaygı ayrımı",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pK-006"
+  }
+ ]
+}
