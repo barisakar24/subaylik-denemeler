@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 4,
+ "tarih": "2026-12-26",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    12
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    3
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    4
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    5,
+    13
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    6,
+    14
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    7,
+    15
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "İlacın (kortikosteroid) yol açtığı bipolar bozukluk",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pC-004"
+  },
+  {
+   "no": 2,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Depersonalizasyon/derealizasyon bozukluğu – korunmuş gerçeği değerlendirme",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pG-004"
+  },
+  {
+   "no": 3,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "vaka",
+   "konu": "Narkolepsi tip 1 – katapleksi",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pH-003"
+  },
+  {
+   "no": 4,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Opioid yoksunluğu bulguları – pupil",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pI-012"
+  },
+  {
+   "no": 5,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "ayirici",
+   "konu": "Deliryum tanı ölçütleri – süre eşiği yokluğu",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pJ-012"
+  },
+  {
+   "no": 6,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "noro",
+   "konu": "Sınırda kişilik bozukluğu – amigdala-prefrontal dengesizlik",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pK-017"
+  },
+  {
+   "no": 7,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "tedavi",
+   "konu": "KOKGB ve erken davranım sorunlarında ebeveyn eğitimi",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pL-022"
+  },
+  {
+   "no": 8,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Tourette – tanı ölçütlerinde eş zamanlılık koşulu",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pA-013"
+  },
+  {
+   "no": 9,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "noro",
+   "konu": "Şizofreni – yerleşik nörobiyolojik bulgular",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pB-019"
+  },
+  {
+   "no": 10,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "ayirici",
+   "konu": "DMDD – bipolar bozukluk ayrımı",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pD-013"
+  },
+  {
+   "no": 11,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "noro",
+   "konu": "Panikte CO2/laktat provokasyonu – yanlış boğulma alarmı",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pE-018"
+  },
+  {
+   "no": 12,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "OKB, tikle ilişkili – Tourette zemininde",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pF-007"
+  },
+  {
+   "no": 13,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "vaka",
+   "konu": "Davranış varyantı FTD – bellek korunur, davranış bozulur",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pJ-006"
+  },
+  {
+   "no": 14,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "vaka",
+   "konu": "Antisosyal kişilik bozukluğu – 15 yaş öncesi davranım kanıtı",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pK-008"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "vaka",
+   "konu": "Piromani",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pL-007"
+  }
+ ]
+}
