@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 14,
+ "tarih": "2026-12-26",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    3,
+    13
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    4,
+    14
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    5,
+    15
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    6,
+    16
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    7,
+    17
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    8,
+    18
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    9,
+    19
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    20
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    10,
+    11
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    12
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Hipokampus ve yeni anılar",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nA-517"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Nöronun bölümleri",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nB-516"
+  },
+  {
+   "no": 3,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Kimyasal sinaptik iletim",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nC-511"
+  },
+  {
+   "no": 4,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Reseptör kavramı",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nD-508"
+  },
+  {
+   "no": 5,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Talamus: duyu aktarım istasyonu",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nE-503"
+  },
+  {
+   "no": 6,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Duyum ve algı",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nF-518"
+  },
+  {
+   "no": 7,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Ödül tahmin hatası",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nG-507"
+  },
+  {
+   "no": 8,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Kritik dönem kavramı",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nH-502"
+  },
+  {
+   "no": 9,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Pineal bez",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nI-510"
+  },
+  {
+   "no": 10,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "MRI'ın çalışma ilkesi",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nK-524"
+  },
+  {
+   "no": 11,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: kesit düzlemi (aksiyal)",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nV-167"
+  },
+  {
+   "no": 12,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Beyin-vücut oranı",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nL-503"
+  },
+  {
+   "no": 13,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Uzaysal toplama",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nC-018"
+  },
+  {
+   "no": 14,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Organofosfat zehirlenmesi ve asetilkolinesteraz",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nD-002"
+  },
+  {
+   "no": 15,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Gerilme refleksinin monosinaptik halkası",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nE-003"
+  },
+  {
+   "no": 16,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Görsel: Broca alanı",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nV-124"
+  },
+  {
+   "no": 17,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Oreksin (hipokretin) ve narkolepsi-katapleksi",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nG-017"
+  },
+  {
+   "no": 18,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Nöral indüksiyon ve varsayılan model",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nH-001"
+  },
+  {
+   "no": 19,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Görsel: Hipotalamus",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nV-060"
+  },
+  {
+   "no": 20,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Görsel: Substantia nigra",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nV-049"
+  }
+ ]
+}
