@@ -1,0 +1,2199 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 15,
+ "tarih": "2026-12-27",
+ "baslik": "Nörobilim Deneme 15",
+ "sure_dk": 30,
+ "sayfa_sayisi": 24,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 6,
+ "kagit_sayfa": 6,
+ "anahtar_sayfa": 7,
+ "cozum_sayfa": 8,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "nV-115",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    299.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     204.2,
+     56.6,
+     216.0
+    ],
+    "B": [
+     45.4,
+     221.4,
+     56.6,
+     233.2
+    ],
+    "C": [
+     45.4,
+     237.9,
+     56.6,
+     249.7
+    ],
+    "D": [
+     45.4,
+     255.2,
+     56.6,
+     267.0
+    ],
+    "E": [
+     45.4,
+     272.4,
+     56.0,
+     284.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     202.2,
+     284.7,
+     220.4
+    ],
+    "B": [
+     43.4,
+     219.4,
+     284.7,
+     236.9
+    ],
+    "C": [
+     43.4,
+     235.9,
+     284.7,
+     254.2
+    ],
+    "D": [
+     43.4,
+     253.2,
+     284.7,
+     271.4
+    ],
+    "E": [
+     43.4,
+     270.4,
+     284.7,
+     299.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nöroanatomi",
+   "ders_kod": "z0",
+   "konu": "Görsel: Orbitofrontal korteks",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görselde (alttan bakış; ön taraf yukarıda) vurgulanan kortikal alan aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Koku (piriform) korteksi",
+    "Orbitofrontal korteks",
+    "Amigdala",
+    "Temporal kutup",
+    "Frontopolar korteks"
+   ],
+   "aciklama": {
+    "neden": "Vurgulanan yapı Orbitofrontal korteks: frontal lobun göz çukurlarına oturan alt (orbital) yüzü (Brodmann 11/13/47). Ödül ve cezanın güncel değerini temsil etme, tersine öğrenme (reversal) ve pekiştireç değeri değişince davranışı güncelleme; tat-koku birleşimi (lezzet).",
+    "siklar": [
+     "Koku (piriform) korteksi yanlış — ön medial temporal lobda, amigdalanın önünde ve unkus çevresinde; koku bulbusundan doğrudan girdi alan paleokorteks; görselde vurgulanan konum bu değil.",
+     "Doğru — frontal lobun göz çukurlarına oturan alt (orbital) yüzü (Brodmann 11/13/47).",
+     "Amigdala yanlış — temporal lobun ön-iç kısmında, hipokampusun hemen önünde, unkus derininde badem biçimli çekirdek kümesi; görselde vurgulanan konum bu değil.",
+     "Temporal kutup yanlış — temporal lobun en ön ucu (Brodmann 38), amigdala ve orbitofrontal korteksle komşu; görselde vurgulanan konum bu değil.",
+     "Frontopolar korteks yanlış — frontal lobun en ön ucu (Brodmann 10), dorsolateral ve ventromedial prefrontal alanların önünde; görselde vurgulanan konum bu değil."
+    ],
+    "tuzak": "OFC hasarlı hasta kuralı bilir ama ödül değiştiğinde eski seçimde ısrar eder; bu, DLPFC tipi perseverasyondan farklı olarak değer güncelleme sorunudur.",
+    "sifre": "Orbitofrontal = değer borsası: ödülün kuru düşünce seçimi günceller; bozulunca eski hisseye ısrar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 42; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 32",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 2,
+   "id": "nB-511",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    300.9,
+    284.7,
+    434.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     338.4,
+     56.6,
+     350.2
+    ],
+    "B": [
+     45.4,
+     355.7,
+     56.6,
+     367.5
+    ],
+    "C": [
+     45.4,
+     372.9,
+     56.6,
+     384.7
+    ],
+    "D": [
+     45.4,
+     390.2,
+     56.6,
+     402.0
+    ],
+    "E": [
+     45.4,
+     407.4,
+     56.0,
+     419.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     336.4,
+     284.7,
+     354.7
+    ],
+    "B": [
+     43.4,
+     353.7,
+     284.7,
+     371.9
+    ],
+    "C": [
+     43.4,
+     370.9,
+     284.7,
+     389.2
+    ],
+    "D": [
+     43.4,
+     388.2,
+     284.7,
+     406.4
+    ],
+    "E": [
+     43.4,
+     405.4,
+     284.7,
+     434.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Nörotransmitter örnekleri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi bir nörotransmitter <b><u>değildir</u></b>?",
+   "siklar": [
+    "Dopamin",
+    "Serotonin",
+    "Glutamat",
+    "İnsülin",
+    "Asetilkolin"
+   ],
+   "aciklama": {
+    "neden": "Dopamin, serotonin, glutamat ve asetilkolin nöronların sinapsta kullandığı kimyasallardır; insülin ise pankreastan kana salınan bir hormondur.",
+    "siklar": [
+     "Dopamin bir nörotransmitterdir — ödül ve hareketle ilişkilidir.",
+     "Serotonin bir nörotransmitterdir — duygu durumu ve uykuyla ilişkilidir.",
+     "Glutamat bir nörotransmitterdir — beynin başlıca uyarıcı habercisidir.",
+     "Doğru — insülin, pankreasın salgıladığı ve kan şekerini düzenleyen bir hormondur.",
+     "Asetilkolin bir nörotransmitterdir — kasların kasılmasında rol oynar."
+    ],
+    "tuzak": "Vücutta iyi bilinen her kimyasalı nörotransmitter sanmak; insülin bir hormondur.",
+    "sifre": "İnsülin = pankreasın hormonu, şeker için; sinapsta haberci değil.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), nörotransmitterler bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 3,
+   "id": "nC-510",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    435.9,
+    284.7,
+    569.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     473.4,
+     56.6,
+     485.2
+    ],
+    "B": [
+     45.4,
+     490.7,
+     56.6,
+     502.5
+    ],
+    "C": [
+     45.4,
+     507.2,
+     56.6,
+     519.0
+    ],
+    "D": [
+     45.4,
+     524.4,
+     56.6,
+     536.2
+    ],
+    "E": [
+     45.4,
+     541.7,
+     56.0,
+     553.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     471.4,
+     284.7,
+     489.7
+    ],
+    "B": [
+     43.4,
+     488.7,
+     284.7,
+     506.2
+    ],
+    "C": [
+     43.4,
+     505.2,
+     284.7,
+     523.4
+    ],
+    "D": [
+     43.4,
+     522.4,
+     284.7,
+     540.7
+    ],
+    "E": [
+     43.4,
+     539.7,
+     284.7,
+     569.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z0",
+   "konu": "Refrakter dönemin sonucu",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Refrakter dönemin akson boyunca iletimdeki başlıca sonucu hangisidir?",
+   "siklar": [
+    "Nörotransmitter miktarının artması",
+    "Miyelin kılıfın kalınlaşması",
+    "Sinyalin tek yönde ilerlemesi",
+    "Dinlenim potansiyelinin kaybolması",
+    "Sinyalin dendrite geri dönmesi"
+   ],
+   "aciklama": {
+    "neden": "Aksiyon potansiyelinin arkasında kalan zar kısa süre refrakterdir; bu yüzden sinyal geriye yayılamaz ve akson boyunca yalnız ileri yönde ilerler.",
+    "siklar": [
+     "Nörotransmitter miktarının artması yanlış — refrakter dönem salınan kimyasal miktarını belirlemez.",
+     "Miyelin kılıfın kalınlaşması yanlış — miyelin kalınlığı refrakter dönemle değişmez.",
+     "Doğru — az önce ateşlemiş bölge yeniden ateşleyemediği için sinyal geri dönemez, ileri gider.",
+     "Dinlenim potansiyelinin kaybolması yanlış — refrakter dönem bitince zar dinlenime döner.",
+     "Sinyalin dendrite geri dönmesi yanlış — refrakter dönem tam da bu geri dönüşü engeller."
+    ],
+    "tuzak": "Refrakter dönemi yalnız 'dinlenme molası' sanmak; aynı zamanda sinyalin yönünü belirler.",
+    "sifre": "Arkadaki köprü yıkıldı; sinyal ancak ileri gidebilir.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), aksiyon potansiyeli bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 4,
+   "id": "nD-502",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    570.2,
+    284.7,
+    705.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     622.7,
+     56.6,
+     634.5
+    ],
+    "B": [
+     45.4,
+     639.9,
+     56.6,
+     651.7
+    ],
+    "C": [
+     45.4,
+     657.2,
+     56.6,
+     669.0
+    ],
+    "D": [
+     45.4,
+     673.7,
+     56.6,
+     685.5
+    ],
+    "E": [
+     45.4,
+     690.9,
+     56.0,
+     702.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     620.7,
+     284.7,
+     638.9
+    ],
+    "B": [
+     43.4,
+     637.9,
+     284.7,
+     656.2
+    ],
+    "C": [
+     43.4,
+     655.2,
+     284.7,
+     672.7
+    ],
+    "D": [
+     43.4,
+     671.7,
+     284.7,
+     689.9
+    ],
+    "E": [
+     43.4,
+     688.9,
+     284.7,
+     705.7
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nörokimya ve Nörofarmakoloji",
+   "ders_kod": "z0",
+   "konu": "SSRI ve serotonin",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Seçici serotonin geri alım inhibitörü (SSRI) türü antidepresanlar sinapstaki hangi nörotransmitterin düzeyini artırır?",
+   "siklar": [
+    "Serotonin",
+    "GABA",
+    "Asetilkolin",
+    "Glutamat",
+    "Glisin"
+   ],
+   "aciklama": {
+    "neden": "SSRI'lar adlarından da anlaşılacağı gibi serotoninin salgılandığı nörona geri alınmasını engeller; böylece sinapsta daha çok serotonin kalır ve ruh hali düzenlenmesine katkı verir.",
+    "siklar": [
+     "Doğru — SSRI'lar serotoninin geri alımını engelleyerek sinapsta daha uzun kalmasını sağlar.",
+     "GABA yanlış — o başlıca ketleyici habercidir; sakinleştirici ilaçlarla ilişkilidir.",
+     "Asetilkolin yanlış — o kas kasılması, dikkat ve bellekle ilişkilidir.",
+     "Glutamat yanlış — o beynin başlıca uyarıcı habercisidir, SSRI'ların hedefi değildir.",
+     "Glisin yanlış — o daha çok omurilikte görev yapan ketleyici bir habercidir."
+    ],
+    "tuzak": "Antidepresan denince akla dopamin gelebilir; SSRI'ların hedefi serotonindir.",
+    "sifre": "SSRI'daki S = serotonin; geri alım engellenir, serotonin sinapsta kalır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), duygudurum bozuklukları bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 5,
+   "id": "nE-509",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    171.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     75.2,
+     327.4,
+     87.0
+    ],
+    "B": [
+     316.2,
+     92.4,
+     327.4,
+     104.2
+    ],
+    "C": [
+     316.2,
+     109.7,
+     327.4,
+     121.5
+    ],
+    "D": [
+     316.2,
+     126.2,
+     327.4,
+     138.0
+    ],
+    "E": [
+     316.2,
+     143.4,
+     326.8,
+     155.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     73.2,
+     561.0,
+     91.4
+    ],
+    "B": [
+     314.2,
+     90.4,
+     561.0,
+     108.7
+    ],
+    "C": [
+     314.2,
+     107.7,
+     561.0,
+     125.2
+    ],
+    "D": [
+     314.2,
+     124.2,
+     561.0,
+     142.4
+    ],
+    "E": [
+     314.2,
+     141.4,
+     561.0,
+     171.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z0",
+   "konu": "Somatosensoriyel korteks",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Vücuttan gelen dokunma bilgisinin işlendiği ana korteks bölgesi hangisidir?",
+   "siklar": [
+    "Birincil motor korteks",
+    "Görme korteksi",
+    "İşitme korteksi",
+    "Broca alanı",
+    "Somatosensoriyel korteks"
+   ],
+   "aciklama": {
+    "neden": "Deriden gelen dokunma, basınç ve ısı bilgisi omurilik ve talamus üzerinden parietal lobdaki birincil somatosensoriyel kortekse ulaşır.",
+    "siklar": [
+     "Birincil motor korteks yanlış — istemli hareketleri başlatır, dokunmayı işlemez.",
+     "Görme korteksi yanlış — oksipital lobda görme bilgisini işler.",
+     "İşitme korteksi yanlış — temporal lobda ses bilgisini işler.",
+     "Broca alanı yanlış — konuşma üretimiyle ilişkili frontal bölgedir.",
+     "Doğru — parietal lobun önündeki bu şerit dokunma bilgisini işler."
+    ],
+    "tuzak": "Motor korteks ile somatosensoriyel korteks yan yana şeritlerdir; önde motor, arkada dokunma.",
+    "sifre": "Merkez yarığın önü hareket, arkası dokunma.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), somatik duyu sistemi bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 6,
+   "id": "nF-508",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    172.7,
+    561.0,
+    305.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     209.4,
+     327.4,
+     221.2
+    ],
+    "B": [
+     316.2,
+     226.7,
+     327.4,
+     238.5
+    ],
+    "C": [
+     316.2,
+     243.9,
+     327.4,
+     255.7
+    ],
+    "D": [
+     316.2,
+     261.2,
+     327.4,
+     273.0
+    ],
+    "E": [
+     316.2,
+     278.4,
+     326.8,
+     290.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     207.4,
+     561.0,
+     225.7
+    ],
+    "B": [
+     314.2,
+     224.7,
+     561.0,
+     242.9
+    ],
+    "C": [
+     314.2,
+     241.9,
+     561.0,
+     260.2
+    ],
+    "D": [
+     314.2,
+     259.2,
+     561.0,
+     277.4
+    ],
+    "E": [
+     314.2,
+     276.4,
+     561.0,
+     305.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Phineas Gage ve frontal lob",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Phineas Gage vakası en çok hangi lobun hasarının kişiliği değiştirebildiğini göstermiştir?",
+   "siklar": [
+    "Temporal lob",
+    "Oksipital lob",
+    "Frontal lob",
+    "Parietal lob",
+    "İnsular lob"
+   ],
+   "aciklama": {
+    "neden": "Gage'in kafatasından geçen demir çubuk frontal lobu yaraladı; sonrasında zekâsı büyük ölçüde korunurken dürtüsel ve sosyal açıdan uygunsuz biri hâline geldi.",
+    "siklar": [
+     "Temporal lob yanlış — işitme, dil anlama ve bellekle ilgilidir.",
+     "Oksipital lob yanlış — görmeyle ilgilidir; Gage'in görmesi bozulmamıştı.",
+     "Doğru — demir çubuk frontal lobu, özellikle ön-alt kısmı hasara uğratmıştı.",
+     "Parietal lob yanlış — beden duyuları ve uzamsal dikkatle ilgilidir.",
+     "İnsular lob yanlış — iç beden duyumları ve tat ile ilgilidir; Gage'de etkilenen alan değildir."
+    ],
+    "tuzak": "Kişilik değişikliği bellekle ilişkili sanılıp temporal lob seçilir; Gage'de etkilenen frontal lobdur.",
+    "sifre": "Gage: zekâ yerinde, frenler gitmiş — frontal lob.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), yürütücü işlevler konusu",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 7,
+   "id": "nG-517",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    306.9,
+    561.0,
+    455.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     358.7,
+     327.4,
+     370.5
+    ],
+    "B": [
+     316.2,
+     375.9,
+     327.4,
+     387.7
+    ],
+    "C": [
+     316.2,
+     393.2,
+     327.4,
+     405.0
+    ],
+    "D": [
+     316.2,
+     410.4,
+     327.4,
+     422.2
+    ],
+    "E": [
+     316.2,
+     427.7,
+     326.8,
+     439.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     356.7,
+     561.0,
+     374.9
+    ],
+    "B": [
+     314.2,
+     373.9,
+     561.0,
+     392.2
+    ],
+    "C": [
+     314.2,
+     391.2,
+     561.0,
+     409.4
+    ],
+    "D": [
+     314.2,
+     408.4,
+     561.0,
+     426.7
+    ],
+    "E": [
+     314.2,
+     425.7,
+     561.0,
+     455.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z0",
+   "konu": "Yoksunluk",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Bağımlılık yapan bir madde aniden bırakıldığında ortaya çıkan rahatsız edici belirtilere ne ad verilir?",
+   "siklar": [
+    "Plasebo etkisi",
+    "Koşullu tepki",
+    "Alışma",
+    "Çapraz tolerans",
+    "Yoksunluk sendromu"
+   ],
+   "aciklama": {
+    "neden": "Beyin maddeye uyum sağladığı için madde kesildiğinde denge bozulur; huzursuzluk, uykusuzluk, kaygı gibi çoğu zaman maddenin etkisine zıt belirtiler ortaya çıkar.",
+    "siklar": [
+     "Plasebo etkisi yanlış — etkisiz bir uygulamaya beklentiye bağlı olumlu yanıt verilmesidir.",
+     "Koşullu tepki yanlış — öğrenilmiş bir uyarana verilen tepkidir.",
+     "Alışma yanlış — tekrarlanan uyarana tepkinin azalmasıdır.",
+     "Çapraz tolerans yanlış — bir maddeye toleransın benzer maddelere de yansımasıdır.",
+     "Doğru — yoksunluk sendromu, maddeye uyum sağlamış beynin madde kesilince verdiği tepkidir."
+    ],
+    "tuzak": "Yoksunluğun yalnız 'istek' olduğu sanılır; bedensel ve ruhsal belirtiler içeren bir tablodur.",
+    "sifre": "Yoksunluk = madde gidince denge sallanır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), bağımlılık bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 8,
+   "id": "nH-506",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    456.2,
+    561.0,
+    590.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     493.7,
+     327.4,
+     505.5
+    ],
+    "B": [
+     316.2,
+     510.9,
+     327.4,
+     522.7
+    ],
+    "C": [
+     316.2,
+     528.2,
+     327.4,
+     540.0
+    ],
+    "D": [
+     316.2,
+     545.4,
+     327.4,
+     557.2
+    ],
+    "E": [
+     316.2,
+     561.9,
+     326.8,
+     573.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     491.7,
+     561.0,
+     509.9
+    ],
+    "B": [
+     314.2,
+     508.9,
+     561.0,
+     527.2
+    ],
+    "C": [
+     314.2,
+     526.2,
+     561.0,
+     544.4
+    ],
+    "D": [
+     314.2,
+     543.4,
+     561.0,
+     560.9
+    ],
+    "E": [
+     314.2,
+     559.9,
+     561.0,
+     590.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z0",
+   "konu": "Hebb ilkesi",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Hebb ilkesine göre iki nöron arasındaki bağlantı ne zaman güçlenir?",
+   "siklar": [
+    "Biri uzun süre sessiz kaldığında",
+    "İkisi sıkça birlikte etkin olduğunda",
+    "İkisi farklı zamanlarda etkinleştiğinde",
+    "Aralarındaki miyelin inceldiğinde",
+    "Biri diğerini ketlediğinde"
+   ],
+   "aciklama": {
+    "neden": "Hebb ilkesi 'birlikte ateşlenen nöronlar birbirine bağlanır' diye özetlenir: bir nöron diğerini tekrar tekrar ateşlemeye katkı verirse aralarındaki sinaps güçlenir; öğrenmenin temel fikirlerinden biridir.",
+    "siklar": [
+     "Biri uzun süre sessiz kaldığında yanlış — kullanılmayan bağlantılar güçlenmez, zayıflar.",
+     "Doğru — birlikte ateşlenen nöronların arasındaki bağlantı güçlenir.",
+     "Farklı zamanlarda etkinleşme yanlış — ilişkisiz etkinlik bağlantıyı güçlendirmez, zayıflatabilir.",
+     "Miyelinin incelmesi yanlış — miyelin iletim hızıyla ilgilidir, Hebb ilkesinin konusu değildir.",
+     "Ketleme yanlış — Hebb ilkesi eşzamanlı etkinliğin bağlantıyı güçlendirmesini anlatır."
+    ],
+    "tuzak": "Sadece tekrarın yettiği sanılır; önemli olan iki nöronun birlikte etkin olmasıdır.",
+    "sifre": "Birlikte ateşlenen, birlikte bağlanır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), öğrenme ve belleğin moleküler mekanizmaları bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 9,
+   "id": "nH-513",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    591.2,
+    561.0,
+    711.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     627.9,
+     327.4,
+     639.7
+    ],
+    "B": [
+     316.2,
+     645.2,
+     327.4,
+     657.0
+    ],
+    "C": [
+     316.2,
+     662.4,
+     327.4,
+     674.2
+    ],
+    "D": [
+     316.2,
+     679.7,
+     327.4,
+     691.5
+    ],
+    "E": [
+     316.2,
+     696.9,
+     326.8,
+     708.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     625.9,
+     561.0,
+     644.2
+    ],
+    "B": [
+     314.2,
+     643.2,
+     561.0,
+     661.4
+    ],
+    "C": [
+     314.2,
+     660.4,
+     561.0,
+     678.7
+    ],
+    "D": [
+     314.2,
+     677.7,
+     561.0,
+     695.9
+    ],
+    "E": [
+     314.2,
+     694.9,
+     561.0,
+     711.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z0",
+   "konu": "Plastisite ve yaş",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Nöroplastisitenin yaşla ilişkisi için aşağıdakilerden hangisi doğrudur?",
+   "siklar": [
+    "Bebeklikte görülmez",
+    "Ergenlikten sonra sona erer",
+    "Yaşlılıkta en yüksek düzeydedir",
+    "Erken yaşta yüksektir, ömür boyu sürer",
+    "Yaşla birlikte düzenli artar"
+   ],
+   "aciklama": {
+    "neden": "Gelişen beyin deneyimle çok hızlı değişir; plastisite yaşla azalsa da yetişkinlikte öğrenme, egzersiz ve rehabilitasyonla beynin değişmesi sürer.",
+    "siklar": [
+     "Bebeklikte görülmemesi yanlış — bebeklik plastisitenin en yoğun olduğu dönemlerdendir.",
+     "Ergenlikten sonra sona ermesi yanlış — yetişkin beyni de öğrenmeyle değişmeye devam eder.",
+     "Yaşlılıkta en yüksek olması yanlış — plastisite yaşla azalma eğilimindedir.",
+     "Doğru — plastisite çocuklukta en yüksektir ama yetişkinlikte ve yaşlılıkta da sürer.",
+     "Yaşla artması yanlış — genel eğilim yaşla azalma yönündedir."
+    ],
+    "tuzak": "Yetişkin beyninin değişmediği sanılır; plastisite azalır ama sürer.",
+    "sifre": "Genç beyin hamur gibi, yaşlı beyin de yoğrulabilir.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), gelişim ve plastisite bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 10,
+   "id": "nI-518",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    171.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     75.2,
+     56.6,
+     87.0
+    ],
+    "B": [
+     45.4,
+     92.4,
+     56.6,
+     104.2
+    ],
+    "C": [
+     45.4,
+     109.7,
+     56.6,
+     121.5
+    ],
+    "D": [
+     45.4,
+     126.2,
+     56.6,
+     138.0
+    ],
+    "E": [
+     45.4,
+     143.4,
+     56.0,
+     155.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     73.2,
+     284.7,
+     91.4
+    ],
+    "B": [
+     43.4,
+     90.4,
+     284.7,
+     108.7
+    ],
+    "C": [
+     43.4,
+     107.7,
+     284.7,
+     125.2
+    ],
+    "D": [
+     43.4,
+     124.2,
+     284.7,
+     142.4
+    ],
+    "E": [
+     43.4,
+     141.4,
+     284.7,
+     171.7
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z0",
+   "konu": "Cinsiyet hormonları",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi bir cinsiyet hormonu <b><u>değildir</u></b>?",
+   "siklar": [
+    "Tiroksin",
+    "Östrojen",
+    "Testosteron",
+    "Progesteron",
+    "Androjen"
+   ],
+   "aciklama": {
+    "neden": "Cinsiyet hormonları (testosteron, östrojen, progesteron, androjenler) üreme bezlerinden salgılanır; tiroksin ise metabolizmayı ayarlayan tiroid hormonudur.",
+    "siklar": [
+     "Doğru — tiroksin tiroid hormonudur, metabolizma hızını ayarlar.",
+     "Östrojen bir cinsiyet hormonudur — başlıca kadın cinsiyet hormonudur.",
+     "Testosteron bir cinsiyet hormonudur — başlıca erkek cinsiyet hormonudur.",
+     "Progesteron bir cinsiyet hormonudur — gebeliğin sürmesinde rol oynar.",
+     "Androjen bir cinsiyet hormonu grubudur — testosteron bu grubun üyesidir."
+    ],
+    "tuzak": "Androjenlerin 'erkek hormonları' grubunun adı olduğu bilinmeyince cinsiyet hormonu olmadığı sanılabilir.",
+    "sifre": "Testosteron, östrojen, progesteron = üreme; tiroksin = metabolizma.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), üreme davranışları bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 11,
+   "id": "nK-508",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    172.7,
+    284.7,
+    305.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     209.4,
+     56.6,
+     221.2
+    ],
+    "B": [
+     45.4,
+     226.7,
+     56.6,
+     238.5
+    ],
+    "C": [
+     45.4,
+     243.9,
+     56.6,
+     255.7
+    ],
+    "D": [
+     45.4,
+     261.2,
+     56.6,
+     273.0
+    ],
+    "E": [
+     45.4,
+     278.4,
+     56.0,
+     290.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     207.4,
+     284.7,
+     225.7
+    ],
+    "B": [
+     43.4,
+     224.7,
+     284.7,
+     242.9
+    ],
+    "C": [
+     43.4,
+     241.9,
+     284.7,
+     260.2
+    ],
+    "D": [
+     43.4,
+     259.2,
+     284.7,
+     277.4
+    ],
+    "E": [
+     43.4,
+     276.4,
+     284.7,
+     305.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nörogörüntüleme ve Yöntemler",
+   "ders_kod": "z0",
+   "konu": "fMRI'nin EEG'ye göre üstünlüğü",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "EEG ile karşılaştırıldığında fMRI'nin başlıca üstünlüğü nedir?",
+   "siklar": [
+    "Daha iyi uzamsal çözünürlük",
+    "Daha iyi zamansal çözünürlük",
+    "Daha düşük maliyet",
+    "Taşınabilir olması",
+    "Harekete dayanıklılık"
+   ],
+   "aciklama": {
+    "neden": "fMRI, etkinliğin yerini (özellikle derin yapılar dahil) milimetre düzeyinde gösterir; EEG ise kafa derisinden kaydettiği için sinyalin kaynağını kesin konumlandırmakta zorlanır.",
+    "siklar": [
+     "Doğru — fMRI etkinliğin beynin neresinde olduğunu milimetre düzeyinde gösterir.",
+     "Daha iyi zamansal çözünürlük yanlış — zaman bilgisinde EEG daha iyidir.",
+     "Daha düşük maliyet yanlış — fMRI, EEG'den çok daha pahalıdır.",
+     "Taşınabilir olması yanlış — fMRI büyük ve sabit bir cihazdır; EEG taşınabilir olabilir.",
+     "Harekete dayanıklılık yanlış — fMRI baş hareketine çok duyarlıdır."
+    ],
+    "tuzak": "Zamansal ve uzamsal çözünürlük karıştırılır; uzamsal = nerede, zamansal = ne zaman.",
+    "sifre": "fMRI nerede sorusunda, EEG ne zaman sorusunda güçlü.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), yöntemler bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 12,
+   "id": "nL-516",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    306.9,
+    284.7,
+    464.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     344.4,
+     56.6,
+     356.2
+    ],
+    "B": [
+     45.4,
+     361.7,
+     56.6,
+     373.5
+    ],
+    "C": [
+     45.4,
+     378.9,
+     56.6,
+     390.7
+    ],
+    "D": [
+     45.4,
+     396.2,
+     56.6,
+     408.0
+    ],
+    "E": [
+     45.4,
+     412.7,
+     56.0,
+     424.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     342.4,
+     284.7,
+     360.7
+    ],
+    "B": [
+     43.4,
+     359.7,
+     284.7,
+     377.9
+    ],
+    "C": [
+     43.4,
+     376.9,
+     284.7,
+     395.2
+    ],
+    "D": [
+     43.4,
+     394.2,
+     284.7,
+     411.7
+    ],
+    "E": [
+     43.4,
+     410.7,
+     284.7,
+     464.9
+    ]
+   },
+   "dogru": "E",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Beyin sapı yapıları",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Evrimsel olarak eski olan beyin sapı aşağıdakilerden hangisini <b><u>içermez</u></b>?",
+   "siklar": [
+    "Omurilik soğanı",
+    "Retiküler formasyon",
+    "Pons",
+    "Orta beyin",
+    "Prefrontal korteks"
+   ],
+   "aciklama": {
+    "neden": "Beyin sapı orta beyin, pons ve omurilik soğanından oluşur; solunum, kalp atışı ve uyanıklık gibi yaşamsal işlevleri yönetir ve omurgalılarda korunmuştur. Prefrontal korteks ise ön lobun en ön kısmıdır.",
+    "siklar": [
+     "Omurilik soğanı yanlış — beyin sapının en alt bölümüdür.",
+     "Retiküler formasyon yanlış — beyin sapı boyunca uzanan, uyanıklığı düzenleyen ağdır.",
+     "Pons yanlış — beyin sapının orta bölümüdür.",
+     "Orta beyin yanlış — beyin sapının üst bölümüdür.",
+     "Doğru — prefrontal korteks ön lobdadır ve evrimsel olarak yeni bir bölgedir."
+    ],
+    "tuzak": "Retiküler formasyonun adı yabancı geldiği için dışarıda sanılır; o da beyin sapındadır.",
+    "sifre": "Beyin sapı = orta beyin + pons + soğan; eski ve yaşamsal.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), sinir sisteminin yapısı bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 13,
+   "id": "nA-001",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    465.9,
+    284.7,
+    708.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     551.4,
+     56.6,
+     563.2
+    ],
+    "B": [
+     45.4,
+     582.9,
+     56.6,
+     594.7
+    ],
+    "C": [
+     45.4,
+     615.2,
+     56.6,
+     627.0
+    ],
+    "D": [
+     45.4,
+     646.7,
+     56.6,
+     658.5
+    ],
+    "E": [
+     45.4,
+     678.9,
+     56.0,
+     690.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     549.4,
+     284.7,
+     581.9
+    ],
+    "B": [
+     43.4,
+     580.9,
+     284.7,
+     614.2
+    ],
+    "C": [
+     43.4,
+     613.2,
+     284.7,
+     645.7
+    ],
+    "D": [
+     43.4,
+     644.7,
+     284.7,
+     677.9
+    ],
+    "E": [
+     43.4,
+     676.9,
+     284.7,
+     708.0
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nöroanatomi",
+   "ders_kod": "z1",
+   "konu": "Brown-Séquard sendromu",
+   "z": 1,
+   "resim": false,
+   "metin": "Sırtından bıçaklanan bir hastada omuriliğin sağ yarısının T10 düzeyinde tam kesildiği (hemiseksiyon) düşünülüyor.",
+   "oncul": [],
+   "kok": "Lezyon düzeyinin altında en olası bulgu örüntüsü hangisidir?",
+   "siklar": [
+    "Sağda ağrı-ısı kaybı ve güçsüzlük, solda titreşim ve eklem pozisyonu kaybı",
+    "Sağda güçsüzlük ve titreşim kaybı, solda ağrı ve ısı duyusu kaybı",
+    "Solda güçsüzlük ve titreşim kaybı, sağda ağrı ve ısı duyusu kaybı",
+    "İki yanda ağrı-ısı kaybı ve güçsüzlük, titreşim ve pozisyon duyusu korunmuş",
+    "İki yanda titreşim ve pozisyon kaybı, ağrı-ısı duyusu ve kas gücü korunmuş"
+   ],
+   "aciklama": {
+    "neden": "Lateral kortikospinal yol ve dorsal kolon-medial lemniskus yolu omurilikte aynı tarafta seyreder; ikisi de medullada çaprazlaşır. Spinotalamik lifler ise omuriliğe girdikleri düzeyin bir-iki segment üstünde ön beyaz komissürde karşıya geçer. Bu yüzden sağ hemiseksiyon sağda güçsüzlük ve titreşim/pozisyon kaybı, solda ise lezyonun bir-iki segment altından başlayan ağrı-ısı kaybı yapar.",
+    "siklar": [
+     "Ağrı-ısı ile titreşim duyusunun taraflarını ters çevirir; spinotalamik yol omurilikte zaten çaprazlaşmış olduğundan ağrı-ısı kaybı karşı tarafta olur.",
+     "Doğru — aynı tarafta motor ve dorsal kolon kaybı, karşı tarafta spinotalamik kayıp Brown-Séquard tablosudur.",
+     "Güçsüzlüğü karşı tarafa koyar; kortikospinal lifler medullada çaprazlaştığından omurilik lezyonu aynı tarafta güçsüzlük yapar.",
+     "İki yanlı motor ve ağrı-ısı kaybı ile korunmuş dorsal kolon, anterior spinal arter sendromunun örüntüsüdür.",
+     "İki yanlı yalın dorsal kolon tutulumu tabes dorsalis veya B12 eksikliği gibi arka kolon hastalıklarını düşündürür."
+    ],
+    "tuzak": "Bütün duyu yollarının omurilikte çaprazlaştığını sanmak; dorsal kolon ve kortikospinal yolun çaprazlaşmasının medullada olduğunu unutmak.",
+    "sifre": "Brown-Séquard: aynı taraf güç + titreşim, karşı taraf ağrı-ısı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 9-10; Blumenfeld, Neuroanatomy through Clinical Cases, 2. bs. (2010), Böl. 7",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 14,
+   "id": "nB-016",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    336.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     167.4,
+     327.4,
+     179.2
+    ],
+    "B": [
+     316.2,
+     198.9,
+     327.4,
+     210.7
+    ],
+    "C": [
+     316.2,
+     231.2,
+     327.4,
+     243.0
+    ],
+    "D": [
+     316.2,
+     262.7,
+     327.4,
+     274.5
+    ],
+    "E": [
+     316.2,
+     294.2,
+     326.8,
+     306.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     165.4,
+     561.0,
+     197.9
+    ],
+    "B": [
+     314.2,
+     196.9,
+     561.0,
+     230.2
+    ],
+    "C": [
+     314.2,
+     229.2,
+     561.0,
+     261.7
+    ],
+    "D": [
+     314.2,
+     260.7,
+     561.0,
+     293.2
+    ],
+    "E": [
+     314.2,
+     292.2,
+     561.0,
+     336.7
+    ]
+   },
+   "dogru": "C",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z1",
+   "konu": "Kan-beyin bariyerinin hücresel temeli",
+   "z": 1,
+   "resim": false,
+   "metin": "Klasik bir elektron mikroskopi deneyinde damar içine verilen yaban turpu peroksidazı (HRP) beyin kılcallarının lümeninde kalıyor ve endotel hücreleri arasındaki bağlantı noktalarında duruyor; kas kılcallarında ise aynı işaretleyici endotel hücreleri arasından geçerek dokuya yayılıyor.",
+   "oncul": [],
+   "kok": "Bu bulgu beyindeki bariyerin esas olarak hangi yapıya dayandığını gösterir?",
+   "siklar": [
+    "Astrosit ayakçıklarının kılcal damar çevresinde oluşturduğu kılıf",
+    "Perisitlerin damar duvarı çevresinde oluşturduğu kasılabilir halka",
+    "Endotel hücreleri arasındaki sıkı bağlantılar ve düşük transsitoz",
+    "Kılcal bazal laminasının kalınlaşarak büyük molekülleri süzmesi",
+    "Mikroglia hücrelerinin damar çevresinde işaretleyiciyi yutması"
+   ],
+   "aciklama": {
+    "neden": "HRP'nin endotel hücreleri arasındaki bağlantılarda durması, geçişi engelleyen yapının endotel hücrelerini birbirine bağlayan sıkı bağlantılar (klaudin-5, okludin) olduğunu gösterir. Beyin endotelinde pencereli yapı yoktur ve veziküler transsitoz çok düşüktür. Astrosit ayakçıkları ve perisitler bariyer özelliklerini indükler ve sürdürür; ancak HRP'yi durduran fiziksel engel endoteldir.",
+    "siklar": [
+     "Astrosit ayakçıkları bariyeri indükleyip destekler ama aralarında boşluklar vardır; işaretleyici endotel düzeyinde durmuştur.",
+     "Perisitler bariyer gelişimine ve kan akımının düzenlenmesine katkı verir; HRP'yi durduran fiziksel engel değildir.",
+     "Doğru — işaretleyici endotel hücreleri arasındaki sıkı bağlantılarda durur; bariyerin asıl yeri endoteldir.",
+     "Bazal lamina büyük molekülleri durduran bir süzgeç değildir; HRP lümenden çıkmadan endotel bağlantısında durmuştur.",
+     "Mikroglial fagositoz işaretleyicinin dokuya geçtikten sonraki akıbetidir; burada işaretleyici lümenden çıkmamıştır."
+    ],
+    "tuzak": "Bariyeri astrositlere atfetmek; astrositler bariyeri indükler ama fiziksel engel endotel sıkı bağlantılarıdır.",
+    "sifre": "BBB'nin kapısı endotel: sıkı bağlantı + az transsitoz; astrosit ve perisit bekçiyi eğitir.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), kan-beyin bariyeri ve beyin omurilik sıvısı eki; Reese ve Karnovsky, J Cell Biol (1967)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 15,
+   "id": "nF-016",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    337.7,
+    561.0,
+    609.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     525.9,
+     327.4,
+     537.7
+    ],
+    "B": [
+     316.2,
+     543.2,
+     327.4,
+     555.0
+    ],
+    "C": [
+     316.2,
+     560.4,
+     327.4,
+     572.2
+    ],
+    "D": [
+     316.2,
+     577.7,
+     327.4,
+     589.5
+    ],
+    "E": [
+     316.2,
+     594.2,
+     326.8,
+     606.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     523.9,
+     561.0,
+     542.2
+    ],
+    "B": [
+     314.2,
+     541.2,
+     561.0,
+     559.4
+    ],
+    "C": [
+     314.2,
+     558.4,
+     561.0,
+     576.7
+    ],
+    "D": [
+     314.2,
+     575.7,
+     561.0,
+     593.2
+    ],
+    "E": [
+     314.2,
+     592.2,
+     561.0,
+     609.0
+    ]
+   },
+   "dogru": "D",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z1",
+   "konu": "Amnezide korunan algısal hazırlama",
+   "z": 1,
+   "resim": false,
+   "metin": "Ağır anterograd amnezisi olan hastalara bir sözcük listesi okutuluyor. Yarım saat sonra serbest hatırlama ve tanıma testlerinde kontrollerin çok gerisinde kalıyorlar. Aynı hastalara 'MOT___' gibi sözcük kökleri verilip akla gelen ilk sözcükle tamamlamaları istendiğinde, listede gördükleri sözcüklerle tamamlama oranları kontrollerle aynı düzeyde yükseliyor. Kökleri 'listedeki sözcüklerle' tamamlamaları açıkça istendiğinde ise yine kontrollerin gerisine düşüyorlar.",
+   "oncul": [],
+   "kok": "Kendiliğinden tamamlamadaki bu korunmuş etki en iyi hangi kavramla açıklanır?",
+   "siklar": [
+    "Bilinçli tanıdıklığa dayanan tanıma belleği",
+    "Fonolojik döngüde sürdürülen kısa süreli iz",
+    "Medial temporal loba bağlı epizodik bellek",
+    "Algısal hazırlama (priming) ile örtük bellek",
+    "Klasik koşullanmayla kazanılan yanıt eğilimi"
+   ],
+   "aciklama": {
+    "neden": "Daha önce karşılaşılan bir uyaranın sonraki işlenmesini, farkında olunmadan kolaylaştırması algısal hazırlamadır (örtük bellek). Hazırlama, medial temporal lob hasarında korunur ve ağırlıkla duyusal neokortekse dayanır. Aynı kökler açık hatırlama yönergesiyle verilince başarının düşmesi, ayrımın görevin bilinçli hatırlama gerektirip gerektirmemesinde olduğunu gösterir.",
+    "siklar": [
+     "Tanıma belleği yanlış — hastaların tanıma performansı bozuk; korunmuş etki bilinçli tanıdıklık gerektirmiyor.",
+     "Fonolojik döngü yanlış — test yarım saat sonra yapılıyor; kısa süreli iz bu süre boyunca sürmez.",
+     "Epizodik bellek yanlış — bu sistem hastalarda bozuk; açık yönergeyle performansın düşmesi de bunu gösterir.",
+     "Doğru — önceki karşılaşmanın farkında olmadan tamamlamayı yönlendirmesi örtük bellek / algısal hazırlamadır.",
+     "Klasik koşullanma yanlış — ortada koşullu-koşulsuz uyaran eşleşmesi yok; etki tek bir maruziyetle oluşuyor."
+    ],
+    "tuzak": "Aynı uyaranların kullanılması nedeniyle iki testin aynı belleği ölçtüğü sanılır; belirleyici olan yönergenin açık ya da örtük olmasıdır.",
+    "sifre": "Amnezik 'hatırlamaz' ama kök tamamlamada listeyi kullanır: hazırlama MTL dışıdır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Graf, Squire ve Mandler (1984), Journal of Experimental Psychology: Learning, Memory, and Cognition; Squire ve ark., Fundamental Neuroscience, 4. bs. (2013), bellek bölümü",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 16,
+   "id": "nV-119",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    334.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     165.2,
+     56.6,
+     177.0
+    ],
+    "B": [
+     45.4,
+     196.7,
+     56.6,
+     208.5
+    ],
+    "C": [
+     45.4,
+     228.9,
+     56.6,
+     240.7
+    ],
+    "D": [
+     45.4,
+     260.4,
+     56.6,
+     272.2
+    ],
+    "E": [
+     45.4,
+     292.7,
+     56.0,
+     304.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     163.2,
+     284.7,
+     195.7
+    ],
+    "B": [
+     43.4,
+     194.7,
+     284.7,
+     227.9
+    ],
+    "C": [
+     43.4,
+     226.9,
+     284.7,
+     259.4
+    ],
+    "D": [
+     43.4,
+     258.4,
+     284.7,
+     291.7
+    ],
+    "E": [
+     43.4,
+     290.7,
+     284.7,
+     334.4
+    ]
+   },
+   "dogru": "A",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z1",
+   "konu": "Görsel: Ön singulat korteks",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görselde işaretlenmiş bölgenin başlıca işlevi hangisidir?",
+   "siklar": [
+    "Çatışma/hata izleme, çaba değerlendirme, ağrının duygusal bileşeni",
+    "Tehdit değerlendirme, korku koşullanması ve duygusal bellek",
+    "İnterosepsiyon, tat (ön insula) ve duyguların bedensel bileşeni",
+    "Varsayılan mod ağı merkezi: iç odaklı düşünce, otobiyografik bellek",
+    "Çalışma belleği ve yürütücü işlevler (planlama, kural değiştirme)"
+   ],
+   "aciklama": {
+    "neden": "Ön singulat korteks (korpus kallozumun genu ve ön gövdesini saran medial frontal korteks (Brodmann 24/32)): Çatışma ve hata izleme (performans takibi), çabanın değerlendirilmesi, ağrının duygusal/rahatsız edici bileşeni ve otonom düzenleme.",
+    "siklar": [
+     "Doğru — Çatışma ve hata izleme (performans takibi), çabanın değerlendirilmesi, ağrının duygusal/rahatsız edici bileşeni ve otonom düzenleme.",
+     "Tehdit değerlendirme, korku koşullanması ve duygusal bellek — bu, amigdala için geçerlidir; görselde vurgulanan yapı amigdala değil, ön singulat korteks.",
+     "İnterosepsiyon, tat (ön insula) ve duyguların bedensel bileşeni — bu, insula için geçerlidir; görselde vurgulanan yapı insula değil, ön singulat korteks.",
+     "Varsayılan mod ağı merkezi: iç odaklı düşünce, otobiyografik bellek — bu, arka singulat korteks için geçerlidir; görselde vurgulanan yapı arka singulat korteks değil, ön singulat korteks.",
+     "Çalışma belleği ve yürütücü işlevler (planlama, kural değiştirme) — bu, dorsolateral prefrontal korteks için geçerlidir; görselde vurgulanan yapı dorsolateral prefrontal korteks değil, ön singulat korteks."
+    ],
+    "tuzak": "Dorsal ACC bilişsel (çatışma/hata), ventral/subgenual ACC duygusal (depresyon, Brodmann 25 DBS hedefi) işlevle ilişkilidir; ikisi aynı adla anılır.",
+    "sifre": "Ön singulat = hata alarmı ve çaba terazisi; Stroop'ta yanar, ERN'yi üretir.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 20 ve 42; Gazzaniga, Ivry ve Mangun, 5. bs. (2019), Böl. 12",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 17,
+   "id": "nI-007",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    335.4,
+    284.7,
+    578.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     421.7,
+     56.6,
+     433.5
+    ],
+    "B": [
+     45.4,
+     453.2,
+     56.6,
+     465.0
+    ],
+    "C": [
+     45.4,
+     484.7,
+     56.6,
+     496.5
+    ],
+    "D": [
+     45.4,
+     516.9,
+     56.6,
+     528.7
+    ],
+    "E": [
+     45.4,
+     548.4,
+     56.0,
+     560.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     419.7,
+     284.7,
+     452.2
+    ],
+    "B": [
+     43.4,
+     451.2,
+     284.7,
+     483.7
+    ],
+    "C": [
+     43.4,
+     482.7,
+     284.7,
+     515.9
+    ],
+    "D": [
+     43.4,
+     514.9,
+     284.7,
+     547.4
+    ],
+    "E": [
+     43.4,
+     546.4,
+     284.7,
+     578.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z1",
+   "konu": "Hızlı sempatik kol ile yavaş eksenin ayrımı",
+   "z": 1,
+   "resim": false,
+   "metin": "Ani bir gürültüyle irkilen bir kişide ilk saniyelerde kalp hızı ve kan basıncı yükseliyor; kan kortizolü ise ancak dakikalar sonra artıyor.",
+   "oncul": [],
+   "kok": "Bu iki yanıtın zamanlama farkı için hangisi <b><u>söylenemez</u></b>?",
+   "siklar": [
+    "Hızlı yanıt sempatik sinirlerin ve adrenal medulladan salınan katekolaminlerin ürünüdür",
+    "Yavaş yanıt üç basamaklı bir salgı zinciri gerektirdiği için gecikir",
+    "Hızlı yanıt adrenal korteksten salınan steroidlerin gen ifadesini değiştirmesiyle doğar",
+    "Steroid sentezi ve taşınması saniyeler değil dakikalar ölçeğinde işler",
+    "İki yanıt birbirini tamamlar; hızlı kol seferber eder, yavaş kol kaynakları sürdürür"
+   ],
+   "aciklama": {
+    "neden": "İlk saniyelerdeki yanıt nöral sempatik boşalma ve adrenal medulladan salınan adrenalin-noradrenalinle oluşur; bu etki zar alıcıları üzerinden saniyeler içinde ortaya çıkar. Steroid olan kortizolün gen ifadesi üzerinden etkisi ise sentez, salınım ve çekirdek içi işlem gerektirdiği için hızlı yanıtın kaynağı olamaz.",
+    "siklar": [
+     "Hızlı yanıtın sempatik sinirler ve katekolaminlerle oluşması yerleşik bilgidir.",
+     "CRH, ACTH ve kortizol basamakları gecikmeyi gerçekten açıklar.",
+     "Doğru — bu ifade yanlış olduğu için aranan seçenektir: steroidlerin gen ifadesi yoluyla etkisi hızlı yanıtı doğuramaz.",
+     "Steroid sentezinin dakikalar sürmesi kortizol gecikmesinin fiziksel nedenidir.",
+     "İki kolun birbirini tamamlaması stres yanıtının standart tanımıdır."
+    ],
+    "tuzak": "Kortizolün 'stres hormonu' olması onu ilk saniyelerin hormonu sanmaya yol açar.",
+    "sifre": "Saniyeler katekolamin, dakikalar kortizol.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Sapolsky, Why Zebras Don't Get Ulcers, 3. bs.; Kandel ve ark. (2021)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 18,
+   "id": "nV-051",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    339.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     170.4,
+     327.4,
+     182.2
+    ],
+    "B": [
+     316.2,
+     201.9,
+     327.4,
+     213.7
+    ],
+    "C": [
+     316.2,
+     234.2,
+     327.4,
+     246.0
+    ],
+    "D": [
+     316.2,
+     265.7,
+     327.4,
+     277.5
+    ],
+    "E": [
+     316.2,
+     297.2,
+     326.8,
+     309.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     168.4,
+     561.0,
+     200.9
+    ],
+    "B": [
+     314.2,
+     199.9,
+     561.0,
+     233.2
+    ],
+    "C": [
+     314.2,
+     232.2,
+     561.0,
+     264.7
+    ],
+    "D": [
+     314.2,
+     263.7,
+     561.0,
+     296.2
+    ],
+    "E": [
+     314.2,
+     295.2,
+     561.0,
+     339.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Klinik Nöroloji ve Nöropsikiyatri",
+   "ders_kod": "z1",
+   "konu": "Görsel: Substantia nigra",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görselde vurgulanan yapı için aşağıdakilerden hangisi <b><u>söylenemez</u></b>?",
+   "siklar": [
+    "Orta beyinde serebral pedünkül ile tegmentum arasında yer alır",
+    "Pars compacta nöronları nöromelanin içerir ve dopaminerjiktir",
+    "Nigrostriatal yolla dorsal striatuma (putamen, kaudat) projekte olur",
+    "Mezolimbik yolla nükleus akkumbense giden ödül dopamininin ana kaynağıdır",
+    "Parkinson hastalığında bu çekirdekteki nöron kaybı belirtilerin temel nedenidir"
+   ],
+   "aciklama": {
+    "neden": "'Mezolimbik yolla nükleus akkumbense giden ödül dopamininin ana kaynağıdır' ifadesi ventral tegmental alan için geçerlidir. Görselde vurgulanan yapı Substantia nigra: Pars compacta nöronları striatuma dopamin göndererek hareketin başlatılmasını kolaylaştırır (nigrostriatal yol); pars reticulata GPi gibi bir çıkış istasyonudur.",
+    "siklar": [
+     "Bu ifade substantia nigra için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Bu ifade substantia nigra için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Bu ifade substantia nigra için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz.",
+     "Doğru — bu özellik ventral tegmental alan yapısına aittir, substantia nigra için söylenemez.",
+     "Bu ifade substantia nigra için doğrudur; dolayısıyla 'söylenemez' sorusunun cevabı olamaz."
+    ],
+    "tuzak": "Parkinson belirtileri substantia nigrada değil striatumda dopamin eksikliğinden doğar; hücre gövdeleri orta beyinde ölür, terminal kaybı putamende en ağırdır.",
+    "sifre": "Substantia nigra = kara çeşme: dopamin kesilince hareket donar (Parkinson).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 38 ve 63; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 18",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 19,
+   "id": "nK-002",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    340.7,
+    561.0,
+    597.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     441.2,
+     327.4,
+     453.0
+    ],
+    "B": [
+     316.2,
+     472.7,
+     327.4,
+     484.5
+    ],
+    "C": [
+     316.2,
+     504.9,
+     327.4,
+     516.7
+    ],
+    "D": [
+     316.2,
+     536.4,
+     327.4,
+     548.2
+    ],
+    "E": [
+     316.2,
+     567.9,
+     326.8,
+     579.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     439.2,
+     561.0,
+     471.7
+    ],
+    "B": [
+     314.2,
+     470.7,
+     561.0,
+     503.9
+    ],
+    "C": [
+     314.2,
+     502.9,
+     561.0,
+     535.4
+    ],
+    "D": [
+     314.2,
+     534.4,
+     561.0,
+     566.9
+    ],
+    "E": [
+     314.2,
+     565.9,
+     561.0,
+     597.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nörogörüntüleme ve Yöntemler",
+   "ders_kod": "z1",
+   "konu": "Alfa ritmi ve bant adları",
+   "z": 1,
+   "resim": false,
+   "metin": "Sessiz bir odada gözleri kapalı oturan kişinin arka bölge kayıtlarında saniyede yaklaşık on kez yineleyen düzenli bir salınım beliriyor; gözler açıldığında bu salınımın genliği düşüyor ve hızlı düşük genlikli etkinlik öne çıkıyor.",
+   "oncul": [],
+   "kok": "Bu gözlem hangi bant ve süreçle uyumludur?",
+   "siklar": [
+    "δ bandı etkinliğinin gözler açılınca eşzamanlılığını yitirmesi",
+    "α bandı etkinliğinin gözler açılınca eşzamanlılığını yitirmesi",
+    "θ bandı etkinliğinin gözler açılınca genliğinin artması",
+    "γ bandı etkinliğinin gözler kapalıyken baskın duruma geçmesi",
+    "β bandı etkinliğinin gözler kapalıyken en düşük düzeye inmesi"
+   ],
+   "aciklama": {
+    "neden": "Gözler kapalı dinlenimde arka bölgelerde 8-12 Hz aralığındaki α ritmi baskındır; görsel girdi geldiğinde talamokortikal eşzamanlılık bozulur ve genlik düşerek daha hızlı, düşük genlikli etkinlik öne çıkar. Bu olaya α baskılanması ya da eşzamanlılığın çözülmesi denir.",
+    "siklar": [
+     "δ bandı derin uykuda baskındır, uyanık dinlenimin arka bölge ritmi değildir.",
+     "Doğru — gözler kapalı α baskınlığı ve gözler açılınca baskılanma klasik gözlemdir.",
+     "θ bandı genliğinin gözler açılınca artması bu gözlemi açıklamaz.",
+     "γ bandı yüksek frekanslı etkinliktir, gözler kapalı baskın ritim değildir.",
+     "β bandı gözler kapalıyken en düşük düzeye inen bant olarak tanımlanmaz."
+    ],
+    "tuzak": "Gözler açılınca genliğin düşmesi 'etkinlik azaldı' diye okunur; azalan şey genlik değil eşzamanlılıktır.",
+    "sifre": "Gözler kapalı α, açılınca eşzamanlılık çözülür.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021); Luck (2014)",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 20,
+   "id": "nL-002",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    265.5
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     108.9,
+     56.6,
+     120.7
+    ],
+    "B": [
+     45.4,
+     140.4,
+     56.6,
+     152.2
+    ],
+    "C": [
+     45.4,
+     172.7,
+     56.6,
+     184.5
+    ],
+    "D": [
+     45.4,
+     204.2,
+     56.6,
+     216.0
+    ],
+    "E": [
+     45.4,
+     235.7,
+     56.0,
+     247.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     106.9,
+     284.7,
+     139.4
+    ],
+    "B": [
+     43.4,
+     138.4,
+     284.7,
+     171.7
+    ],
+    "C": [
+     43.4,
+     170.7,
+     284.7,
+     203.2
+    ],
+    "D": [
+     43.4,
+     202.2,
+     284.7,
+     234.7
+    ],
+    "E": [
+     43.4,
+     233.7,
+     284.7,
+     265.5
+    ]
+   },
+   "dogru": "E",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z1",
+   "konu": "Beyin-vücut allometrisi ve negatif eğim",
+   "z": 1,
+   "resim": false,
+   "metin": "Memelilerde log(beyin kütlesi) - log(vücut kütlesi) grafiğine çizilen doğrunun eğimi 1'den küçük (yaklaşık 2/3 ile 3/4 arasında) bulunuyor.",
+   "oncul": [],
+   "kok": "Bu eğimin en doğrudan sonucu hangisidir?",
+   "siklar": [
+    "Beyin/vücut oranının türler arasında sabit kalması",
+    "Büyük memelilerin beyin/vücut oranının küçüklere göre yüksek olması",
+    "Beyin kütlesinin vücut kütlesiyle aynı oranda artması",
+    "Vücut büyüdükçe beyin kütlesinin mutlak olarak azalması",
+    "Küçük memelilerin beyin/vücut oranının büyüklere göre yüksek olması"
+   ],
+   "aciklama": {
+    "neden": "Log-log grafikte eğimin 1'den küçük olması negatif allometri demektir: vücut kütlesi 10 kat artınca beyin kütlesi 10 kattan az artar. Bu nedenle beyin mutlak olarak büyür ama vücuda oranı küçülür; küçük memelilerin (ör. fare, sivri fare) beyin/vücut oranı büyük memelilerden yüksektir (Haller kuralı). Bu da basit oranın türler arası zekâ karşılaştırmasında yanıltıcı olmasının ve EQ gibi düzeltilmiş ölçütlere gerek duyulmasının nedenidir.",
+    "siklar": [
+     "Sabit oran izometriyi gerektirir; eğim 1'den küçükken oran vücut büyüdükçe azalır.",
+     "Bu, eğimin 1'den büyük olmasını (pozitif allometri) gerektirirdi.",
+     "Aynı oranda artış eğimin tam 1 olması (izometri) demektir.",
+     "Eğim pozitif olduğu sürece beyin mutlak olarak artar; yalnız oransal olarak küçülür.",
+     "Doğru — eğim 1'den küçükse beyin vücuttan yavaş büyür; küçük türlerde beyin/vücut oranı yüksek olur."
+    ],
+    "tuzak": "Beyin/vücut oranı yüksek türü daha zeki saymak; sivri farelerin oranı insandan yüksek olabilir ama bu allometrinin sonucudur.",
+    "sifre": "Eğim < 1: beyin mutlak büyür, oransal küçülür; küçük hayvan oranca 'beyinli' görünür.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Striedter, Principles of Brain Evolution, 1. bs. (2005), Böl. 4; Kolb ve Whishaw, Fundamentals of Human Neuropsychology, 7. bs. (2015), Böl. 2",
+   "tekrar": null,
+   "derin": null
+  }
+ ]
+}
