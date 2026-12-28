@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 6,
+ "tarih": "2026-12-28",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    3,
+    9
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    4,
+    10
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    5,
+    11
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    12
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    13
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    15
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    7
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "tedavi",
+   "konu": "DEHB – ilk basamak farmakoterapi",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pA-022"
+  },
+  {
+   "no": 2,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "Bipolar II – hipomani öyküsüyle depresif başvuru",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pC-002"
+  },
+  {
+   "no": 3,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Atipik özellikler belirleyicisi ölçütleri",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pD-012"
+  },
+  {
+   "no": 4,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "vaka",
+   "konu": "Özgül fobi, kan-enjeksiyon-yaralanma tipi",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pE-004"
+  },
+  {
+   "no": 5,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "Beden algısı bozukluğu – burun kusuru inancı",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pF-002"
+  },
+  {
+   "no": 6,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "vaka",
+   "konu": "Şizoid kişilik bozukluğu",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pK-002"
+  },
+  {
+   "no": 7,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "vaka",
+   "konu": "Karşıt olma karşı gelme bozukluğu (KOKGB)",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pL-001"
+  },
+  {
+   "no": 8,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "vaka",
+   "konu": "Şizofreniform bozukluk – iyi prognoz özellikleri",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pB-005"
+  },
+  {
+   "no": 9,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Başka bir sağlık durumuna bağlı depresif bozukluk",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pD-008"
+  },
+  {
+   "no": 10,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Agorafobi tanı ölçütleri",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pE-013"
+  },
+  {
+   "no": 11,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Trikotillomani ölçütleri – DSM-5 değişikliği",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pF-015"
+  },
+  {
+   "no": 12,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "noro",
+   "konu": "TSSB'de noradrenerjik hiperaktivite – yohimbin",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pG-019"
+  },
+  {
+   "no": 13,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "noro",
+   "konu": "Narkolepsi tip 1 – hipokretin nöron kaybı",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pH-018"
+  },
+  {
+   "no": 14,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Deliryum tremens zamanlaması",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pI-015"
+  },
+  {
+   "no": 15,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "noro",
+   "konu": "Alzheimer – görüntüleme ve BOS biyobelirteçleri",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pJ-019"
+  }
+ ]
+}
