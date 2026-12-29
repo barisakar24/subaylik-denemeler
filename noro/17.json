@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 17,
+ "tarih": "2026-12-29",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    13
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2,
+    3
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    4,
+    14
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    5,
+    15
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    16,
+    17
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    6,
+    18
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    7,
+    19
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    8,
+    9
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    20
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    12
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Görsel: Frontopolar korteks",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nV-125"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Glia hücresi türleri",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nB-506"
+  },
+  {
+   "no": 3,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Motor nöronun hedefi",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nB-514"
+  },
+  {
+   "no": 4,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Depolarizasyonda Na+ girişi",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nC-504"
+  },
+  {
+   "no": 5,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Nörotransmitter olmayan madde",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nD-518"
+  },
+  {
+   "no": 6,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Retiküler aktive edici sistem",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nF-521"
+  },
+  {
+   "no": 7,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Hipotalamusun işlevleri",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nG-511"
+  },
+  {
+   "no": 8,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Ergenlikte prefrontal korteks",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nH-504"
+  },
+  {
+   "no": 9,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Yetişkin nörogenezi",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nH-505"
+  },
+  {
+   "no": 10,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Büyüme hormonu ve derin uyku",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nI-523"
+  },
+  {
+   "no": 11,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "İnmenin nedeni",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nJ-504"
+  },
+  {
+   "no": 12,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Ayna nöronların keşfi",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nL-513"
+  },
+  {
+   "no": 13,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Korpus kallozum kesisi (ayrık beyin)",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nA-015"
+  },
+  {
+   "no": 14,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "IPSP ve Cl− denge potansiyeli",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nC-017"
+  },
+  {
+   "no": 15,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Triptofan hidroksilaz ve serotonin sentezi",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nD-018"
+  },
+  {
+   "no": 16,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Otolit organları ve yarım daire kanalları",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nE-004"
+  },
+  {
+   "no": 17,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Görsel: Globus pallidus",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nV-039"
+  },
+  {
+   "no": 18,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Geri getirme pratiği (test etkisi)",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nF-017"
+  },
+  {
+   "no": 19,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Ventromedial hipotalamus lezyonu ve ayar noktası",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nG-004"
+  },
+  {
+   "no": 20,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: FDG-PET sinyalinin kaynağı",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nV-185"
+  }
+ ]
+}
