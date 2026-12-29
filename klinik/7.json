@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 7,
+ "tarih": "2026-12-29",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    3,
+    12
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    4,
+    13
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    5,
+    14
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    15
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    7
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "vaka",
+   "konu": "Özgül öğrenme bozukluğu – okuma (disleksi) vakası",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pA-004"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "vaka",
+   "konu": "Madde (stimülan) kaynaklı psikotik bozukluk",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pB-004"
+  },
+  {
+   "no": 3,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "noro",
+   "konu": "TSSB – amigdala/vmPFC görüntüleme örüntüsü",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pG-017"
+  },
+  {
+   "no": 4,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "vaka",
+   "konu": "Bedensel belirti bozukluğu – ağrı baskın",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pH-001"
+  },
+  {
+   "no": 5,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Madde kullanım bozukluğu ağırlık düzeyi – ölçüt sayısı",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pI-011"
+  },
+  {
+   "no": 6,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Antisosyal kişilik bozukluğu – yaş ve davranım bozukluğu koşulu",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pK-011"
+  },
+  {
+   "no": 7,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "vaka",
+   "konu": "Erken boşalma – yaşam boyu, yaygın tip",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pL-004"
+  },
+  {
+   "no": 8,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "noro",
+   "konu": "Tutuşma (kindling) modeli",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pC-019"
+  },
+  {
+   "no": 9,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "tedavi",
+   "konu": "EKT'nin öncelikli endikasyonları",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pD-023"
+  },
+  {
+   "no": 10,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "vaka",
+   "konu": "Agorafobi – panikten bağımsız tanı",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pE-005"
+  },
+  {
+   "no": 11,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "noro",
+   "konu": "OKB'de dopaminerjik katkı – antipsikotik güçlendirme",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pF-019"
+  },
+  {
+   "no": 12,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Dissosiyatif amnezi, dissosiyatif fügle",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pG-005"
+  },
+  {
+   "no": 13,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Bulimiya nervoza tanı ölçütleri – ağırlık ölçütü yok",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pH-015"
+  },
+  {
+   "no": 14,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "vaka",
+   "konu": "Wernicke ensefalopatisi – klasik üçlü ve tiamin",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pI-005"
+  },
+  {
+   "no": 15,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "ayirici",
+   "konu": "Hemispatial ihmal – lezyon lokalizasyonu",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pJ-014"
+  }
+ ]
+}
