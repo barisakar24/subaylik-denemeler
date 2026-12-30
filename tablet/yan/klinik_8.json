@@ -1,0 +1,1659 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 8,
+ "tarih": "2026-12-30",
+ "baslik": "Nöropsikopatoloji Deneme 8",
+ "sure_dk": 25,
+ "sayfa_sayisi": 21,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 6,
+ "kagit_sayfa": 6,
+ "anahtar_sayfa": 7,
+ "cozum_sayfa": 8,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "pA-001",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    360.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     264.2,
+     56.6,
+     276.0
+    ],
+    "B": [
+     45.4,
+     281.4,
+     56.6,
+     293.2
+    ],
+    "C": [
+     45.4,
+     298.7,
+     56.6,
+     310.5
+    ],
+    "D": [
+     45.4,
+     315.9,
+     56.6,
+     327.7
+    ],
+    "E": [
+     45.4,
+     333.2,
+     56.0,
+     345.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     262.2,
+     284.7,
+     280.4
+    ],
+    "B": [
+     43.4,
+     279.4,
+     284.7,
+     297.7
+    ],
+    "C": [
+     43.4,
+     296.7,
+     284.7,
+     314.9
+    ],
+    "D": [
+     43.4,
+     313.9,
+     284.7,
+     332.2
+    ],
+    "E": [
+     43.4,
+     331.2,
+     284.7,
+     360.7
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nörogelişimsel Bozukluklar",
+   "ders_kod": "z1",
+   "konu": "Vaka · OSB – klasik erken çocukluk sunumu",
+   "z": 1,
+   "resim": false,
+   "metin": "Üç yaşındaki bir erkek çocuk, 'konuşmaya başlamadı' yakınmasıyla annesi tarafından çocuk polikliniğine getirilmektedir. Adıyla seslenildiğinde çoğu kez dönüp bakmamakta, istediği nesneyi parmağıyla göstermek yerine annesinin elini o nesneye götürmekte ve göz temasını sürdürmemektedir. Oyuncak arabalarla oynamak yerine tekerleklerini dakikalarca çevirmekte, heyecanlanınca ellerini çırpmakta ve evden çıkış sırası değiştiğinde yoğun öfke nöbetleri geçirmektedir. İşitme testi normaldir; gebelik ve doğum öyküsünde özellik yoktur.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Otizm spektrum bozukluğu",
+    "Sosyal (edimsel) iletişim bozukluğu",
+    "Dil bozukluğu",
+    "Zihinsel yetiyitimi",
+    "Tepkisel bağlanma bozukluğu"
+   ],
+   "aciklama": {
+    "neden": "Sosyal-duygusal karşılıklılıkta (adına tepki vermeme), sözel olmayan iletişimde (göz teması, işaret etmeme) ve ilişkilerde güçlük A ölçütünün üç alanını; tekerlek çevirme, el çırpma ve aynılık ısrarı B ölçütünün en az iki maddesini karşılar. Başlangıç erken gelişim dönemindedir ve işitme kaybı dışlanmıştır; bu örüntü OSB (Otizm Açılımı Kapsamında Bozukluk) tanısını karşılar.",
+    "siklar": [
+     "Doğru — sosyal iletişimin üç alanında güçlük ile birlikte yineleyici davranış ve aynılık ısrarı bir arada bulunmaktadır.",
+     "Sosyal (edimsel) iletişim bozukluğunda yineleyici davranış ve kısıtlı ilgi bulunmaz; burada tekerlek çevirme ve rutin ısrarı vardır.",
+     "Dil bozukluğunda sözel olmayan iletişim ve karşılıklılık korunur; bu çocuk göstermek yerine eli yönlendirmekte, göz teması kurmamaktadır.",
+     "Zihinsel yetiyitimi tek başına el çırpma, aynılık ısrarı ve göz temasından kaçınma örüntüsünü açıklamaz; ayrıca gelişimsel test bilgisi yoktur.",
+     "Tepkisel bağlanma bozukluğu ağır yetersiz bakım öyküsü gerektirir ve yineleyici davranışlarla gitmez; burada böyle bir öykü yoktur."
+    ],
+    "tuzak": "Konuşma gecikmesi görülünce dil bozukluğu sanılabilir; ayırt edici nokta sözel olmayan iletişimin ve karşılıklılığın da bozulması ile yineleyici davranışların varlığıdır.",
+    "sifre": "OSB = sosyal iletişimde üç alan + yineleyici davranıştan en az iki madde; işaret etmeyen, eli götüren çocuk.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 2,
+   "id": "pD-017",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    361.7,
+    284.7,
+    570.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     428.4,
+     56.6,
+     440.2
+    ],
+    "B": [
+     45.4,
+     459.9,
+     56.6,
+     471.7
+    ],
+    "C": [
+     45.4,
+     477.2,
+     56.6,
+     489.0
+    ],
+    "D": [
+     45.4,
+     509.4,
+     56.6,
+     521.2
+    ],
+    "E": [
+     45.4,
+     540.9,
+     56.0,
+     552.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     426.4,
+     284.7,
+     458.9
+    ],
+    "B": [
+     43.4,
+     457.9,
+     284.7,
+     476.2
+    ],
+    "C": [
+     43.4,
+     475.2,
+     284.7,
+     508.4
+    ],
+    "D": [
+     43.4,
+     507.4,
+     284.7,
+     539.9
+    ],
+    "E": [
+     43.4,
+     538.9,
+     284.7,
+     570.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "Depresif Bozukluklar",
+   "ders_kod": "z1",
+   "konu": "Nörobiyoloji · Monoamin hipotezinin sınırı – gecikmiş etki",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Antidepresanlar sinaptik monoamin düzeylerini saatler içinde artırdığı hâlde klinik etkinin iki-dört haftada ortaya çıkması en çok hangi mekanizmayı destekler?",
+   "siklar": [
+    "İlacın kan-beyin bariyerini haftalar içinde geçebilmesi",
+    "Monoamin oksidaz enziminin yavaş tükenmesi",
+    "Hepatik enzim indüksiyonuyla etkin metabolitin kademeli birikimi",
+    "Trombositlerdeki serotoninin kademeli olarak boşalması",
+    "Reseptör duyarlılığı ve nöroplastisitede aşağı akım uyarlanmaları"
+   ],
+   "aciklama": {
+    "neden": "Geri alım inhibisyonu sinaptik serotonin ve noradrenalini hızla artırır; ancak klinik düzelme haftalar alır. Bu gecikme, antidepresan etkinin monoamin artışının kendisinden değil, onu izleyen uyarlanmalardan kaynaklandığını gösterir: otoreseptör ve postsinaptik reseptör duyarlılığında değişim, gen ifadesi, BDNF artışı ve hipokampal nörogenez gibi nöroplastik süreçler. Bu nedenle klasik monoamin hipotezi tek başına yetersiz kabul edilir.",
+    "siklar": [
+     "Antidepresanlar kan-beyin bariyerini hızla geçer; gecikme ilacın dağılımıyla ilgili değildir.",
+     "SSRI'lar monoamin oksidazı etkilemez; MAO inhibitörlerinde de enzim inhibisyonu hızlıdır, gecikmeyi açıklamaz.",
+     "Etkin metabolitler günler içinde kararlı duruma ulaşır; haftalarca süren gecikmeyi tek başına açıklayamaz.",
+     "Trombosit serotonini periferik bir göstergedir; merkezi antidepresan etkinin zamanlamasını belirlemez.",
+     "Doğru — klinik yanıt, monoamin artışını izleyen reseptör ve gen ifadesi düzeyindeki uyarlanmalarla (BDNF, nörogenez) zamanlıdır; bu, monoamin hipotezinin sınırını gösterir."
+    ],
+    "tuzak": "'Serotonin düşüktür, ilaç yükseltir, hasta düzelir' biçimindeki basit eksiklik modeli; oysa düzey saatler içinde yükselse de etki haftalar sonra, plastisite değişimleriyle gelir.",
+    "sifre": "Monoamin saatte artar, iyileşme haftada gelir → asıl iş aşağı akımda: reseptör uyarlanması, BDNF, nörogenez.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Stahl, Stahl's Essential Psychopharmacology, 5. bs. (2021), Antidepresanlar",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 3,
+   "id": "pG-001",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    365.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     255.2,
+     327.4,
+     267.0
+    ],
+    "B": [
+     316.2,
+     272.4,
+     327.4,
+     284.2
+    ],
+    "C": [
+     316.2,
+     303.9,
+     327.4,
+     315.7
+    ],
+    "D": [
+     316.2,
+     321.2,
+     327.4,
+     333.0
+    ],
+    "E": [
+     316.2,
+     338.4,
+     326.8,
+     350.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     253.2,
+     561.0,
+     271.4
+    ],
+    "B": [
+     314.2,
+     270.4,
+     561.0,
+     302.9
+    ],
+    "C": [
+     314.2,
+     301.9,
+     561.0,
+     320.2
+    ],
+    "D": [
+     314.2,
+     319.2,
+     561.0,
+     337.4
+    ],
+    "E": [
+     314.2,
+     336.4,
+     561.0,
+     365.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "ders_kod": "z1",
+   "konu": "Vaka · TSSB – klasik dört küme",
+   "z": 1,
+   "resim": false,
+   "metin": "Otuz dört yaşında bir tır şoförü erkek, dört ay önce yaşadığı ve yanındaki arkadaşının öldüğü zincirleme trafik kazasından sonra işyeri hekimine başvurmaktadır. Hemen her gece kazayı yeniden yaşadığı kâbuslar görmekte, fren sesi duyunca olay anındaymış gibi terleyip titremekte, otoyola çıkmaktan ve kazayı konuşmaktan kaçınmaktadır. Kendini sürekli tetikte hissetmekte, ani seslerde yerinden sıçramakta, uykuya dalamamakta, 'dünya güvenli bir yer değil' diye düşünmekte ve ailesinden uzaklaştığını söylemektedir. Kazada başını çarpmamış, bilinç kaybı yaşamamıştır; alkol ve madde kullanımı yoktur.",
+   "oncul": [],
+   "kok": "Bu tablo için en uygun tanı hangisidir?",
+   "siklar": [
+    "Akut stres bozukluğu",
+    "Uyum bozukluğu, kaygı ve depresif duygudurumla giden",
+    "Travma sonrası stres bozukluğu (TSSB)",
+    "Panik bozukluğu",
+    "Özgül fobi, durumsal tip (araç kullanma)"
+   ],
+   "aciklama": {
+    "neden": "Arkadaşının ölümüyle sonuçlanan kazayı doğrudan yaşama A ölçütünü karşılar. Kâbuslar ve fren sesiyle tetiklenen yeniden yaşantılama (intrüzyon, en az 1), otoyol ve konuşmadan kaçınma (kaçınma, en az 1), olumsuz dünya inancı ve yabancılaşma (biliş-duygudurumda olumsuz değişiklik, en az 2), aşırı tetikte olma, irkilme ve uyku bozukluğu (uyarılma, en az 2) dört kümeyi tamamlar; belirtiler bir ayı aşarak dört aydır sürmekte ve işlevselliği bozmaktadır. Tanı TSSB'dir (Örselenme Sonrası Gerginlik Bozukluğu).",
+    "siklar": [
+     "Akut stres bozukluğu travmadan sonraki üç gün ile bir ay arasındaki dönemi kapsar; dört aydır süren belirtiler bu tanıyı aşar.",
+     "Uyum bozukluğu, stresörün travmatik olmadığı ya da tablonun TSSB ölçütlerini karşılamadığı durumlar içindir; burada dört küme de doludur.",
+     "Doğru — travma öyküsü, dört belirti kümesinin tamamlanması ve bir ayı aşan süre TSSB ölçütlerini karşılar.",
+     "Panik bozukluğunda ataklar beklenmedik gelir; buradaki bedensel tepkiler travma anımsatıcılarıyla (fren sesi) tetiklenmektedir.",
+     "Durumsal fobide korku araç kullanma durumuyla sınırlı kalır; kâbuslar, olumsuz bilişler ve yaygın uyarılma fobiyi aşar."
+    ],
+    "tuzak": "Kazadan sonra araçtan korkma 'fobi' sanılır; yeniden yaşantılama, olumsuz biliş ve uyarılma kümeleri sorgulanmazsa TSSB atlanır.",
+    "sifre": "TSSB: travma + 4 küme (intrüzyon 1, kaçınma 1, olumsuz biliş 2, uyarılma 2) + 1 aydan uzun.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Örselenme ve Tetikleyici Etkenle İlişkili Bozukluklar",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 4,
+   "id": "pI-004",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    366.9,
+    561.0,
+    638.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     540.2,
+     327.4,
+     552.0
+    ],
+    "B": [
+     316.2,
+     557.4,
+     327.4,
+     569.2
+    ],
+    "C": [
+     316.2,
+     574.7,
+     327.4,
+     586.5
+    ],
+    "D": [
+     316.2,
+     591.9,
+     327.4,
+     603.7
+    ],
+    "E": [
+     316.2,
+     609.2,
+     326.8,
+     621.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     538.2,
+     561.0,
+     556.4
+    ],
+    "B": [
+     314.2,
+     555.4,
+     561.0,
+     573.7
+    ],
+    "C": [
+     314.2,
+     572.7,
+     561.0,
+     590.9
+    ],
+    "D": [
+     314.2,
+     589.9,
+     561.0,
+     608.2
+    ],
+    "E": [
+     314.2,
+     607.2,
+     561.0,
+     638.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "ders_kod": "z1",
+   "konu": "Vaka · Stimülan entoksikasyonu – sempatomimetik tablo",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir eğlence mekânından ambulansla getirilen yirmi üç yaşındaki bir erkek, acil serviste huzursuz, hızlı ve bol konuşmakta, güvenlik görevlilerinin kendisini izlediğini söylemektedir. Pupilleri geniş, cildi terli, kalp hızı 132/dk, tansiyonu 165/95 mmHg ve vücut sıcaklığı 38,4 °C'dir; dişlerini gıcırdatmakta ve göğsünde sıkışma tanımlamaktadır. Arkadaşları bir saat önce 'kristal' adıyla satılan bir madde kullandığını belirtmektedir. Alkol kokusu yoktur, bilinç açıktır; ilk kez böyle bir tablo yaşamaktadır.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Alkol entoksikasyonu",
+    "Kannabis entoksikasyonu",
+    "Opioid entoksikasyonu",
+    "Stimülan (amfetamin tipi) entoksikasyonu",
+    "Sedatif, hipnotik ya da anksiyolitik entoksikasyonu"
+   ],
+   "aciklama": {
+    "neden": "Kısa süre önce uyarıcı madde kullanımını izleyen taşikardi, hipertansiyon, midriyazis, terleme, hipertermi, psikomotor ajitasyon, bruksizm ve göğüs ağrısı ile birlikte paranoid düşünceler stimülan entoksikasyonunun sempatomimetik tablosunu oluşturur; DSM-5-TR en az iki fiziksel bulgu ister. Göğüs ağrısı ve hipertermi kardiyak iskemi ve hipertermik komplikasyon açısından acil izlem gerektirir.",
+    "siklar": [
+     "Alkol entoksikasyonunda peltek konuşma, ataksi, nistagmus ve sedasyon beklenir; burada hiperuyarılmış, sempatomimetik bir tablo vardır.",
+     "Kannabis entoksikasyonunda konjonktiva kızarıklığı, iştah artışı, ağız kuruluğu ve taşikardi görülür ancak ağır hipertansiyon, hipertermi ve bruksizm beklenmez.",
+     "Opioid entoksikasyonunda miyozis, sersemlik, bradikardi ve solunum baskılanması görülür; tablo tam tersidir.",
+     "Doğru — midriyazis, taşikardi, hipertansiyon, hipertermi, terleme, ajitasyon ve paranoya kristal metamfetamin gibi uyarıcıların entoksikasyonunu tanımlar.",
+     "Sedatif entoksikasyonu alkole benzer biçimde sedasyon, ataksi ve peltek konuşmayla gider; otonom uyarılma ve ajitasyon görülmez."
+    ],
+    "tuzak": "Paranoya ve ajitasyon birincil psikoz sanılır; geniş pupil, taşikardi, hipertermi ve yakın zamanlı madde öyküsü entoksikasyonu gösterir, önce tıbbi stabilizasyon gelir.",
+    "sifre": "Stimülan: pupil geniş, nabız ve tansiyon yüksek, terli, dişler gıcırdıyor, paranoyak; kalp ve sıcaklığı izle.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Maddeyle İlişkili ve Bağımlılık Bozuklukları",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 5,
+   "id": "pJ-004",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    365.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     255.2,
+     56.6,
+     267.0
+    ],
+    "B": [
+     45.4,
+     272.4,
+     56.6,
+     284.2
+    ],
+    "C": [
+     45.4,
+     289.7,
+     56.6,
+     301.5
+    ],
+    "D": [
+     45.4,
+     306.9,
+     56.6,
+     318.7
+    ],
+    "E": [
+     45.4,
+     323.4,
+     56.0,
+     335.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     253.2,
+     284.7,
+     271.4
+    ],
+    "B": [
+     43.4,
+     270.4,
+     284.7,
+     288.7
+    ],
+    "C": [
+     43.4,
+     287.7,
+     284.7,
+     305.9
+    ],
+    "D": [
+     43.4,
+     304.9,
+     284.7,
+     322.4
+    ],
+    "E": [
+     43.4,
+     321.4,
+     284.7,
+     365.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "ders_kod": "z1",
+   "konu": "Vaka · Korsakoff sendromu – amnestik-konfabulatuvar tablo",
+   "z": 1,
+   "resim": false,
+   "metin": "Yirmi yılı aşkın süredir her gün yüksek miktarda alkol kullanan elli iki yaşındaki bir adam, bir ay önce yürüme dengesizliği, çift görme ve bilinç bulanıklığıyla yatırılmış, tiamin tedavisiyle göz bulguları ve bilinç durumu düzelmiştir. Taburculuk sonrası kontrolde gün içinde olanları hatırlayamadığı, servis hemşiresini her gün ilk kez görüyormuş gibi karşıladığı ve son birkaç yıla ait olayları da karıştırdığı görülmektedir. Boşlukları, bir gün önce 'kardeşinin düğününe gittiği' gibi gerçek dışı ama inandırıcı anlatılarla doldurmaktadır. Dikkati, dili ve genel zekâsı görece korunmuştur; belirtilerde gün içi dalgalanma yoktur.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Wernicke ensefalopatisi",
+    "Geçici global amnezi",
+    "Korsakoff sendromu",
+    "Alkol yoksunluğu deliryumu",
+    "Alzheimer hastalığına bağlı hafif nörobilişsel bozukluk"
+   ],
+   "aciklama": {
+    "neden": "Ağır anterograd amnezi, retrograd bellek boşlukları ve konfabulasyonun, dikkat ve diğer bilişsel işlevler göreli korunurken, tiaminle düzelen bir Wernicke atağının ardından kalıcı hâle gelmesi Korsakoff sendromunu tanımlar (DSM-5-TR'de alkolün yol açtığı ağır nörobilişsel bozukluk, amnestik-konfabulatuvar tip). Dalgalanma olmaması deliryumu, saatler içinde düzelmemesi geçici global amneziyi dışlar.",
+    "siklar": [
+     "Wernicke ensefalopatisi akut dönemdir: oftalmopleji/nistagmus, ataksi ve konfüzyon; bu hastada göz bulguları ve bilinç tiaminle düzelmiştir.",
+     "Geçici global amnezi 24 saatten kısa sürer, yineleyen sorularla gider ve tam düzelir; burada amnezi haftalardır kalıcıdır.",
+     "Doğru — tiaminle düzelen Wernicke tablosunun ardından kalan anterograd amnezi, retrograd boşluklar ve konfabulasyon Korsakoff sendromudur; mamiller cisimler ve dorsomedial talamus tutulur.",
+     "Alkol yoksunluğu deliryumu son içimden sonraki günlerde dikkat bozukluğu, dalgalanma ve otonom aşırı etkinlikle gider; burada dikkat korunmuş ve dalgalanma yoktur.",
+     "Alzheimer tipi hafif nörobilişsel bozukluk sinsi ilerler, konfabulasyon tipik değildir ve ağır alkol öyküsü varken ikincil nedenler önceliklidir."
+    ],
+    "tuzak": "Konfabulasyonlar sanrı ya da yalan sanılıp psikoz düşünülür; oysa bellek boşluklarının istemsiz doldurulması Korsakoff sendromunun özgül belirtisidir.",
+    "sifre": "Wernicke akut (göz-ataksi-konfüzyon), Korsakoff kalıcı (anterograd amnezi + konfabulasyon); tiamin glukozdan önce.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Nörobilişsel Bozukluklar",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 6,
+   "id": "pK-022",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    366.9,
+    284.7,
+    502.5
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     418.7,
+     56.6,
+     430.5
+    ],
+    "B": [
+     45.4,
+     435.9,
+     56.6,
+     447.7
+    ],
+    "C": [
+     45.4,
+     453.2,
+     56.6,
+     465.0
+    ],
+    "D": [
+     45.4,
+     470.4,
+     56.6,
+     482.2
+    ],
+    "E": [
+     45.4,
+     487.7,
+     56.0,
+     499.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     416.7,
+     284.7,
+     434.9
+    ],
+    "B": [
+     43.4,
+     433.9,
+     284.7,
+     452.2
+    ],
+    "C": [
+     43.4,
+     451.2,
+     284.7,
+     469.4
+    ],
+    "D": [
+     43.4,
+     468.4,
+     284.7,
+     486.7
+    ],
+    "E": [
+     43.4,
+     485.7,
+     284.7,
+     502.5
+    ]
+   },
+   "dogru": "A",
+   "ders": "Kişilik Bozuklukları",
+   "ders_kod": "z1",
+   "konu": "Tedavi · Sınırda kişilik bozukluğunda ilk basamak: DBT",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Sınırda kişilik bozukluğunda kendine zarar verme ve intihar davranışını azaltmada en güçlü kanıta sahip ilk basamak tedavi hangisidir?",
+   "siklar": [
+    "Diyalektik davranış terapisi (DBT)",
+    "Uzun süreli benzodiazepin tedavisi",
+    "Tek başına atipik antipsikotik",
+    "Lityum ile duygudurum düzenleme",
+    "Elektrokonvülsif tedavi (EKT)"
+   ],
+   "aciklama": {
+    "neden": "Diyalektik davranış terapisi, sınırda kişilik bozukluğu için geliştirilmiş, bireysel terapi, beceri grubu (farkındalık, sıkıntıya dayanma, duygu düzenleme, kişilerarası etkililik), telefon koçluğu ve ekip danışmanlığından oluşan yapılandırılmış bir yaklaşımdır; kendine zarar verme, intihar girişimi ve yatış sayısını azalttığı yineleyen çalışmalarla gösterilmiştir. Mentalizasyon temelli, aktarım odaklı ve şema terapileri de etkilidir; onaylı bir ilaç yoktur, ilaçlar belirti hedefli ve yardımcıdır.",
+    "siklar": [
+     "Doğru — DBT, kendine zarar verme ve intihar davranışını azaltmada en güçlü kanıta sahip, sınırda kişilik bozukluğuna özgü ilk basamak psikoterapidir.",
+     "Benzodiazepinler disinhibisyon, bağımlılık ve doz aşımı riski nedeniyle sınırda kişilik bozukluğunda uzun süreli kullanımda sakıncalıdır.",
+     "Atipik antipsikotikler öfke ve bilişsel-algısal belirtilere kısa süreli, düşük dozda yardımcı olabilir; tek başına temel tedavi değildir.",
+     "Lityum bipolar bozuklukta antisuisidal etkilidir; sınırda kişilik bozukluğunda ilk basamak değildir ve aşırı dozda ölümcüllüğü nedeniyle dikkat gerektirir.",
+     "EKT ağır, psikotik ya da katatonik depresyonda etkilidir; kişilik bozukluğunun kendisi için endikasyon değildir."
+    ],
+    "tuzak": "Yineleyen intihar girişimi olan hastada 'güçlü ilaç' aranır; sınırda kişilik bozukluğunda temel tedavi yapılandırılmış psikoterapidir, ilaç yardımcıdır ve çoklu ilaç kullanımından kaçınılır.",
+    "sifre": "Sınırda KB → DBT (ya da MBT, aktarım odaklı, şema); onaylı ilaç yok, ilaç yalnız hedef belirtiye.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Kişilik Bozuklukları",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 7,
+   "id": "pL-003",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    389.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     269.4,
+     327.4,
+     281.2
+    ],
+    "B": [
+     316.2,
+     286.7,
+     327.4,
+     298.5
+    ],
+    "C": [
+     316.2,
+     303.9,
+     327.4,
+     315.7
+    ],
+    "D": [
+     316.2,
+     321.2,
+     327.4,
+     333.0
+    ],
+    "E": [
+     316.2,
+     338.4,
+     326.8,
+     350.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     267.4,
+     561.0,
+     285.7
+    ],
+    "B": [
+     314.2,
+     284.7,
+     561.0,
+     302.9
+    ],
+    "C": [
+     314.2,
+     301.9,
+     561.0,
+     320.2
+    ],
+    "D": [
+     314.2,
+     319.2,
+     561.0,
+     337.4
+    ],
+    "E": [
+     314.2,
+     336.4,
+     561.0,
+     389.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "ders_kod": "z1",
+   "konu": "Vaka · Tourette bozukluğu – motor ve vokal tikler",
+   "z": 1,
+   "resim": false,
+   "metin": "On yaşındaki bir erkek çocuk, derste çıkardığı sesler nedeniyle öğretmeninin önerisiyle çocuk nörolojisine getirilmektedir. Annesi iki yıl önce göz kırpma ve omuz silkmeyle başlayan hareketlerin zamanla boyun atma ve yüz buruşturmaya dönüştüğünü, yaklaşık bir buçuk yıldır da boğaz temizleme, burun çekme ve ara sıra kısa bağırma biçiminde seslerin eklendiğini anlatmaktadır. Belirtiler haftalar içinde artıp azalmakta, heyecanla şiddetlenmekte, çocuk kısa süre bastırabilmekte ancak ardından 'boşalma' ihtiyacı duymaktadır. Uykuda hareketler kaybolmaktadır. İlaç kullanımı yoktur; nörolojik muayene normaldir ve ailede benzer öykü vardır.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Stereotipik hareket bozukluğu",
+    "Kalıcı (süregiden) motor tik bozukluğu",
+    "Geçici tik bozukluğu",
+    "Tourette bozukluğu",
+    "Takıntı-zorlantı bozukluğu (OKB)"
+   ],
+   "aciklama": {
+    "neden": "Çoklu motor tikler (göz kırpma, omuz silkme, boyun atma, yüz buruşturma) ile en az bir vokal tik (boğaz temizleme, bağırma) hastalığın seyrinde birlikte bulunmuş, ilk tikten bu yana bir yılı aşan süre geçmiş ve başlangıç on sekiz yaşından önce olmuştur; madde ya da tıbbi neden yoktur. Dalgalı seyir, öncü dürtü, geçici bastırılabilirlik ve uykuda kaybolma tiklerin tipik özellikleridir.",
+    "siklar": [
+     "Stereotipik hareketler erken çocuklukta başlayan, ritmik, uzun süreli ve amaçsız görünen hareketlerdir (el sallama, sallanma); ani, kısa, dalgalı tikler ve vokal belirtiler bu tanıya uymaz.",
+     "Kalıcı motor tik bozukluğunda yalnız motor ya da yalnız vokal tikler bulunur; burada her iki tür de vardır.",
+     "Geçici tik bozukluğu ilk tikten bu yana bir yıldan kısa süren tablolar içindir; burada iki yıllık öykü vardır.",
+     "Doğru — bir yılı aşan süreyle çoklu motor ve en az bir vokal tik, on sekiz yaşından önce başlangıç Tourette bozukluğunun ölçütlerini karşılar.",
+     "OKB'de kompulsiyonlar obsesyonun yarattığı kaygıyı gidermeye yönelik amaçlı davranışlardır; tikler ani, amaçsız ve duyusal öncü dürtüyle ilişkilidir. OKB sık eşlik eder ancak tabloyu açıklamaz."
+    ],
+    "tuzak": "Motor ve vokal tiklerin aynı anda bulunması gerektiği sanılır; DSM-5-TR hastalığın herhangi bir döneminde her ikisinin de bulunmuş olmasını yeterli görür, eş zamanlılık aramaz.",
+    "sifre": "Tourette: çoklu motor + en az 1 vokal tik (aynı anda şart değil), 1 yıldan uzun, 18 yaştan önce.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar – Tik Bozuklukları",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 8,
+   "id": "pB-015",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    390.9,
+    561.0,
+    539.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     442.7,
+     327.4,
+     454.5
+    ],
+    "B": [
+     316.2,
+     459.9,
+     327.4,
+     471.7
+    ],
+    "C": [
+     316.2,
+     477.2,
+     327.4,
+     489.0
+    ],
+    "D": [
+     316.2,
+     494.4,
+     327.4,
+     506.2
+    ],
+    "E": [
+     316.2,
+     511.7,
+     326.8,
+     523.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     440.7,
+     561.0,
+     458.9
+    ],
+    "B": [
+     314.2,
+     457.9,
+     561.0,
+     476.2
+    ],
+    "C": [
+     314.2,
+     475.2,
+     561.0,
+     493.4
+    ],
+    "D": [
+     314.2,
+     492.4,
+     561.0,
+     510.7
+    ],
+    "E": [
+     314.2,
+     509.7,
+     561.0,
+     539.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "ders_kod": "z2",
+   "konu": "Ayırıcı tanı / ölçüt · Şizofreni A ölçütü – zorunlu belirti koşulu",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Şizofreni tanısında A ölçütündeki beş belirtiden en az ikisi bulunmalıdır; bunlardan en az biri hangi gruptan olmak zorundadır?",
+   "siklar": [
+    "Katatonik davranış ya da negatif belirtiler",
+    "Dağınık davranış ya da negatif belirtiler",
+    "Varsanı ya da katatonik davranış",
+    "Sanrı ya da dağınık davranış",
+    "Sanrı, varsanı ya da dağınık konuşma"
+   ],
+   "aciklama": {
+    "neden": "DSM-5, şizofreninin A ölçütünde beş belirti (sanrılar, varsanılar, dağınık konuşma, belirgin dağınık ya da katatonik davranış, negatif belirtiler) sayar ve en az ikisinin bir ayın önemli bölümünde bulunmasını ister; bunlardan en az birinin sanrı, varsanı ya da dağınık konuşma olması zorunludur. Böylece yalnız dağınık davranış ve negatif belirtilerle şizofreni tanısı konamaz.",
+    "siklar": [
+     "Katatonik davranış ve negatif belirtiler listede yer alır ama zorunlu çekirdek belirti grubunda değildir.",
+     "Dağınık davranış ve negatif belirtiler tek başına iki belirtiyi tamamlasa da çekirdek koşulu karşılamaz.",
+     "Katatonik davranış zorunlu grupta değildir; yalnız varsanı bu grupta yer alır.",
+     "Dağınık davranış zorunlu grupta değildir; yalnız sanrı bu grupta yer alır.",
+     "Doğru — en az bir belirti sanrı, varsanı ya da dağınık konuşmadan olmalıdır; DSM-5 bu koşulu ekleyerek tanıyı pozitif belirtilere bağlamıştır."
+    ],
+    "tuzak": "A ölçütünün 'herhangi ikisi' yeterli sanılır; DSM-5 ile ikisinden birinin sanrı, varsanı ya da dağınık konuşma olması zorunlu kılınmıştır.",
+    "sifre": "Şizofreni A ölçütü: 5'ten ≥2, biri mutlaka sanrı/varsanı/dağınık konuşma; 1 ay aktif, toplam 6 ay.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Şizofreni Spektrumu ve Diğer Psikotik Bozukluklar",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 9,
+   "id": "pC-014",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    540.2,
+    561.0,
+    720.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     577.7,
+     327.4,
+     589.5
+    ],
+    "B": [
+     316.2,
+     609.2,
+     327.4,
+     621.0
+    ],
+    "C": [
+     316.2,
+     641.4,
+     327.4,
+     653.2
+    ],
+    "D": [
+     316.2,
+     672.9,
+     327.4,
+     684.7
+    ],
+    "E": [
+     316.2,
+     690.2,
+     326.8,
+     702.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     575.7,
+     561.0,
+     608.2
+    ],
+    "B": [
+     314.2,
+     607.2,
+     561.0,
+     640.4
+    ],
+    "C": [
+     314.2,
+     639.4,
+     561.0,
+     671.9
+    ],
+    "D": [
+     314.2,
+     670.9,
+     561.0,
+     689.2
+    ],
+    "E": [
+     314.2,
+     688.2,
+     561.0,
+     720.0
+    ]
+   },
+   "dogru": "C",
+   "ders": "Bipolar ve İlişkili Bozukluklar",
+   "ders_kod": "z2",
+   "konu": "Ayırıcı tanı / ölçüt · Siklotimik bozukluk ölçütleri",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Siklotimik bozukluk tanısı için hangisi <b><u>gerekli değildir</u></b>?",
+   "siklar": [
+    "Erişkinde en az iki yıl süren çok sayıda hipomanik ve depresif belirti dönemi",
+    "Bu süre içinde belirtisiz dönemlerin iki ayı aşmaması",
+    "Geçmişte en az bir kez dört gün süren tam hipomanik epizod öyküsü",
+    "Belirtilerin sürenin en az yarısında bulunması",
+    "Hipomanik ve depresif dönemlerin epizod ölçütlerini karşılamamış olması"
+   ],
+   "aciklama": {
+    "neden": "Siklotimik bozukluk, erişkinde en az iki yıl (çocuk ve ergende bir yıl) boyunca hipomanik epizod ölçütlerini karşılamayan çok sayıda hipomanik belirti dönemi ile majör depresif epizod ölçütlerini karşılamayan depresif belirti dönemlerini gerektirir; belirtiler sürenin en az yarısında bulunmalı ve belirtisiz aralık iki ayı aşmamalıdır. Tam hipomanik epizod öyküsü gerekli olmadığı gibi, böyle bir epizod varsa tanı siklotimi değil bipolar bozukluk yönünde değerlendirilir.",
+    "siklar": [
+     "İki yıllık (çocukta bir yıl) çok sayıda eşik altı dalgalanma, tanının temel ölçütüdür.",
+     "Belirtisiz dönemin iki ayı aşmaması distimiyle ortak olan süreklilik ölçütüdür ve gereklidir.",
+     "Doğru — tam hipomanik epizod gerekmez; tersine, tam hipomanik ya da majör depresif epizod varsa siklotimi tanısı konmaz, tablo bipolar II ya da I olarak değerlendirilir.",
+     "Sürenin en az yarısında belirti bulunması DSM-5-TR'nin açık ölçütüdür.",
+     "Dönemlerin hipomanik ve majör depresif epizod eşiğinin altında kalması siklotiminin tanımlayıcı özelliğidir."
+    ],
+    "tuzak": "Siklotimi 'hafif bipolar II' sanılıp tam hipomani öyküsü aranır; oysa tam epizodun varlığı tanıyı siklotimiden çıkarır.",
+    "sifre": "Siklotimi = 2 yıl eşik altı iniş-çıkış; tam epizod görülürse adı değişir (bipolar II/I).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), İkiuçlu ve İlişkili Bozukluklar",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 10,
+   "id": "pE-019",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    200.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     104.4,
+     56.6,
+     116.2
+    ],
+    "B": [
+     45.4,
+     121.7,
+     56.6,
+     133.5
+    ],
+    "C": [
+     45.4,
+     138.9,
+     56.6,
+     150.7
+    ],
+    "D": [
+     45.4,
+     155.4,
+     56.6,
+     167.2
+    ],
+    "E": [
+     45.4,
+     172.7,
+     56.0,
+     184.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     102.4,
+     284.7,
+     120.7
+    ],
+    "B": [
+     43.4,
+     119.7,
+     284.7,
+     137.9
+    ],
+    "C": [
+     43.4,
+     136.9,
+     284.7,
+     154.4
+    ],
+    "D": [
+     43.4,
+     153.4,
+     284.7,
+     171.7
+    ],
+    "E": [
+     43.4,
+     170.7,
+     284.7,
+     200.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Kaygı Bozuklukları",
+   "ders_kod": "z2",
+   "konu": "Nörobiyoloji · Korku sönmesi – ventromedial prefrontal korteks",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Maruz bırakma tedavisinin nörobiyolojik temeli olan korku sönmesi (extinction) sürecinde amigdalayı yukarıdan aşağı ketleyen yapı hangisidir?",
+   "siklar": [
+    "Dorsal striatum (kaudat-putamen)",
+    "Ventromedial prefrontal korteks",
+    "Hipotalamusun paraventriküler çekirdeği",
+    "Lokus seruleus",
+    "Anterior insula"
+   ],
+   "aciklama": {
+    "neden": "Korku sönmesi, koşullu uyaranın tehlikesiz olduğuna ilişkin yeni bir öğrenmedir; eski korku izini silmez, onu baskılar. Ventromedial prefrontal korteks (ve kemirgendeki infralimbik karşılığı) amigdaladaki ketleyici ara nöron topluluklarını uyararak santral çekirdeğin çıkışını baskılar. Kaygı bozukluklarında bu yukarıdan aşağı ketlemenin zayıf olduğu, maruz bırakma tedavisinin ise bu devreyi güçlendirdiği bildirilir.",
+    "siklar": [
+     "Dorsal striatum alışkanlık öğrenmesi ve motor programlarla ilgilidir; korku sönmesinin ketleyici kaynağı değildir.",
+     "Doğru — ventromedial prefrontal korteks, sönme öğrenmesini depolar ve amigdalayı ketleyerek korku yanıtını baskılar; maruz bırakma bu devreyi çalıştırır.",
+     "Paraventriküler çekirdek HPA eksenini (CRH) başlatır; stres yanıtının çıkışıdır, ketleyicisi değildir.",
+     "Lokus seruleus noradrenerjik uyarılmayı artırır; korkuyu söndürmez, tersine kaygı belirtilerini güçlendirir.",
+     "Anterior insula interoseptif farkındalık ve kaygılı beklentiyle ilişkilidir; kaygıda çoğu kez aşırı etkindir, ketleyici rol oynamaz."
+    ],
+    "tuzak": "Sönme 'unutma' sanılır; sönme yeni bir ketleyici öğrenmedir, bu yüzden korku bağlam değişince (yenilenme) ya da zamanla (kendiliğinden geri dönüş) tekrar ortaya çıkabilir.",
+    "sifre": "Maruz bırakma = sönme = vmPFC'nin amigdalaya fren yapmayı öğrenmesi; korku silinmez, bastırılır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Kaygı Bozuklukları",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 11,
+   "id": "pF-008",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    201.9,
+    284.7,
+    502.5
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     418.7,
+     56.6,
+     430.5
+    ],
+    "B": [
+     45.4,
+     435.9,
+     56.6,
+     447.7
+    ],
+    "C": [
+     45.4,
+     453.2,
+     56.6,
+     465.0
+    ],
+    "D": [
+     45.4,
+     470.4,
+     56.6,
+     482.2
+    ],
+    "E": [
+     45.4,
+     487.7,
+     56.0,
+     499.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     416.7,
+     284.7,
+     434.9
+    ],
+    "B": [
+     43.4,
+     433.9,
+     284.7,
+     452.2
+    ],
+    "C": [
+     43.4,
+     451.2,
+     284.7,
+     469.4
+    ],
+    "D": [
+     43.4,
+     468.4,
+     284.7,
+     486.7
+    ],
+    "E": [
+     43.4,
+     485.7,
+     284.7,
+     502.5
+    ]
+   },
+   "dogru": "A",
+   "ders": "OKB ve İlişkili Bozukluklar",
+   "ders_kod": "z2",
+   "konu": "Vaka · Beden algısı bozukluğu, kas dismorfisiyle",
+   "z": 2,
+   "resim": false,
+   "metin": "Yirmi yedi yaşında bir spor salonu eğitmeni erkek, anabolik steroid kullanmayı düşündüğünü söylediği spor hekimi tarafından psikiyatriye yönlendirilmiştir. Belirgin kaslı yapısına karşın kendini 'çelimsiz ve ince' görmekte, günde dört saat ağırlık çalışmakta, protein tartısıyla yemek yemekte, her saat başı aynada kaslarını denetlemekte ve 'zayıf görünmemek için' sahile ya da havuza gitmemektedir. Antrenman kaçırdığında yoğun sıkıntı duymakta, bu uğraşlar ilişkisini ve işini aksatmaktadır. Vücut kitle indeksi 26'dır; kilo vermek istememekte, tersine kütle kazanmak istemektedir. Madde kullanımı yoktur.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Beden algısı bozukluğu, kas dismorfisiyle",
+    "Anoreksiya nervoza, kısıtlayıcı tip",
+    "Obsesif kompulsif bozukluk (OKB)",
+    "Sosyal kaygı bozukluğu",
+    "Hastalık kaygısı bozukluğu"
+   ],
+   "aciklama": {
+    "neden": "Başkalarının görmediği bir görünüş kusuru (çelimsizlik) ile meşguliyet, ayna kontrolü, kıyaslama ve kaçınma davranışları ve işlevsellik kaybı beden algısı bozukluğunu tanımlar. Kaygının bedenin yeterince kaslı ya da iri olmamasına odaklanması 'kas dismorfisiyle' belirleyicisini ekler; bu alt tip hemen yalnız erkeklerde görülür ve anabolik steroid kullanımı riskini artırır. Kilo verme isteği ve düşük ağırlık olmadığından anoreksiya dışlanır.",
+    "siklar": [
+     "Doğru — var olmayan çelimsizlik algısı, saatler süren denetim ve kaçınma davranışları beden algısı bozukluğunu, kas odaklı içerik ise kas dismorfisi belirleyicisini karşılar.",
+     "Anoreksiyada kilo alma korkusu ve belirgin düşük ağırlık vardır; bu hasta kütle kazanmak istemekte ve vücut kitle indeksi normalin üstündedir.",
+     "Ayna kontrolü kompulsiyona benzese de içerik yalnız görünüşle ilgilidir; DSM-5-TR bu tabloyu OKB'den ayrı sınıflandırır.",
+     "Sosyal kaygıda kaçınma genel olumsuz değerlendirilme korkusuna dayanır; burada kaçınmanın nedeni belirli bir beden algısı kusurudur.",
+     "Hastalık kaygısında meşguliyet ciddi bir hastalığa yakalanma düşüncesidir; görünüşle ilgili bir kaygı değildir."
+    ],
+    "tuzak": "Kaslı ve disiplinli erkek 'sağlıklı yaşıyor' sanılır; aşırı antrenman, ayna denetimi ve steroid arayışı beden algısı bozukluğunun erkek biçimidir, 'ters anoreksiya' da denir.",
+    "sifre": "Kas dismorfisi: kaslı ama 'çelimsizim' der, steroid riski; BDD'nin belirleyicisi, anoreksiya değil.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Takıntı-Zorlantı Bozukluğu ve İlişkili Bozukluklar",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 12,
+   "id": "pH-006",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    395.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     269.4,
+     327.4,
+     281.2
+    ],
+    "B": [
+     316.2,
+     286.7,
+     327.4,
+     298.5
+    ],
+    "C": [
+     316.2,
+     303.9,
+     327.4,
+     315.7
+    ],
+    "D": [
+     316.2,
+     336.2,
+     327.4,
+     348.0
+    ],
+    "E": [
+     316.2,
+     367.7,
+     326.8,
+     379.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     267.4,
+     561.0,
+     285.7
+    ],
+    "B": [
+     314.2,
+     284.7,
+     561.0,
+     302.9
+    ],
+    "C": [
+     314.2,
+     301.9,
+     561.0,
+     335.2
+    ],
+    "D": [
+     314.2,
+     334.2,
+     561.0,
+     366.7
+    ],
+    "E": [
+     314.2,
+     365.7,
+     561.0,
+     395.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "ders_kod": "z2",
+   "konu": "Vaka · Bulimiya nervoza – normal kilolu tıkınma-telafi döngüsü",
+   "z": 2,
+   "resim": false,
+   "metin": "Bir hazır giyim mağazasında satış danışmanı olarak çalışan yirmi dört yaşındaki kadın, diş hekiminin yönlendirmesiyle psikiyatriye gelmektedir. Sekiz aydır haftada üç-dört kez, genellikle akşam yalnız kaldığında iki saat içinde çok miktarda yiyeceği 'duramadan' tükettiğini, ardından suçlulukla parmağını boğazına sokarak kusturduğunu anlatmaktadır. Boyu 1,68 m, ağırlığı 65 kg'dır (BKİ 23). Öz değerini büyük ölçüde kilosuna ve bedeninin görünümüne bağlamaktadır. Muayenede diş minesinde erozyon, iki yanlı parotis büyümesi ve sağ el sırtında nasırlaşma görülmekte; kan tetkikinde hafif hipokalemi bulunmaktadır. Düşük kiloda olduğu bir dönem yaşamamıştır.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Tıkınırcasına yeme bozukluğu",
+    "Beden algısı bozukluğu",
+    "Anoreksiya nervoza, tıkınırcasına yeme/çıkarma tipi",
+    "Kaçıngan/kısıtlı yiyecek alımı bozukluğu (ARFID)",
+    "Bulimiya nervoza"
+   ],
+   "aciklama": {
+    "neden": "Kontrol kaybıyla giden yineleyen tıkınma atakları ve kendini kusturma biçiminde uygunsuz telafi davranışı haftada en az bir kez, üç aydan uzun süredir devam etmekte; öz değerlendirme beden ağırlığından orantısız etkilenmektedir. Vücut ağırlığının normal olması anoreksiyanın tıkınırcasına yeme/çıkarma tipini dışlar. Diş erozyonu, parotis büyümesi, Russell belirtisi (el sırtında nasır) ve hipokalemi kusmanın fiziksel kanıtlarıdır.",
+    "siklar": [
+     "Tıkınırcasına yeme bozukluğunda düzenli telafi davranışı yoktur; buradaki haftada birkaç kez kusturma bu tanıyı dışlar.",
+     "Beden algısı bozukluğunda kaygı belirli bir görünüm kusuruna odaklanır ve kiloyla ilgili kaygı yeme bozukluğuyla açıklanıyorsa bu tanı konmaz.",
+     "Anoreksiyanın tıkınırcasına yeme/çıkarma tipi için belirgin düşük vücut ağırlığı gerekir; BKİ 23 bu ölçütü karşılamaz.",
+     "ARFID'de beden algısı bozukluğu ya da kilo kaygısı bulunmaz ve tıkınma-telafi döngüsü yoktur; burada tam tersine kilo odaklı bir tablo vardır.",
+     "Doğru — haftada en az bir kez, üç ayı aşan tıkınma ve telafi döngüsü, kiloya bağlı öz değerlendirme ve normal vücut ağırlığı bulimiya nervozayı tanımlar."
+    ],
+    "tuzak": "Normal kilolu hastada yeme bozukluğu düşünülmez; bulimiya hastalarının çoğu normal ya da hafif fazla kiloludur, tanı kiloya değil tıkınma-telafi döngüsünün sıklık ve süresine dayanır.",
+    "sifre": "Tıkınma + kusma, haftada 1, 3 ay, kilo normal → bulimiya; kilo düşükse anoreksiya tıkınma/çıkarma tipi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Beslenme ve Yeme Bozuklukları",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 13,
+   "id": "pJ-013",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    396.2,
+    561.0,
+    633.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     549.9,
+     327.4,
+     561.7
+    ],
+    "B": [
+     316.2,
+     567.2,
+     327.4,
+     579.0
+    ],
+    "C": [
+     316.2,
+     584.4,
+     327.4,
+     596.2
+    ],
+    "D": [
+     316.2,
+     601.7,
+     327.4,
+     613.5
+    ],
+    "E": [
+     316.2,
+     618.9,
+     326.8,
+     630.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     547.9,
+     561.0,
+     566.2
+    ],
+    "B": [
+     314.2,
+     565.2,
+     561.0,
+     583.4
+    ],
+    "C": [
+     314.2,
+     582.4,
+     561.0,
+     600.7
+    ],
+    "D": [
+     314.2,
+     599.7,
+     561.0,
+     617.9
+    ],
+    "E": [
+     314.2,
+     616.9,
+     561.0,
+     633.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "ders_kod": "z2",
+   "konu": "Ayırıcı tanı / ölçüt · Afazilerde tekrarlama – transkortikal afaziler",
+   "z": 2,
+   "resim": false,
+   "metin": "Afazi sendromlarında tekrarlama yeteneği, perisilviyen dil alanlarının korunup korunmadığını gösteren temel ayırıcı özelliktir.",
+   "oncul": [
+    "I. Transkortikal motor afazi",
+    "II. Kondüksiyon afazisi",
+    "III. Transkortikal sensoriyel afazi",
+    "IV. Broca afazisi"
+   ],
+   "kok": "Yukarıdaki afazi türlerinden hangilerinde tekrarlama görece korunur?",
+   "siklar": [
+    "Yalnız I",
+    "I ve III",
+    "II ve IV",
+    "I, II ve III",
+    "III ve IV"
+   ],
+   "aciklama": {
+    "neden": "Tekrarlamanın korunması lezyonun perisilviyen dil halkası (Broca alanı–arkuat fasikül–Wernicke alanı) dışında, sınır bölgelerinde (watershed) olduğunu gösterir: transkortikal motor afazide (sol frontal sınır bölgesi/SMA) konuşma tutuk ama tekrarlama korunur; transkortikal sensoriyel afazide (posterior sınır bölgesi) anlama bozuk ama tekrarlama korunur, hatta ekolali görülebilir. Broca ve kondüksiyon afazisinde perisilviyen alan tutulduğu için tekrarlama bozuktur.",
+    "siklar": [
+     "Transkortikal motor afazide tekrarlama gerçekten korunur, ancak transkortikal sensoriyel afazide de korunduğundan tek başına eksik kalır.",
+     "Doğru — her iki transkortikal afazi de sınır bölgesi lezyonlarıyla oluşur ve perisilviyen halka sağlam kaldığı için tekrarlama korunur.",
+     "Kondüksiyon afazisinin tanımlayıcı özelliği tekrarlamanın orantısız bozulmasıdır; Broca afazisinde de tekrarlama bozuktur.",
+     "Kondüksiyon afazisi tekrarlamanın en belirgin bozulduğu afazidir; bu seçenek onu yanlış biçimde korunanlar arasına katar.",
+     "Broca afazisinde tekrarlama bozuktur; bu ikiliden ifade transkortikal sensoriyel afazi için doğrudur."
+    ],
+    "tuzak": "Transkortikal afazileri Broca/Wernicke afazilerinden ayıran tek nokta tekrarlamadır; 'tutuk = Broca' kestirmesi transkortikal motor afaziyi gözden kaçırır.",
+    "sifre": "Transkortikal = tekrarlar (sınır bölgesi); kondüksiyon = tekrarlayamaz (arkuat fasikül).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kolb & Whishaw, Fundamentals of Human Neuropsychology, 8. bs. (2021), Dil",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 14,
+   "id": "pK-013",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    246.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     89.4,
+     56.6,
+     101.2
+    ],
+    "B": [
+     45.4,
+     121.7,
+     56.6,
+     133.5
+    ],
+    "C": [
+     45.4,
+     153.2,
+     56.6,
+     165.0
+    ],
+    "D": [
+     45.4,
+     184.7,
+     56.6,
+     196.5
+    ],
+    "E": [
+     45.4,
+     216.9,
+     56.0,
+     228.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     87.4,
+     284.7,
+     120.7
+    ],
+    "B": [
+     43.4,
+     119.7,
+     284.7,
+     152.2
+    ],
+    "C": [
+     43.4,
+     151.2,
+     284.7,
+     183.7
+    ],
+    "D": [
+     43.4,
+     182.7,
+     284.7,
+     215.9
+    ],
+    "E": [
+     43.4,
+     214.9,
+     284.7,
+     246.0
+    ]
+   },
+   "dogru": "D",
+   "ders": "Kişilik Bozuklukları",
+   "ders_kod": "z2",
+   "konu": "Ayırıcı tanı / ölçüt · Sınırda kişilik bozukluğu – bipolar II ayrımı",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Sınırda kişilik bozukluğundaki duygudurum değişkenliğini bipolar II bozukluğundan ayıran temel özellik hangisidir?",
+   "siklar": [
+    "Değişimlerin çökkünlükten çok öfke, kaygı ve disfori yönünde olması ve yoğun yaşanması",
+    "Değişimlerin ergenlik ya da genç erişkinlik döneminde başlamış olması",
+    "Değişimlere riskli ve dürtüsel davranışların (harcama, hızlı araç kullanma) eşlik etmesi",
+    "Saatler içinde, kişilerarası tetikleyiciyle gelişmesi; dört günlük hipomani dönemi olmaması",
+    "Değişimlerin ilaçtan çok psikoterapiye yanıt vermesi"
+   ],
+   "aciklama": {
+    "neden": "Bipolar II'de hipomani, olağan duygudurumdan açıkça ayrılan, en az dört ardışık gün süren, çoğu kez tetikleyicisiz bir dönemdir ve uyku ihtiyacında azalma, enerji artışı gibi belirtiler içerir. Sınırda kişilik bozukluğundaki duygusal dalgalanma ise saatler, en çok birkaç gün sürer, genellikle terk edilme algısı gibi kişilerarası olaylarla tetiklenir ve öfke-kaygı-disfori arasında gidip gelir; sürekli bir yükselmiş duygudurum dönemi yoktur.",
+    "siklar": [
+     "Öfke ve kaygı sınırda kişilik bozukluğunda belirgindir ancak bipolar bozuklukta da irritabl ve kaygılı dönemler olabilir; tek başına ayırt edici değildir.",
+     "İki bozukluk da ergenlik ya da genç erişkinlikte başlayabilir; başlangıç yaşı ayrım sağlamaz.",
+     "Dürtüsellik iki bozuklukta da görülür; hipomanide de sonuçları düşünülmeden girişilen etkinlikler ölçüttür.",
+     "Doğru — saatler içinde, kişilerarası tetikleyicilerle gelişen ve hipomani için gereken dört günlük sürekli dönemi içermeyen dalgalanma sınırda kişilik bozukluğuna özgüdür.",
+     "Tedavi yanıtı tanı ölçütü değildir; bipolar II'de de psikoterapi yardımcı olabilir."
+    ],
+    "tuzak": "'Gün içinde değişen duygudurum' hızlı döngülü bipolar sanılır; hızlı döngü yılda dört epizod demektir, saatlik değişim bipolar belirleyicisi değil kişilik bozukluğu özelliğidir.",
+    "sifre": "Sınırda: saatlik, ilişkiyle tetiklenir, hipomani yok. Bipolar II: 4 gün süren ayrı hipomani dönemi, tetikleyicisiz.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Kişilik Bozuklukları",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 15,
+   "id": "pL-019",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    216.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     75.2,
+     327.4,
+     87.0
+    ],
+    "B": [
+     316.2,
+     106.7,
+     327.4,
+     118.5
+    ],
+    "C": [
+     316.2,
+     138.9,
+     327.4,
+     150.7
+    ],
+    "D": [
+     316.2,
+     170.4,
+     327.4,
+     182.2
+    ],
+    "E": [
+     316.2,
+     187.7,
+     326.8,
+     199.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     73.2,
+     561.0,
+     105.7
+    ],
+    "B": [
+     314.2,
+     104.7,
+     561.0,
+     137.9
+    ],
+    "C": [
+     314.2,
+     136.9,
+     561.0,
+     169.4
+    ],
+    "D": [
+     314.2,
+     168.4,
+     561.0,
+     186.7
+    ],
+    "E": [
+     314.2,
+     185.7,
+     561.0,
+     216.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "ders_kod": "z2",
+   "konu": "Nörobiyoloji · Aralıklı patlayıcı bozukluk nörobiyolojisi – amigdala aşırı tepkisi",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aralıklı patlayıcı bozukluğun nörobiyolojisiyle ilgili hangisi <b><u>beklenmez</u></b>?",
+   "siklar": [
+    "Öfkeli yüz ifadelerine karşı amigdala yanıtında artış",
+    "Öfkeli yüz ifadelerine karşı amigdala yanıtında belirgin azalma ve otonom tepkisizlik",
+    "Amigdala ile orbitofrontal korteks arasındaki işlevsel bağlantıda zayıflık",
+    "Merkezî serotonerjik işlevde düşüklük",
+    "Serotonerjik ilaçların dürtüsel saldırganlığı azaltabilmesi"
+   ],
+   "aciklama": {
+    "neden": "Aralıklı patlayıcı bozuklukta sosyal tehdit sinyallerine, özellikle öfkeli yüz ifadelerine karşı amigdala aşırı tepki verir ve bu tepkiyi düzenleyen orbitofrontal korteksle bağlantı zayıftır; merkezî serotonerjik işlev düşüklüğü dürtüsel saldırganlığın yerleşik belirtecidir ve SSRI'ların saldırganlığı azaltabilmesi bunu destekler. Amigdalanın azalmış yanıtı ve otonom tepkisizlik ise psikopatinin profilidir: psikopat korkuya duyarsızdır, aralıklı patlayıcı bozukluğu olan kişi tehdide aşırı duyarlıdır.",
+    "siklar": [
+     "Öfkeli yüzlere artmış amigdala yanıtı aralıklı patlayıcı bozuklukta bildirilen temel bulgudur.",
+     "Doğru — azalmış amigdala yanıtı ve otonom tepkisizlik psikopatinin bulgusudur; aralıklı patlayıcı bozuklukta tersine aşırı tepki vardır.",
+     "Amigdala-orbitofrontal bağlantının zayıflığı, tehdit tepkisinin frenlenememesini açıklar.",
+     "Serotonerjik hipofonksiyon dürtüsel saldırganlığın en tutarlı nörokimyasal belirtecidir.",
+     "SSRI'ların dürtüsel saldırganlığı azaltabilmesi serotonerjik mekanizmayı destekleyen klinik gözlemdir."
+    ],
+    "tuzak": "Tüm saldırganlık türleri aynı nörobiyolojiye sahip sanılır; dürtüsel-tepkisel saldırganlıkta amigdala fazla çalışır, soğukkanlı-araçsal saldırganlıkta (psikopati) az çalışır.",
+    "sifre": "Aralıklı patlayıcı: amigdala tehdide aşırı tepkili + serotonin düşük; psikopati: amigdala korkuya duyarsız. Zıt profiller.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Yıkıcı, Dürtü Denetimi ve Davranım Bozuklukları",
+   "tekrar": null,
+   "derin": null
+  }
+ ]
+}

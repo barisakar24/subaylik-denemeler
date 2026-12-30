@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 8,
+ "tarih": "2026-12-30",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    3
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    12
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    4
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    5,
+    13
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    6,
+    14
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    7,
+    15
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "vaka",
+   "konu": "OSB – klasik erken çocukluk sunumu",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pA-001"
+  },
+  {
+   "no": 2,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "noro",
+   "konu": "Monoamin hipotezinin sınırı – gecikmiş etki",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pD-017"
+  },
+  {
+   "no": 3,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "vaka",
+   "konu": "TSSB – klasik dört küme",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pG-001"
+  },
+  {
+   "no": 4,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "vaka",
+   "konu": "Stimülan entoksikasyonu – sempatomimetik tablo",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pI-004"
+  },
+  {
+   "no": 5,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "vaka",
+   "konu": "Korsakoff sendromu – amnestik-konfabulatuvar tablo",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pJ-004"
+  },
+  {
+   "no": 6,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "tedavi",
+   "konu": "Sınırda kişilik bozukluğunda ilk basamak: DBT",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pK-022"
+  },
+  {
+   "no": 7,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "vaka",
+   "konu": "Tourette bozukluğu – motor ve vokal tikler",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pL-003"
+  },
+  {
+   "no": 8,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Şizofreni A ölçütü – zorunlu belirti koşulu",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pB-015"
+  },
+  {
+   "no": 9,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Siklotimik bozukluk ölçütleri",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pC-014"
+  },
+  {
+   "no": 10,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "noro",
+   "konu": "Korku sönmesi – ventromedial prefrontal korteks",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pE-019"
+  },
+  {
+   "no": 11,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "Beden algısı bozukluğu, kas dismorfisiyle",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pF-008"
+  },
+  {
+   "no": 12,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "vaka",
+   "konu": "Bulimiya nervoza – normal kilolu tıkınma-telafi döngüsü",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pH-006"
+  },
+  {
+   "no": 13,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "ayirici",
+   "konu": "Afazilerde tekrarlama – transkortikal afaziler",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pJ-013"
+  },
+  {
+   "no": 14,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Sınırda kişilik bozukluğu – bipolar II ayrımı",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pK-013"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "noro",
+   "konu": "Aralıklı patlayıcı bozukluk nörobiyolojisi – amigdala aşırı tepkisi",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pL-019"
+  }
+ ]
+}
