@@ -122,7 +122,44 @@
    },
    "kaynak": "Stahl, Stahl's Essential Psychopharmacology, 5. bs. (2021), Psikoz ve şizofreni",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Mezolimbik dopamin hiperaktivitesidir. Klasik dopamin hipotezine göre ventral tegmental alandan (VTA) limbik yapılara uzanan bu yolaktaki aşırı dopamin aktarımı sanrı ve varsanıları doğurur.\n\n### Neden böyle?\nDSM-5-TR'ye göre şizofreni tanısının A ölçütü şöyledir: sanrılar, varsanılar, dezorganize konuşma, ileri derecede dezorganize ya da katatonik davranış ve negatif belirtilerden en az ikisinin bir ay boyunca belirgin olması gerekir. Bunlardan biri ilk üç belirtiden biri olmalıdır. Ayrıca bozukluğun belirtileri en az altı ay sürmelidir. Sanrı ve varsanı, \"pozitif\" (normal deneyime eklenen) belirtilerin çekirdeğidir. Mezolimbik yolak, VTA'dan nükleus akumbense (ödül ve motivasyonla ilişkili ventral striatum bölgesi) ve amigdala ile hipokampus gibi limbik yapılara uzanır.\n\nHipotezin iki temel dayanağı vardır. Birincisi, antipsikotiklerin klinik etkinliği D2 reseptör blokajıyla orantılıdır. İkincisi, amfetamin gibi dopamin salınımını artıran maddeler sağlıklı kişilerde psikoz benzeri tablo yaratabilir ve hastalarda belirtileri alevlendirebilir. Kapur'un \"aberan belirginlik\" (aberrant salience) modeli bu tabloyu yorumlar. Bu modele göre düzensiz dopamin salınımı, sıradan uyaranlara yersiz bir önem yükler. Sanrılar da bu tuhaf deneyimi açıklama çabası olarak ortaya çıkar.\n\nGüncel PET verileri hipoteze önemli bir incelik ekler. Fazlalık en belirgin olarak presinaptik dopamin sentez ve salınım kapasitesinde görülür. Bu artış yalnızca limbik striatumda değil, assosiyatif (dorsal) striatumda da saptanır. Sınav düzeyinde ise \"mezolimbik fazla → pozitif belirti\" eşleşmesi geçerliliğini korur.\n\n### Çeldiriciler neden yanlış?\n- **Mezokortikal dopamin hipoaktivitesi:** VTA'dan prefrontal kortekse uzanan bu yolaktaki azalma, negatif belirtiler (aboli, aloji, duygulanımda küntleşme) ve bilişsel bozulmayla ilişkilendirilir.\n- **Serotonerjik rafe hiperaktivitesi:** Serotonin, 5-HT2A agonisti halüsinojenler ve atipik antipsikotiklerin mekanizması yoluyla psikozla ilişkilidir. Ancak klasik dopamin hipotezinin konusu değildir.\n- **Nigrostriatal dopamin hiperaktivitesi:** Substantia nigradan dorsal striatuma uzanan bu yolak motor kontrolden sorumludur. Antipsikotiklerle blokajı ekstrapiramidal yan etkilere (EPS: parkinsonizm, akatizi, distoni) yol açar.\n- **Tuberoinfundibuler dopamin hipoaktivitesi:** Hipotalamustan hipofize uzanan bu yolakta dopamin prolaktini baskılar. D2 blokajı hiperprolaktinemiye neden olur ve galaktore ile amenore görülebilir. Bu yolağın pozitif belirtilerle ilgisi yoktur.\n\n### Araştırmalardan\nSeeman ve Lee, antipsikotiklerin klinik dozlarının dopamin reseptörlerine etkileriyle doğrudan ilişkili olduğunu göstererek hipotezin farmakolojik temelini attı [1]. Laruelle ve arkadaşları SPECT ile ilaç almayan hastalarda amfetaminin tetiklediği striatal dopamin salınımının arttığını gösterdi. Bu artış, pozitif belirtilerin kötüleşmesiyle de ilişkiliydi [2]. Howes ve Kapur, kanıtları \"sürüm III\" adıyla sentezledi ve presinaptik striatal dopamin düzensizliğini psikozun ortak son yolu olarak tanımladı [3].\n\n### Akılda kalsın\nMezolimbik yolak beynin \"önem hoparlörü\"dür. Ses fazla açılınca sıradan gürültüler bile mesaj gibi duyulur ve böylece sanrı ile varsanı doğar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Seeman ve Lee",
+      "yil": 1975,
+      "baslik": "Antipsychotic Drugs: Direct Correlation Between Clinical Potency and Presynaptic Action on Dopamine Neurons",
+      "dergi": "Science",
+      "doi": "10.1126/science.1145194",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Laruelle ve ark.",
+      "yil": 1996,
+      "baslik": "Single photon emission computerized tomography imaging of amphetamine-induced dopamine release in drug-free schizophrenic subjects.",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.93.17.9235",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Howes ve Kapur",
+      "yil": 2009,
+      "baslik": "The Dopamine Hypothesis of Schizophrenia: Version III--The Final Common Pathway",
+      "dergi": "Schizophrenia Bulletin",
+      "doi": "10.1093/schbul/sbp006",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1457,
+     2725
+    ]
+   }
   },
   {
    "no": 2,
@@ -340,7 +377,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Örselenme ve Tetikleyici Etkenle İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt akut stres bozukluğudur: travma ölçütü karşılanmış, beş kümeden dokuzdan fazla belirti vardır ve tablo travmadan sonraki üç gün ile bir ay arasındaki penceredeki (iki hafta) ikinci haftadadır.\n\n### Neden böyle?\nDSM-5-TR'de akut stres bozukluğu (ASB) için A ölçütü, gerçek ya da tehdit edici ölüm, ağır yaralanma veya cinsel şiddete doğrudan maruz kalma, tanık olma, yakın birinin başına geldiğini öğrenme ya da ayrıntılarına tekrar tekrar maruz kalmadır; silahlı soygun bunu doğrudan karşılar. B ölçütü, beş kümeye dağılan 14 belirtiden en az dokuzunu ister: intrüzyon (istemsiz, zorla giren anılar), olumsuz duygudurum, dissosiyasyon (bilinç, bellek ve algının olağan bütünlüğünün bozulması), kaçınma ve uyarılmışlık. Vakada intrüzif anılar, kâbuslar, olumlu duygu yaşayamama, derealizasyon (çevrenin ya da yaşantının gerçek dışı, \"film gibi\" algılanması), olayın önemli bir bölümünü hatırlayamama, dış uyaranlardan kaçınma, uyku bozukluğu, irritabilite, aşırı tetikte olma, dikkat güçlüğü ve abartılı irkilme olmak üzere on bir belirti bulunur.\n\nC ölçütü süreyle ilgilidir: belirtiler travmadan sonraki 3 gün ile 1 ay arasında sürmelidir. D ölçütü klinik açıdan belirgin sıkıntı ya da işlevsellikte bozulma ister; işe dönememe bunu karşılar. E ölçütü ise madde, tıbbi durum (hafif travmatik beyin hasarı dahil) ve kısa psikotik bozukluğun dışlanmasıdır; kafa travması ve madde kullanımı olmaması bu nedenle önemlidir. Kategori, travmaya verilen erken ve ağır tepkiyi adlandırmak ve tedaviye erişimi kolaylaştırmak için vardır; TSSB'nin kesin habercisi değildir.\n\n### Çeldiriciler neden yanlış?\n- **Dissosiyatif amnezi:** Olayın bir bölümünü hatırlayamama, ASB'nin belirtilerinden biridir. Tablo ASB ile daha iyi açıklandığında ayrı bir dissosiyatif amnezi tanısı konmaz.\n- **TSSB:** Belirti örüntüsü benzerdir, ancak TSSB'nin süre ölçütü bir aydan uzun süren belirtiler ister. İkinci haftada bu tanı konamaz.\n- **Uyum bozukluğu, kaygıyla giden:** Stresör A ölçütünü karşılamadığında ya da tablo ASB veya TSSB ölçütlerini tam doldurmadığında kullanılır. Burada ölçütler eksiksiz karşılanmıştır.\n- **Kısa psikotik bozukluk, belirgin stresörle:** Sanrı, varsanı ya da dezorganize konuşma gerektirir. Derealizasyonda gerçeği değerlendirme korunur; bu belirti psikoz sayılmaz.\n\n### Araştırmalardan\nRothbaum ve arkadaşları, tecavüze uğramış kadınları ileriye dönük izledi. İlk değerlendirmede (ortalama yaklaşık 12. gün) katılımcıların %94'ü TSSB belirti ölçütlerini karşılarken üçüncü ayda bu oran %47'ye indi [1]. Erken ve yoğun belirtilerin çoğu zaman kendiliğinden gerilediğini gösteren bu bulgu, bir aylık sınırın gerekçesidir. Harvey ve Bryant, trafik kazası geçirenlerde ASB tanısı alanların yaklaşık %78'inin altı ay sonra TSSB geliştirdiğini bildirdi [2]. Bryant'ın sistematik derlemesi ise ASB'nin pozitif öngörü değerinin yüksek olduğunu, ancak duyarlılığının düşük olduğunu ortaya koydu: TSSB geliştirenlerin çoğu başlangıçta ASB ölçütlerini karşılamıyordu [3].\n\n### Akılda kalsın\nASB, travmanın \"ilk ayki fotoğrafı\"dır: ilk üç gün henüz çekim yapılmaz, bir ayı aşan görüntünün adı ise TSSB olur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Rothbaum ve ark.",
+      "yil": 1992,
+      "baslik": "A prospective examination of post‐traumatic stress disorder in rape victims",
+      "dergi": "Journal of Traumatic Stress",
+      "doi": "10.1002/jts.2490050309",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Harvey ve Bryant",
+      "yil": 1998,
+      "baslik": "The relationship between acute stress disorder and posttraumatic stress disorder: A prospective evaluation of motor vehicle accident survivors.",
+      "dergi": "Journal of Consulting and Clinical Psychology",
+      "doi": "10.1037/0022-006x.66.3.507",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Bryant",
+      "yil": 2010,
+      "baslik": "Acute Stress Disorder as a Predictor of Posttraumatic Stress Disorder",
+      "dergi": "The Journal of Clinical Psychiatry",
+      "doi": "10.4088/jcp.09r05072blu",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1718,
+     3160
+    ]
+   }
   },
   {
    "no": 4,
@@ -449,7 +523,44 @@
    },
    "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Uyku-Uyanıklık Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **Bilişsel davranışçı terapi (BDT-I)**: süreğen insomniyi sürdüren davranışsal ve bilişsel etmenleri doğrudan hedeflediği, ilaçlarla eşdeğer kısa dönem etki ve daha kalıcı uzun dönem yarar sağladığı için kılavuzlarda ilk basamaktır.\n\n### Neden böyle?\nDSM-5-TR'ye göre insomni bozukluğu, uykuya dalma, uykuyu sürdürme ya da sabah erken uyanma güçlüğüyle belirgin uyku doyumsuzluğudur. Ölçütler şunlardır: klinik açıdan belirgin sıkıntı ya da işlevsellikte bozulma, haftada en az üç gece ortaya çıkma, en az üç ay sürme, yeterli uyku fırsatına karşın gelişme. Tablo başka bir uyku-uyanıklık bozukluğu, madde etkisi ya da eşlik eden ruhsal veya tıbbi durumla yeterince açıklanamamalıdır.\n\nSpielman'ın 3P modeli (yatkınlaştırıcı, tetikleyici ve sürdürücü etmenler) süreğenleşmeyi açıklar. Başlangıçtaki stres geçse bile yatakta uzun süre uyanık kalma, gündüz kestirmeleri ve uyuyamama üzerine felaketleştirici düşünceler sorunu ayakta tutar. Bu durum koşullanmış uyarılmışlık (yatak ve yatak odasının uyanıklıkla eşleşmesi) üretir. **Uyaran kontrolü**, yalnız uykulu iken yatağa gidilmesini ve uyunamadığında yataktan kalkılmasını öngörür; böylece yatak ile uyku arasındaki bağı yeniden kurar. **Uyku kısıtlaması** yatakta geçen süreyi gerçek uyku süresine indirir ve homeostatik uyku basıncını (S süreci, uyanık geçen süreyle biriken uyku dürtüsü) artırarak uykuyu pekiştirir. Bilişsel yeniden yapılandırma, gevşeme ve uyku hijyeni bu iki çekirdek bileşeni tamamlar.\n\nHipnotikler ise semptomu baskılar ama sürdürücü döngüye dokunmaz; ilaç kesildiğinde yakınmalar çoğunlukla geri döner.\n\n### Çeldiriciler neden yanlış?\n- **Uzun etkili benzodiazepin:** Ertesi gün sersemlik, düşme riski (özellikle yaşlılarda), tolerans, bağımlılık ve kesilince rebound insomni nedeniyle ilk basamakta yer almaz.\n- **Sedatif antihistaminik:** Etkililik kanıtı zayıftır, sedatif etkiye tolerans hızla gelişir ve antikolinerjik yan etkiler (bilişsel bozulma, idrar retansiyonu) belirgindir; kılavuzlar önermez.\n- **Düşük doz sedatif antidepresan:** Trazodon gibi ajanlar sıklıkla endikasyon dışı kullanılır ancak kanıt sınırlıdır. Düşük doz doksepinin yeri ancak farmakoterapi gerekiyorsa söz konusudur.\n- **Z grubu hipnotik (zolpidem benzeri):** Kısa süreli kullanımda etkilidir, ancak karmaşık uyku davranışları ve bağımlılık riski taşır. BDT-I'ye yanıtsız ya da ona erişimi olmayan olgularda ikinci sırada düşünülür.\n\n### Araştırmalardan\nMorin ve arkadaşları, geç yaşam insomnisi olan 78 yetişkini BDT, temazepam, ikisinin birlikte uygulanması ve plasebo kollarına randomize etti. Aktif tedavilerin tümü kısa dönemde plasebodan üstündü; iki yıllık izlemde ise kazanımlarını en iyi koruyan grup BDT oldu [1]. Trauer ve arkadaşlarının meta-analizinde BDT-I, uykuya dalma süresini yaklaşık 19 dakika, uyku sonrası uyanıklığı yaklaşık 26 dakika kısalttı ve uyku etkinliğini yaklaşık %10 artırdı [2]. Amerikan Hekimler Koleji kılavuzu da bu kanıtlara dayanarak tüm erişkinlerde ilk basamak olarak BDT-I'yi önerdi [3].\n\n### Akılda kalsın\nHipnotik yangının dumanını dağıtır, BDT-I ise ateşi besleyen odunu çeker. Yatak yeniden yalnızca uykuyla eşleştiğinde uyku ilaçsız da gelir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Morin ve ark.",
+      "yil": 1999,
+      "baslik": "Behavioral and Pharmacological Therapies for Late-Life Insomnia",
+      "dergi": "JAMA",
+      "doi": "10.1001/jama.281.11.991",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Trauer ve ark.",
+      "yil": 2015,
+      "baslik": "Cognitive Behavioral Therapy for Chronic Insomnia",
+      "dergi": "Annals of Internal Medicine",
+      "doi": "10.7326/m14-2841",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Qaseem ve ark.",
+      "yil": 2016,
+      "baslik": "Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians",
+      "dergi": "Annals of Internal Medicine",
+      "doi": "10.7326/m15-2175",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1413,
+     3058
+    ]
+   }
   },
   {
    "no": 5,
@@ -558,7 +669,44 @@
    },
    "kaynak": "Stahl, Stahl's Essential Psychopharmacology, 5. bs. (2021), Dürtüsellik, Kompulsivite ve Bağımlılık",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık ventral tegmental alandan nükleus akumbense uzanan mezolimbik dopamin yolu; çünkü kötüye kullanılan maddeler farklı reseptörlerden girse de hepsi nükleus akumbenste dopamin artışında buluşur.\n\n### Neden böyle?\nVentral tegmental alan (VTA; orta beyinde dopamin nöronlarının yoğunlaştığı bölge), aksonlarını ventral striatumun bir parçası olan nükleus akumbense (NAc) gönderir. Bu yol, yemek ya da cinsellik gibi doğal ödüllerde de devreye girer. Dopaminin işlevi salt haz değildir; ödül tahmin hatası (beklenen ile alınan arasındaki farkın sinyali) ve teşvik belirginliği (incentive salience; bir uyaranın \"istenir\" hâle gelmesi) üzerinden öğrenmeyi yönlendirir.\n\nMaddeler bu devreye farklı kapılardan girer. Opioidler μ-reseptörleri aracılığıyla VTA'daki GABA ara nöronlarını baskılar ve dopamin nöronlarını disinhibisyonla (frenin kaldırılmasıyla) serbest bırakır. Nikotin, dopamin nöronlarındaki nikotinik asetilkolin reseptörlerini doğrudan uyarır. Alkol ve kannabinoidler (CB1 üzerinden) benzer biçimde GABA freni ile oynar. Kokain NAc'taki dopamin taşıyıcısını (DAT) bloke eder; amfetamin ise taşıyıcıyı tersine çalıştırır. Sonuç ortaktır: NAc'ta hücre dışı dopaminin doğal ödüllere kıyasla daha hızlı ve güçlü yükselmesi.\n\nTekrarlayan kullanımla bu sinyal sinaptik plastisiteyi (sinaps gücünde kalıcı değişim) tetikler; ipuçları aşırı teşvik değeri kazanır, prefrontal denetim zayıflar. Klinik tablo DSM-5-TR'deki madde kullanımı bozukluğuna karşılık gelir: 12 ay içinde 11 ölçütten en az ikisinin karşılanması (ör. aşerme, denetim kaybı, tolerans, yoksunluk); şiddet 2–3 ölçütte hafif, 4–5'te orta, 6 ve üzerinde ağır olarak belirlenir. \"Ortak son yol\" bir modeldir; dopaminden bağımsız ödül mekanizmaları da tanımlanmıştır.\n\n### Çeldiriciler neden yanlış?\n- **Rafe serotonerjik projeksiyonları:** Duygu durumunu ve dürtüselliği düzenler; ödülü modüle edebilir, ancak maddelerin ortak buluşma noktası değildir.\n- **Nigrostriatal yol:** Esas olarak motor kontrol ve alışkanlık öğrenmesiyle ilişkilidir; ileri evrede kompulsif kullanıma katkı verir ama başlangıçtaki ödülün ortak yolu değildir.\n- **Lokus seruleus noradrenerjik projeksiyonları:** Uyarılmışlık ve özellikle opioid yoksunluğunun bedensel belirtileriyle ilişkilidir.\n- **Tuberoinfundibuler yol:** Prolaktin salınımını baskılar; endokrin bir yoldur.\n\n### Araştırmalardan\nDi Chiara ve Imperato, serbest hareket eden sıçanlarda mikrodiyaliz yöntemiyle opioid, etanol, nikotin, amfetamin ve kokainin dopamini tercihen akumbenste artırdığını gösterdi [1]. Johnson ve North, opioidlerin dopamin nöronlarını yerel GABA ara nöronlarını hiperpolarize ederek dolaylı yoldan uyardığını elektrofizyolojik olarak kanıtladı [2]. Lüscher ve Malenka, bu dopamin artışının VTA ve NAc'ta kalıcı sinaptik değişimlere yol açtığını derleyerek bağımlılığın devre düzeyindeki modelini sundu [3].\n\n### Akılda kalsın\nŞehre farklı otoyollardan girilir ama hepsi aynı meydana çıkar: kapılar μ, nikotinik, CB1 ya da DAT; meydan ise VTA'dan akumbense akan dopamin.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Di Chiara ve Imperato",
+      "yil": 1988,
+      "baslik": "Drugs abused by humans preferentially increase synaptic dopamine concentrations in the mesolimbic system of freely moving rats.",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.85.14.5274",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Johnson ve North",
+      "yil": 1992,
+      "baslik": "Opioids excite dopamine neurons by hyperpolarization of local interneurons",
+      "dergi": "The Journal of Neuroscience",
+      "doi": "10.1523/jneurosci.12-02-00483.1992",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Lüscher ve Malenka",
+      "yil": 2011,
+      "baslik": "Drug-Evoked Synaptic Plasticity in Addiction: From Molecular Changes to Circuit Remodeling",
+      "dergi": "Neuron",
+      "doi": "10.1016/j.neuron.2011.01.017",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1539,
+     2637
+    ]
+   }
   },
   {
    "no": 6,

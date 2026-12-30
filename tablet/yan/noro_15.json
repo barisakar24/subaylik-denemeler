@@ -231,7 +231,44 @@
    },
    "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), nörotransmitterler bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık İnsülin'dir; insülin pankreasın beta hücrelerinden kana salınan bir peptit hormondur ve bir nöronun sinaptik aralığa bıraktığı klasik bir haberci değildir.\n\n### Neden böyle?\nBir maddenin nörotransmitter (sinir hücreleri arasında sinyal taşıyan kimyasal) sayılması için klasik ölçütler vardır. Madde presinaptik nöronda sentezlenmeli ve veziküllerde (zarla çevrili küçük depolama keseleri) depolanmalıdır. Aksiyon potansiyeli gelince kalsiyuma bağımlı ekzositozla (veziküllerin zarla kaynaşıp içeriğini dışarı boşaltması) salınmalıdır. Ardından postsinaptik reseptörlere bağlanmalı ve geri alım ya da enzimatik yıkım gibi bir sonlandırma mekanizmasıyla etkisi kısa sürede bitirilmelidir. Dopamin, serotonin, glutamat ve asetilkolin bu ölçütlerin hepsini karşılar.\n\nİnsülin ise endokrin (iç salgı) yolu izler. Langerhans adacıklarındaki beta hücreleri kan şekeri yükselince insülini dolaşıma verir. Hormon, kas, yağ ve karaciğer gibi uzak dokulardaki tirozin kinaz reseptörlerine bağlanarak glikoz alımını artırır. Etki milisaniyeler içinde değil, dakikalar ile saatler arasında gelişir ve hedef tek bir sinaps değil, bütün organizmadır.\n\nBuna karşın beyin insülinden bütünüyle bağımsız değildir. Hipotalamus ve hipokampusta insülin reseptörleri bulunur; insülin iştah, sinaptik plastisite ve bellek üzerinde nöromodülatör (sinaptik iletimin gücünü dolaylı biçimde ayarlayan) etkiler gösterebilir. Ne var ki bu durum onu klasik bir nörotransmitter yapmaz.\n\n### Çeldiriciler neden yanlış?\n- **Dopamin:** Tirozinden sentezlenen bir katekolamindir. Substantia nigra ve ventral tegmental alandaki nöronlardan salınır; hareket ve ödül işlemede rol oynar.\n- **Serotonin:** Triptofandan üretilen bir monoamindir. Rafe çekirdeklerindeki nöronlardan salınır, sinapstan SERT taşıyıcısıyla geri alınır.\n- **Glutamat:** Merkezi sinir sisteminin başlıca uyarıcı nörotransmitteridir; AMPA, NMDA ve kainat reseptörleri üzerinden etki eder.\n- **Asetilkolin:** Tarihte tanımlanan ilk nörotransmitterdir. Nöromüsküler kavşakta ve otonom gangliyonlarda iş görür, asetilkolinesteraz enzimiyle yıkılır.\n\n### Araştırmalardan\nOtto Loewi, vagus siniri uyarılmış bir kurbağa kalbinin sıvısını ikinci bir kalbe aktardığında bu kalbin de yavaşladığını gösterdi. Kimyasal iletimin ilk kanıtı olan bu \"Vagusstoff\" sonradan asetilkolin olarak tanımlandı [1]. Arvid Carlsson ve ekibi, dopaminin beyinde yalnızca noradrenalinin öncülü olarak bulunmadığını, kendi başına önemli bir madde olduğunu ortaya koydu [2]. Havrankova, Roth ve Brownstein ise sıçan beyninde insülin reseptörlerinin yaygın biçimde dağıldığını göstererek insülinin beyindeki modülatör rolüne kapı araladı [3].\n\n### Akılda kalsın\nNörotransmitter, iki komşu arasında fısıldanan bir mesaj gibidir; insülin ise bütün şehre yayın yapan bir radyo anonsudur. Beynin de bir alıcısı vardır ama anonsun kaynağı pankreastır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Loewi",
+      "yil": 1922,
+      "baslik": "Über humorale Übertragbarkeit der Herznervenwirkung",
+      "dergi": "Die Naturwissenschaften",
+      "doi": "10.1007/bf01591528",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Carlsson ve ark.",
+      "yil": 1958,
+      "baslik": "On the Presence of 3-Hydroxytyramine in Brain",
+      "dergi": "Science",
+      "doi": "10.1126/science.127.3296.471",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Havrankova ve ark.",
+      "yil": 1978,
+      "baslik": "Insulin receptors are widely distributed in the central nervous system of the rat",
+      "dergi": "Nature",
+      "doi": "10.1038/272827a0",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1122,
+     2380
+    ]
+   }
   },
   {
    "no": 3,
@@ -340,7 +377,35 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), aksiyon potansiyeli bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Sinyalin tek yönde ilerlemesi**dir: aksiyon potansiyelinin hemen arkasında kalan zar kısa bir süre yeniden uyarılamaz, bu yüzden dalga geriye dönemez ve ileri doğru yayılır.\n\n### Neden böyle?\nAksiyon potansiyeli, voltaj kapılı Na⁺ kanallarının açılmasıyla başlar. Bu kanallar açıldıktan yaklaşık bir milisaniye sonra kendiliğinden **inaktive** olur (kanal gözeneğini kapatan ayrı bir \"inaktivasyon kapısı\" devreye girer). Zar repolarize olana kadar inaktivasyon kalkmaz. Bu sürede zar ne kadar güçlü uyarılırsa uyarılsın yeni bir aksiyon potansiyeli doğmaz. Buna **mutlak refrakter dönem** denir. Ardından gelen **göreli refrakter dönem**de ise voltaj kapılı K⁺ kanalları hâlâ açık olduğundan zar geçici olarak hiperpolarizedir (dinlenim değerinin de altına iner). Bu evrede yeni bir yanıt ancak eşik üstü güçlü bir uyaranla elde edilebilir.\n\nİleti, aktif bölgeden komşu zara yayılan yerel akımlarla (elektrotonik yayılım) ilerler. Bu akım aslında iki yöne de akar. Ancak geride kalan segment refrakter olduğu için orada yeni bir ateşleme olmaz; yalnız öndeki dinlenim hâlindeki zar eşiğe ulaşır. Sonuç olarak refrakterlik iki iş görür: iletinin yönünü belirler ve ardışık potansiyelleri birbirinden ayırarak en yüksek ateşleme frekansına bir tavan koyar.\n\nBurada bir incelik var. Akson ortasından deneysel olarak uyarılırsa sinyal iki yöne de gider (antidromik ileti). Yani yönü belirleyen aksonun kendisi değil, refrakterliğin dalganın \"arkasını kapatmasıdır\".\n\n### Çeldiriciler neden yanlış?\n- **Nörotransmitter miktarının artması:** Salınım akson ucundaki Ca²⁺ girişine bağlıdır. Refrakterlik bu miktarı artırmaz, olsa olsa ateşleme sıklığını sınırlar.\n- **Miyelin kılıfın kalınlaşması:** Miyelin, glia hücrelerinin (oligodendrosit, Schwann) ürettiği yapısal bir özelliktir. Milisaniyelik kanal kinetiğiyle bir ilgisi yoktur.\n- **Dinlenim potansiyelinin kaybolması:** Dinlenim potansiyeli kaybolmaz. Göreli refrakter dönemde zar dinlenim değerinin altına iner, sonra o değere geri döner.\n- **Sinyalin dendrite geri dönmesi:** Refrakterlik tam da bu geri dönüşü engeller. Dendritlere \"geri yayılan\" potansiyeller ayrı bir olgudur [2].\n\n### Araştırmalardan\nHodgkin ve Huxley, kalamar dev aksonunda voltaj kenetleme yöntemiyle Na⁺ ve K⁺ akımlarını ölçtü. Na⁺ iletkenliğinin aktivasyon ve inaktivasyon bileşenlerini ve gecikmeli K⁺ iletkenliğini matematiksel olarak modellediler. Model hem refrakter dönemi hem de iletim hızını öngördü [1]. Stuart ve Sakmann, neokorteks piramidal hücrelerinde eşzamanlı soma ve dendrit kayıtlarıyla aksiyon potansiyelinin akson başlangıç bölgesinde doğduğunu gösterdi. Potansiyelin ayrıca Na⁺ kanalları aracılığıyla dendritlere aktif olarak geri yayıldığını buldular [2]. Bu geri yayılım somadan dendrite doğrudur; akson boyunca geri dönen bir sinyal değildir.\n\n### Akılda kalsın\nAksiyon potansiyeli, geçtiği köprüyü arkasından yıkan bir yolcuya benzer. Geri dönüş yolu bir süre kapalı kaldığı için sinyal yalnız ileri gidebilir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hodgkin ve Huxley",
+      "yil": 1952,
+      "baslik": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1952.sp004764",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Stuart ve Sakmann",
+      "yil": 1994,
+      "baslik": "Active propagation of somatic action potentials into neocortical pyramidal cell dendrites",
+      "dergi": "Nature",
+      "doi": "10.1038/367069a0",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1197,
+     2357
+    ]
+   }
   },
   {
    "no": 4,
@@ -558,7 +623,44 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), somatik duyu sistemi bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Somatosensoriyel korteks**: Deriden gelen dokunma bilgisi omurilik ve talamus üzerinden parietal lobdaki postsentral girusa, yani birincil somatosensoriyel kortekse (S1) ulaşır.\n\n### Neden böyle?\nİnce dokunma, titreşim ve propriyosepsiyon (eklem ve kas konumu duyusu) bilgisi, deri ve kaslardaki mekanoreseptörlerden çıkar. Arka kolon–medial lemniskus yolu (omuriliğin arka kolonlarında çıkıp beyin sapında çaprazlaşan hat) bu bilgiyi talamusun ventral posterolateral çekirdeğine (VPL) taşır. Yüzden gelen bilgi ise trigeminal sinir aracılığıyla ventral posteromedial çekirdeğe (VPM) ulaşır. Ağrı ve sıcaklık ise anterolateral (spinotalamik) yol ile talamusa iletilir. Talamustan çıkan lifler, merkez yarığın (sentral sulkus) hemen arkasındaki postsentral girusa projekte olur.\n\nS1 tek parça değildir. S1, Brodmann'ın 3a, 3b, 1 ve 2 numaralı alanlarından oluşur. Alan 3a propriyosepsiyonla, alan 3b ve 1 doku ve yüzey dokunmasıyla, alan 2 ise nesnenin şekli ve boyutuyla ilişkilidir. Bölgedeki temsil somatotopiktir (vücut bölgeleri kortekste haritalanmış gibi düzenlenir). Ortaya çıkan 'homunkulus' orantısızdır: El, dudak ve dil, reseptör yoğunlukları yüksek olduğu için geniş yer kaplar.\n\nBilgi buradan ikincil somatosensoriyel kortekse (S2, parietal operkulum) ve posterior parietal kortekse aktarılır. Bu bölgelerde dokunma, görme ve hareket planlamasıyla bütünleşir. Posterior parietal hasarda astereognozi (nesneyi dokunarak tanıyamama) görülebilir.\n\n### Çeldiriciler neden yanlış?\n- **Birincil motor korteks**: Precentral girusta, merkez yarığın önünde yer alır. İstemli hareketi başlatır, dokunma girdisini temelde işlemez. Komşuluk, en sık karışıklığın kaynağıdır.\n- **Görme korteksi**: Oksipital lobda (V1, kalkarin yarık çevresi) bulunur ve lateral genikulat çekirdekten gelen görsel girdiyi işler.\n- **İşitme korteksi**: Temporal lobun üst yüzünde (Heschl girusu) bulunur ve medial genikulat çekirdekten ses bilgisi alır.\n- **Broca alanı**: Sol inferior frontal girusta yer alır. Konuşma üretimi ve dilin motor planlamasıyla ilişkilidir.\n\n### Araştırmalardan\nPenfield ve Boldrey, epilepsi cerrahisi sırasında uyanık hastaların korteksini elektrikle uyardılar. Postsentral girusun uyarılması vücudun belirli bölgelerinde dokunma hissi doğurdu, precentral girusun uyarılması ise hareket oluşturdu. Homunkulus kavramı bu çalışmayla doğdu [1]. Mountcastle, kedi S1'inde tek nöron kayıtlarıyla aynı duyusal modaliteye ve vücut bölgesine yanıt veren dikey kolonlar tanımladı. Kortikal kolon fikri bu bulgulara dayanır [2]. Merzenich ve arkadaşları, yetişkin maymunlarda parmak amputasyonundan sonra kaybedilen parmağın kortikal alanının komşu parmaklarca devralındığını gösterdi. Bu bulgu, yetişkin somatosensoriyel haritaların plastik olduğunu ortaya koydu [3].\n\n### Akılda kalsın\nMerkez yarık bir yol gibi düşünülebilir: Önündeki şerit 'hareket et' der, arkasındaki şerit 'hissettim' der. Yani önce gelen hareket, arkada kalan dokunmadır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Penfield ve Boldrey",
+      "yil": 1937,
+      "baslik": "SOMATIC MOTOR AND SENSORY REPRESENTATION IN THE CEREBRAL CORTEX OF MAN AS STUDIED BY ELECTRICAL STIMULATION",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/60.4.389",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Mountcastle",
+      "yil": 1957,
+      "baslik": "MODALITY AND TOPOGRAPHIC PROPERTIES OF SINGLE NEURONS OF CAT'S SOMATIC SENSORY CORTEX",
+      "dergi": "Journal of Neurophysiology",
+      "doi": "10.1152/jn.1957.20.4.408",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Merzenich ve ark.",
+      "yil": 1984,
+      "baslik": "Somatosensory cortical map changes following digit amputation in adult monkeys",
+      "dergi": "Journal of Comparative Neurology",
+      "doi": "10.1002/cne.902240408",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1173,
+     2500
+    ]
+   }
   },
   {
    "no": 6,
@@ -667,7 +769,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), yürütücü işlevler konusu",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık frontal lobdur: Gage'in kafatasını delen demir çubuk ön beyni, özellikle prefrontal korteksi yaraladı ve zekâsı büyük ölçüde korunurken kişiliği belirgin biçimde değişti.\n\n### Neden böyle?\n1848'de Vermont'ta demiryolu ustabaşı olan Phineas Gage, yaklaşık bir metre uzunluğundaki demir bir sıkıştırma çubuğunun sol yanağından girip kafatasının tepesinden çıkmasıyla yaralandı. Hekimi John Harlow'un 1868 raporuna göre Gage konuşabiliyor, hatırlayabiliyor ve hesap yapabiliyordu; ancak eskiden dengeli olan bu adam sabırsız, kaba ve plan yapamayan biri hâline gelmişti. Arkadaşlarının deyişiyle artık «Gage değildi».\n\nBu tablo, prefrontal korteksin (frontal lobun en ön, motor alanların önündeki bölümü) yürütücü işlevlerdeki (planlama, dürtü ketleme, davranışı amaca göre düzenleme) rolüyle örtüşür. Özellikle ventromedial ve orbitofrontal bölgeler (göz çukurlarının hemen üstündeki alt-iç yüzey) duygusal sinyalleri karar verme sürecine katar. Bu bölgeler hasar gördüğünde IQ testleri normal çıkabilir, fakat sosyal yargı, risk değerlendirmesi ve gelecekteki sonuçları hesaba katma bozulur.\n\nTarihsel bir not: Gage hakkındaki anlatıların bir kısmı sonradan abartılmıştır. Gage yaşamının son yıllarında Şili'de posta arabacısı olarak çalışabilmiştir; bu durum kısmi bir toparlanmaya işaret eder. Yine de vaka, kişilik ile frontal lob arasındaki bağı gösteren ilk etkili örnek olarak kalır.\n\n### Çeldiriciler neden yanlış?\n- **Temporal lob:** Bellek (hipokampus) ve işitme ile ilişkilidir; kişilik değişikliğini bellekle bağdaştırmak yaygın bir tuzaktır, ancak Gage'in belleği büyük ölçüde sağlamdı.\n- **Oksipital lob:** Görsel işlemlemenin merkezidir; çubuğun yolu buraya ulaşmadı.\n- **Parietal lob:** Somatosensoriyel algı ve uzamsal dikkat ile ilişkilidir; ihmal sendromları buradaki hasarın tipik sonucudur.\n- **İnsular lob:** İnterosepsiyon (iç beden duyumu) ve tiksinti ile ilişkilidir; Gage vakasının odağında yer almaz.\n\n### Araştırmalardan\nHanna Damasio ve arkadaşları, Gage'in korunan kafatasını ölçüp çubuğun olası yolunu bilgisayarda yeniden oluşturdu ve hasarın ventromedial prefrontal korteksi kapsadığını öne sürdü [1]. Bechara ve arkadaşları Iowa Kumar Görevi'ni geliştirdi; benzer hasarı olan hastaların, zekâları normal olmasına karşın uzun vadede zarar getiren seçimlerde ısrar ettiğini gösterdi [2]. Van Horn ve arkadaşları ise bağlantısallık haritalamasıyla, çubuğun sol frontal lobdaki beyaz cevher yollarını da yaygın biçimde kestiğini ortaya koydu [3].\n\n### Akılda kalsın\nGage'in beyni, motoru sağlam ama freni ve direksiyonu bozulmuş bir arabaya benzer: zekâ yerindeydi, frenler gitmişti; frenlerin yeri de frontal lobdur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Damasio ve ark.",
+      "yil": 1994,
+      "baslik": "The Return of Phineas Gage: Clues About the Brain from the Skull of a Famous Patient",
+      "dergi": "Science",
+      "doi": "10.1126/science.8178168",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Bechara ve ark.",
+      "yil": 1994,
+      "baslik": "Insensitivity to future consequences following damage to human prefrontal cortex",
+      "dergi": "Cognition",
+      "doi": "10.1016/0010-0277(94)90018-3",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Van Horn ve ark.",
+      "yil": 2012,
+      "baslik": "Mapping Connectivity Damage in the Case of Phineas Gage",
+      "dergi": "PLoS ONE",
+      "doi": "10.1371/journal.pone.0037454",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1175,
+     2372
+    ]
+   }
   },
   {
    "no": 7,
@@ -1321,7 +1460,35 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), sinir sisteminin yapısı bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Prefrontal korteks; çünkü telensefalona (ön beynin en büyük bölümü) ait bir neokorteks alanıdır, beyin sapının parçası değildir.\n\n### Neden böyle?\nKlasik nöroanatomide beyin sapı yukarıdan aşağıya orta beyin (mezensefalon), pons ve omurilik soğanından (medulla oblongata) oluşur. Bazı kaynaklar diensefalonu (talamus ve hipotalamus) da bu gruba katar; ancak hiçbir tanım beyin korteksini beyin sapına dahil etmez. Bu yapılar, embriyolojik gelişimde nöral tüpün arka kesimlerinden köken alır ve kafa sinirlerinin çoğunun çekirdeklerini barındırır. Solunum ritmi, kalp-damar refleksleri, yutma ve uyanıklık düzeyi gibi yaşamsal işlevler buradan düzenlenir. Bu temel plan, lampreylerden memelilere kadar omurgalılarda büyük ölçüde korunmuştur.\n\nRetiküler formasyon (beyin sapının orta hattı boyunca uzanan, ağ görünümlü nöron toplulukları) ayrı bir \"bölge\" değildir; medulladan orta beyne kadar uzanan dağınık bir çekirdekler sistemidir. Yükselen retiküler aktive edici sistem (talamus ve korteksi uyaran projeksiyonlar) uyanıklığı ve dikkat düzeyini belirler; inen kolları ise kas tonusunu ve postürü etkiler.\n\nPrefrontal korteks ise ön lobun en ön kesimidir; çalışma belleği, planlama ve davranışın baskılanması gibi yürütücü işlevlerle ilişkilidir. Evrimsel açıdan özellikle primatlarda belirgin biçimde genişlemiş, görece yeni bir neokortikal bölgedir. Yani soru, \"eski ve korunmuş\" ile \"yeni ve genişlemiş\" yapıların karşıtlığını sınamaktadır.\n\n### Çeldiriciler neden yanlış?\n- **Omurilik soğanı:** Beyin sapının en alt bölümüdür; solunum ve kalp-damar merkezlerini içerir.\n- **Retiküler formasyon:** Adı alışılmadık gelse de beyin sapının çekirdeğinde, üç bölüm boyunca uzanır.\n- **Pons:** Beyincik ile korteks arasında köprü kurar; solunum ritminin ince ayarına ve REM uykusuna katkı verir.\n- **Orta beyin:** Beyin sapının en üst bölümüdür; görsel-işitsel refleksleri ve dopaminerjik substantia nigrayı barındırır.\n\n### Araştırmalardan\nMoruzzi ve Magoun, uyutulmuş kedilerde beyin sapı retiküler formasyonunu elektriksel olarak uyardıklarında EEG'nin uyanıklık örüntüsüne geçtiğini gösterdi; bu çalışma yükselen retiküler aktive edici sistem kavramının temelini attı [1]. Parvizi ve Damasio ise klinik ve anatomik verileri derleyerek pons ve orta beyindeki küçük lezyonların bile komaya yol açabildiğini, yani bilincin \"açık\" kalmasının beyin sapına bağlı olduğunu savundu [2].\n\n### Akılda kalsın\nBeyin sapı binanın elektrik-su tesisatı, prefrontal korteks ise en üst kattaki yönetim ofisidir: Ofis kapansa bina ayakta kalır, tesisat çökerse her şey durur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Moruzzi ve Magoun",
+      "yil": 1949,
+      "baslik": "Brain stem reticular formation and activation of the EEG",
+      "dergi": "Electroencephalography and Clinical Neurophysiology",
+      "doi": "10.1016/0013-4694(49)90219-9",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Parvizi ve Damasio",
+      "yil": 2001,
+      "baslik": "Consciousness and the brainstem",
+      "dergi": "Cognition",
+      "doi": "10.1016/s0010-0277(00)00127-x",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1200,
+     1908
+    ]
+   }
   },
   {
    "no": 13,
@@ -1430,7 +1597,35 @@
    },
    "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 9-10; Blumenfeld, Neuroanatomy through Clinical Cases, 2. bs. (2010), Böl. 7",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık B'dir: sağ hemiseksiyon, omurilikte aynı tarafta inen motor yolu ve aynı tarafta çıkan dorsal kolonları keser; ağrı-ısı taşıyan spinotalamik lifler ise zaten karşı taraftan geldiği için kayıp solda görülür.\n\n### Neden böyle?\nOmurilikteki üç büyük yolun çaprazlaşma (dekusasyon, liflerin orta hattı geçmesi) noktaları farklıdır. Lateral kortikospinal yol (istemli hareketi taşıyan inen yol) medulla alt ucundaki piramidal dekusasyonda karşıya geçer ve omurilikte, innerve ettiği kaslarla aynı tarafta iner. Dorsal kolon-medial lemniskus sistemi (titreşim, ince dokunma ve propriyosepsiyon, yani eklem pozisyonu duyusu) da omurilikte aynı tarafta yükselir; ancak medullada, nucleus gracilis ve cuneatus'tan sonra çaprazlaşır.\n\nSpinotalamik yol (ağrı ve ısı duyusu) farklıdır: arka boynuzdaki ikinci nöronların aksonları, giriş düzeyinin bir-iki segment üstünde ön beyaz komissürden (merkezi kanalın önündeki çaprazlaşma bölgesi) karşıya geçer. Lissauer traktusunda kısa bir yükselme olduğundan karşı taraftaki ağrı-ısı kaybı lezyonun bir-iki segment altından başlar.\n\nKlinik tablo bununla da sınırlı değildir. Sağ tarafta, lezyonun altında üst motor nöron bulguları (spastisite, hiperrefleksi, Babinski) gelişir; akut evrede spinal şok nedeniyle önce gevşek felç görülebilir. Lezyon düzeyinde ise arka boynuz ve giren köklerin hasarına bağlı dar bir ipsilateral tüm-duyu kaybı bandı beklenir.\n\n### Çeldiriciler neden yanlış?\n- **Sağda ağrı-ısı kaybı ve güçsüzlük, solda titreşim kaybı:** Spinotalamik ve dorsal kolon yollarının taraflarını ters çevirir; tuzağın ta kendisidir.\n- **Solda güçsüzlük ve titreşim kaybı, sağda ağrı-ısı kaybı:** Doğru örüntünün ayna görüntüsüdür; sol hemiseksiyonda beklenir.\n- **İki yanda ağrı-ısı kaybı ve güçsüzlük, dorsal kolon korunmuş:** Anterior spinal arter sendromunu tanımlar (omuriliğin ön üçte ikisi etkilenir).\n- **İki yanda titreşim ve pozisyon kaybı, diğerleri korunmuş:** Posterior kord tutulumuna (ör. B12 eksikliği, tabes dorsalis) uyar.\n\n### Araştırmalardan\nRoth ve arkadaşları, travmatik servikal Brown-Séquard ve \"Brown-Séquard-artı\" (klasik tabloya ek bulgular eşlik eden) olgularını inceledi. Saf hemiseksiyon tablosunun nadir olduğunu, çoğu hastada karışık örüntüler görüldüğünü ve bu grubun fonksiyonel prognozunun diğer omurilik yaralanmalarına göre görece iyi olduğunu, hastaların büyük kısmının yürüme yeteneğini yeniden kazandığını bildirdi [1]. Lemon'un kapsamlı derlemesi ise kortikospinal sistemin anatomisini ve primatlarda ince hareket kontrolündeki özgül rolünü özetleyerek ipsilateral güçsüzlüğün nöral temelini ayrıntılandırır [2].\n\n### Akılda kalsın\n\"Güç ve titreşim beyne kadar evden çıkmaz, ağrı kapının önünde karşıya geçer\": Kortikospinal ve dorsal kolon yolları medullada, spinotalamik yol ise omurilikte çaprazlaşır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Roth ve ark.",
+      "yil": 1991,
+      "baslik": "Traumatic cervical Brown-Sequard and Brown-Sequard-plus syndromes: the spectrum of presentations and outcomes",
+      "dergi": "Spinal Cord",
+      "doi": "10.1038/sc.1991.86",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Lemon",
+      "yil": 2008,
+      "baslik": "Descending Pathways in Motor Control",
+      "dergi": "Annual Review of Neuroscience",
+      "doi": "10.1146/annurev.neuro.31.060407.125547",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1576,
+     2445
+    ]
+   }
   },
   {
    "no": 14,
@@ -1539,7 +1734,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), kan-beyin bariyeri ve beyin omurilik sıvısı eki; Reese ve Karnovsky, J Cell Biol (1967)",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **endotel hücreleri arasındaki sıkı bağlantılar ve düşük transsitozdur**; HRP'nin tam da endotel hücreleri arasındaki bağlantı noktasında durması, fiziksel engelin endotel düzeyinde olduğunu gösterir.\n\n### Neden böyle?\nYaban turpu peroksidazı (HRP; elektron mikroskobunda yoğun bir çökelti oluşturan, yaklaşık 40 kDa'lık izleyici enzim) damara verildiğinde nereye ulaştığı doğrudan görülebilir. Beyin kılcallarında çökelti lümende ve endotel hücreleri arasındaki yarığın en dış kısmında birikir, sonra aniden kesilir. Bu kesilme noktası sıkı bağlantılardır (zonula occludens; komşu hücre zarlarını adeta kaynaştıran, klaudin-5 ve okludin gibi zar proteinlerinden oluşan şeritler). Bu bağlantılar hücreler arası (paraselüler) yolu kapatır.\n\nİkinci kilit özellik veziküler yolun kısıtlı olmasıdır. Kas kılcallarında bol miktarda bulunan pinositotik veziküller molekülleri hücrenin içinden karşı tarafa taşır (transsitoz). Beyin endotelinde ise bu veziküller çok azdır ve pencereli (fenestralı) yapı bulunmaz. Kapalı bir paraselüler yol ile seyrek transsitozun birleşimi, endoteli seçici bir duvara dönüştürür. Glukoz gibi gerekli maddeler ise özel taşıyıcılarla (örneğin GLUT1) geçer.\n\nNörovasküler birimin diğer üyeleri (astrositler, perisitler) bu fenotipi indükler ve sürdürür; ancak engeli fiziksel olarak oluşturan yapı endotelin kendisidir. Bu nedenle bariyer, endotel hücrelerinin taşıdığı ve çevreden gelen sinyallerle ayarlanan bir özelliktir.\n\n### Çeldiriciler neden yanlış?\n- **Astrosit ayakçıkları:** Ayakçıklar arasında boşluklar vardır ve HRP bu boşluklardan geçebilir. Astrositlerin rolü fiziksel bir engel oluşturmak değil, bariyer özelliklerini indüklemektir.\n- **Perisitlerin kasılabilir halkası:** Perisitler bariyerin gelişmesi ve korunması için gereklidir, ayrıca kan akımını etkileyebilir. Yine de HRP'yi durduran bir halka oluşturmazlar.\n- **Kalınlaşmış bazal lamina:** Bazal lamina, HRP gibi molekülleri geçirebilen gözenekli bir matristir. Ayrıca deneyde izleyici zaten laminaya ulaşamadan durur.\n- **Mikroglia fagositozu:** İzleyici damar dışına hiç çıkmadığı için yutulacak bir madde de yoktur. Bulgu, aktif bir temizlik sürecini değil, pasif bir geçirimsizliği gösterir.\n\n### Araştırmalardan\nReese ve Karnovsky, fare beyin kılcallarında damar içi HRP'nin endotel sıkı bağlantılarında durduğunu ve veziküler taşımanın çok az olduğunu göstererek bariyeri endotele yerleştirdi [1]. Brightman ve Reese, HRP'yi beyin ventrikülüne verdiklerinde izleyicinin astrosit ayakçıkları arasından geçip endotele kadar ulaştığını, ancak orada durduğunu bildirdi [2]. Nitta ve arkadaşları, klaudin-5 eksik farelerde bariyerin küçük moleküllere (yaklaşık 800 Da altı) seçici olarak gevşediğini buldu [3].\n\n### Akılda kalsın\nKalenin kapısı endotel duvarıdır: sıkı bağlantılar kilit, az transsitoz da kapalı arka kapıdır. Astrosit ve perisit ise kapıyı çeken değil, bekçiyi eğiten hocalardır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Reese ve Karnovsky",
+      "yil": 1967,
+      "baslik": "FINE STRUCTURAL LOCALIZATION OF A BLOOD-BRAIN BARRIER TO EXOGENOUS PEROXIDASE",
+      "dergi": "The Journal of Cell Biology",
+      "doi": "10.1083/jcb.34.1.207",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Brightman ve Reese",
+      "yil": 1969,
+      "baslik": "JUNCTIONS BETWEEN INTIMATELY APPOSED CELL MEMBRANES IN THE VERTEBRATE BRAIN",
+      "dergi": "The Journal of Cell Biology",
+      "doi": "10.1083/jcb.40.3.648",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Nitta ve ark.",
+      "yil": 2003,
+      "baslik": "Size-selective loosening of the blood-brain barrier in claudin-5–deficient mice",
+      "dergi": "The Journal of Cell Biology",
+      "doi": "10.1083/jcb.200302070",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1611,
+     2430
+    ]
+   }
   },
   {
    "no": 15,
@@ -1648,7 +1880,44 @@
    },
    "kaynak": "Graf, Squire ve Mandler (1984), Journal of Experimental Psychology: Learning, Memory, and Cognition; Squire ve ark., Fundamental Neuroscience, 4. bs. (2013), bellek bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **algısal hazırlama (priming) ile örtük bellek**: amnezik hastalar listeyi bilinçli olarak geri getiremeseler de daha önce işlenen sözcüklerin izi, kök tamamlamayı farkındalık gerektirmeden kolaylaştırır.\n\n### Neden böyle?\nBellek tek parça bir sistem değildir. **Açık (deklaratif) bellek** (olayların ve bilgilerin bilinçli olarak geri getirilmesi), hipokampus ve çevresindeki **medial temporal lob (MTL)** yapılarına bağlıdır. **Örtük (non-deklaratif) bellek** ise geçmiş deneyimin, kişi o deneyimi hatırladığının farkında olmadan davranışı etkilemesidir. Algısal hazırlama bu ailenin bir üyesidir: bir uyaranla karşılaşmak, aynı ya da benzer uyaranın sonraki işlenmesini hızlandırır ve kolaylaştırır.\n\nHazırlamanın ağırlıkla duyusal ve ilişkisel neokortekste gerçekleştiği düşünülür. Bir sözcüğü okumak, o sözcüğün görsel-ortografik temsilini kısa süreliğine daha erişilebilir kılar. Görüntüleme çalışmalarında yinelenen uyaranlara verilen kortikal yanıtın azalması (**tekrar baskılanması**, yani ikinci sunumda aynı bölgenin daha az etkinleşmesi), bu daha verimli işlemenin nöral karşılığı olarak yorumlanır. MTL hasarı bu kortikal süreçlere dokunmadığından hazırlama amnezide korunur.\n\nSorunun can alıcı noktası **yönerge manipülasyonudur**. Kökler ve sözcükler iki koşulda da aynıdır; değişen tek şey, görevin bilinçli geri getirme isteyip istememesidir. ‘Aklına gelen ilk sözcük’ yönergesi örtük bir testtir ve hastalar burada normal performans gösterir. ‘Listedeki sözcükler’ yönergesi ise testi açık bir ipuçlu hatırlama görevine dönüştürür ve bozukluk hemen ortaya çıkar. Ayrışmayı belirleyen, uyaranın kendisi değil, istenen bellek türüdür.\n\n### Çeldiriciler neden yanlış?\n- **Bilinçli tanıdıklığa dayanan tanıma belleği:** Tanıma, açık belleğin bir biçimidir ve hastalar tanıma testinde zaten başarısızdır.\n- **Fonolojik döngüde sürdürülen kısa süreli iz:** Fonolojik döngü saniyeler ölçeğinde çalışır; yarım saatlik aralıkta, araya giren etkinliklerle birlikte bu iz çoktan silinmiş olur.\n- **Medial temporal loba bağlı epizodik bellek:** Hastalarda hasarlı olan tam da bu sistemdir; korunmuş bir etkiyi açıklayamaz.\n- **Klasik koşullanmayla kazanılan yanıt eğilimi:** Koşullanma da örtük bir bellek türüdür, ancak koşullu ve koşulsuz uyaranın eşleştirilmesini gerektirir. Burada böyle bir eşleştirme yoktur; tek bir maruziyetin algısal işlemeyi kolaylaştırması söz konusudur.\n\n### Araştırmalardan\nWarrington ve Weiskrantz, amnezik hastaların parçalı sözcük ipuçlarıyla verilen testlerde, serbest hatırlama ve tanımadaki ağır bozukluklarına rağmen kontrollere yakın performans gösterdiğini bildirdi [1]. Graf, Squire ve Mandler, aynı sözcük köklerini farklı yönergelerle sundu. Amnezikler kendiliğinden tamamlamada normal hazırlama gösterirken, ipuçlu hatırlama yönergesinde geride kaldı [2]. Schacter, bu tür bulguları derleyerek ‘örtük bellek’ kavramını sistemli biçimde tanımladı [3].\n\n### Akılda kalsın\nAmnezik hasta kütüphanenin kayıt defterini kaybetmiştir, ama son okunan kitap hâlâ rafın en önünde durur: nerede olduğunu söyleyemez, yine de eli önce ona gider.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Warrington ve Weiskrantz",
+      "yil": 1970,
+      "baslik": "Amnesic Syndrome: Consolidation or Retrieval?",
+      "dergi": "Nature",
+      "doi": "10.1038/228628a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Graf, Squire ve Mandler",
+      "yil": 1984,
+      "baslik": "The information that amnesic patients do not forget.",
+      "dergi": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "doi": "10.1037/0278-7393.10.1.164",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Schacter",
+      "yil": 1987,
+      "baslik": "Implicit memory: History and current status.",
+      "dergi": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "doi": "10.1037/0278-7393.13.3.501",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1655,
+     2496
+    ]
+   }
   },
   {
    "no": 16,
@@ -1757,7 +2026,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 20 ve 42; Gazzaniga, Ivry ve Mangun, 5. bs. (2019), Böl. 12",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık A'dır: ön singulat korteks (ACC) performansı izleyen bir \"alarm ve terazi\" bölgesidir. Çatışmayı ve hatayı fark eder, çabanın buna değip değmeyeceğini tartar ve ağrının rahatsız edici yüzünü kodlar.\n\n### Neden böyle?\nACC, korpus kallozumun genu ve ön gövdesini saran medial frontal kortekstir (Brodmann 24/32). Dorsal kesimi, birbiriyle yarışan yanıt eğilimlerini algılar. Stroop görevinde \"KIRMIZI\" sözcüğü mavi mürekkeple yazıldığında okuma ve renk adlandırma yanıtları çatışır ve dorsal ACC etkinleşir. Hata yapıldığında yaklaşık 50–100 ms içinde frontosantral bölgede ERN (error-related negativity; hataya bağlı negatif dalga) ortaya çıkar. Bu dalganın başlıca kaynağı ACC olarak kabul edilir.\n\nGüncel kuramlar ACC'yi yalnızca bir alarm olarak görmez, bir maliyet-yarar hesaplayıcısı olarak da ele alır. Bölge, bilişsel kontrol uygulamanın getireceği ödülü bu kontrolün çaba maliyetiyle karşılaştırır. Sonucu da dorsolateral prefrontal kortekse (dlPFC) \"kontrolü artır\" sinyali olarak iletir. Aynı bölge, ağrının duyusal yerelleşmesini değil, ne kadar rahatsız edici olduğunu (affektif bileşen) işler. Otonom yanıtların düzenlenmesine de katkıda bulunur.\n\nTuzak, adlandırmanın aynı olmasından kaynaklanır. Dorsal ACC bilişsel işlevlerle (çatışma, hata, çaba) ilişkilidir. Ventral ve subgenual ACC (Brodmann 25) ise duygu düzenlemeyle ilişkilidir; tedaviye dirençli depresyonda derin beyin stimülasyonunun hedeflerinden biridir.\n\n### Çeldiriciler neden yanlış?\n- **Tehdit değerlendirme, korku koşullanması ve duygusal bellek:** Bu işlevler amigdalaya, özellikle bazolateral ve santral çekirdeklere aittir.\n- **İnterosepsiyon, tat ve duyguların bedensel bileşeni:** Bu tanım insular korteksi, özellikle ön insulayı anlatır. Ön insula ACC ile birlikte \"belirginlik ağı\"nı oluşturur, ancak ayrı bir bölgedir.\n- **Varsayılan mod ağı merkezi, iç odaklı düşünce, otobiyografik bellek:** Bu işlevler başta posterior singulat korteks/prekuneus ve medial prefrontal korteks olmak üzere ağın başka düğümlerine aittir.\n- **Çalışma belleği ve yürütücü işlevler:** Bu tanım dlPFC'yi tarif eder. ACC kontrol gereksinimini bildirir; kontrolü uygulayan ise dlPFC'dir.\n\n### Araştırmalardan\nBotvinick ve arkadaşları, ACC'nin yanıt çatışmasını izleyip bilişsel kontrolün ayarlanması için sinyal ürettiğini öne süren etkili \"çatışma izleme\" kuramını hesaplamalı modellerle ortaya koydu [1]. Rainville ve arkadaşları, hipnotik telkinle ağrının şiddetini değil yalnızca rahatsız ediciliğini değiştirdi. Bu değişimin ACC etkinliğini etkilediğini, birincil somatosensoriyel korteksi ise etkilemediğini gösterdi [2]. Shenhav, Botvinick ve Cohen, dorsal ACC'nin kontrolün beklenen değerini hesapladığını öne süren bütünleştirici bir çerçeve önerdi [3].\n\n### Akılda kalsın\nACC, bir fabrikadaki ustabaşına benzer: hatalı ürünü görünce alarmı çalar, fazla mesainin kâra değip değmeyeceğini hesaplar. Stroop'ta yanar, ERN'yi üretir, ağrıya \"bu canımı sıkıyor\" diyen de odur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Botvinick ve ark.",
+      "yil": 2001,
+      "baslik": "Conflict monitoring and cognitive control.",
+      "dergi": "Psychological Review",
+      "doi": "10.1037/0033-295x.108.3.624",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Rainville ve ark.",
+      "yil": 1997,
+      "baslik": "Pain Affect Encoded in Human Anterior Cingulate But Not Somatosensory Cortex",
+      "dergi": "Science",
+      "doi": "10.1126/science.277.5328.968",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Shenhav ve ark.",
+      "yil": 2013,
+      "baslik": "The Expected Value of Control: An Integrative Theory of Anterior Cingulate Cortex Function",
+      "dergi": "Neuron",
+      "doi": "10.1016/j.neuron.2013.07.007",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1390,
+     2404
+    ]
+   }
   },
   {
    "no": 17,
@@ -2084,7 +2390,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021); Luck (2014)",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **α bandı etkinliğinin gözler açılınca eşzamanlılığını yitirmesi**: gözler kapalıyken arka bölgelerde baskın olan 8–12 Hz ritim, görsel girdiyle birlikte eşzamanlılığını yitirir ve genliği düşer.\n\n### Neden böyle?\nSaçlı deriden kaydedilen EEG, tek tek aksiyon potansiyellerini değil, binlerce piramidal nöronun postsinaptik potansiyellerinin toplamını yansıtır. Bu toplamın büyük görünmesi için nöronların aynı anda ve aynı yönde etkinleşmesi, yani **eşzamanlı** (senkron) çalışması gerekir. Sessiz bir odada gözler kapalıyken talamus (özellikle lateral genikulat çekirdek ve pulvinar) ile oksipital korteks arasındaki döngüler, talamik retiküler çekirdeğin ritmik inhibisyonunun da katkısıyla, saniyede yaklaşık on kez yineleyen düzenli bir salınım üretir. Klinik EEG'de buna **posterior dominant ritim** denir.\n\nGözler açıldığında görsel bilgi akmaya başlar; nöronlar ortak ritmi bırakıp her biri kendi bilgisini işler. Etkinlik azalmaz, tersine artar; ancak artık farklı zamanlarda ateşlenen nöronların potansiyelleri birbirini kısmen söndürür. Sonuç, düşük genlikli ve daha hızlı (β ağırlıklı) bir kayıttır. Bu olgu **α baskılanması** (alpha blocking, Berger etkisi) ya da **olaya ilişkin eşzamanlılık çözülmesi** (event-related desynchronization, ERD) olarak adlandırılır. Sorunun tuzağı da tam buradadır: düşen şey kortikal etkinlik değil, eşzamanlılıktır.\n\n### Çeldiriciler neden yanlış?\n- **δ bandı etkinliğinin gözler açılınca eşzamanlılığını yitirmesi:** δ (0,5–4 Hz) derin uyku (N3) ya da patolojiyle ilişkilidir; uyanık dinlenimde ~10 Hz'lik bir ritim δ olamaz.\n- **θ bandı etkinliğinin gözler açılınca genliğinin artması:** θ (4–8 Hz) uyuşukluk ve hafif uykuyla belirginleşir; göz açmak θ genliğini artırmaz, gözlenen frekans da θ değildir.\n- **γ bandı etkinliğinin gözler kapalıyken baskın duruma geçmesi:** γ (>30 Hz) düşük genlikli ve hızlıdır; yerel bilgi işlemeyle ilişkilidir ve kapalı göz dinleniminin baskın ritmi değildir.\n- **β bandı etkinliğinin gözler kapalıyken en düşük düzeye inmesi:** Yönü kısmen doğru olsa da betimlenen 10 Hz'lik salınım β (13–30 Hz) değildir; asıl olgu α'nın çözülmesidir.\n\n### Araştırmalardan\nHans Berger, insanda ilk EEG kayıtlarını yayımladı; gözler kapalıyken görülen düzenli dalgaları \"alfa\" diye adlandırdı ve göz açılınca kaybolduklarını bildirdi [1]. Adrian ve Matthews bu ritmin oksipital kökenli olduğunu ve görsel dikkatle bastırıldığını gösterdi; böylece ritim nörofizyolojinin kabul gören bir bulgusu oldu [2]. Pfurtscheller ve Lopes da Silva, uyarana bağlı genlik düşüşünü ERD, artışı ise ERS (eşzamanlanma) olarak tanımlayıp ölçüm ilkelerini sistemleştirdi [3].\n\n### Akılda kalsın\nDinlenen α, tek ağızdan tempo tutan bir stadyum gibidir; maç başlayınca herkes kendi sözünü söyler ve ses dağılır. Gürültü azalmamıştır, yalnızca koro bozulmuştur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Berger",
+      "yil": 1929,
+      "baslik": "Über das Elektrenkephalogramm des Menschen",
+      "dergi": "Archiv für Psychiatrie und Nervenkrankheiten",
+      "doi": "10.1007/bf01797193",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Adrian ve Matthews",
+      "yil": 1934,
+      "baslik": "THE BERGER RHYTHM: POTENTIAL CHANGES FROM THE OCCIPITAL LOBES IN MAN",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/57.4.355",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Pfurtscheller ve Lopes da Silva",
+      "yil": 1999,
+      "baslik": "Event-related EEG/MEG synchronization and desynchronization: basic principles",
+      "dergi": "Clinical Neurophysiology",
+      "doi": "10.1016/s1388-2457(99)00141-8",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1443,
+     2467
+    ]
+   }
   },
   {
    "no": 20,
@@ -2193,7 +2536,35 @@
    },
    "kaynak": "Striedter, Principles of Brain Evolution, 1. bs. (2005), Böl. 4; Kolb ve Whishaw, Fundamentals of Human Neuropsychology, 7. bs. (2015), Böl. 2",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"Küçük memelilerin beyin/vücut oranının büyüklere göre yüksek olması\"dır. Eğim 1'den küçük olduğunda beyin vücuttan daha yavaş büyür, bu yüzden oran vücut büyüdükçe düşer.\n\n### Neden böyle?\nAllometri (bir yapının vücut büyüklüğüne göre orantısız ölçeklenmesi) genellikle bir güç yasasıyla ifade edilir: B = k·W^a. Burada B beyin kütlesi, W vücut kütlesi, a ise üs değeridir. Logaritma alınınca denklem log B = log k + a·log W biçiminde bir doğruya dönüşür ve a, bu doğrunun eğimi olur. Eğimin 1 olması izometriyi (orantılı büyüme) gösterir. Eğimin 1'den küçük olması negatif allometri, 1'den büyük olması ise pozitif allometri demektir. Konu başlığındaki \"negatif\" sözcüğü eğimin işaretini anlatmaz; eğim pozitiftir ama 1'in altındadır.\n\nOranın neden düştüğü cebirle de görülebilir: B/W = k·W^(a−1). Memelilerde a yaklaşık 0,75 olduğundan üs negatife döner (−0,25), yani W arttıkça oran azalır. Somut bir örnekle, vücut 10 kat büyüdüğünde beyin yalnızca 10^0,75 ≈ 5,6 kat büyür. Beyin mutlak olarak büyümüştür ama vücuda oranı yaklaşık yarıya inmiştir. Bu düzenliliğe Haller kuralı denir.\n\nBu yüzden sivri fare gibi küçük memelilerin, ham orana bakıldığında insanınkine yakın ya da daha yüksek bir oranı olabilir. Ham oranın bu yanıltıcılığını gidermek için Jerison ensefalizasyon katsayısını (EQ) geliştirdi. EQ, bir türün gerçek beyin kütlesini, aynı vücut büyüklüğündeki bir memeli için regresyon doğrusunun öngördüğü değere böler.\n\n### Çeldiriciler neden yanlış?\n- **Beyin/vücut oranının türler arasında sabit kalması:** Oranın sabit kalması için eğimin tam 1 olması (izometri) gerekir.\n- **Büyük memelilerin beyin/vücut oranının küçüklere göre yüksek olması:** Bu ancak eğim 1'den büyük olduğunda (pozitif allometri) gerçekleşir.\n- **Beyin kütlesinin vücut kütlesiyle aynı oranda artması:** Bu da izometrinin tanımıdır ve eğimin 1 olmasını gerektirir.\n- **Vücut büyüdükçe beyin kütlesinin mutlak olarak azalması:** Bunun için eğimin gerçekten negatif (sıfırın altında) olması gerekir. Oysa eğim pozitiftir, yani beyin mutlak olarak büyümeye devam eder.\n\n### Araştırmalardan\nMartin [1], karasal omurgalılarda beyin kütlesi ile vücut kütlesi ilişkisini inceledi. Memelilerde üssün yaklaşık 0,75 olduğunu ve bunun bazal metabolizma hızının ölçeklenmesiyle örtüştüğünü gösterdi. Bu bulgu, beyin büyüklüğünün annenin metabolik kapasitesiyle sınırlandığı yönündeki görüşü destekledi.\n\nDeaner ve arkadaşları [2], insan dışı primatlarda bilişsel performansı karşılaştıran bir meta-analiz yaptı. Mutlak beyin büyüklüğünün bilişsel yeteneği EQ'dan daha iyi yordadığını buldular. Bu sonuç, düzeltilmiş ölçütlerin bile sınırlı olduğunu ve ham oranın tek başına zekâ göstergesi sayılamayacağını vurgular.\n\n### Akılda kalsın\nBeyin, vücudun büyümesine yetişmeye çalışan ama hep geride kalan bir yolcu gibidir. Mutlak olarak ilerler, oransal olarak geride kalır; bu yüzden küçük hayvan oranca \"beyinli\" görünür.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Martin",
+      "yil": 1981,
+      "baslik": "Relative brain size and basal metabolic rate in terrestrial vertebrates",
+      "dergi": "Nature",
+      "doi": "10.1038/293057a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Deaner ve ark.",
+      "yil": 2007,
+      "baslik": "Overall Brain Size, and Not Encephalization Quotient, Best Predicts Cognitive Ability across Non-Human Primates",
+      "dergi": "Brain, Behavior and Evolution",
+      "doi": "10.1159/000102973",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1560,
+     2425
+    ]
+   }
   }
  ]
 }

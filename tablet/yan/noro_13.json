@@ -122,7 +122,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 25 ve 30; Gazzaniga, Ivry ve Mangun, 5. bs. (2019), Böl. 7",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap superior parietal lobüldür: Üstten bakışta postsantral girusun hemen arkasında, intraparietal sulkusun (parietal lobu üst ve alt lobüllere ayıran oluk) üstünde ve orta hatta yakın uzanan alan budur.\n\n### Neden böyle?\nDorsal görünümde santral sulkus ilk referans noktasıdır. Onun arkasında postsantral girus (birincil somatosensoriyel korteks, Brodmann 3-1-2) yer alır. Bu girusun arkasında, ön-arka yönde uzanan intraparietal sulkus parietal lobu ikiye böler. Orta hatta yakın üst parça superior parietal lobüldür (Brodmann 5 ve 7). Lateral ve alt parça ise inferior parietal lobüldür ve büyük ölçüde yan görünümde izlenir.\n\nİşlevsel açıdan superior parietal lobül dorsal akımın (oksipital korteksten parietal kortekse uzanan, 'nerede/nasıl' bilgisini işleyen görsel yol) önemli bir düğümüdür. Görsel ve propriyoseptif (eklem ve kas konum duyusu) girdileri birleştirerek görsel-motor dönüşümü sağlar. Bu dönüşüm, retinadaki hedef konumunu kol ve elin hareket koordinatlarına çevirir. Alan ayrıca uzamsal dikkatin yönlendirilmesine ve vücut şemasının uzaydaki temsiline katkıda bulunur.\n\nBu yüzden hasarı nesneyi tanımayı değil, nesneye uzanmayı bozar. Bu tabloya optik ataksi (görsel rehberli uzanma bozukluğu) denir. İki taraflı parieto-oksipital hasarda Bálint sendromu görülebilir. Sendromun üçlüsü optik ataksi, simültanagnozi (aynı anda birden fazla nesneyi algılayamama) ve okülomotor apraksidir (bakışı istemli olarak hedefe yöneltememe).\n\n### Çeldiriciler neden yanlış?\n- **Suplementer motor alan:** Frontal lobda, presantral girusun önünde, medial Brodmann 6 bölgesinde bulunur. Üstten bakışta santral sulkusun önünde kalır, vurgulanan alan ise arkasındadır.\n- **Supramarjinal girus:** İnferior parietal lobülün ön parçasıdır (Brodmann 40). Lateral sulkusun arka ucunu çevreler ve intraparietal sulkusun altında, lateral yüzde yer alır.\n- **Angular girus:** İnferior parietal lobülün arka parçasıdır (Brodmann 39). Superior temporal sulkusun ucunu sarar ve lateral görünümde değerlendirilir.\n- **Prekuneus:** Parietal lobun medial yüzündedir (medial Brodmann 7). En iyi orta sagittal kesitte izlenir; üstten bakışta neredeyse görünmez.\n\n### Araştırmalardan\nPerenin ve Vighetto, parietal lezyonlu hastalarda görsel rehberli uzanma bozukluğunu sistematik biçimde inceledi. Görme alanı ve nesne tanıma korunmuşken uzanmanın bozulduğunu gösterdiler [1]. Goodale ve Milner, bu tür klinik bulgularla agnozik hasta verilerini birleştirdi. Dorsal akımın 'eylem için görme', ventral akımın ise 'algı için görme' işlevi gördüğünü öne sürdüler [2]. Corbetta ve Shulman, intraparietal sulkus ve superior parietal lobülü içeren dorsal frontoparietal ağın amaca yönelik, yukarıdan aşağıya dikkat kontrolünü yürüttüğünü gösterdi [3].\n\n### Akılda kalsın\nSuperior parietal lobül beynin 'GPS'i ve 'vinç operatörü'dür: Nesneyi tanımak ventral akımın işidir, ama elin onu ıskalamadan yakalaması bu alana bağlıdır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Perenin ve Vighetto",
+      "yil": 1988,
+      "baslik": "OPTIC ATAXIA: A SPECIFIC DISRUPTION IN VISUOMOTOR MECHANISMS",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/111.3.643",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Goodale ve Milner",
+      "yil": 1992,
+      "baslik": "Separate visual pathways for perception and action",
+      "dergi": "Trends in Neurosciences",
+      "doi": "10.1016/0166-2236(92)90344-8",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Corbetta ve Shulman",
+      "yil": 2002,
+      "baslik": "Control of goal-directed and stimulus-driven attention in the brain",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn755",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1314,
+     2467
+    ]
+   }
   },
   {
    "no": 2,
@@ -231,7 +268,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), sinir sistemi bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Duyusal nöron'dur, çünkü bu nöronlar deri ve duyu organlarındaki uyarıları elektriksel sinyale çevirip bilgiyi çevreden merkezî sinir sistemine (beyin ve omurilik) taşır.\n\n### Neden böyle?\nDuyusal nöronlar afferent (merkeze doğru ileten) yolun ilk halkasıdır. Uç kısımlarında ya özelleşmiş reseptör yapıları ya da serbest sinir uçları bulunur. Bu uçlar dokunma, sıcaklık, ışık veya kimyasal gibi fiziksel bir enerjiyi transdüksiyon (uyarıyı membran potansiyeli değişimine dönüştürme) yoluyla reseptör potansiyeline çevirir. Bu potansiyel eşiği aşarsa aksiyon potansiyeli doğar.\n\nDeriden gelen bilgiyi taşıyan somatosensoriyel nöronların çoğu psödounipolardır (gövdeden tek bir uzantı çıkar, bu uzantı biri çevreye, biri omuriliğe giden iki kola ayrılır). Hücre gövdeleri omuriliğin hemen dışındaki dorsal kök ganglionlarında yer alır. Bilgi omuriliğe arka (dorsal) kökten girer. Motor lifler ise ön (ventral) kökten çıkar. Bu ayrıma Bell-Magendie yasası adı verilir.\n\nGörme ve işitme gibi özel duyularda reseptör hücre ile bilgiyi merkeze ileten nöron her zaman aynı hücre değildir. Örneğin retinada ışığı fotoreseptörler algılar, sinyali beyne ise ganglion hücreleri gönderir. Yine de işlevsel ilke değişmez: bilgi dışarıdan içeriye akar.\n\n### Çeldiriciler neden yanlış?\n- **Motor nöron:** Efferent nörondur. Bilgiyi merkezden kaslara ve bezlere taşır, yani duyusal nöronun tam tersi yönde çalışır.\n- **Ara nöron:** Tamamen merkezî sinir sistemi içinde bulunur. Duyusal ve motor nöronlar arasında, ayrıca diğer nöronlar arasında yerel bağlantı kurar ve sinyali işler.\n- **Piramidal nöron:** Korteks ve hipokampüste bulunan, üçgen gövdeli ve uyarıcı (glutamaterjik) bir projeksiyon nöronudur. Kalıtsal olarak bir duyusal taşıyıcı değildir.\n- **Ayna nöron:** Premotor ve parietal kortekste hem bir eylem yapılırken hem de aynı eylem gözlenirken ateşlenen nöronları tanımlayan işlevsel bir kategoridir. Çevreden bilgi taşıyan bir sınıf değildir.\n\n### Araştırmalardan\nAdrian ve Zotterman, tek bir kas iğciği reseptöründen kayıt alarak uyarı şiddeti arttıkça aksiyon potansiyeli genliğinin değil, ateşleme sıklığının arttığını gösterdi. Bu bulgu, duyusal kodlamanın frekans ilkesinin temelini attı [1]. Caterina ve arkadaşları, kapsaisin reseptörü TRPV1'i klonladı ve bu kanalın zararlı sıcaklıkla da açıldığını gösterdi. Böylece ağrı ileten duyusal nöronlarda transdüksiyonun moleküler düzeyde nasıl gerçekleştiği somutlaştı [2]. Johansson ve Flanagan, parmak ucundaki dokunma afferentlerinin nesne kavrama sırasında kayma ve temas bilgisini milisaniyeler içinde kodladığını derledi [3].\n\n### Akılda kalsın\nDuyusal nöron sinir sisteminin muhabiri, motor nöron ise kuryesidir. Muhabir haberi sahadan merkeze getirir, kurye ise merkezden alınan emri kaslara ulaştırır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Adrian ve Zotterman",
+      "yil": 1926,
+      "baslik": "The impulses produced by sensory nerve‐endings",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1926.sp002281",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Caterina ve ark.",
+      "yil": 1997,
+      "baslik": "The capsaicin receptor: a heat-activated ion channel in the pain pathway",
+      "dergi": "Nature",
+      "doi": "10.1038/39807",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Johansson ve Flanagan",
+      "yil": 2009,
+      "baslik": "Coding and use of tactile signals from the fingertips in object manipulation tasks",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn2621",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1152,
+     2397
+    ]
+   }
   },
   {
    "no": 3,
@@ -340,7 +414,44 @@
    },
    "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), aksiyon potansiyelinin yayılması bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **kalın ve miyelinli** akson seçeneğidir. Geniş çap iç direnci düşürür, miyelin ise zar boyunca akım kaybını azaltır; bu iki etki birleşince iletim hızı en yüksek düzeye çıkar.\n\n### Neden böyle?\nAksiyon potansiyelinin yayılma hızı, akımın akson boyunca ne kadar uzağa ve ne kadar çabuk ulaşabildiğine bağlıdır. Bu durum kablo kuramıyla (aksonu sızdıran bir elektrik kablosu gibi modelleyen yaklaşım) açıklanır. Uzunluk sabiti (λ; voltajın %37'ye düştüğü mesafe) zar direncinin iç dirence oranının kareköküyle orantılıdır. Akson kalınlaştıkça aksoplazmanın iç direnci (r_i) düşer ve akım daha uzağa yayılır. Miyelinsiz aksonlarda hız, kabaca çapın karekökü oranında artar. Kalamarın dev aksonu, miyelin olmadan hız kazanmanın bu \"kaba kuvvet\" yolunu temsil eder.\n\nMiyelin ise zar direncini (r_m) büyük ölçüde artırır ve zar kapasitansını (yük biriktirme kapasitesini) düşürür. Böylece akım yalıtılmış internodlardan (iki düğüm arasındaki miyelinli bölümlerden) neredeyse kayıpsız geçer. Voltaj kapılı Na⁺ kanallarının yoğunlaştığı Ranvier düğümlerinde sinyal yeniden üretilir. Bu \"sıçramalı\" (saltatorik) iletimdir. Miyelinli liflerde hız çapla yaklaşık doğrusal artar. Bu yüzden Aα motor lifleri 80–120 m/s hıza ulaşırken ince, miyelinsiz C lifleri yalnızca 0,5–2 m/s hızla iletir.\n\n### Çeldiriciler neden yanlış?\n- **İnce ve miyelinsiz:** İç direnç yüksektir ve yalıtım yoktur, dolayısıyla en yavaş seçenek budur. Ağrı ve sıcaklık taşıyan C lifleri bu gruba girer.\n- **İnce ve miyelinli:** Miyelin hızı artırır, ancak dar çap iç direnci yüksek tutar. Bu yüzden hız, kalın miyelinli lifin gerisinde kalır. Çok ince liflerde (yaklaşık 1 µm altında) miyelinin avantajı neredeyse ortadan kalkar.\n- **Kalın ve miyelinsiz:** Çap avantajı vardır, fakat sürekli iletim her zar parçasının sırayla depolarize olmasını gerektirir. Aynı hıza miyelinsiz ulaşmak için çok daha büyük bir çap gerekir.\n- **Kısa ve miyelinsiz:** Uzunluk hızı değil, varış süresini belirler (süre = mesafe/hız). Kısa yol sinyalin daha erken ulaşmasını sağlar, ancak iletim hızı düşük kalır.\n\n### Araştırmalardan\nHursh, kedi sinirlerinde lif çapı ile iletim hızını karşılaştırdı. Miyelinli liflerde hızın çapla yaklaşık doğrusal arttığını gösterdi: her mikrometre için kabaca 6 m/s [1]. Huxley ve Stämpfli, tek miyelinli liflerde akımı ölçerek iç akımın yalnızca Ranvier düğümlerinde oluştuğunu kanıtladı ve sıçramalı iletimi doğrudan gösterdi [2]. Rushton ise kuramsal bir analizle miyelinin yaklaşık 1 µm'nin altındaki çaplarda avantaj sağlamadığını öngördü [3].\n\n### Akılda kalsın\nKalın akson geniş bir otoyol, miyelin ise o otoyolda yalnızca gişelerde durmak gibidir. Hız için ikisi birlikte gerekir; yolun kısa olması yalnızca varışı öne çeker.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hursh",
+      "yil": 1939,
+      "baslik": "CONDUCTION VELOCITY AND DIAMETER OF NERVE FIBERS",
+      "dergi": "American Journal of Physiology-Legacy Content",
+      "doi": "10.1152/ajplegacy.1939.127.1.131",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Huxley ve Stämpfli",
+      "yil": 1949,
+      "baslik": "Evidence for saltatory conduction in peripheral myelinated nerve fibres",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1949.sp004335",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Rushton",
+      "yil": 1951,
+      "baslik": "A theory of the effects of fibre size in medullated nerve",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1951.sp004655",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1170,
+     2440
+    ]
+   }
   },
   {
    "no": 4,
@@ -558,7 +669,35 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), işitme sistemi bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap kulakçık kemikleridir: çekiç, örs ve üzengi, kulak zarındaki titreşimi güçlendirerek oval pencere aracılığıyla kokleaya aktarır.\n\n### Neden böyle?\nSes dalgası dış kulak yolundan geçip kulak zarını (timpanik membran) titreştirir. Bu titreşim, orta kulakta birbirine eklemli üç kemikçik üzerinden iletilir: kulak zarına yapışık çekiç (malleus), aradaki örs (inkus) ve taban plağı oval pencereye oturan üzengi (stapes). Üzengi pistona benzer biçimde oval pencereyi itip çekerek kokleadaki sıvıda basınç dalgaları oluşturur.\n\nBu düzeneğin asıl işlevi empedans uyumudur (impedance matching). Empedans, bir ortamın titreşime gösterdiği dirençtir. Havadan sıvıya doğrudan geçen ses enerjisinin büyük bölümü yansır ve kaybolur. Orta kulak bu kaybı iki yolla telafi eder. Birincisi alan oranıdır: kulak zarının etkin alanı oval pencereninkinin yaklaşık 15–20 katıdır, dolayısıyla aynı kuvvet küçük bir yüzeye yoğunlaşınca basınç artar. İkincisi, çekiç ile örsün oluşturduğu küçük bir kaldıraç kazancıdır.\n\nSistem yalnızca güçlendirmez, gerektiğinde zayıflatır da. Stapedius ve tensor timpani kasları yüksek sesle kasılarak kemikçik zincirini sertleştirir. Bear ve arkadaşlarının zayıflatma refleksi (attenuation reflex) adını verdiği bu yanıt, özellikle düşük frekanslı sesleri bastırır. Refleksin birkaç on milisaniyelik gecikmesi nedeniyle ani patlamalara karşı koruma sınırlıdır.\n\n### Çeldiriciler neden yanlış?\n- **Yarım daire kanalları:** İç kulaktaki vestibüler sisteme aittir ve başın açısal ivmesini algılar. Dengeyle ilgilidir, ses iletmez.\n- **Koku reseptörleri:** Burun boşluğundaki koku epitelinde bulunur ve kimyasal uyaranlara yanıt verir. Kulakla ilişkisi yoktur.\n- **Tüy hücreleri:** Kokleadaki Corti organında yer alan duyusal dönüştürücülerdir; mekanik titreşimi elektriksel sinyale çevirirler. İç kulakta bulunurlar, orta kulakta değil; zincirin ileticisi değil, varış noktasıdırlar.\n- **İşitme siniri lifleri:** Spiral ganglion nöronlarının aksonlarıdır ve aksiyon potansiyellerini koklear çekirdeklere taşırlar. Mekanik değil, sinirsel iletim yaparlar.\n\n### Araştırmalardan\nPuria, Peake ve Rosowski, insan kadavra kulaklarında koklear vestibül içindeki ses basıncını doğrudan ölçtü. Orta kulağın yaklaşık 1 kHz civarında 20 dB dolayında bir basınç kazancı sağladığını, bu kazancın yüksek frekanslarda azaldığını gösterdiler [1]. Borg ve Counter, orta kulak kaslarının akustik refleksteki rolünü derleyerek bu kasların koruyucu ve düşük frekansları süzücü işlevlerini özetledi [2].\n\n### Akılda kalsın\nKulakçık kemikleri, geniş bir pedala uygulanan kuvveti iğne ucuna toplayan bir mekanizma gibidir: geniş zardan dar pencereye, havadan sıvıya. Sıra da şöyle akılda tutulabilir: Çekiç → örs → üzengi → koklea.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Puria ve ark.",
+      "yil": 1997,
+      "baslik": "Sound-pressure measurements in the cochlear vestibule of human-cadaver ears",
+      "dergi": "The Journal of the Acoustical Society of America",
+      "doi": "10.1121/1.418563",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Borg ve Counter",
+      "yil": 1989,
+      "baslik": "The Middle-Ear Muscles",
+      "dergi": "Scientific American",
+      "doi": "10.1038/scientificamerican0889-74",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1141,
+     2447
+    ]
+   }
   },
   {
    "no": 6,
@@ -667,7 +806,44 @@
    },
    "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), yürütücü işlevler bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Ketleme (dürtü kontrolü)**: Uyumsuz Stroop maddesinde mürekkep rengini söylemek, neredeyse kendiliğinden işleyen okuma tepkisinin bastırılmasını gerektirir.\n\n### Neden böyle?\nYetişkin bir okur için sözcük okumak *otomatik* bir süreçtir (az dikkat gerektiren, istemsizce başlayan, durdurulması güç işlem). Renk adlandırma ise daha yavaş ve daha çok denetim isteyen bir yoldur. 'KIRMIZI' sözcüğü mavi mürekkeple yazıldığında iki yol çatışır: Okuma sistemi 'kırmızı' tepkisini hazırlar, görev ise 'mavi' demeyi ister. Uyumsuz maddelerdeki yavaşlama ve hata artışı, uyumlu ya da nötr maddelere göre hesaplanan **Stroop interferansı** (girişim etkisi) adını alır ve ketleme yükünün davranışsal göstergesidir.\n\nNöral düzeyde iki bileşen öne çıkar. Ön singulat korteks (ACC) *çatışma izleme* işlevi görür, yani rakip tepkilerin aynı anda etkin olduğunu saptar. Dorsolateral prefrontal korteks (DLPFC) ise görevle ilgili özelliği (rengi) güçlendirerek yukarıdan aşağı denetim sağlar. Frontal hasarı olan hastalarda interferansın belirgin artması, testin nöropsikolojide yürütücü işlev ölçütü olarak kullanılmasının temel gerekçesidir.\n\nÖnemli bir ayrıntı: Stroop saf bir ketleme ölçümü değildir. Okuma hızı, işlemleme hızı ve sözel akıcılık da puanı etkiler. Bu yüzden ham süre yerine interferans farkı ya da oranı yorumlanır.\n\n### Çeldiriciler neden yanlış?\n- **Uzun süreli bellek:** Renk adlarını bilmek gerekir, ancak test bilgiyi geri getirmeyi değil, çatışan tepkiyi yönetmeyi ölçer.\n- **Uzamsal yönelim:** Uyaranlar sabit konumda sunulur, mekânsal dikkat ya da zihinsel döndürme gerekmez.\n- **İşitsel ayırt etme:** Klasik Stroop görsel bir görevdir. Tepki sözel olsa da işitsel uyaran ayrımı yoktur.\n- **Renk görme keskinliği:** Renkleri ayırt edebilmek bir *ön koşuldur*, ölçülen değişken değildir. Renk körlüğü yalnızca testin geçerliliğini bozar.\n\n### Araştırmalardan\nJ. Ridley Stroop, katılımcıların uyumsuz mürekkep rengini adlandırırken nötr renk kutucuklarına göre belirgin biçimde yavaşladığını, sözcük okumanın ise mürekkep renginden neredeyse etkilenmediğini gösterdi [1]. Bu asimetri, otomatiklik açıklamasının temelini oluşturdu. MacLeod, yarım asırlık literatürü derleyerek interferansın son derece sağlam olduğunu ve otomatiklik ile işlemleme hızı kuramlarının tek başına tüm bulguları açıklayamadığını tartıştı [2]. Pardo ve arkadaşları PET ile uyumsuz koşulda ön singulat korteksin belirgin biçimde etkinleştiğini gösterdi [3]. Bu bulgu ACC'nin dikkat seçimi ve çatışmadaki rolünü kuramsal tartışmanın merkezine taşıdı.\n\n### Akılda kalsın\nStroop, gaz pedalına (okuma) basılıyken frenin (ketleme) ne kadar iyi çalıştığını ölçer. Uyumsuz renk, frene basma anıdır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Stroop",
+      "yil": 1935,
+      "baslik": "Studies of interference in serial verbal reactions.",
+      "dergi": "Journal of Experimental Psychology",
+      "doi": "10.1037/h0054651",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "MacLeod",
+      "yil": 1991,
+      "baslik": "Half a century of research on the Stroop effect: An integrative review.",
+      "dergi": "Psychological Bulletin",
+      "doi": "10.1037/0033-2909.109.2.163",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Pardo ve ark.",
+      "yil": 1990,
+      "baslik": "The anterior cingulate cortex mediates processing selection in the Stroop attentional conflict paradigm.",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.87.1.256",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1196,
+     2327
+    ]
+   }
   },
   {
    "no": 7,
@@ -776,7 +952,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), uyku bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap **Baskın delta dalgaları**: yavaş ve yüksek genlikli delta etkinliği derin NREM uykusunun (N3) imzasıdır. REM uykusunun EEG'si ise hızlı ve düşük voltajlıdır.\n\n### Neden böyle?\nREM uykusu sıklıkla \"paradoksal uyku\" diye anılır, çünkü iki çelişkili tabloyu bir arada barındırır. Kortikal EEG (kafa derisinden kaydedilen elektriksel etkinlik) düşük voltajlı, karışık frekanslıdır ve uyanıklığa çok benzer. Bu evrede teta ritmi ve \"testere dişi\" dalgalar görülür. Aynı anda beden neredeyse tamamen hareketsizdir. Ponstaki REM üreten hücreler (sublaterodorsal çekirdek), medulla üzerinden omurilikteki motor nöronları glisin ve GABA aracılığıyla baskılar. Sonuç atonidir (iskelet kaslarında tonus kaybı). Göz kasları ve diyafram bu baskıdan muaftır. Bu nedenle gözler hızla hareket eder ve solunum sürer.\n\nDelta dalgaları (0,5–4 Hz, yüksek genlikli yavaş dalgalar) ise talamokortikal nöronların eşzamanlı ateşlemesinden doğar. Bu eşzamanlılık, beynin dış uyaranlardan en kopuk olduğu N3 evresinde zirve yapar. Puanlama ölçütlerine göre bir dönemin N3 sayılması için yavaş dalga etkinliğinin dönemin %20'sinden fazlasını kaplaması gerekir. EEG açısından \"en derin\" uyku budur. REM uykusunda uyandırma eşiği de yüksek olabilir, ancak bu evrenin elektrofizyolojisi derinlikten çok uyanıklığı andırır.\n\n### Çeldiriciler neden yanlış?\n- **Hızlı göz hareketleri:** Evreye adını veren özelliktir. Pons–lateral genikulat–oksipital (PGO) dalgalarıyla ilişkilidir.\n- **Canlı rüyalar:** Ayrıntılı, öykü yapılı ve duygusal yoğunluğu yüksek rüyalar en çok REM uyanışlarından sonra bildirilir. NREM rüyaları daha düşünce benzeri ve kısadır.\n- **Uyanıklığa benzeyen EEG:** Düşük voltajlı, desenkronize etkinlik REM'in tanımlayıcı ölçütüdür.\n- **Kaslarda derin gevşeme:** Beyin sapı kaynaklı atoni, rüyaların eyleme dökülmesini engelleyen koruyucu bir mekanizmadır.\n\n### Araştırmalardan\nAserinsky ve Kleitman, uyuyan deneklerde düzenli aralıklarla ortaya çıkan hızlı göz hareketi dönemlerini tanımladı. Bu dönemlerin EEG değişiklikleri ve kalp-solunum hızlanmasıyla birlikte görüldüğünü gösterdiler [1]. Dement ve Kleitman, REM dönemlerinde uyandırılan katılımcıların NREM uyanışlarına kıyasla çok daha sık canlı rüya bildirdiğini buldu [2]. Schenck ve arkadaşları ise atoninin kaybolduğu ve hastaların rüyalarını fiziksel olarak canlandırdığı REM uykusu davranış bozukluğunu tanımladı [3]. Bu bozukluk bugün DSM-5-TR'de bir parasomni olarak yer alır ve sinükleinopatilerin erken belirteci olarak önem taşır.\n\n### Akılda kalsın\nREM'de beyin uyanık gibi, beden felçli gibidir. Delta ise \"derin sessizlik\" demektir ve REM'e değil N3'e aittir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Aserinsky ve Kleitman",
+      "yil": 1953,
+      "baslik": "Regularly Occurring Periods of Eye Motility, and Concomitant Phenomena, During Sleep",
+      "dergi": "Science",
+      "doi": "10.1126/science.118.3062.273",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Dement ve Kleitman",
+      "yil": 1957,
+      "baslik": "The relation of eye movements during sleep to dream activity: An objective method for the study of dreaming.",
+      "dergi": "Journal of Experimental Psychology",
+      "doi": "10.1037/h0048189",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Schenck ve ark.",
+      "yil": 1986,
+      "baslik": "Chronic Behavioral Disorders of Human REM Sleep: A New Category of Parasomnia",
+      "dergi": "Sleep",
+      "doi": "10.1093/sleep/9.2.293",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1155,
+     2324
+    ]
+   }
   },
   {
    "no": 8,
@@ -1103,7 +1316,44 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), nöronun yapısı ve miyelin konusu",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Miyelin kılıf**tır; MS, merkezi sinir sistemindeki (beyin, omurilik, optik sinir) miyelini hedef alan, bağışıklık aracılı ve demiyelinizan (miyelin yıkıcı) bir hastalıktır.\n\n### Neden böyle?\nMiyelin, aksonun etrafına sarılmış, lipitten zengin bir zar katmanıdır. Merkezi sinir sisteminde (MSS) bu kılıfı **oligodendrositler**, periferde ise **Schwann hücreleri** üretir. Kılıf aralıklarla kesilir; bu boşluklara **Ranvier düğümleri** denir. Aksiyon potansiyeli düğümden düğüme sıçrar (**saltatorik iletim**). Bu düzen, iletimi hem hızlandırır hem de enerji açısından ekonomik kılar.\n\nMS'te otoreaktif T ve B lenfositleri kan-beyin bariyerini aşarak MSS miyelinine ve oligodendrositlere saldırır. Sonuçta beyaz cevherde **plaklar** (sınırları belirgin demiyelinizasyon odakları) oluşur. Miyelin kaybolunca iletim yavaşlar ya da tamamen durur (**iletim bloğu**). Bu nedenle optik nörit, duyu kaybı, güçsüzlük, ataksi ve sfinkter sorunları görülür. Vücut ısısı artınca belirtilerin geçici olarak kötüleşmesi (**Uhthoff fenomeni**), zaten kırılgan olan demiyelinize iletimin sıcaklığa duyarlılığını yansıtır.\n\nYine de MS yalnızca bir «yalıtım» hastalığı değildir. Hastalığın erken döneminden itibaren **aksonal hasar** da gelişir ve kalıcı özürlülüğün asıl belirleyicisi büyük ölçüde budur. Tanı, McDonald ölçütlerine göre lezyonların **zamanda ve mekânda yayılımının** klinik bulgular ve MRG ile gösterilmesine dayanır. MS nörolojik bir hastalık olduğundan DSM-5-TR tanısı söz konusu değildir; ancak eşlik eden depresyon ve bilişsel bozulma DSM-5-TR çerçevesinde ayrıca değerlendirilir.\n\n### Çeldiriciler neden yanlış?\n- **Kas lifleri:** Güçsüzlük, kasa giden sinyalin yolda bozulmasından kaynaklanır. Kasın kendisinin hastalandığı tablolar miyopatilerdir.\n- **Kemik iliği:** Bağışıklık hücreleri kemik iliği kökenlidir, fakat ilik hedef doku değildir.\n- **Beyin zarları:** Meninkslerin iltihabı menenjittir. MS'te bazı meningeal inflamasyon odakları bildirilse de temel hedef parankimdeki miyelindir.\n- **İç kulak:** Vertigo, beyin sapındaki demiyelinizasyondan kaynaklanabilir; labirentin kendisi hasar görmez.\n\n### Araştırmalardan\nCompston ve Coles'un kapsamlı derlemesi, MS'i genetik yatkınlık ve çevresel etkenlerle tetiklenen, inflamatuvar demiyelinizasyon ile nörodejenerasyonu birlikte içeren bir süreç olarak özetler [1]. Trapp ve arkadaşları, otopsi dokularında aktif lezyonlarda çok sayıda **akson kesisi** göstermiştir. Bu bulgu, aksonal kaybın hastalığın erken döneminden itibaren var olduğunu ortaya koymuştur [2]. Thompson ve arkadaşlarının 2017 McDonald revizyonu ise BOS'taki oligoklonal bantları zamanda yayılım için kanıt olarak kabul ederek tanıyı hızlandırmıştır [3].\n\n### Akılda kalsın\nMS, elektrik kablosunun plastik kaplamasının yer yer soyulmasına benzer: Akım sızar, yavaşlar ya da kesilir. Kaplama uzun süre onarılmazsa sonunda bakır telin kendisi de kopar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Compston ve Coles",
+      "yil": 2008,
+      "baslik": "Multiple sclerosis",
+      "dergi": "The Lancet",
+      "doi": "10.1016/s0140-6736(08)61620-7",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Trapp ve ark.",
+      "yil": 1998,
+      "baslik": "Axonal Transection in the Lesions of Multiple Sclerosis",
+      "dergi": "New England Journal of Medicine",
+      "doi": "10.1056/nejm199801293380502",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Thompson ve ark.",
+      "yil": 2018,
+      "baslik": "Diagnosis of multiple sclerosis: 2017 revisions of the McDonald criteria",
+      "dergi": "The Lancet Neurology",
+      "doi": "10.1016/s1474-4422(17)30470-2",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1189,
+     2275
+    ]
+   }
   },
   {
    "no": 11,
@@ -1212,7 +1462,35 @@
    },
    "kaynak": "Breedlove ve Watson, Behavioral Neuroscience, 8. bs. (2016), araştırma yöntemleri konusu",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap **Kontrol grubu**'dur: Müdahaleyi almayan ve deney grubunun sonuçlarının kıyaslandığı bu grup, gözlenen değişimin gerçekten müdahaleden kaynaklanıp kaynaklanmadığını gösteren referans noktasıdır.\n\n### Neden böyle?\nDeneysel yöntemin temel mantığı karşı-olgusal (counterfactual, \"müdahale olmasaydı ne olurdu?\" sorusu) bir kıyasa dayanır. Aynı kişiye hem müdahale uygulayıp hem uygulamamak mümkün olmadığından, araştırmacılar benzer özellikteki ikinci bir grubu bu \"olmasaydı\" durumunun temsilcisi olarak kullanır. Katılımcıların gruplara seçkisiz atanması (randomizasyon, her katılımcının her gruba eşit olasılıkla düşmesi), yaş, kaygı düzeyi ya da genetik yatkınlık gibi karıştırıcı değişkenlerin (confounder, sonucu bağımsız değişkenden ayrı olarak etkileyen etkenler) iki gruba dengeli dağılmasını sağlar.\n\nKontrol grubu tek tip değildir. Hiçbir işlem görmeyen grup, yalnızca zamanın ve doğal iyileşmenin etkisini dışarıda bırakır. Plasebo kontrolü (etkin bileşeni olmayan sahte uygulama) ise beklenti etkisini de dengeler. Nörobilimde sık kullanılan sahte (sham) cerrahi, sham TMS ya da araç (vehicle) enjeksiyonu, müdahalenin etkin bileşeni dışındaki her şeyi taklit eder. Kör ve çift kör desenler (katılımcının ve/veya araştırmacının grup bilgisinden habersiz olması) ölçüm yanlılığını azaltır.\n\nNörogörüntülemede de aynı mantık geçerlidir. Bir fMRI çalışmasında görev koşulundaki etkinlik, bir kontrol koşuluyla (ör. dinlenim ya da görsel olarak eşlenmiş bir görev) çıkarma yöntemiyle karşılaştırılır. Kontrol iyi seçilmezse \"etkinleşen bölge\" aslında ilgisiz süreçleri yansıtabilir.\n\n### Çeldiriciler neden yanlış?\n- **Deney grubu:** Müdahaleyi alan gruptur; kontrolün tam tersidir ve en sık karıştırılan şıktır.\n- **Evren:** Bulguların genellenmek istendiği hedef topluluğun tamamıdır; bir deney grubu değildir.\n- **Örneklem:** Evrenden seçilen ve hem deney hem kontrol grubunu içerebilen alt kümedir.\n- **Pilot grup:** Asıl çalışmadan önce yöntemin uygulanabilirliğini sınamak için kullanılan küçük ön deneme grubudur.\n\n### Araştırmalardan\nHróbjartsson ve Gøtzsche, plasebo ile hiç tedavi almayan grupları karşılaştıran klinik çalışmaları meta-analizle incelemiştir. Plasebonun etkisinin çoğu nesnel ve ikili sonuçlarda belirgin olmadığını, öznel sonuçlarda (ör. ağrı) ise küçük bir etki gösterdiğini bildirmişlerdir [1]. Bu bulgu, \"tedavisiz\" ve \"plasebo\" kontrollerinin farklı sorular yanıtladığını gösterir. Wager ve arkadaşları fMRI ile plasebo analjezisinin ağrıya duyarlı bölgelerde (talamus, insula, ön singulat) etkinliği azalttığını ve beklenti döneminde prefrontal etkinliği artırdığını göstermiştir [2]. Bu sonuç, plasebo kontrolünün yalnızca \"etkisiz\" bir karşılaştırma koşulu olmadığını, ölçülebilir nörobiyolojik etkileri olduğunu ortaya koyar.\n\n### Akılda kalsın\nKontrol grubu, terazinin boş kefesi gibidir: Müdahalenin ağırlığı ancak karşısında bir kıyas olduğunda ölçülebilir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hróbjartsson ve Gøtzsche",
+      "yil": 2001,
+      "baslik": "Is the Placebo Powerless?",
+      "dergi": "New England Journal of Medicine",
+      "doi": "10.1056/nejm200105243442106",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Wager ve ark.",
+      "yil": 2004,
+      "baslik": "Placebo-Induced Changes in fMRI in the Anticipation and Experience of Pain",
+      "dergi": "Science",
+      "doi": "10.1126/science.1093065",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1141,
+     2130
+    ]
+   }
   },
   {
    "no": 12,
@@ -1321,7 +1599,44 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), model organizmalar konusu",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap zebra balığıdır, çünkü zebra balığı (*Danio rerio*) omurgası olan bir kemikli balıktır. Diğer dört organizma omurgasızdır.\n\n### Neden böyle?\nOmurgalılar (Vertebrata), kordalılar (Chordata) şubesinin bir alt şubesidir. Ortak özellikleri, embriyodaki notokordun (sırt ipliği) yerini alan kıkırdak ya da kemik omurlardan oluşan bir omurgadır. Merkezi sinir sistemleri sırt tarafında, içi boş bir nöral tüpten gelişir. Zebra balığı bu planı memelilerle paylaşır: beyin bölümleri, nörotransmiter sistemleri ve gelişimsel genler büyük ölçüde korunmuştur (evrim boyunca değişmeden kalmıştır). Larvaları saydam olduğu için kalsiyum görüntüleme (nöron etkinliğini floresan sinyalle izleme) ve optogenetik (ışıkla nöron denetimi) çalışmalarında çok değerli bir omurgalı modeldir.\n\nOmurgasız modeller ise başka bir avantaj sunar: az sayıda, büyük ya da tek tek tanınabilen nöronlar. Bu yalınlık sayesinde karmaşık bir davranış hücre düzeyinde izlenebilir. Nörobilimin temel ilkelerinin önemli bir kısmı bu \"basit\" sistemlerde keşfedilmiştir: aksiyon potansiyeli, sinaptik plastisite ve davranışın genetiği.\n\n### Çeldiriciler neden yanlış?\n- **Meyve sineği:** *Drosophila melanogaster* bir eklembacaklıdır (böcek). Güçlü genetik araçları sayesinde öğrenme, sirkadiyen ritim ve nörodejenerasyon araştırmalarının temel modellerinden biridir.\n- **C. elegans:** Bir nematoddur (yuvarlak solucan). Hermafrodit bireyinde tam 302 nöron bulunur ve bağlantı haritası (konnektom) eksiksiz çıkarılmıştır.\n- **Deniz salyangozu:** *Aplysia* bir yumuşakçadır. Büyük nöronları, alışma ve duyarlılaşmanın sinaptik temelini incelemeyi mümkün kılmıştır.\n- **Kalamar:** Büyük ve davranışça karmaşık olsa da bir yumuşakçadır (kafadanbacaklı). Omurgası yoktur. Dev aksonu, zar fizyolojisinin klasik deney materyalidir.\n\n### Araştırmalardan\nHodgkin ve Huxley, yaklaşık 0,5 mm çapındaki kalamar dev aksonunda voltaj kenetleme (zar gerilimini sabit tutarak akımı ölçme) yöntemini kullandı. Bu yolla aksiyon potansiyelini Na⁺ ve K⁺ iletkenlikleriyle açıklayan nicel modeli kurdular [1]. Castellucci ve arkadaşları, *Aplysia*'da solungaç çekme refleksinde alışmanın duyusal-motor sinapsta azalan iletimle ilişkili olduğunu gösterdi. Bu, Kandel'in Nobel'e uzanan öğrenme çalışmalarının temel taşlarından biridir [2]. White ve arkadaşları ise elektron mikroskobu kesitlerinden *C. elegans*'ın tüm sinir sistemini yeniden yapılandırarak ilk eksiksiz konnektomu yayımladı [3].\n\n### Akılda kalsın\nBoyut ya da zekâ değil, sırttaki kemik zincir belirleyicidir. Kalamar ne kadar akıllı olursa olsun salyangozun akrabasıdır, küçücük zebra balığı ise insanın uzak kuzenidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hodgkin ve Huxley",
+      "yil": 1952,
+      "baslik": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1952.sp004764",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Castellucci ve ark.",
+      "yil": 1970,
+      "baslik": "Neuronal Mechanisms of Habituation and Dishabituation of the Gill-Withdrawal Reflex in\n                    <i>Aplysia</i>",
+      "dergi": "Science",
+      "doi": "10.1126/science.167.3926.1745",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "White ve ark.",
+      "yil": 1986,
+      "baslik": "The structure of the nervous system of the nematode\n                    <i>Caenorhabditis elegans</i>",
+      "dergi": "Philosophical Transactions of the Royal Society of London. B, Biological Sciences",
+      "doi": "10.1098/rstb.1986.0056",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1157,
+     2227
+    ]
+   }
   },
   {
    "no": 13,
@@ -1539,7 +1854,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 7 (sinir sisteminin hücreleri)",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Mikroglia'dır; çünkü erişkin beyindeki glia tipleri arasında yalnızca mikroglia yolk kesesindeki ilkel miyeloid öncüllerden köken alır, diğerleri nöroektodermden gelir.\n\n### Neden böyle?\nMikroglia, merkezi sinir sisteminin yerleşik makrofajlarıdır. Fare embriyosunda yaklaşık 7.–8. günde yolk kesesinde ortaya çıkan eritromiyeloid öncüller (hem alyuvar hem miyeloid hücre üretebilen ilk dalga kök benzeri hücreler), kan dolaşımı kurulur kurulmaz beyne göç eder. Bu göç, kan-beyin bariyeri (beyni dolaşımdan ayıran seçici geçirgen yapı) olgunlaşmadan önce tamamlanır. Böylece beyin, kemik iliği hematopoezi (kan hücresi üretimi) başlamadan önce kendi makrofaj topluluğunu edinmiş olur.\n\nBu farklılaşma, PU.1 ve IRF8 transkripsiyon faktörlerine (genlerin açılıp kapanmasını yöneten proteinler) ve CSF1 reseptörü sinyaline bağlıdır. Erişkinlikte mikroglia, dolaşımdaki monositlerle beslenmez; yerinde bölünerek kendini yeniler (self-renewal). Soy izleme (lineage tracing; bir öncül hücreyi kalıcı bir genetik işaretle etiketleyip tüm torunlarını izleme) deneyinde erken embriyonik dönemde verilen işaretin erişkin mikrogliada büyük oranda korunmasının nedeni budur.\n\nAstrosit, oligodendrosit ve ependim hücreleri ise nöral tüpün iç yüzünü döşeyen nöroepitelden ve onun türevi radyal gliadan doğar. Yolk kesesi işareti bu soya hiçbir zaman girmez.\n\n### Çeldiriciler neden yanlış?\n- **Oligodendrosit:** Ventral ve dorsal nöroepitelden kaynaklanan oligodendrosit öncül hücrelerinden (OPC) gelir; köken nöroektodermdir.\n- **Astrosit:** Gelişimin geç evresinde radyal gliadan ve yerel öncüllerden türer; miyeloid değil, nöral soydur.\n- **Ependim hücresi:** Ventrikülleri döşeyen bu hücreler doğrudan radyal gliadan farklılaşır.\n- **Radyal glia:** Nöroepitelin kendisinden dönüşen, nöron ve makroglianın ana öncülüdür; ayrıca erişkin beyinde büyük ölçüde ortadan kalkar.\n\n### Araştırmalardan\nGinhoux ve arkadaşları, Runx1 geninin kontrolündeki tamoksifenle tetiklenen Cre sistemiyle yaklaşık 7. embriyonik günde yolk kesesi öncüllerini işaretledi ve erişkin mikroglianın önemli bölümünün bu işareti taşıdığını gösterdi [1]. Ajami ve arkadaşları parabiyoz (iki farenin dolaşımını birleştirme) deneyleriyle, sağlam kan-beyin bariyeri varlığında dolaşımdaki öncüllerin mikroglia havuzuna katkı yapmadığını, havuzun yerel bölünmeyle sürdüğünü buldu; ışınlama kimeralarında görülen kemik iliği katkısının deneysel bir yapay durum olduğunu ortaya koydu [2]. Kierdorf ve arkadaşları ise mikroglianın c-kit pozitif eritromiyeloid öncüllerden PU.1 ve IRF8'e bağımlı yollarla geliştiğini gösterdi [3].\n\n### Akılda kalsın\nMikroglia, beyne şehir surları örülmeden önce yerleşmiş göçmen bir muhafız birliğidir; diğer glia ise o şehrin yerlisi, nöroektodermin çocuklarıdır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Ginhoux ve ark.",
+      "yil": 2010,
+      "baslik": "Fate Mapping Analysis Reveals That Adult Microglia Derive from Primitive Macrophages",
+      "dergi": "Science",
+      "doi": "10.1126/science.1194637",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Ajami ve ark.",
+      "yil": 2007,
+      "baslik": "Local self-renewal can sustain CNS microglia maintenance and function throughout adult life",
+      "dergi": "Nature Neuroscience",
+      "doi": "10.1038/nn2014",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Kierdorf ve ark.",
+      "yil": 2013,
+      "baslik": "Microglia emerge from erythromyeloid precursors via Pu.1- and Irf8-dependent pathways",
+      "dergi": "Nature Neuroscience",
+      "doi": "10.1038/nn.3318",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1432,
+     2311
+    ]
+   }
   },
   {
    "no": 15,
@@ -1648,7 +2000,35 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 9; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 2",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık C'dir: Na⁺ hücre dışında çok daha derişik olduğundan içe doğru difüzyon eğilimi taşır ve bu eğilimi tam dengeleyecek elektriksel potansiyel ancak hücre içi pozitifken oluşur.\n\n### Neden böyle?\nDenge potansiyeli (bir iyonun zar boyunca net akışının sıfır olduğu potansiyel), kimyasal ve elektriksel kuvvetlerin birbirini sıfırladığı noktadır. Nernst denklemi (E = (RT/zF)·ln([dış]/[iç])) bu değeri yalnızca üç bilgiye bağlar: sıcaklık, iyonun değerliği (z) ve dış/iç derişim oranı. Memeli nöronunda Na⁺ dışarıda yaklaşık 145 mM, içeride 10–15 mM civarındadır. Oran 1'den büyük, z de +1 olduğundan logaritma pozitif çıkar ve E_Na yaklaşık +55 ile +65 mV arasında bir değer alır.\n\nSezgisel karşılığı şöyledir: dışarıdaki Na⁺ fazlası, iyonları içeri iter. Bu itmeyi durdurabilecek tek şey, içeri giren pozitif yükleri geri iten pozitif bir iç ortamdır. K⁺ için tablo tam tersidir. K⁺ içeride derişik olduğundan dışarı kaçma eğilimindedir; bunu dengelemek için iç ortamın negatif olması gerekir ve E_K yaklaşık −90 mV'tur.\n\nKritik ayrım şudur: geçirgenlik (zarın bir iyonu ne kolay geçirdiği) denge potansiyelini değil, gerçek zar potansiyelini belirler. Goldman-Hodgkin-Katz denklemi (birden çok iyonun geçirgenlik ağırlıklı katkısını hesaplayan denklem), zar potansiyelinin, geçirgenliği en yüksek iyonun denge potansiyeline yaklaştığını gösterir. Dinlenimde K⁺ baskın olduğu için zar potansiyeli −70 mV civarında kalır. Aksiyon potansiyelinin yükselen fazında Na⁺ geçirgenliği patladığı için zar potansiyeli E_Na'ya doğru tırmanır, ancak ona tam ulaşmaz.\n\n### Çeldiriciler neden yanlış?\n- **Dinlenimde Na⁺ geçirgenliğinin yüksek olması:** Olgusal olarak yanlıştır; dinlenimde K⁺ geçirgenliği baskındır. Üstelik geçirgenlik E_Na'nın işaretini hiç etkilemez.\n- **Pompanın üç Na⁺'yı içeri taşıması:** Yön terstir; pompa her döngüde 3 Na⁺'yı dışarı, 2 K⁺'yı içeri taşır. Gradyanı uzun vadede pompa kurar, ama işareti belirleyen o anki derişim oranıdır.\n- **Negatif proteinlerin Na⁺'yı içeride tutması:** Öyle olsaydı Na⁺ içeride derişik olur ve E_Na negatif çıkardı. Gerçek dağılım bunun tersidir.\n- **Kanalların Na⁺'yı gradyana karşı pompalaması:** Kanallar pasif yollardır; iyon yalnızca elektrokimyasal gradyanı yönünde akar.\n\n### Araştırmalardan\nHodgkin ve Katz, kalamar dev aksonunda dış Na⁺ derişimini düşürdüklerinde aksiyon potansiyelinin tepe değerinin Nernst denkleminin öngördüğü ölçüde azaldığını gösterdi. Bu bulgu, yükselen fazın E_Na'ya doğru giden bir Na⁺ akımı olduğunu ortaya koydu [1]. Hodgkin ve Huxley, voltaj kenetleme verileriyle Na⁺ ve K⁺ iletkenliklerini nicel olarak modelleyerek akımların her iyonun denge potansiyeline göre aktığını formüle etti [2].\n\n### Akılda kalsın\nDenge potansiyeli gradyanın aynasıdır: iyon dışarıda bolsa ve katyonsa, onu durdurmak için içerisi artı olmalıdır. Kapının ne kadar açık olduğu (geçirgenlik) bu aynayı değiştirmez; yalnızca zarın o aynaya ne kadar yaklaşacağını belirler.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hodgkin ve Katz",
+      "yil": 1949,
+      "baslik": "The effect of sodium ions on the electrical activity of the giant axon of the squid",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1949.sp004310",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Hodgkin ve Huxley",
+      "yil": 1952,
+      "baslik": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1952.sp004764",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1604,
+     2325
+    ]
+   }
   },
   {
    "no": 16,
@@ -1757,7 +2137,35 @@
    },
    "kaynak": "Katzung, Basic and Clinical Pharmacology, 15. bs. (2021), opioid analjezikler bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık D: Nalokson μ reseptöründe opioidle yarışan bir antagonisttir. Bu yüzden tablo dakikalar içinde düzelir. Ancak etkisi uzun etkili opioidlerden önce sona erdiği için solunum baskısı yeniden ortaya çıkabilir.\n\n### Neden böyle?\nOpioidlerin solunumu baskılaması büyük ölçüde beyin sapındaki μ reseptörleri üzerinden gerçekleşir. Bu reseptörler, solunum ritmini üreten preBötzinger kompleksinde ve pons solunum merkezlerinde (parabrakiyal/Kölliker-Fuse çekirdekleri) bulunur. μ reseptörü uyarıldığında nöronlar hiperpolarize olur (zar potansiyeli daha negatif hâle gelir) ve ateşleme azalır. Sonuçta solunum hızı düşer ve beynin karbondioksite verdiği yanıt körelir. Belirgin miyozis (göz bebeği küçülmesi) Edinger-Westphal çekirdeğinin parasempatik çıkışının artmasından kaynaklanır.\n\nNalokson aynı bağlanma yerine yüksek afiniteyle (bağlanma eğilimi) tutunur ama reseptörü etkinleştirmez. Yarışmalı antagonizmanın (agonistle aynı bölge için rekabet) ayırt edici özelliği, yeterli antagonist dozunun agonisti bağlanma yerinden uzaklaştırabilmesidir. Bu nedenle solunum, bilinç ve pupil boyutu hızla düzelir. Bağımlı bireylerde aynı mekanizma ani yoksunluk tablosunu da tetikleyebilir.\n\nNaloksonun eliminasyon yarı ömrü yetişkinde yaklaşık 60–90 dakikadır. Metadon, uzun salımlı oksikodon ya da bazı güçlü fentanil türevleri ise saatlerce, hatta günlerce etkili kalabilir. Nalokson kandan temizlendikçe ortamda hâlâ bulunan opioid reseptörlere yeniden bağlanır ve hasta tekrar baskılanır (renarkotizasyon). Bu nedenle uzun süreli izlem, yinelenen doz ya da sürekli infüzyon gerekebilir.\n\n### Çeldiriciler neden yanlış?\n- **Kısmi agonist etki:** Nalokson saf antagonisttir; içsel etkinliği yoktur. Kısmi agonist örneği buprenorfindir.\n- **Karaciğerde yıkımı hızlandırma:** Nalokson opioid metabolizmasını değiştirmez. Opioid vücutta kalmaya devam eder; geri dönüşün nedeni de budur.\n- **Kan-beyin bariyerini geçmeme:** Nalokson lipofiliktir ve merkezî sinir sistemine kolayca girer. Bilincin açılması zaten merkezî bir etkidir. Bariyeri geçmeyen antagonistler metilnaltrekson gibi çevresel ajanlardır.\n- **CO₂ duyarlılığını doğrudan artırma:** Nalokson solunum uyarıcısı değildir. CO₂ yanıtını, opioidin baskısını ortadan kaldırarak dolaylı biçimde eski hâline getirir.\n\n### Araştırmalardan\nPattinson, opioidlerin solunum kontrolünü preBötzinger kompleksi ve kemoreseptör yanıtları üzerinden nasıl baskıladığını ayrıntılı biçimde derlemiştir [1]. Boyer, opioid zehirlenmesinin yönetimini ele aldığı derlemede naloksonun kısa etki süresini ve uzun etkili opioidlerde yeniden baskılanma riskini vurgulamış; izlem ve infüzyon stratejilerini tartışmıştır [2]. Clarke, Dargan ve Jones ise doz titrasyonu ile ani yoksunluk arasındaki dengeyi ve renarkotizasyonu klinik açıdan incelemiştir .\n\n### Akılda kalsın\nNalokson, koltuğa oturan davetsiz misafiri kaldıran ama kısa süre sonra salonu terk eden bir görevliye benzer. Görevli gidince misafir aynı koltuğa geri oturur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Pattinson",
+      "yil": 2008,
+      "baslik": "Opioids and the control of respiration",
+      "dergi": "British Journal of Anaesthesia",
+      "doi": "10.1093/bja/aen094",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Boyer",
+      "yil": 2012,
+      "baslik": "Management of Opioid Analgesic Overdose",
+      "dergi": "New England Journal of Medicine",
+      "doi": "10.1056/nejmra1202561",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1580,
+     2473
+    ]
+   }
   },
   {
    "no": 17,
@@ -1866,7 +2274,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 35; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 20",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Sakkadik göz ve baş yönelimi; çok duyulu uzamsal harita** seçeneğidir, çünkü superior kollikulus görsel, işitsel ve somatik uzamsal bilgiyi hizalı haritalarda birleştirip bakışı hedefe çeviren orta beyin merkezidir.\n\n### Neden böyle?\nSuperior kollikulus, orta beynin dorsal yüzündeki tektumda (orta beyin \"çatısı\") yer alan dört tümsekten üstteki çifttir. Katmanlı bir yapıdır. Yüzeysel katmanlar doğrudan retinadan (retinotektal yol) ve V1'den girdi alır ve görme alanının retinotopik bir haritasını (retinadaki komşuluk ilişkisini koruyan dizilim) taşır. Derin katmanlarda ise işitsel ve somatosensoriyel haritalar bu görsel haritayla üst üste hizalanır. Böylece bir ses, bir dokunuş ya da bir ışık parlaması aynı \"uzay adresine\" yazılır.\n\nDerin katmanlar aynı zamanda bir motor haritadır. Haritanın belirli bir noktasındaki nöron topluluğunun etkinleşmesi, belirli bir yön ve genlikte sakkad (hızlı, balistik göz sıçraması) üretir. Rostral kutup fiksasyonu (bakışı sabit tutmayı) destekler. Çıktılar beyin sapındaki sakkad üreteçlerine ulaşır: yatay sakkadlar için PPRF'ye (paramedyan pontin retiküler formasyon), dikey sakkadlar için riMLF'ye (medyal longitudinal fasikülüsün rostral interstisyel çekirdeği). Tektospinal yol ise baş yönelimini sağlar. Frontal göz alanı gönüllü bakış komutlarını iletir. Bazal gangliyonlardan substantia nigra pars reticulata da tonik inhibisyonla hangi sakkadın \"serbest bırakılacağını\" düzenler.\n\n### Çeldiriciler neden yanlış?\n- **Hareket zamanlaması, koordinasyon ve hata temelli motor öğrenme:** Bu, beyinciğin işlevidir. Tırmanıcı lifler aracılığıyla iletilen hata sinyalleri, Purkinje hücrelerinde plastisiteye yol açar.\n- **Retinotopik ilk kortikal görme işlemi:** Kenar yönelimi seçiciliği ve oküler baskınlık sütunları birincil görme korteksine (V1, Brodmann 17) aittir.\n- **Retinadan V1'e görsel röle:** Magno- ve parvoselüler katmanlarıyla bu röle, talamustaki lateral genikulat çekirdeğin (LGN) görevidir.\n- **İnen ağrı baskılama ve savunma davranışları:** Bu işlevler periakuaduktal gri maddeye (PAG) aittir. PAG kollikulusa komşudur; ancak opioid analjezinin merkezinde PAG yer alır.\n\n### Araştırmalardan\nRobinson, uyanık maymunlarda kollikulusu elektriksel olarak uyarmış ve uyarı noktasına göre değişen, sistematik bir sakkad vektör haritası ortaya koymuştur [1]. Meredith ve Stein, tek kollikulus nöronlarında farklı duyulardan gelen uyaranların bir araya geldiğinde yanıtı çarpıcı biçimde artırabildiğini göstermiş ve çok duyulu bütünleşmenin temel ilkelerini ortaya koymuştur [2]. Lee, Rohrer ve Sparks, haritanın bir bölümünü geçici olarak susturarak sakkad vektörünün tek tek nöronlardan değil, etkin nöron topluluğunun ağırlıklı ortalamasından okunduğunu kanıtlamıştır [3].\n\n### Akılda kalsın\nSuperior kollikulus, bir radar ekranına bağlı taret gibidir: ses, ışık ya da dokunuş ekranda nereye düşerse göz ve baş oraya döner. \"Superior = Sight\", \"İnferior = İşitme\" kodlaması üstteki ve alttaki tümseği ayırt etmeyi kolaylaştırır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Robinson",
+      "yil": 1972,
+      "baslik": "Eye movements evoked by collicular stimulation in the alert monkey",
+      "dergi": "Vision Research",
+      "doi": "10.1016/0042-6989(72)90070-3",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Meredith ve Stein",
+      "yil": 1983,
+      "baslik": "Interactions Among Converging Sensory Inputs in the Superior Colliculus",
+      "dergi": "Science",
+      "doi": "10.1126/science.6867718",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Lee, Rohrer ve Sparks",
+      "yil": 1988,
+      "baslik": "Population coding of saccadic eye movements by neurons in the superior colliculus",
+      "dergi": "Nature",
+      "doi": "10.1038/332357a0",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1315,
+     2465
+    ]
+   }
   },
   {
    "no": 18,
@@ -1975,7 +2420,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 52-54; Bear, Connors ve Paradiso, Neuroscience, 4. bs. (2016), Böl. 24",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap **E**'dir: korku koşullanmasının ve tehdit değerlendirmesinin merkezî yapısı hipokampus değil amigdaladır.\n\n### Neden böyle?\nHipokampus, medial temporal lobda lateral ventrikülün temporal boynuzunun tabanı boyunca uzanan, denizatı biçimli bir arşikorteks (üç katmanlı, filogenetik olarak eski korteks) yapısıdır. Entorinal korteksten gelen bilgi; dentat girus, CA3 ve CA1 alt alanlarından geçen üç sinapslı devrede işlenir. Bu devre, olayların “ne, nerede, ne zaman” bileşenlerini birbirine bağlayarak yeni bildirimsel anıların (bilinçli olarak dile getirilebilen epizodik ve anlamsal bilgilerin) kodlanmasını sağlar.\n\nHipokampusun rolü kalıcı depo olmak değil, pekiştirmeyi (konsolidasyon; geçici izin zamanla neokortekste kalıcı hâle gelmesi) başlatmaktır. Bu nedenle hipokampal hasarda ağırlıklı olarak anterograd amnezi (hasardan sonra yeni anı oluşturamama) görülür. Uzak geçmişe ait anılar büyük ölçüde korunurken hasardan hemen önceki dönemi kapsayan, zamanla derecelenen bir retrograd amnezi eşlik edebilir. İşlemsel bellek (prosedürel; beceri ve alışkanlık öğrenimi) ise bazal ganglionlar ve beyincikle ilişkili olduğundan etkilenmez.\n\nHipokampus ayrıca mekânsal belleğin temelidir. Buradaki piramidal hücrelerin bir kısmı, hayvan ortamın belirli bir noktasındayken ateşlenen yer hücreleridir (place cells) ve birlikte bir “bilişsel harita” oluştururlar.\n\n### Çeldiriciler neden yanlış?\n- **Medial temporal lobda, temporal boynuz tabanında uzanır:** Anatomik olarak doğrudur. Hipokampus temporal boynuzun medial tabanını oluşturur.\n- **Yeni epizodik anıların oluşturulmasında merkezî rol oynar:** Hipokampusun tanımlayıcı işlevidir.\n- **Yer hücreleri bu yapıda bulunur:** Yer hücreleri ilk kez hipokampusta tanımlanmıştır.\n- **H.M. vakasında iki yanlı çıkarılması anterograd amneziye yol açmıştır:** Klasik ve doğru bir bilgidir. H.M.'in yeni olayları öğrenme yetisi kalıcı olarak bozulmuştur.\n\n### Araştırmalardan\nScoville ve Milner, epilepsi tedavisi için iki yanlı medial temporal rezeksiyon uygulanan H.M.'in ağır ve kalıcı anterograd amnezi geliştirdiğini, buna karşın zekâsının ve kısa süreli belleğinin korunduğunu bildirdi [1]. O'Keefe ve Dostrovsky, sıçan hipokampusunda hayvanın konumuna seçici yanıt veren hücreleri kaydederek yer hücrelerini tanımladı [2]. Phillips ve LeDoux ise amigdala lezyonlarının hem ipucuna hem bağlama koşullanmış korkuyu bozduğunu, hipokampal lezyonların ise yalnızca bağlamsal korkuyu etkilediğini gösterdi [3]. Bu bulgu inceliği özetler: hipokampus korkunun “nerede” olduğunu bildirir, korkunun merkezî işlemcisi ise amigdaladır.\n\n### Akılda kalsın\nHipokampus kütüphanenin kayıt masasıdır, amigdala ise alarm zilidir. Kayıt masası kitapları rafa yerleştirir, zil ise tehlikeyi duyurur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Scoville ve Milner",
+      "yil": 1957,
+      "baslik": "LOSS OF RECENT MEMORY AFTER BILATERAL HIPPOCAMPAL LESIONS",
+      "dergi": "Journal of Neurology, Neurosurgery &amp; Psychiatry",
+      "doi": "10.1136/jnnp.20.1.11",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "O'Keefe ve Dostrovsky",
+      "yil": 1971,
+      "baslik": "The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-moving rat",
+      "dergi": "Brain Research",
+      "doi": "10.1016/0006-8993(71)90358-1",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Phillips ve LeDoux",
+      "yil": 1992,
+      "baslik": "Differential contribution of amygdala and hippocampus to cued and contextual fear conditioning.",
+      "dergi": "Behavioral Neuroscience",
+      "doi": "10.1037/0735-7044.106.2.274",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1418,
+     2189
+    ]
+   }
   },
   {
    "no": 19,
@@ -2084,7 +2566,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 43; Bear, Connors ve Paradiso, 4. bs. (2016), Böl. 16",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık 'Striatuma dopamin göndererek hareketin başlatılmasını kolaylaştırır' ifadesidir; bu işlev nükleus akkumbensin değil, substantia nigra pars compacta'nın (nigrostriatal yol) özelliğidir. Akkumbens dopamin gönderen değil, dopamin alan bir yapıdır.\n\n### Neden böyle?\nNükleus akkumbens, kaudat başı ile putamenin ön-alt kısımda birleştiği bölgede yer alır ve ventral striatumun (striatumun limbik bağlantıları yoğun alt bölümü) çekirdeğini oluşturur. Hücrelerinin büyük çoğunluğu GABAerjik orta dikenli nöronlardır (medium spiny neurons: inhibitör, uzun aksonlu projeksiyon nöronları). Bu nöronlar dopamin üretmez; ventral pallidum gibi hedeflere GABA ile çıktı verir. Dopamin ise orta beyindeki ventral tegmental alandan (VTA) mezolimbik yol aracılığıyla gelir.\n\nDorsal striatuma dopamin taşıyan kaynak ise substantia nigra pars compacta'dır. Bu nigrostriatal yolun dejenerasyonu Parkinson hastalığındaki hareket başlatma güçlüğünün (akinezi, bradikinezi) temelinde yatar. Akkumbens ise hareketin kendisinden çok, 'neye doğru ve ne kadar çabayla' hareket edileceğini belirler. Prefrontal korteks, amigdala ve hipokampustan gelen bağlam ve değer bilgisini, VTA'dan gelen dopamin sinyaliyle bütünleştirerek motor sistemlere aktarır.\n\nBuradaki dopamin, haz duygusundan çok güdüsel belirginlik (incentive salience: bir uyarana 'istenir' niteliği yükleyen süreç) ve ödül tahmin hatası ile ilişkilidir. Başka bir deyişle istemeyi (wanting) düzenler. Hoşlanma (liking) ise akkumbens kabuğundaki küçük opioid ve endokannabinoid 'hedonik sıcak noktalar' ile ventral pallidum tarafından daha doğrudan yönetilir.\n\n### Çeldiriciler neden yanlış?\n- **Ventral striatumdaki konumu:** Anatomik olarak doğrudur. Akkumbens, kaudat ile putamenin ön-alt birleşim yerindedir.\n- **VTA'dan yoğun dopaminerjik girdi alması:** Doğrudur. Mezolimbik yolun ana hedefi akkumbenstir.\n- **Bağımlılık yapan maddelerin hücre dışı dopamini artırması:** Doğrudur. Kokain, amfetamin, nikotin, alkol ve opioidler farklı mekanizmalarla akkumbensteki dopamin düzeyini yükseltir.\n- **Ödül beklentisi ve isteğin eyleme dönüşmesi:** Doğrudur. Bu, akkumbensin tanımlayıcı işlevidir.\n\n### Araştırmalardan\nMogenson ve arkadaşları, akkumbensi limbik sistemle motor sistem arasında bir 'arayüz' olarak tanımladı. Bu yaklaşım, motivasyonun eyleme nasıl çevrildiğine ilişkin modern görüşün temelini attı [1]. Di Chiara ve Imperato, serbest hareket eden sıçanlarda mikrodiyaliz yöntemini kullandı. İnsanların kötüye kullandığı maddelerin, dorsal striatuma kıyasla özellikle akkumbensteki hücre dışı dopamini artırdığını gösterdiler [2]. Berridge ve Robinson ise dopamin tüketilmiş sıçanlarda hedonik yüz ifadelerinin korunduğunu buldu. Bu sıçanlarda ödüle yönelme ise ortadan kalkıyordu. Araştırmacılar bu bulgudan, dopaminin hazdan çok güdüsel belirginliği aracılık ettiği sonucunu çıkardı [3].\n\n### Akılda kalsın\nSubstantia nigra arabanın marşıdır; hareketi başlatır. Akkumbens ise gaz pedalıdır; VTA'dan gelen dopamin pedala bastıkça 'daha fazla' der. Pedal yakıt üretmez, yalnızca kendisine gelen yakıtı yöne çevirir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Mogenson ve ark.",
+      "yil": 1980,
+      "baslik": "From motivation to action: Functional interface between the limbic system and the motor system",
+      "dergi": "Progress in Neurobiology",
+      "doi": "10.1016/0301-0082(80)90018-0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Di Chiara ve Imperato",
+      "yil": 1988,
+      "baslik": "Drugs abused by humans preferentially increase synaptic dopamine concentrations in the mesolimbic system of freely moving rats.",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.85.14.5274",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Berridge ve Robinson",
+      "yil": 1998,
+      "baslik": "What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?",
+      "dergi": "Brain Research Reviews",
+      "doi": "10.1016/s0165-0173(98)00019-8",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1414,
+     2469
+    ]
+   }
   },
   {
    "no": 20,
@@ -2193,7 +2712,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 2-3; White ve ark., 1986, Philosophical Transactions of the Royal Society B",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Caenorhabditis elegans'tır; çünkü tam konektom, değişmez hücre soy ağacı ve canlıyken saydamlık bu nematodda bir arada bulunur.\n\n### Neden böyle?\nC. elegans hermafroditinde 302 nöron bulunur. Bu nöronların tamamı ve aralarındaki yaklaşık 7.000 kimyasal sinaps ile elektriksel sinaps (gap junction, hücreler arası doğrudan iyon geçişine izin veren kanal), seri kesit elektron mikroskobuyla tek tek izlenmiştir. Ortaya çıkan konektom (bir sinir sistemindeki tüm sinaptik bağlantıların haritası), bir hayvan için çıkarılmış ilk eksiksiz haritadır.\n\nİkinci kritik özellik, değişmez hücre soy ağacıdır (invariant cell lineage). Döllenmiş yumurtadan erişkine kadar her hücre bölünmesi her bireyde aynı sırayla ve aynı sonuçla gerçekleşir. Bu nedenle her nöronun bir adı vardır (örneğin AVA ya da ASH) ve bir hayvandaki AVA, başka bir hayvandaki AVA'nın birebir karşılığıdır. Böylece bulgular bireyler arasında hücre düzeyinde karşılaştırılabilir.\n\nÜçüncü özellik saydamlıktır. Hayvan yaşam boyu saydam kaldığı için floresan proteinler ve genetik olarak kodlanmış kalsiyum göstergeleri (GCaMP gibi, nöron ateşlendiğinde parlaklığı artan proteinler) canlı ve hareket eden hayvanda izlenebilir. Lazerle tek nöron ablasyonu (hedefli hücre yok etme) da mümkündür. Yapı, kimlik ve etkinlik aynı organizmada birleşince davranışın devre temeli doğrudan sınanabilir.\n\n### Çeldiriciler neden yanlış?\n- **Drosophila melanogaster:** Larva ve erişkin beyin konektomları son yıllarda tamamlanmıştır. Ancak yüz binin üzerindeki nöronun soy ağacı hücre düzeyinde değişmez değildir ve erişkin sinek saydam değildir.\n- **Aplysia californica:** Büyük ve tanımlanabilir nöronları öğrenmenin hücresel temelini incelemek için idealdir. Buna karşın tam konektomu ve değişmez soy ağacı yoktur, hayvan saydam da değildir.\n- **Danio rerio:** Larvası saydamdır ve tüm beyin görüntülemeye uygundur. Ne var ki hücre soy ağacı bireyler arasında değişkendir ve tam bir konektomu yoktur. Saydamlığı tek ölçüt sanmak, sorunun asıl tuzağıdır.\n- **Mus musculus:** Memeli genetiği açısından güçlü bir modeldir. Ancak on milyonlarca nöronu vardır, tam konektomu bulunmaz, soy ağacı değişkendir ve hayvan opaktır.\n\n### Araştırmalardan\nWhite ve arkadaşları, seri kesit elektron mikroskobu görüntülerinden C. elegans'ın 302 nöronunu ve tüm sinaptik bağlantılarını yeniden kurarak ilk tam konektomu yayımladı [1]. Sulston ve arkadaşları, embriyonik hücre soy ağacını Nomarski mikroskobuyla canlı hayvanda izleyip bölünme düzeninin bireyler arasında değişmediğini gösterdi [2]. Cook ve arkadaşları ise her iki cinsiyetin tüm hayvan konektomunu yeniden analiz ederek sinir sistemi ile kas arasındaki bağlantıları da haritaya ekledi [3].\n\n### Akılda kalsın\nC. elegans, devre şeması (konektom), parça numaraları (soy ağacı) ve cam kasası (saydamlık) birlikte gelen bir elektronik kit gibidir: 302 parça, tek şema, içi görünür.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "White ve ark.",
+      "yil": 1986,
+      "baslik": "The structure of the nervous system of the nematode\n                    <i>Caenorhabditis elegans</i>",
+      "dergi": "Philosophical Transactions of the Royal Society of London. B, Biological Sciences",
+      "doi": "10.1098/rstb.1986.0056",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Sulston ve ark.",
+      "yil": 1983,
+      "baslik": "The embryonic cell lineage of the nematode Caenorhabditis elegans",
+      "dergi": "Developmental Biology",
+      "doi": "10.1016/0012-1606(83)90201-4",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Cook ve ark.",
+      "yil": 2019,
+      "baslik": "Whole-animal connectomes of both Caenorhabditis elegans sexes",
+      "dergi": "Nature",
+      "doi": "10.1038/s41586-019-1352-7",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1479,
+     2359
+    ]
+   }
   }
  ]
 }

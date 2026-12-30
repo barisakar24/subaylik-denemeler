@@ -122,7 +122,44 @@
    },
    "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), Böl. 12; Kandel ve ark., 6. bs. (2021), Böl. 52",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **Frontopolar korteks**: Yandan görünümde frontal lobun en ön ucunu, yani dorsolateral ve orbitofrontal bölgelerin önünde kalan Brodmann 10. alanı kaplayan bölge budur.\n\n### Neden böyle?\nFrontopolar korteks (rostral ya da anterior prefrontal korteks olarak da anılır), prefrontal korteksin en rostral (öne doğru en uç) kesimidir ve büyük ölçüde Brodmann 10. alanına (BA10) karşılık gelir. Yan görünümde frontal kutbu sarar; arkasında orta frontal girustaki dorsolateral prefrontal korteks, altında ise orbital yüzey yer alır. İnsanda BA10, diğer primatlara oranla görece geniştir ve dendritik dikenler bakımından zengindir. Bu durum, onun yüksek düzeyde bütünleştirici bir merkez olduğu görüşünü destekler.\n\nİşlevsel açıdan bölge, hiyerarşinin tepesinde konumlanır. Ana hedefi askıda tutarken bir alt hedefi işleme alabilmeyi sağlar; buna \"dallanma\" (branching) denir. Ayrıca ileriye dönük bellekte (gelecekte yapılacak bir niyeti doğru anda hatırlama) ve keşif-sömürü dengesinde (bilinen ödülü toplamakla yeni seçenekleri denemek arasındaki tercih) rol oynar. Kısacası iç hedefler ile dış uyaranlar arasında dikkat kaydırmayı yönetir.\n\nKlinik açıdan önemli bir tuzak vardır. Frontopolar hasarı olan hastalar, Wisconsin Kart Eşleme gibi yapılandırılmış testlerde normal görünebilir. Buna karşın açık uçlu ve çok hedefli gündelik görevlerde, örneğin alışveriş yapmak ya da günü planlamak gibi işlerde belirgin şekilde zorlanırlar.\n\n### Çeldiriciler neden yanlış?\n- **Broca alanı:** İnferior frontal girusun pars opercularis ve pars triangularis kısımlarıdır (BA44/45). Bu alan frontal kutupta değil, daha arkada ve aşağıda, Sylvius yarığının hemen üstünde yer alır.\n- **Ön singulat korteks:** Medial yüzeyde, korpus kallozumu saran singulat girustadır (BA24/32). Bu nedenle lateral görünümde seçilemez.\n- **Dorsolateral prefrontal korteks:** Orta frontal girusta bulunur (BA9/46). Frontal kutbun arkasında kalır ve çalışma belleğinin sürdürülmesiyle ilişkilidir.\n- **Orbitofrontal korteks:** Frontal lobun ventral yüzeyinde, orbitaların üstünde yer alır (BA11, 47). Yandan bakıldığında yalnızca alt kenarı izlenebilir.\n\n### Araştırmalardan\nKoechlin ve arkadaşları, fMRG ile katılımcılara ana görevi askıda tutup alt görevi yürütmeyi gerektiren \"dallanma\" koşulları uyguladılar. Bu koşullarda bilateral frontopolar aktivasyonun seçici olarak arttığını gösterdiler [1]. Burgess ve arkadaşları, lezyonlu hastalarla yaptıkları çalışmada, bir çoklu görev testindeki başarısızlığın özellikle sol rostral prefrontal hasarla ilişkili olduğunu buldular [2]. Daw ve arkadaşları ise bir \"çok kollu haydut\" kumar görevinde, keşif amaçlı seçimlerin frontopolar korteksi etkinleştirdiğini raporladılar [3].\n\n### Akılda kalsın\nFrontopolar korteks, beynin \"burun ucundaki trafik kulesi\" gibidir. Birçok uçağı aynı anda havada tutar, hangisinin ne zaman ineceğine karar verir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Koechlin ve ark.",
+      "yil": 1999,
+      "baslik": "The role of the anterior prefrontal cortex in human cognition",
+      "dergi": "Nature",
+      "doi": "10.1038/20178",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Burgess ve ark.",
+      "yil": 2000,
+      "baslik": "The cognitive and neuroanatomical correlates of multitasking",
+      "dergi": "Neuropsychologia",
+      "doi": "10.1016/s0028-3932(99)00134-7",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Daw ve ark.",
+      "yil": 2006,
+      "baslik": "Cortical substrates for exploratory decisions in humans",
+      "dergi": "Nature",
+      "doi": "10.1038/nature04766",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1288,
+     2471
+    ]
+   }
   },
   {
    "no": 2,
@@ -231,7 +268,44 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), nöronlar ve glia bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap piramidal hücredir; adında \"hücre\" geçse de bu yapı, beyin kabuğunda ve hipokampüste elektriksel sinyal üreten ve ileten uyarıcı (glutamaterjik) bir nörondur.\n\n### Neden böyle?\nPiramidal nöronlar adını üçgen biçimli hücre gövdelerinden alır. Gövdenin tepesinden korteks yüzeyine uzanan uzun bir apikal dendrit, tabanından ise bazal dendritler çıkar. Dendritler, sinaps alan uzantılardır ve üzerleri dendritik dikenlerle (sinaptik girdiyi karşılayan küçük çıkıntılarla) kaplıdır. Korteksin III. ve V. katmanlarında ve hipokampüsün CA1–CA3 alanlarında yoğunlaşan bu hücreler, aksiyon potansiyeli (hücre zarı boyunca ilerleyen hep-ya-hiç elektriksel atım) üretir ve glutamat salgılar. Korteksin ana çıkış nöronları da bunlardır.\n\nGlia ise sinyali kendisi taşımak yerine nöronların çalışabileceği ortamı kurar ve düzenler. Astrositler hücre dışı potasyumu tamponlar, sinapstan glutamatı geri alır ve uç ayaklarıyla kan-beyin bariyerine katkı verir. Oligodendrositler merkezi sinir sisteminde miyelin (aksonu saran, iletimi hızlandıran yalıtkan zar katmanı) üretir; tek bir oligodendrosit birçok aksona segment sağlayabilir. Schwann hücreleri aynı işi periferik sinir sisteminde görür, ancak her biri tek bir akson segmentini sarar. Mikroglia ise beynin yerleşik bağışıklık hücresidir: sinapsları budar, hücre artıklarını fagositozla (yutarak) temizler.\n\nAyırıcı ölçüt hücrenin adı değil, işlevi ve kökenidir. Nöronlar sinaptik iletişim kurar; glia bu iletişimi destekler, düzenler ve korur.\n\n### Çeldiriciler neden yanlış?\n- **Astrosit:** İyon ve nörotransmitter dengesini sağlayan, sinapsı saran yıldız biçimli bir gliadır.\n- **Mikroglia:** Embriyonik kökeni nöroektoderm değil, vitellus kesesinden gelen makrofaj öncülleridir; yine de glia sınıfında yer alır.\n- **Oligodendrosit:** Merkezi sinir sisteminde miyelin üreten gliadır.\n- **Schwann hücresi:** Periferik sinir sisteminde miyelin üreten ve rejenerasyona yardım eden gliadır.\n\n### Araştırmalardan\nAzevedo ve arkadaşları izotropik fraksiyonlama yöntemiyle insan beynindeki hücreleri saydı. Yaklaşık 86 milyar nörona karşılık 85 milyar civarında nöron dışı hücre buldular; böylece \"glia nörondan on kat fazladır\" efsanesi çürüdü [1]. Ginhoux ve arkadaşları soy izleme (fate mapping) deneyleriyle erişkin mikroglianın vitellus kesesi kaynaklı ilkel makrofajlardan türediğini gösterdi [2]. Araque ve arkadaşları ise astrositlerin sinaptik iletimi aktif biçimde düzenlediğini savunan \"üçlü sinaps\" kavramını ortaya koydu [3].\n\n### Akılda kalsın\nPiramidal hücre orkestrada çalan müzisyense, glia sahneyi kuran, ışığı ayarlayan ve ortalığı toplayan ekiptir. Glia dörtlüsü: Astrosit, Mikroglia, Oligodendrosit, Schwann.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Azevedo ve ark.",
+      "yil": 2009,
+      "baslik": "Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled‐up primate brain",
+      "dergi": "Journal of Comparative Neurology",
+      "doi": "10.1002/cne.21974",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Ginhoux ve ark.",
+      "yil": 2010,
+      "baslik": "Fate Mapping Analysis Reveals That Adult Microglia Derive from Primitive Macrophages",
+      "dergi": "Science",
+      "doi": "10.1126/science.1194637",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Araque ve ark.",
+      "yil": 1999,
+      "baslik": "Tripartite synapses: glia, the unacknowledged partner",
+      "dergi": "Trends in Neurosciences",
+      "doi": "10.1016/s0166-2236(98)01349-6",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1151,
+     2246
+    ]
+   }
   },
   {
    "no": 3,
@@ -340,7 +414,35 @@
    },
    "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), motor nöron bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **İskelet kası lifleri**: somatik motor nöronlar, beyin sapı ve omurilikten çıkan aksonlarıyla kas liflerine sinaps yapar ve kasılmayı başlatır.\n\n### Neden böyle?\nOmuriliğin ön boynuzunda ve beyin sapı motor çekirdeklerinde yer alan **alfa motor nöronlar**, aksonlarını ön kökler ve kranyal sinirler yoluyla iskelet kasına gönderir. Tek bir motor nöron ile onun uyardığı tüm kas lifleri birlikte **motor birimi** (motor unit: sinir sisteminin kasa verdiği en küçük işlevsel komut birimi) oluşturur. Göz kaslarında bir motor birim birkaç lif içerirken baldır kaslarında bin lifi aşabilir; bu oran hareketin inceliğini belirler. **Gama motor nöronlar** ise kas iğciğinin içindeki **intrafüzal liflere** (gerim duyarlılığını ayarlayan özelleşmiş lifler) gider; yani onların hedefi de kastır.\n\nKomutun kasa aktarıldığı yer **nöromüsküler kavşaktır** (motor son plak). Aksiyon potansiyeli sinir ucuna ulaşınca voltaja duyarlı kalsiyum kanalları açılır, asetilkolin salınır ve kas zarındaki **nikotinik asetilkolin reseptörlerine** bağlanır. Oluşan **son plak potansiyeli** (end-plate potential) normalde eşiği rahatça aşar; bu güvenlik payı sayesinde her sinir impulsu kas lifinde aksiyon potansiyeli ve kasılma doğurur.\n\nAyrıca otonom (visseral) motor nöronlar düz kas, kalp kası ve bezleri hedefler. Ancak sorudaki “motor nöron” kavramı, ders kitaplarında olduğu gibi, istemli hareketi yöneten somatik motor nöronu kasteder.\n\n### Çeldiriciler neden yanlış?\n- **Retina**: Işığı fotoreseptörler algılar; bilgi bipolar ve ganglion hücreleri üzerinden beyne taşınır. Bu, duyusal (afferent) bir yoldur.\n- **Koku epiteli**: Koku reseptör nöronları kendi aksonlarıyla bilgiyi koku soğancığına iletir; motor bir hedef değildir.\n- **Deri reseptörleri**: Mekanoreseptörler ve nosiseptörler dorsal kök gangliyonundaki duyusal nöronlara aittir.\n- **İç kulak**: Tüy hücreleri işitsel ve vestibüler duyusal bilgiyi üretir. Olivokoklear eferent lifler tüy hücrelerini modüle etse de bunlar hareket başlatan motor nöronlar değildir.\n\n### Araştırmalardan\nDel Castillo ve Katz, kurbağa nöromüsküler kavşağında son plak potansiyelinin, sabit büyüklükteki “kuantum” paketlerinin toplamından oluştuğunu gösterdi. Bu bulgu, veziküler nörotransmitter salınımı kavramının temelini attı [1]. Henneman ise motor nöronların büyüklükleriyle uyarılabilirlikleri arasındaki ilişkiyi inceledi. Küçük motor nöronların önce, büyüklerin sonra devreye girdiğini ortaya koydu; bu ilke **boyut ilkesi** (size principle) olarak bilinir ve kas kuvvetinin kademeli artışını açıklar [2].\n\n### Akılda kalsın\nMotor nöron bir arabanın gaz pedalı gibidir: pedal motora, yani kasa bağlıdır, farlara ya da kornaya değil. Duyu organları ise aracın sensörleridir ve kabloları ters yöne, beyne doğru uzanır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Del Castillo ve Katz",
+      "yil": 1954,
+      "baslik": "Quantal components of the end‐plate potential",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1954.sp005129",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Henneman",
+      "yil": 1957,
+      "baslik": "Relation between Size of Neurons and Their Susceptibility to Discharge",
+      "dergi": "Science",
+      "doi": "10.1126/science.126.3287.1345",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1232,
+     2383
+    ]
+   }
   },
   {
    "no": 4,
@@ -558,7 +660,44 @@
    },
    "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), nörotransmitterler ve hormonlar bölümleri",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık kortizoldür; çünkü kortizol sinaptik aralığa salınan bir nörotransmitter değil, böbreküstü bezi korteksinden kana salgılanan ve uzak dokulara ulaşan bir steroid hormondur.\n\n### Neden böyle?\nKlasik tanıma göre bir nörotransmitterin dört özelliği vardır. Nöronda sentezlenir ve akson ucundaki veziküllerde (zarla çevrili küçük keseler) depolanır. Aksiyon potansiyeline yanıt olarak kalsiyuma bağımlı biçimde sinaptik aralığa salınır. Postsinaptik (sinaps sonrası) hücredeki özgül reseptörlere bağlanır. Son olarak geri alım ya da enzimatik yıkımla hızla ortadan kaldırılır. Bu süreç birkaç nanometrelik bir aralıkta, milisaniyeler içinde gerçekleşir.\n\nKortizol ise hipotalamus–hipofiz–adrenal eksenin (HPA ekseni) son ürünüdür. Hipotalamustan salınan CRH (kortikotropin salgılatıcı hormon), hipofizden ACTH (adrenokortikotropik hormon) salınımını uyarır. ACTH de adrenal korteksin kortizol üretmesini sağlar. Kortizol kan dolaşımıyla tüm vücuda yayılır. Yağda çözünür olduğu için hücre zarını geçer ve sitoplazmadaki mineralokortikoid ile glukokortikoid reseptörlerine bağlanır. Ardından çekirdekte gen ifadesini değiştirir (genomik etki). Bu etkiler dakikalar ile saatler arasında ortaya çıkar.\n\nKortizolün beyni yoğun biçimde etkilemesi, onu nörotransmitter yapmaz. Belirleyici ölçüt etki edilen organ değil, maddenin nerede üretildiği ve nasıl taşındığıdır. Zara bağlı reseptörler üzerinden gelişen hızlı ve genomik olmayan etkileri de vardır, ancak bu etkiler de sinaptik iletim değil, hormonal sinyalleşmedir.\n\n### Çeldiriciler neden yanlış?\n- **Dopamin:** Tirozinden sentezlenen bir katekolamindir. Substantia nigra ve ventral tegmental alandaki nöronlardan sinapsa salınır; hareket ve ödül süreçlerinde rol oynar.\n- **Asetilkolin:** İlk tanımlanan nörotransmitterdir. Nöromüsküler kavşakta ve otonom gangliyonlarda bulunur; bazal ön beyindeki kolinerjik nöronlarda dikkat ve bellekle ilişkilidir.\n- **Serotonin:** Triptofandan türeyen bir monoamindir. Rafe çekirdeklerinden yaygın projeksiyonlarla duygudurum, uyku ve iştahı düzenler.\n- **GABA (gama-aminobütirik asit):** Merkezi sinir sistemindeki başlıca inhibitör nörotransmitterdir. GABA-A ve GABA-B reseptörleri üzerinden etki eder.\n\n### Araştırmalardan\nOtto Loewi 1921'de vagus siniri uyarılmış bir kurbağa kalbinin sıvısını ikinci bir kalbe aktardı ve onun da yavaşladığını gösterdi. Böylece sinirlerin kimyasal bir madde (\"Vagusstoff\", sonradan asetilkolin olduğu anlaşıldı) aracılığıyla iletişim kurduğu kanıtlandı [1]. McEwen ve arkadaşları, radyoaktif işaretli kortikosteronun sıçan beyninde özellikle hipokampusta tutulduğunu gösterdi. Bu bulgu, stres hormonlarının beyinde hedef reseptörleri olduğunu ortaya koydu [2]. de Kloet ve arkadaşları ise kortikosteroid reseptörlerinin adaptif stres yanıtındaki ve psikopatolojideki rolünü kapsamlı biçimde derledi [3].\n\n### Akılda kalsın\nNörotransmitter, aynı masadaki kişiye fısıldanan bir sözdür; hormon ise tüm şehre yayılan bir radyo yayınıdır. Kortizol de beynin \"dinlediği\" ama sinapsta fısıldanmayan bir yayındır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Loewi",
+      "yil": 1922,
+      "baslik": "Über humorale Übertragbarkeit der Herznervenwirkung",
+      "dergi": "Die Naturwissenschaften",
+      "doi": "10.1007/bf01591528",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "McEwen ve ark.",
+      "yil": 1968,
+      "baslik": "Selective Retention of Corticosterone by Limbic Structures in Rat Brain",
+      "dergi": "Nature",
+      "doi": "10.1038/220911a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "de Kloet ve ark.",
+      "yil": 2005,
+      "baslik": "Stress and the brain: from adaptation to disease",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn1683",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1177,
+     2416
+    ]
+   }
   },
   {
    "no": 6,
@@ -776,7 +915,35 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), hipotalamus bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Görsel nesne tanıma**dır; çünkü bu işlev hipotalamusa değil, şakak lobunun alt yüzündeki ventral görsel akım ve inferotemporal kortekse aittir.\n\n### Neden böyle?\nHipotalamus, beynin yalnızca yüzde birine yakın bir hacim kaplasa da homeostazın (iç ortamın dengede tutulması) merkezidir. Kan sıcaklığı, ozmolarite (kanın çözünmüş madde yoğunluğu) ve dolaşımdaki hormon düzeyleri gibi iç sinyalleri izler. Bir ayar noktasından sapma algıladığında üç kanal üzerinden yanıt verir: hipofiz aracılığıyla hormon salgısı, otonom sinir sistemi ve güdülenmiş davranış.\n\nIsı düzenlemesinde preoptik alandaki sıcaklığa duyarlı nöronlar titreme, terleme ve damar genişlemesi gibi yanıtları başlatır. Açlık ve toklukta arkuat çekirdek önemli rol oynar. Buradaki AgRP/NPY nöronları iştahı artırırken POMC nöronları (proopiomelanokortin üreten hücreler) iştahı baskılar. Bu iki grup leptin (yağ dokusundan salınan tokluk hormonu) ve ghrelin (mideden salınan açlık hormonu) sinyallerine yanıt verir. Susamada lamina terminalisteki çevreventriküler organlar devreye girer. Bunlar kan-beyin bariyeri zayıf olan, kanı doğrudan örnekleyen bölgelerdir. Supraoptik ve paraventriküler çekirdekler ise vazopresin (antidiüretik hormon) salgısını yönetir. Cinsel davranışta medial preoptik alan ve ventromedial çekirdek belirleyicidir.\n\n### Çeldiriciler neden yanlış?\n- **Vücut ısısı:** Preoptik alan, vücudun termostatı gibi çalışan klasik bir hipotalamik işlevdir.\n- **Açlık ve tokluk:** Arkuat, lateral ve ventromedial bölgeler enerji dengesini düzenler.\n- **Susama:** Ozmoreseptörler ve vazopresin salgısı hipotalamik denetim altındadır.\n- **Cinsel davranışın düzenlenmesi:** Medial preoptik alan ve ventromedial çekirdek, gonadal hormonlarla birlikte cinsel davranışı yönetir.\n\n### Araştırmalardan\nHetherington ve Ranson, sıçanlarda hipotalamusun medial bölgesine yaptıkları lezyonların aşırı yemeye ve belirgin obeziteye yol açtığını gösterdi [1]. Anand ve Brobeck ise lateral hipotalamus lezyonlarının hayvanların yemeyi bırakmasına neden olduğunu bildirdi . Bu bulgular, açlık ve tokluk için iki merkezli klasik modeli doğurdu. Bugün bu model aşırı basit kabul ediliyor, ancak hipotalamusun beslenmedeki rolünü kesin biçimde ortaya koydu. Mishkin, Ungerleider ve Macko ise maymun çalışmalarına dayanarak nesne tanımanın inferotemporal kortekse uzanan ventral bir yolla yürütüldüğünü öne sürdü [3]. Bu yolun hasarı görsel agnoziye (görme sağlam olduğu hâlde nesneyi tanıyamama) yol açar.\n\n### Akılda kalsın\nHipotalamus evin kombisi ve buzdolabı gibidir: ısıyı, yiyeceği ve suyu yönetir. Ama kapıdaki yüzün kim olduğunu tanımak, yani nesne tanıma, şakak lobunun işidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hetherington ve Ranson",
+      "yil": 1940,
+      "baslik": "Hypothalamic lesions and adiposity in the rat",
+      "dergi": "The Anatomical Record",
+      "doi": "10.1002/ar.1090780203",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Mishkin ve ark.",
+      "yil": 1983,
+      "baslik": "Object vision and spatial vision: two cortical pathways",
+      "dergi": "Trends in Neurosciences",
+      "doi": "10.1016/0166-2236(83)90190-x",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1202,
+     2321
+    ]
+   }
   },
   {
    "no": 8,
@@ -885,7 +1052,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), gelişim ve plastisite bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap prefrontal kortekstir: Planlama, dürtü kontrolü ve karar vermeden sorumlu bu bölge, sinaptik budaması ve miyelinleşmesi en geç, yirmili yaşlara uzanarak tamamlanan kortikal alandır.\n\n### Neden böyle?\nKorteks tek seferde olgunlaşmaz; gelişim arkadan öne ve basit işlevlerden karmaşık işlevlere doğru ilerleyen bir dalga gibidir. Önce duyusal ve motor alanlar, ardından bunları birleştiren ilişkilendirme alanları (association cortex, farklı bilgi türlerini bütünleştiren üst düzey bölgeler) olgunlaşır. Bu sıralamanın en sonunda, özellikle dorsolateral prefrontal korteks yer alır.\n\nOlgunlaşmanın iki temel bileşeni vardır. Birincisi sinaptik budamadır (synaptic pruning, az kullanılan sinaptik bağlantıların elenmesi). Gri madde hacmi çocuklukta artar, ergenlikte zirve yaptıktan sonra azalır; bu azalma bir kayıp değil, ağın verimlileşmesidir. İkincisi miyelinleşmedir (aksonların yağlı kılıfla sarılarak iletim hızının artması). Beyaz madde hacmi yirmili yaşlara dek artmayı sürdürür ve prefrontal korteksin diğer bölgelerle iletişimini hızlandırır.\n\nErgenlikteki risk alma eğiliminin kaynağı yalnızca hormonlar değildir. Ödül sistemi (özellikle ventral striatum) ergenlikte erken ve güçlü biçimde tepki verir; onu dengeleyecek prefrontal kontrol ise henüz tam olgunlaşmamıştır. Sorunun asıl kaynağı, bu iki sistemin olgunlaşma hızları arasındaki zamanlama farkıdır.\n\n### Çeldiriciler neden yanlış?\n- **Oksipital lob:** Birincil görme korteksi en erken olgunlaşan bölgeler arasındadır; dürtü kontrolüyle doğrudan ilişkili değildir.\n- **Beyin sapı:** Solunum ve kalp ritmi gibi yaşamsal işlevleri yöneten bu yapı, doğumda büyük ölçüde işlevseldir.\n- **Birincil motor korteks:** Duyusal-motor alanlar gelişim dalgasının başında yer alır; istemli hareketi yönetir, davranışsal ketlemeyi değil.\n- **Birincil işitme korteksi:** Bir duyu alanı olduğu için erken olgunlaşır; üst düzey yürütücü işlevlerle ilişkisi yoktur.\n\n### Araştırmalardan\nGiedd ve arkadaşları, 145 çocuk ve ergeni boylamsal MRG ile izlemiştir. Beyaz madde doğrusal biçimde artarken frontal gri maddenin ters U eğrisi çizdiği, kızlarda yaklaşık 11, erkeklerde yaklaşık 12 yaşında zirve yaptığı görülmüştür [1]. Gogtay ve arkadaşları, 4–21 yaş arası çocukları yaklaşık iki yılda bir tarayarak kortikal olgunlaşmayı dinamik haritalar hâlinde göstermiştir. Bu haritalarda duyusal-motor alanlar önce, dorsolateral prefrontal korteks ise en son olgunlaşmaktadır [2]. Casey ve arkadaşları ise ergen davranışını, erken olgunlaşan subkortikal ödül sistemi ile geç olgunlaşan prefrontal kontrol arasındaki dengesizlikle açıklayan modeli öne sürmüştür [3].\n\n### Akılda kalsın\nErgen beyni, motoru ve gaz pedalı erkenden takılmış ama frenleri hâlâ montaj hattında olan bir arabaya benzer. Prefrontal korteks, beynin en son yetişen yöneticisidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Giedd ve ark.",
+      "yil": 1999,
+      "baslik": "Brain development during childhood and adolescence: a longitudinal MRI study",
+      "dergi": "Nature Neuroscience",
+      "doi": "10.1038/13158",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Gogtay ve ark.",
+      "yil": 2004,
+      "baslik": "Dynamic mapping of human cortical development during childhood through early adulthood",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.0402680101",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Casey ve ark.",
+      "yil": 2008,
+      "baslik": "<i>The Adolescent Brain</i>",
+      "dergi": "Annals of the New York Academy of Sciences",
+      "doi": "10.1196/annals.1440.010",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1190,
+     2328
+    ]
+   }
   },
   {
    "no": 9,
@@ -994,7 +1198,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), gelişim ve plastisite bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Hipokampus'tur; yetişkin memeli beyninde yeni nöron üretimi en sağlam biçimde hipokampusun dentat girusunda gösterilmiştir.\n\n### Neden böyle?\nYetişkin nörogenezi (olgun beyinde kök hücrelerden yeni, işlevsel nöronların üretilmesi) kemirgenlerde iki ana nişte yoğunlaşır. Birincisi, dentat girusun subgranüler bölgesidir (granül hücre tabakasının hemen altındaki ince şerit). İkincisi, lateral ventriküllerin duvarındaki subventriküler bölgedir. Buradan çıkan nöroblastlar (göç eden öncül nöronlar), rostral göç akımı boyunca koku soğanına ulaşır.\n\nDentat girustaki radyal glia benzeri kök hücreler bölünür ve ara öncüllere dönüşür. Bu öncüllerden doğan granül hücreleri yaklaşık 4–8 haftada sinaptik ağa katılır. Bu dönemde eşiklerinin düşük ve plastisitelerinin yüksek olduğu bir kritik pencereden geçerler. Bu özellik, örüntü ayrıştırmaya (birbirine benzeyen anıları ayrı kodlama) katkı verdikleri hipoteziyle ilişkilendirilir. Hücreleri BrdU (bölünen hücrenin DNA'sına giren timidin analoğu) ile, genç nöronları ise doublecortin (DCX; olgunlaşmamış nöron belirteci) ile izlemek bu alanın temel yöntemleridir. Egzersiz, zenginleştirilmiş ortam ve öğrenme nörogenezi artırır; kronik stres ve glukokortikoidler ise azaltır.\n\nİnsandaki tablo daha tartışmalıdır. Bazı ölüm sonrası doku çalışmaları yetişkinlikte belirteçlerin neredeyse kaybolduğunu bildirmiştir. Doku işleme koşullarını titizlikle kontrol eden çalışmalar ise ileri yaşa dek DCX pozitif hücreler göstermiştir. İnsanda koku soğanı nörogenezinin kemirgenlere göre çok sınırlı olduğu da düşünülmektedir.\n\n### Çeldiriciler neden yanlış?\n- **Beyincik:** Granül hücre üretimi erken postnatal dönemde tamamlanır; yetişkin memelide kalıcı bir nörojenik niş yoktur.\n- **Talamus:** Yetişkinlikte güvenilir biçimde nöron ürettiğine dair kanıt yoktur.\n- **Birincil görme korteksi:** Primat neokorteksinde yeni nöron bildiren erken iddialar tekrarlanamamıştır. Neokorteks büyük ölçüde doğum öncesi nöronlarla yaşar.\n- **Beyin sapı:** Yetişkin nörogenezi için kabul görmüş bir bölge değildir.\n\n### Araştırmalardan\nAltman ve Das, sıçanlarda otoradyografi kullanarak doğum sonrası hipokampal nörogenezin ilk kanıtlarını sundu [1]. Bu bulgu, yetişkin beynin nöron üretmediği yönündeki dogmaya meydan okuyordu. Eriksson ve arkadaşları, BrdU uygulanmış kanser hastalarının ölüm sonrası dokusunda dentat girusta yeni nöronlar saptadı [2]. Böylece insanda da yetişkin hipokampal nörogenezi gösterilmiş oldu. van Praag ve arkadaşları, gönüllü koşunun fare dentat girusunda hücre çoğalmasını ve nörogenezi belirgin biçimde artırdığını buldu [3].\n\n### Akılda kalsın\nHipokampus, yetişkin beyninin fidanlığıdır: Dentat girusta yeni fidanlar filizlenir. Koşu ve öğrenme bu fidanları sular, stres ise kurutur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Altman ve Das",
+      "yil": 1965,
+      "baslik": "Autoradiographic and histological evidence of postnatal hippocampal neurogenesis in rats",
+      "dergi": "Journal of Comparative Neurology",
+      "doi": "10.1002/cne.901240303",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Eriksson ve ark.",
+      "yil": 1998,
+      "baslik": "Neurogenesis in the adult human hippocampus",
+      "dergi": "Nature Medicine",
+      "doi": "10.1038/3305",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "van Praag ve ark.",
+      "yil": 1999,
+      "baslik": "Running increases cell proliferation and neurogenesis in the adult mouse dentate gyrus",
+      "dergi": "Nature Neuroscience",
+      "doi": "10.1038/6368",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1187,
+     2436
+    ]
+   }
   },
   {
    "no": 10,
@@ -1103,7 +1344,35 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), uyku ve biyolojik ritimler bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Derin (yavaş dalga) uyku: Günlük büyüme hormonu salgısının en büyük atımı, uykuya dalıştan kısa süre sonra gelen ilk yavaş dalga uykusu döneminde ortaya çıkar.\n\n### Neden böyle?\nBüyüme hormonu (GH, somatotropin) ön hipofizden atımlar hâlinde (pulsatil) salgılanır. Salgıyı iki hipotalamik sinyal yönetir: arkuat çekirdekten gelen GHRH (büyüme hormonu salıverici hormon) salgıyı artırır, periventriküler bölgeden gelen somatostatin ise baskılar. Mideden salgılanan grelin de ek bir uyarıcıdır. Gecenin ilk saatlerinde GHRH tonusu yükselir, somatostatin tonusu düşer ve hipofiz günün en büyük GH dalgasını üretir.\n\nBu zamanlama rastlantı değildir. Yavaş dalga uykusu (NREM evre N3; EEG'de yüksek genlikli 0,5–2 Hz delta dalgaları), GH salgısıyla sıkı bir zamansal bağ içindedir. GHRH yalnızca hipofizi uyarmakla kalmaz, kendisi de yavaş dalga uykusunu destekler. Bu nedenle uyku ve somatotropik eksen birbirini besleyen bir döngü olarak düşünülebilir. Uyku geciktirildiğinde ana GH atımı da çoğunlukla gecikir; bu durum salgının saatten çok uykuya kilitli olduğunu gösterir. Erkeklerde günlük GH'nin büyük kısmı bu gece atımında salgılanır; kadınlarda ise gündüz atımlarının payı daha yüksektir.\n\nİşlevsel açıdan bu dönem çocukta doğrusal büyümeyi, erişkinde protein sentezini, lipolizi ve doku onarımını destekler. GH'nin etkilerinin önemli bir bölümü karaciğerde üretilen IGF-1 (insülin benzeri büyüme faktörü-1) aracılığıyla gerçekleşir.\n\n### Çeldiriciler neden yanlış?\n- **REM uykusu:** REM döngüleri gecenin ikinci yarısında yoğunlaşır. GH salgısı bu evrede düşüktür; REM daha çok rüya görme ve kas atonisiyle ilişkilidir.\n- **Sabah uyanıklığı:** Sabahın erken saatleri kortizol zirvesinin zamanıdır (kortizol uyanma yanıtı), GH zirvesinin değil.\n- **Öğle sonrası:** Gün içinde küçük GH atımları görülebilir, ancak bunlar gece atımının çok gerisinde kalır.\n- **Akşam yemeği sonrası:** Yemek sonrası yükselen glukoz ve insülin GH salgısını baskılama eğilimindedir.\n\n### Araştırmalardan\nTakahashi, Kipnis ve Daughaday, gece boyunca sık aralıklarla kan örnekleyip eşzamanlı EEG kaydı aldılar. En yüksek GH düzeylerinin uykuya dalıştan sonraki derin uyku evreleriyle örtüştüğünü gösterdiler [1]. Sassin ve arkadaşları, uyku–uyanıklık döngüsü kaydırıldığında GH atımının da uykuyla birlikte kaydığını bildirdiler . Van Cauter, Leproult ve Plat ise sağlıklı erkeklerde yaşla birlikte yavaş dalga uykusunun belirgin biçimde azaldığını buldular. Bu azalmaya gece GH salgısındaki düşüşün eşlik ettiğini de gösterdiler [3].\n\n### Akılda kalsın\nYavaş dalga uykusu, vücudun gece vardiyasındaki bakım-onarım ekibidir; ekip işbaşı yaptığında hipofiz büyüme hormonunu en bol miktarda gönderir. Kısaca: Derin uyku = büyüme ve onarım vardiyası.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Takahashi ve ark.",
+      "yil": 1968,
+      "baslik": "Growth hormone secretion during sleep",
+      "dergi": "Journal of Clinical Investigation",
+      "doi": "10.1172/jci105893",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Van Cauter ve ark.",
+      "yil": 2000,
+      "baslik": "Age-Related Changes in Slow Wave Sleep and REM Sleep and Relationship With Growth Hormone and Cortisol Levels in Healthy Men",
+      "dergi": "JAMA",
+      "doi": "10.1001/jama.284.7.861",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1181,
+     2442
+    ]
+   }
   },
   {
    "no": 11,
@@ -1212,7 +1481,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), beyin hasarı bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Beyne giden kan akışının bozulması**dır; inme, beyni besleyen bir damarın tıkanması (iskemi) ya da yırtılıp kanaması (hemoraji) sonucu ortaya çıkan ani nörolojik kayıptır.\n\n### Neden böyle?\nBeyin vücut ağırlığının yaklaşık %2'sini oluşturur, ancak kalp debisinin kabaca %15'ini ve oksijenin yaklaşık %20'sini tüketir. Glikoz ve oksijen depolayamadığı için kan akımı birkaç dakika kesildiğinde nöronlar enerji (ATP) üretemez hâle gelir. İnmelerin yaklaşık %85'i **iskemik** tiptedir: bir pıhtı ya da aterosklerotik plak (damar duvarında biriken yağlı tabaka) damarı tıkar. Geri kalanı **hemorajik** tiptedir: damar yırtılır, kan dokuya sızar ve bölgeye basınç uygular.\n\nATP tükenince iyon pompaları durur, hücre zarı depolarize olur ve aşırı miktarda glutamat salınır. Bu durum **eksitotoksisite** (uyarıcı nörotransmiterin hücreyi aşırı uyararak öldürmesi) adı verilen bir kaskadı başlatır: hücre içine kalsiyum dolar, enzimler aktive olur, serbest radikaller oluşur. Böylece nöronların aşırı ateşlenmesi inmenin nedeni değil, sonucunun bir parçasıdır. Hasarın merkezinde geri dönüşsüz bir **çekirdek**, çevresinde ise işlevi durmuş ama henüz ölmemiş bir **penumbra** (yarı gölge bölge) bulunur. Akut tedavinin hedefi bu penumbrayı kurtarmaktır.\n\nKlinik açıdan inme, DSM-5-TR'de **vasküler nedenli majör ya da hafif nörobilişsel bozukluk** tanısının temel nedenlerinden biridir. Bu tanı için bilişsel bozulmanın serebrovasküler olaylarla zamansal ilişki göstermesi ve öykü, muayene ya da görüntülemeyle belgelenmiş serebrovasküler hastalık kanıtı aranır.\n\n### Çeldiriciler neden yanlış?\n- **Nöronların aşırı ateşlenmesi:** Epileptik nöbetin mekanizmasıdır. İnmede eksitotoksisite ikincil bir hasar sürecidir.\n- **Bağışıklığın miyelini yıkması:** Multipl skleroz gibi demiyelinizan hastalıkları tanımlar.\n- **Serotonin düzeyinin değişmesi:** Depresyon ve anksiyeteyle ilişkilendirilir. İnme sonrası depresyonda rol oynayabilir, ancak inmenin nedeni değildir.\n- **Beyin omurilik sıvısının birikmesi:** Hidrosefaliyi tanımlar. İnme sonrasında komplikasyon olarak gelişebilir, fakat inmenin kendisi değildir.\n\n### Araştırmalardan\nAstrup, Siesjö ve Symon, kan akımında iki ayrı eşik olduğunu öne sürdü: biri elektriksel işlevin durduğu, diğeri hücre ölümünün başladığı eşikti. Bu ikisi arasındaki dokuyu **iskemik penumbra** olarak adlandırdılar [1]. NINDS çalışma grubu, belirti başlangıcından sonraki ilk 3 saat içinde verilen doku plazminojen aktivatörünün (pıhtı eritici ilaç) 3 aylık işlevsel sonucu anlamlı biçimde iyileştirdiğini gösterdi [2]. Saver ise tedavi edilmeyen tipik bir büyük damar inmesinde dakikada yaklaşık 1,9 milyon nöronun kaybedildiğini hesapladı [3].\n\n### Akılda kalsın\nİnme, beynin kan yolunun ya kapanması ya da patlamasıdır. Penumbra ise yangından henüz kurtarılabilecek evleri temsil eder: her dakika birkaç milyon nöron demektir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Astrup ve ark.",
+      "yil": 1981,
+      "baslik": "Thresholds in cerebral ischemia - the ischemic penumbra.",
+      "dergi": "Stroke",
+      "doi": "10.1161/01.str.12.6.723",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "The National Institute of Neurological Disorders and Stroke rt-PA Stroke Study Group",
+      "yil": 1995,
+      "baslik": "Tissue Plasminogen Activator for Acute Ischemic Stroke",
+      "dergi": "New England Journal of Medicine",
+      "doi": "10.1056/nejm199512143332401",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Saver",
+      "yil": 2006,
+      "baslik": "Time Is Brain—Quantified",
+      "dergi": "Stroke",
+      "doi": "10.1161/01.str.0000196957.55928.ab",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1193,
+     2322
+    ]
+   }
   },
   {
    "no": 12,
@@ -1321,7 +1627,44 @@
    },
    "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), sosyal biliş bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Makak maymunu: ayna nöronlar ilk kez 1990'ların başında Parma Üniversitesi'nde, makakların ventral premotor korteksinden yapılan tek hücre kayıtlarında tanımlanmıştır.\n\n### Neden böyle?\nGiacomo Rizzolatti'nin ekibi, makak beyninde F5 adı verilen ventral premotor bölgede (kavrama ve el-ağız hareketlerinin planlandığı motor alan) tek hücre kaydı (mikroelektrotla tek bir nöronun ateşlenmesini ölçme) yapıyordu. Amaç, kavrama hareketlerinin nasıl kodlandığını anlamaktı. Ancak bazı nöronların, maymun hiç kıpırdamadan yalnızca deneycinin bir yiyeceği kavradığını izlerken de ateşlendiği fark edildi. Aynı hücre, eylemi yaparken de gözlerken de etkinleşiyordu. Bu nöronlara daha sonra ayna nöron adı verildi.\n\nKritik nokta, bu yanıtların eyleme özgü olmasıdır. Nesne tek başına gösterildiğinde ya da hareket nesnesiz taklit edildiğinde (pandomim) yanıt çoğunlukla zayıflar veya kaybolur. Bu bulgu, ayna nöronların yalnızca görsel hareketi değil, eylemin hedefini kodladığı yorumunu doğurmuştur. Benzer özellikler daha sonra alt parietal lobülde (PF/PFG) de gösterildi ve bu ağ, eylem anlama ve taklitle ilişkilendirildi. Ayna nöronların empati ya da otizm gibi geniş olguları açıklayıp açıklamadığı ise hâlâ tartışmalıdır.\n\n### Çeldiriciler neden yanlış?\n- **Laboratuvar sıçanı:** Sinirbilimin en yaygın modeli olduğu için akla gelir. Kemirgenlerde paylaşılan duygu ya da ağrı yanıtları sonradan incelenmiştir; ancak klasik keşif maymunda yapılmıştır.\n- **Ev kedisi:** Görme korteksi araştırmalarının (Hubel ve Wiesel) tarihsel modelidir; ayna nöron keşfiyle bir ilgisi yoktur.\n- **Zebra balığı:** Genetik ve gelişimsel nörobilimde güçlü bir modeldir, fakat primat premotor korteksine karşılık gelen bir yapısı yoktur.\n- **Güvercin:** Kuşlar öğrenme ve algı çalışmalarında kullanılır. Ötücü kuşlarda işitsel-vokal ayna benzeri nöronlar yıllar sonra bildirilmiştir; güvercin ise ilk keşifle ilişkili değildir.\n\n### Araştırmalardan\nDi Pellegrino ve arkadaşları, makak F5 bölgesinde hem kavrama yaparken hem de deneycinin kavramasını izlerken ateşlenen nöronları ilk kez rapor etti [1]. Gallese ve arkadaşları, daha geniş bir örneklemle bu hücreleri sistematik biçimde sınıflandırdı ve ayna nöron terimini yerleştirdi [2]. İnsanda ise Mukamel ve arkadaşları, epilepsi cerrahisi öncesi elektrot yerleştirilen hastalarda, eylemi hem yaparken hem gözlerken yanıt veren tek nöronları doğrudan kaydetti [3].\n\n### Akılda kalsın\nMaymun gördüğünü yapar, ama asıl sürpriz şudur: Maymunun nöronu, maymun hiçbir şey yapmadan yalnızca görürken de ateşlenir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "di Pellegrino ve ark.",
+      "yil": 1992,
+      "baslik": "Understanding motor events: a neurophysiological study",
+      "dergi": "Experimental Brain Research",
+      "doi": "10.1007/bf00230027",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Gallese ve ark.",
+      "yil": 1996,
+      "baslik": "Action recognition in the premotor cortex",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/119.2.593",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Mukamel ve ark.",
+      "yil": 2010,
+      "baslik": "Single-Neuron Responses in Humans during Execution and Observation of Actions",
+      "dergi": "Current Biology",
+      "doi": "10.1016/j.cub.2010.02.045",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1228,
+     2356
+    ]
+   }
   },
   {
    "no": 13,
@@ -1430,7 +1773,44 @@
    },
    "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), Böl. 4; Kolb ve Whishaw, Fundamentals of Human Neuropsychology, 7. bs. (2015), Böl. 11",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **C**: Sağ yarıküre anahtarı dokunarak tanır ve sol eli doğru seçime yönlendirir; ancak korpus kallozum kesildiği için bu bilgi konuşmayı yürüten sol yarıküreye ulaşamaz.\n\n### Neden böyle?\nSol elden gelen ince dokunma ve konum bilgisi dorsal kolon-medial lemniskus yolu (ince dokunma ve propriyosepsiyonu taşıyan, beyin sapında karşı tarafa geçen yol) üzerinden talamusa, oradan da **sağ** yarıkürenin birincil somatosensoriyel korteksine ulaşır. Nesnenin biçimini, dokusunu ve ağırlığını birleştirerek onu tanıma yetisine stereognozi (dokunarak nesne tanıma) denir. Bu işlem sağ parietal kortekste eksiksiz yürür. Sağ yarıküre, aynı tarafın motor korteksi aracılığıyla sol eli denetlediği için torbadaki anahtarı rahatlıkla bulur.\n\nSorun adlandırma aşamasında başlar. Sağ elini kullananların büyük çoğunluğunda (yaklaşık %95'inde) dil üretimi sol yarıküreye lateralize olmuştur (tek tarafta yoğunlaşmıştır). Normalde sağdaki tanıma bilgisi korpus kallozum üzerinden sol yarıküredeki dil ağlarına aktarılır. Kallozotomi (korpus kallozumun cerrahi olarak kesilmesi) sonrasında bu köprü ortadan kalkar. Ortaya çıkan tabloya **dokunsal anomi** denir ve bir ayrılma (disconnection) sendromu örneğidir: İşlev kaybolmamış, yalnızca ilgili bölgeler birbirinden kopmuştur.\n\nKlinik açıdan kritik ayrım, adlandıramamanın tanıyamamak anlamına gelmemesidir. Sözel olmayan doğru yanıt (elle seçme, işaret etme), bilginin işlendiğini kanıtlar. Gözlerin kapalı tutulması da önemlidir; görme açık olsaydı sol yarıküre nesneyi görerek adlandırabilirdi.\n\n### Çeldiriciler neden yanlış?\n- **Bilginin sol yarıküreye ulaşıp silinmesi:** Sol elin ince dokunma bilgisi sol yarıküreye değil, çaprazlaşarak sağ yarıküreye gider. \"Silinme\" diye bir mekanizma da yoktur.\n- **Somatosensoriyel yolların ameliyatta hasar görmesi:** Hasar olsaydı sol elle doğru seçim de yapılamazdı. Korunan seçim performansı, yolların sağlam olduğunu gösterir.\n- **Sağ yarıkürede dokunsal tanıma işlevinin bulunmaması:** Tam tersine, sağ yarıküre stereognozide yetkindir. Doğru seçim de bunu kanıtlar.\n- **Anterior komissürün bilgiyi ters çevirip iletmesi:** Anterior komissür (temporal lobları ve koku alanlarını bağlayan küçük lif demeti) el kaynaklı dokunsal bilgiyi taşımaz ve bilgiyi \"ters çeviren\" bir işlevi yoktur.\n\n### Araştırmalardan\nGazzaniga, Bogen ve Sperry, komissürleri kesilmiş bir hastada sol ele verilen nesnelerin sözel olarak adlandırılamadığını, ancak sol elle doğru seçilebildiğini ilk kez sistematik biçimde gösterdi [1]. Sperry, bu bulguları genişleterek her yarıkürenin kendi algı ve belleğiyle bağımsız çalışabildiğini ileri sürdü [2]. Gazzaniga ise kırk beş yıllık ayrık beyin araştırmalarını derlediği incelemesinde, sol yarıkürenin \"yorumlayıcı\" rolünü ve yarıküreler arası uzmanlaşmayı tartıştı [3].\n\n### Akılda kalsın\nSağ yarıküre anahtarı tanıyan ama telefonu olmayan bir tanık gibidir; konuşabilen sol yarıküreye haber veremez, ancak eliyle gösterebilir. Kısacası: **tanıma sağda, dil solda, köprü kesik.**",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Gazzaniga, Bogen ve Sperry",
+      "yil": 1962,
+      "baslik": "Some functional effects of sectioning the cerebral commissures in man*",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.48.10.1765",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Sperry",
+      "yil": 1968,
+      "baslik": "Hemisphere deconnection and unity in conscious awareness.",
+      "dergi": "American Psychologist",
+      "doi": "10.1037/h0026839",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Gazzaniga",
+      "yil": 2005,
+      "baslik": "Forty-five years of split-brain research and still going strong",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn1723",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1620,
+     2378
+    ]
+   }
   },
   {
    "no": 14,
@@ -1539,7 +1919,35 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 13; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 5",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"Cl⁻ hücreye girer ve zar hiperpolarize olur\" seçeneğidir. Zar potansiyeli (−65 mV) E_Cl'den (−75 mV) daha pozitif olduğu için klorür içeri akar ve zarı −75 mV'a doğru çeker.\n\n### Neden böyle?\nBir iyonun net akışını belirleyen şey tek başına konsantrasyon gradyanı değildir. Belirleyici olan **sürücü kuvvettir** (driving force; Vm − E_iyon farkı). Akım, I = g × (Vm − E) bağıntısıyla tanımlanır. Burada g iletkenliği (kanalların açıklık derecesini) gösterir. Bu soruda Vm − E_Cl = +10 mV'tur. Negatif yüklü Cl⁻ için bu değer içeri doğru bir net akış anlamına gelir. Elektrofizyolojik gelenekte anyonun içeri girişi \"dışa doğru akım\" olarak kaydedilir. Bu yüzden ortaya çıkan olay hiperpolarize edici bir **IPSP** (inhibitör postsinaptik potansiyel) olur.\n\nGABA_A reseptörü ligand kapılı bir anyon kanalıdır (iyonotropik reseptör). Açıldığında zar potansiyeli, kanalın **geri dönüş potansiyeline** (reversal potential; akımın yön değiştirdiği değer) doğru kayar. Bu kanal az miktarda HCO₃⁻ da geçirir. Dolayısıyla E_GABA, E_Cl'den biraz daha pozitiftir. Yine de olgun nöronda temel belirleyici E_Cl'dir.\n\nOlgun nöronlarda E_Cl'nin bu kadar negatif olmasını sağlayan, **KCC2** (K⁺/Cl⁻ kotransporteri) adlı taşıyıcıdır. KCC2, Cl⁻'yi hücre dışına pompalayarak hücre içi Cl⁻ düzeyini düşük tutar. Gelişmekte olan nöronlarda ise Cl⁻'yi içeri alan **NKCC1** baskındır. Bu durumda E_Cl dinlenim potansiyelinden daha pozitiftir ve GABA depolarizan etki gösterir. Vm ile E_Cl birbirine eşit olduğunda net akım olmaz. Ancak artan iletkenlik eksitatör akımları \"kısa devre\" eder. Buna **şant inhibisyonu** (shunting inhibition) denir.\n\n### Çeldiriciler neden yanlış?\n- **Na⁺ girişiyle eşik altı bir EPSP oluşur:** GABA_A bir anyon kanalıdır. Na⁺ geçirmez ve olgun nöronda eksitatör sinyal üretmez.\n- **Zar potansiyeli değişmez; Cl⁻ pasif dağılmıştır:** Bu ancak Vm = E_Cl olduğunda doğru olurdu. Burada 10 mV'luk bir sürücü kuvvet vardır.\n- **K⁺ çıkışıyla zar E_K düzeyine kadar iner:** Bu tablo GABA_B reseptörünün G proteinine bağlı GIRK kanallarını açmasına uyar, GABA_A'ya uymaz. Üstelik zar, E_K'ya değil kanalın kendi geri dönüş potansiyeline çekilir.\n- **Cl⁻ hücreden dışarı çıkar ve zar depolarize olur:** Bu durum E_Cl'nin Vm'den daha pozitif olduğu koşullarda görülür. Örnekleri immatür nöronlar veya bazı patolojik durumlardır.\n\n### Araştırmalardan\nRivera ve arkadaşları, sıçan hipokampal nöronlarında KCC2 ekspresyonunun gelişimle birlikte arttığını gösterdi [1]. KCC2'nin antisens oligonükleotitlerle baskılanması, GABA yanıtlarını yeniden depolarizan hâle getirdi. Böylece GABA'nın hiperpolarizan hâle geçişinin moleküler anahtarı ortaya kondu. Ben-Ari ise bir derlemede immatür beyinde GABA'nın uyarıcı etkisini ve bunun nöronal ağ gelişimindeki rolünü sentezledi [2]. Bu çalışmalar, GABA'nın etkisinin sabit olmadığını, E_Cl'ye bağlı olduğunu açıkça gösterir.\n\n### Akılda kalsın\nHer iyon, zar potansiyelini kendi denge potansiyeline çeken bir mıknatıs gibidir. GABA_A açıldığında bu mıknatıs E_Cl'nin bulunduğu yere çeker. Olgun nöronda o yer dinlenim potansiyelinin altındadır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Rivera ve ark.",
+      "yil": 1999,
+      "baslik": "The K+/Cl− co-transporter KCC2 renders GABA hyperpolarizing during neuronal maturation",
+      "dergi": "Nature",
+      "doi": "10.1038/16697",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Ben-Ari",
+      "yil": 2002,
+      "baslik": "Excitatory actions of gaba during development: the nature of the nurture",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn920",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1470,
+     2463
+    ]
+   }
   },
   {
    "no": 15,
@@ -1757,7 +2165,35 @@
    },
    "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 14; Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 27",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **utrikül ve sakkülün otolit zarıdır**: ağırlıksızlıkta bu zarı yerçekimi çekmediği için statik eğim bilgisi kaybolur; yarım daire kanallarının açısal ivme algısı ise yerçekiminden bağımsız olduğu için dönme hissi sürer.\n\n### Neden böyle?\nUtrikül ve sakkül (iç kulağın kese biçimli otolit organları) tüylü hücrelerin stereosilyalarını jelatinimsi bir zarla örter. Bu zarın üstünde kalsiyum karbonat kristalleri (otokonya) bulunur; kristaller zarı çevresindeki endolenften daha yoğun hâle getirir. Baş eğildiğinde yerçekimi bu 'ağır' zarı kaydırır, stereosilyalar bükülür ve mekanik kapılı iyon kanalları açılır. Böylece otolit organları doğrusal ivmeyi ve başın yerçekimi vektörüne göre konumunu kodlar. Fiziksel olarak sistem, Einstein'ın eşdeğerlik ilkesindeki gibi, eğim ile doğrusal ivmeyi tek başına ayırt edemez: yalnızca net 'gravitoinertial' kuvveti ölçer.\n\nMikroyerçekiminde bu kuvvetin yerçekimi bileşeni neredeyse sıfırdır. Baş öne eğilse de zarı kaydıracak sürekli bir çekim yoktur; statik eğim sinyali ortadan kalkar ve 'eğildim' hissi zayıflar. Otolitler yalnızca aktif hızlanma ve yavaşlamaya yanıt vermeyi sürdürür.\n\nYarım daire kanallarının ampullasında ise kupula (jelatinimsi bir perde) endolenfle hemen hemen aynı yoğunluktadır; bu nedenle yerçekimine duyarsızdır. Baş döndüğünde endolenf eylemsizlik nedeniyle geride kalır, kupulayı iter ve açısal ivme sinyali oluşur. Bu mekanizma kütleye değil eylemsizliğe dayandığından uzayda da çalışır.\n\n### Çeldiriciler neden yanlış?\n- **Yarım daire kanallarının ampulla kupulası:** Açısal ivmeyi algılar ve yerçekiminden bağımsızdır; korunan dönme hissini açıklar, kaybolan eğim hissini değil.\n- **Kokleanın baziler zarı:** İşitme organına aittir; ses frekanslarını tonotopik olarak ayrıştırır, baş konumuyla ilgisi yoktur.\n- **Lateral yarım daire kanalının endolenfi:** Yatay düzlemdeki dönmeleri algılar; eylemsizliğe dayandığı için uzayda da işlevini sürdürür.\n- **Korti organının dış tüylü hücreleri:** Kokleer amplifikatör olarak işlev görür (elektromotilite); vestibüler değil, işitsel bir yapıdır.\n\n### Araştırmalardan\nFernández ve Goldberg, sincap maymunlarında otolit afferentlerini kaydederek statik eğime ve uzun süreli santrifüj kuvvetine sürekli, tonik yanıtlar verdiklerini gösterdi; otolitlerin yerçekimi vektörünü kodladığının klasik kanıtı budur . Aynı ekip, kanal afferentlerinin sabit açısal ivmeye yanıtını tanımlayarak kupula-endolenf sisteminin bir 'torsiyon sarkacı' gibi davrandığını ortaya koydu [2]. Young ve arkadaşları Spacelab-1 görevinde astronotların ağırlıksızlıkta otolit girdisini yeniden yorumladığını, yani uzamsal yönelim algısının yeniden ağırlıklandırıldığını bildirdi [3].\n\n### Akılda kalsın\nOtolit zarı ipine taş bağlanmış bir çekül gibidir: yerçekimi yoksa çekül hiçbir yönü göstermez. Kanallar ise içi suyla dolu bir bardaktır; bardak döndüğünde su yine geride kalır.",
+    "kaynaklar": [
+     {
+      "etiket": "[2]",
+      "yazar": "Goldberg ve Fernández",
+      "yil": 1971,
+      "baslik": "Physiology of peripheral neurons innervating semicircular canals of the squirrel monkey. I. Resting discharge and response to constant angular accelerations.",
+      "dergi": "Journal of Neurophysiology",
+      "doi": "10.1152/jn.1971.34.4.635",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Young ve ark.",
+      "yil": 1984,
+      "baslik": "Spatial Orientation in Weightlessness and Readaptation to Earth's Gravity",
+      "dergi": "Science",
+      "doi": "10.1126/science.6610215",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1552,
+     2420
+    ]
+   }
   },
   {
    "no": 17,
@@ -1866,7 +2302,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 38; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 18",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık E'dir: globus pallidusun iç segmenti (GPi) bazal ganglionların çıkış kapısı olarak talamusu sürekli baskılar, dış segmenti (GPe) ise dolaylı yolun ara istasyonudur.\n\n### Neden böyle?\nGlobus pallidus, putamenle birlikte lentiform çekirdeği oluşturur ve iç kapsülün hemen dış yanında yer alır. Dış (GPe) ve iç (GPi) olmak üzere iki segmente ayrılır. Her iki segmentin nöronları GABAerjiktir (inhibe edici nörotransmiter GABA salar) ve dinlenimde bile yüksek frekansta ateşler. GPi, substantia nigra pars reticulata (SNr) ile birlikte talamusun ventral anterior/ventral lateral çekirdeklerine tonik (sürekli) bir inhibisyon uygular. Bu nedenle varsayılan durum \"fren basılı\" durumudur.\n\nHareketin ortaya çıkması bu frenin kalkmasına bağlıdır. Doğrudan yolda striatum, GPi'yi inhibe eder. Böylece talamus baskıdan kurtulur ve korteksi uyarır. Bu süreç disinhibisyon (inhibisyonun inhibisyonu) olarak adlandırılır. Dolaylı yolda ise striatum GPe'yi inhibe eder. GPe'nin subtalamik çekirdek (STN) üzerindeki baskısı azalınca STN, GPi'yi glutamaterjik olarak uyarır ve fren daha da sıkılaşır. Kısacası pallidum hareketi kendisi üretmez; talamokortikal kapının açılıp kapanmasını ayarlar.\n\n### Çeldiriciler neden yanlış?\n- **Bilişsel döngü (prefrontal girdiyle eylem seçimi):** Bu tanım, prefrontal korteksten girdi alan kaudat çekirdeğin özelliğidir.\n- **Glutamaterjik fren:** GPi'yi uyaran glutamaterjik yapı subtalamik çekirdektir. Pallidum ise GABAerjiktir.\n- **Duyuların kortekse kapılanması:** Bu tanım talamusa aittir. Talamus, pallidumun hedefidir, kendisi değildir.\n- **Motor döngü (hareket dizisi ve alışkanlık seçimi):** Motor korteksten girdi alan yapı putamendir. Putamen striatumun girdi bölümüdür, çıkış bölümü değildir.\n\n### Araştırmalardan\nAlexander, DeLong ve Strick, korteks, bazal ganglion ve talamus arasında motor, okülomotor, prefrontal ve limbik olmak üzere paralel ve işlevsel olarak ayrışmış döngüler tanımladı. Bu döngülerin hepsinin GPi/SNr üzerinden talamusa döndüğünü gösterdiler [1]. Albin, Young ve Penney doğrudan ve dolaylı yol modelini formüle etti. Modele göre Parkinson hastalığında aşırı GPi çıkışı hipokineziye, Huntington hastalığında azalmış çıkış ise hiperkineziye yol açar [2]. Chevalier ve Deniau, striatal etkinliğin nigral/pallidal tonik inhibisyonu kaldırarak çalıştığını elektrofizyolojik verilerle gösterdi ve disinhibisyonun temel ilke olduğunu savundu [3].\n\n### Akılda kalsın\nPallidum bir fren pedalıdır. GPi frene bastıkça talamus susar; striatum pedalı bıraktırdığında hareket yola çıkar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Alexander ve ark.",
+      "yil": 1986,
+      "baslik": "Parallel Organization of Functionally Segregated Circuits Linking Basal Ganglia and Cortex",
+      "dergi": "Annual Review of Neuroscience",
+      "doi": "10.1146/annurev.ne.09.030186.002041",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Albin ve ark.",
+      "yil": 1989,
+      "baslik": "The functional anatomy of basal ganglia disorders",
+      "dergi": "Trends in Neurosciences",
+      "doi": "10.1016/0166-2236(89)90074-x",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Chevalier ve Deniau",
+      "yil": 1990,
+      "baslik": "Disinhibition as a basic process in the expression of striatal functions",
+      "dergi": "Trends in Neurosciences",
+      "doi": "10.1016/0166-2236(90)90109-n",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1388,
+     2231
+    ]
+   }
   },
   {
    "no": 18,
@@ -2084,7 +2557,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), hipotalamus ve beslenme bölümü; Purves ve ark., Neuroscience, 6. bs. (2018)",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **'Lezyon, vücut ağırlığının savunulan ayar noktasını yükseltmiştir'** seçeneğidir; çünkü sıçanlar yeni ve yüksek kiloyu hem yukarı hem aşağı yönlü sapmalara karşı etkin biçimde korumaktadır.\n\n### Neden böyle?\nİki yanlı VMH lezyonunun ardından iki evre görülür: Önce **dinamik evre** (haftalarca süren aşırı yeme ve hızlı kilo artışı), ardından **statik evre** (yeme miktarının normale yakın düzeye inip kilonun yüksek bir platoda sabitlenmesi). Statik evredeki hayvan zorla beslenince yemeyi kısar, aç bırakılınca fazla yer ve her iki durumda aynı kiloya döner. Bu davranış bozulmuş değil, **çalışan bir negatif geri bildirim** (sapmayı azaltacak yönde düzeltme yapan denetim döngüsü) sistemini gösterir.\n\nSistemin hedef değeri **ayar noktası** (organizmanın aktif olarak savunduğu vücut ağırlığı ya da yağ kütlesi düzeyi) olarak adlandırılır. VMH lezyonu bu düzenleyiciyi ortadan kaldırmamış, yalnızca hedefi yukarı kaydırmıştır. Bu nedenle bulgu, hipotalamusu 'açlık merkezi' (lateral hipotalamus) ve 'tokluk merkezi' (VMH) olarak ikiye bölen **çift merkez modelinin** fazla basit olduğunu ortaya koyar.\n\nGüncel görüşe göre enerji dengesi; yağ dokusundan salgılanan **leptin**, pankreastan gelen **insülin** ve bunları algılayan **arkuat çekirdekteki** POMC (iştahı baskılayan) ve AgRP/NPY (iştahı artıran) nöronlarının dağıtık ağıyla düzenlenir. Klasik elektrolitik VMH lezyonları büyük olasılıkla komşu paraventriküler bağlantıları ve arkuat çıkışlarını da etkileyerek bu ağın hedef değerini değiştirmiştir.\n\n### Çeldiriciler neden yanlış?\n- **Bağırsakta emilimin kalıcı artışı:** Bu durum zorla beslenmeye yanıt olarak yemenin azaltılmasını açıklayamaz; sorunun özü davranışsal düzenlemedir.\n- **Tokluk sinyallerinin işlenememesi:** Böyle olsaydı yeme sınırsız sürerdi; oysa hayvanlar platoya ulaşıp fazlalığı telafi eder.\n- **Artan fiziksel aktivitenin yan etkisi:** Aktivite artışı kilo kaybına yol açar; ayrıca VMH lezyonlu sıçanlar genellikle daha az aktiftir.\n- **Lateral hipotalamusun da yıkılması:** LH lezyonu afajiye (yemeyi bırakma) ve kilo kaybına yol açar; burada ise tam tersine aşırı yeme gözlenir.\n\n### Araştırmalardan\nHetherington ve Ranson, sıçanlarda ventromedial hipotalamik lezyonların belirgin obeziteye yol açtığını göstererek VMH'nin beslenmedeki rolünü ilk kez sistematik olarak ortaya koydu [1]. Hoebel ve Teitelbaum, statik evredeki VMH lezyonlu sıçanların zorla beslendiklerinde yemeyi azalttığını, aç bırakıldıklarında ise fazla yiyerek eski yüksek kilolarına döndüklerini bildirdi; bu, ayar noktası yorumunun temel kanıtıdır [2]. Keesey ve Powley ise hipotalamik lezyonların ağırlığı 'savunulan' düzeyi kaydırdığını, düzenlemenin kendisini ortadan kaldırmadığını kapsamlı bir derlemede tartıştı [3].\n\n### Akılda kalsın\nVMH lezyonu kaloriferi bozmaz, termostatı birkaç derece yukarı çevirir: Oda yine sabit tutulur, yalnızca daha sıcak bir değerde.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hetherington ve Ranson",
+      "yil": 1940,
+      "baslik": "Hypothalamic lesions and adiposity in the rat",
+      "dergi": "The Anatomical Record",
+      "doi": "10.1002/ar.1090780203",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Hoebel ve Teitelbaum",
+      "yil": 1966,
+      "baslik": "Weight regulation in normal and hypothalamic hyperphagic rats.",
+      "dergi": "Journal of Comparative and Physiological Psychology",
+      "doi": "10.1037/h0023126",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Keesey ve Powley",
+      "yil": 1986,
+      "baslik": "The Regulation of Body Weight",
+      "dergi": "Annual Review of Psychology",
+      "doi": "10.1146/annurev.ps.37.020186.000545",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1694,
+     2315
+    ]
+   }
   },
   {
    "no": 20,

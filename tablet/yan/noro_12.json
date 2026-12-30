@@ -122,7 +122,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 25; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 12",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık V5/MT alanıdır. Vurgulanan bölge, lateral oksipitotemporal bileşkede inferior temporal sulkusun yükselen dalı çevresindedir ve görsel hareketin yönünü ve hızını işleyen alan budur.\n\n### Neden böyle?\nMT (middle temporal, orta temporal alan) ilk kez makakta tanımlanmıştır. İnsandaki karşılığı V5 ya da hMT+ olarak anılır. \"+\" eki, alanın komşusu MST'yi (medial superior temporal alan) da kapsadığını belirtir. Bu bölge dorsal akımın (\"nerede/nasıl\" yolu, parietal loba uzanan görsel yol) erken ve kritik durağıdır. Girdisini büyük ölçüde magnoselüler yoldan alır (hızlı iletimli, kontrasta duyarlı ama renge kör kanal). Bu girdi V1'in 4B katmanından doğrudan ya da V2'nin kalın şeritleri üzerinden ulaşır.\n\nMT nöronlarının büyük çoğunluğu yön seçicidir (belirli bir hareket yönüne en güçlü yanıtı verir). Bu nöronlar kortikal sütunlar hâlinde düzenlenmiştir. Alıcı alanları V1'dekinden çok daha geniştir. Bu sayede tek tek noktaların yerel hareketleri bütünleşik bir global hareket algısına dönüşür. MST ise optik akış (ilerlerken görsel sahnenin genişlemesi) ve düzgün takip göz hareketleriyle ilişkilidir.\n\nKlinik karşılığı akinetopsidir (hareket körlüğü): hasta nesneleri görür, rengini ve biçimini tanır, ancak hareketi süreklilik içinde algılayamaz. Dünya, art arda dizilmiş donuk kareler gibi deneyimlenir. Tablo genellikle iki taraflı lateral oksipitotemporal hasarla ortaya çıkar.\n\n### Çeldiriciler neden yanlış?\n- **Birincil görme korteksi:** V1 (striat korteks) ağırlıkla medial yüzde, kalkarin sulkus çevresinde yer alır ve oksipital kutba uzanır. Lateral yüzde temporal sınırda bulunmaz.\n- **Fusiform girus:** Ventral (alt) yüzdedir. Yüz tanıma (FFA) ve renk (V4/V8 kompleksi) ile ilişkilidir. Hasarı prozopagnozi ya da akromatopsi yapar.\n- **İnferior temporal girus:** Temporal lobun alt-yan kenarında, daha önde uzanır. Ventral akımın (\"ne\" yolu) nesne tanıma bölgesidir.\n- **Lateral oksipital korteks:** Lateral yüzde, hMT+'nın hemen arkasındadır. Hareketten çok biçim ve nesne şekline duyarlıdır. Bu nedenle en sinsi çeldiricidir.\n\n### Araştırmalardan\nZihl ve arkadaşları, iki taraflı lateral oksipitotemporal hasarı olan L.M. adlı hastayı tanımladı [1]. Hastanın renk ve biçim algısı korunmuştu, ancak hareket algısı seçici biçimde bozulmuştu. Akinetopsinin klasik tanımı bu çalışmaya dayanır. Newsome ve Paré, makakta MT'ye ibotenik asitle lezyon oluşturdu [2]. Lezyondan sonra rastgele nokta kinematogramlarında hareket yönünü ayırt etme eşiği belirgin biçimde yükseldi. Kontrast duyarlılığı ise korunmuştu. Zeki ve arkadaşları PET ile hareketli uyaranların insanda lateral oksipitotemporal bölgeyi, renkli uyaranların ise fusiform bölgeyi etkinleştirdiğini gösterdi [3]. Bu bulgu, insanda işlevsel uzmanlaşmanın doğrudan kanıtlarından biri oldu.\n\n### Akılda kalsın\nV5/MT beynin sinema projektörüdür. Projektör bozulduğunda film durmaz ama slayt gösterisine dönüşür; akinetopsi tam olarak budur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Zihl ve ark.",
+      "yil": 1983,
+      "baslik": "SELECTIVE DISTURBANCE OF MOVEMENT VISION AFTER BILATERAL BRAIN DAMAGE",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/106.2.313",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Newsome ve Paré",
+      "yil": 1988,
+      "baslik": "A selective impairment of motion perception following lesions of the middle temporal visual area (MT)",
+      "dergi": "The Journal of Neuroscience",
+      "doi": "10.1523/jneurosci.08-06-02201.1988",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Zeki ve ark.",
+      "yil": 1991,
+      "baslik": "A direct demonstration of functional specialization in human visual cortex",
+      "dergi": "The Journal of Neuroscience",
+      "doi": "10.1523/jneurosci.11-03-00641.1991",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1258,
+     2492
+    ]
+   }
   },
   {
    "no": 2,
@@ -377,7 +414,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), sinaps bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **gelen sinyallerin toplanması**dır: nöron, binlerce sinapstan gelen uyarıcı ve ketleyici potansiyelleri birleştirir ve net etki akson tepeciğinde eşiği aşarsa aksiyon potansiyeli üretir.\n\n### Neden böyle?\nTipik bir kortikal piramidal nöron binlerce sinaptik girdi alır. Uyarıcı sinapslar EPSP (eksitatör postsinaptik potansiyel; zarı eşiğe yaklaştıran küçük depolarizasyon), ketleyici sinapslar IPSP (inhibitör postsinaptik potansiyel; zarı eşikten uzaklaştıran hiperpolarizasyon ya da şant etkisi) oluşturur. Tek bir EPSP çoğu zaman yalnızca birkaç milivoltluk, hatta daha küçük bir değişiklik yaratır. Eşiğe ulaşmak için ise genellikle 10–20 mV civarında bir depolarizasyon gerekir.\n\nBu açığı iki toplama biçimi kapatır. **Uzaysal toplama** (spatial summation), farklı sinapslardan aynı anda gelen potansiyellerin üst üste binmesidir. **Zamansal toplama** (temporal summation), aynı sinapstan art arda gelen potansiyellerin, öncekiler sönmeden birikmesidir. Ne kadar birikebileceklerini zarın zaman sabiti belirler. Potansiyeller dendritlerden hücre gövdesine doğru yayılırken zayıflar; bu yüzden sinapsın konumu da ağırlığını etkiler.\n\nKarar noktası akson başlangıç segmentidir (akson tepeciğine bitişik bölge). Burada voltaja duyarlı sodyum kanalları yoğun biçimde bulunduğu için eşik en düşüktür. Aksiyon potansiyeli \"ya hep ya hiç\" ilkesiyle işler: net toplam eşiği aşarsa tam boyutlu bir sivri dalga doğar, aşmazsa hiçbir şey olmaz. Modern çalışmalar dendritlerin pasif kablolar olmadığını da göstermiştir. Dendritler yerel NMDA ve sodyum sivri dalgalarıyla toplamayı doğrusal olmayan biçimde yükseltebilir.\n\n### Çeldiriciler neden yanlış?\n- **Tek bir sinapsın etkisi:** Tek bir EPSP neredeyse her zaman eşik altında kalır. Belirleyici olan, girdilerin birleşimidir.\n- **Miyelin kılıfın kalınlığı:** İletim hızını etkiler. Ancak ateşleme kararından sonra, yani sinyalin akson boyunca taşınmasında rol oynar.\n- **Hücre gövdesinin büyüklüğü:** Giriş direncini ve uyarılabilirliği dolaylı biçimde değiştirebilir, ama ateşleme kararını veren süreç değildir.\n- **Dendritlerin toplam sayısı:** Kaç girdi alınabileceğini etkiler. Kararı ise o girdilerin anlık toplamı verir.\n\n### Araştırmalardan\nStuart ve Sakmann, neokortikal piramidal nöronlarda dendrit ve somadan eşzamanlı yama-kenet kaydı yaptı. Aksiyon potansiyelinin aksonun başlangıcında doğduğunu, ardından dendritlere geriye doğru yayıldığını gösterdiler [1]. Kole ve ark., akson başlangıç segmentindeki yüksek sodyum kanalı yoğunluğunun ateşleme eşiğini belirlediğini ortaya koydu [2]. Polsky, Mel ve Schiller ise ince dendritik dallarda aynı daldaki girdilerin doğrusal olmayan, farklı dallardakilerin yaklaşık doğrusal toplandığını buldu. Bu bulgu, dendritlerin bağımsız hesap birimleri gibi çalışabileceğine işaret eder [3].\n\n### Akılda kalsın\nNöron bir oylama sandığıdır: EPSP'ler \"evet\", IPSP'ler \"hayır\" oyudur. Sayım akson tepeciğinde yapılır ve evetler eşiği geçerse nöron ateşler.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Stuart ve Sakmann",
+      "yil": 1994,
+      "baslik": "Active propagation of somatic action potentials into neocortical pyramidal cell dendrites",
+      "dergi": "Nature",
+      "doi": "10.1038/367069a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Kole ve ark.",
+      "yil": 2008,
+      "baslik": "Action potential generation requires a high sodium channel density in the axon initial segment",
+      "dergi": "Nature Neuroscience",
+      "doi": "10.1038/nn2040",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Polsky, Mel ve Schiller",
+      "yil": 2004,
+      "baslik": "Computational subunits in thin dendrites of pyramidal cells",
+      "dergi": "Nature Neuroscience",
+      "doi": "10.1038/nn1253",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1198,
+     2409
+    ]
+   }
   },
   {
    "no": 4,
@@ -486,7 +560,44 @@
    },
    "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), uyku ve psikofarmakoloji bölümleri",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Adenozin'dir; kafein, uyku baskısını taşıyan adenozinin A1 ve A2A reseptörlerine yarışmalı antagonist olarak bağlanır ve yorgunluk sinyalini susturur.\n\n### Neden böyle?\nUyanık geçen her saat, beynin enerji tüketimi artar ve ATP (hücrenin enerji molekülü) yıkımının yan ürünü olan adenozin hücre dışında birikir. Özellikle bazal ön beyinde yükselen adenozin, uyanıklığı destekleyen kolinerjik nöronları A1 reseptörleri (inhibitör, Gi proteinine bağlı reseptör) üzerinden baskılar. Striatum ve ventrolateral preoptik bölgede ise A2A reseptörleri (uyarıcı, Gs proteinine bağlı reseptör) uyku yönündeki devreleri etkinleştirir. Bu birikim, uyku homeostazındaki 'süreç S' (uyanık kalınan süreyle artan uyku ihtiyacı) kavramının biyokimyasal karşılıklarından biri olarak görülür.\n\nKafein, kimyasal yapı olarak adenozine benzeyen bir metilksantindir (pürin iskeletli bileşik). Günlük tüketim dozlarında beyinde mikromolar düzeye ulaşır ve bu düzey, adenozin reseptörlerini bloke etmeye yeter. Reseptörü aktive etmeden işgal ettiği için adenozinin 'yavaşla' mesajı iletilemez. Sonuçta adenozin ortamda bulunmayı sürdürür, ancak etkisini gösteremez.\n\nFosfodiesteraz inhibisyonu (cAMP yıkımının engellenmesi) ve GABA-A reseptörü üzerindeki etkiler de ileri sürülmüştür. Ne var ki bu etkiler ancak toksik sınıra yakın, çok daha yüksek yoğunluklarda ortaya çıkar. Düzenli tüketimde reseptör sayısındaki artış, tolerans ve kesilme baş ağrısının bir kısmını açıklar.\n\n### Çeldiriciler neden yanlış?\n- **Endorfin:** Endojen opioid sistemine aittir. Kafeinin opioid reseptörleri üzerinde anlamlı bir antagonist etkisi yoktur.\n- **Dopamin:** En güçlü tuzaktır. Striatumda A2A ve D2 reseptörleri heteromer (birbirine bağlı reseptör çifti) oluşturur; A2A blokajı D2 sinyalini dolaylı olarak güçlendirir. Dopaminerjik etki bu nedenle ikincildir; birincil hedef adenozin reseptörüdür.\n- **GABA:** Kafein GABA-A reseptörlerini ancak kahveyle ulaşılamayacak yüksek dozlarda etkiler. Uyanıklık etkisi bu yoldan kaynaklanmaz.\n- **Serotonin:** Kafeinin serotonin reseptörleri için doğrudan ve klinik açıdan anlamlı bir bağlanma profili tanımlanmamıştır.\n\n### Araştırmalardan\nPorkka-Heiskanen ve arkadaşları, kedilerde uzatılmış uyanıklık sırasında bazal ön beyinde hücre dışı adenozinin arttığını, toparlanma uykusunda ise düştüğünü göstermiştir [1]. Huang ve arkadaşları, nakavt farelerde kafeinin uyanıklık etkisinin A1 reseptörü yokluğunda korunduğunu, A2A reseptörü yokluğunda ise kaybolduğunu bulmuştur [2]. Fredholm ve arkadaşlarının kapsamlı derlemesi, gündelik dozlarda kafeinin temel etkisinin adenozin reseptör antagonizması olduğunu ortaya koymuştur [3].\n\n### Akılda kalsın\nAdenozin gün boyu kapıya yığılan 'yat artık' notlarıdır. Kafein ise posta kutusunu bantlayan bekçidir; notlar birikmeyi sürdürür ama okunamaz, bant kalkınca hepsi birden düşer.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Porkka-Heiskanen ve ark.",
+      "yil": 1997,
+      "baslik": "Adenosine: A Mediator of the Sleep-Inducing Effects of Prolonged Wakefulness",
+      "dergi": "Science",
+      "doi": "10.1126/science.276.5316.1265",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Huang ve ark.",
+      "yil": 2005,
+      "baslik": "Adenosine A2A, but not A1, receptors mediate the arousal effect of caffeine",
+      "dergi": "Nature Neuroscience",
+      "doi": "10.1038/nn1491",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Fredholm ve ark.",
+      "yil": 1999,
+      "baslik": "Actions of Caffeine in the Brain with Special Reference to Factors That Contribute to Its Widespread Use",
+      "dergi": "Pharmacological Reviews",
+      "doi": "10.1016/s0031-6997(24)01396-6",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1172,
+     2349
+    ]
+   }
   },
   {
    "no": 5,
@@ -1407,7 +1518,44 @@
    },
    "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), Böl. 3 (Yöntemler); Kandel ve ark., 6. bs. (2021), Böl. 6",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **T1 MR'dan kortikal yüzeyin yeniden kurulması**dır; girus ve sulkusları gösteren düzgün, gri 3B yarıküre, yapısal MR hacminden bilgisayarla çıkarılmış bir yüzey modelidir.\n\n### Neden böyle?\nT1 ağırlıklı MR (dokuların boyuna gevşeme süresi farkına duyarlı sekans), beyaz maddeyi parlak, gri maddeyi daha koyu, beyin-omurilik sıvısını (BOS) ise en koyu gösterir. Bu doğal kontrast, dokuların otomatik bölütlenmesine (segmentasyon; her vokselin doku sınıfına atanması) olanak tanır. Tipik bir akışta önce kafatası ve yumuşak dokular ayıklanır (skull stripping), sinyal yoğunluğu düzeltilir, ardından beyaz madde etiketlenir.\n\nEtiketlenen hacmin sınırı, binlerce küçük üçgenden oluşan bir ağ (mesh) ile kaplanır. Topoloji düzeltmesiyle yüzeydeki delik ve köprüler giderilir; böylece önce beyaz madde-gri madde sınırı (white surface), sonra bu yüzey dışa doğru genişletilerek gri madde-BOS sınırı (pial surface) elde edilir. İki yüzey arasındaki mesafe kortikal kalınlığı verir. Yüzey ayrıca şişirilip (inflation) düzleştirilebilir ya da küreye eşlenebilir; bu sayede sulkusların derinindeki aktivasyon görünür hâle gelir ve bireyler arası hizalama kolaylaşır.\n\nSorunun özü şudur: yüzey rekonstrüksiyonu ayrı bir görüntüleme yöntemi değildir, yapısal MR verisinin işlenmiş bir ürünüdür. fMRI, PET ya da kalınlık haritaları bu yüzeyin üzerine sonradan boyanır.\n\n### Çeldiriciler neden yanlış?\n- **Postmortem beynin yüzey fotoğrafı:** Gerçek doku fotoğrafında damarlar, meninks kalıntıları, renk ve ışık-gölge farkları görülür. Tekdüze gri, pürüzsüz model hesaplamalı bir yüzeye işaret eder.\n- **BT kemik penceresinde kafatasının yüzey görüntüsü:** Kemik penceresi kafatasını gösterir, korteksi göstermez. BT'nin gri-beyaz madde kontrastı da girus düzeyinde ayrıntı için yetersizdir.\n- **EEG kaynak modelinin kafa yüzeyi çizimi:** Kafa derisi yüzeyi kıvrımsızdır. Kaynak modelleri kortikal ağa ihtiyaç duyduğunda bu ağı da zaten MR'dan alır.\n- **PET tutulumunun yüzeye bindirilmesi:** PET işlevsel bir renk katmanı sağlar. Altındaki anatomik yüzeyi PET üretmez.\n\n### Araştırmalardan\nDale, Fischl ve Sereno, T1 MR'dan beyaz ve pial yüzeylerin otomatik bölütlenip üçgen ağ olarak kurulmasını tanımladı; bu çalışma FreeSurfer'ın temelini oluşturdu [1]. Aynı ekip yüzeyin şişirilmesi, düzleştirilmesi ve küresel koordinat sistemiyle bireyler arası hizalanmasını geliştirdi [2]. Fischl ve Dale, iki yüzey arasındaki mesafeden kortikal kalınlığı ölçen yöntemi histolojik değerlerle uyumlu biçimde doğruladı [3].\n\n### Akılda kalsın\nT1 MR bir heykel kalıbıdır; yazılım bu kalıptan gri maddenin dış kabuğunu döker. fMRI ve PET ise bu kabuğun üzerine sürülen boyadır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Dale ve ark.",
+      "yil": 1999,
+      "baslik": "Cortical Surface-Based Analysis",
+      "dergi": "NeuroImage",
+      "doi": "10.1006/nimg.1998.0395",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Fischl ve ark.",
+      "yil": 1999,
+      "baslik": "Cortical Surface-Based Analysis",
+      "dergi": "NeuroImage",
+      "doi": "10.1006/nimg.1998.0396",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Fischl ve Dale",
+      "yil": 2000,
+      "baslik": "Measuring the thickness of the human cerebral cortex from magnetic resonance images",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.200033797",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1306,
+     2347
+    ]
+   }
   },
   {
    "no": 12,
@@ -2464,7 +2612,35 @@
    },
    "kaynak": "Huettel, Song ve McCarthy, Functional Magnetic Resonance Imaging, 3. bs. (2014), Böl. 7 ve 10",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"Kontrole göre BOLD sinyalinde anlamlı artış\" seçeneğidir, çünkü fMRI haritasındaki sıcak renkler, görev ile kontrol koşulu karşılaştırmasında BOLD farkının istatistiksel eşiği aştığı vokselleri gösterir.\n\n### Neden böyle?\nBOLD (Blood Oxygen Level Dependent; kan oksijenlenme düzeyine bağlı) sinyal, deoksihemoglobinin paramanyetik (manyetik alanı bozan) olmasına dayanır. Bir bölge etkinleştiğinde nörovasküler eşleşme (nöral etkinlik ile kan akımı arasındaki bağ) yoluyla oksijenli kan akımı, tüketimin gerektirdiğinden daha fazla artar. Böylece yerel deoksihemoglobin oranı düşer ve T2* ağırlıklı (manyetik alan homojensizliğine duyarlı) sinyal yükselir. Bu yanıt yavaştır: hemodinamik yanıt işlevi uyarandan yaklaşık 4–6 saniye sonra tepe yapar.\n\nEkranda görülen renkler ham sinyal değildir. Her vokselde genel doğrusal model (GLM; gözlenen sinyali beklenen yanıtla karşılaştıran regresyon) uygulanır. Ardından bir kontrast (örneğin görev > dinlenme) için t ya da z değeri hesaplanır. Çoklu karşılaştırma düzeltmesinden geçen eşik üstü değerler renklendirilir ve gri tonlu T1 anatomik görüntünün üzerine bindirilir. Sıcak tonlar pozitif farkı, mavi-yeşil gibi soğuk tonlar ise negatif farkı (kontrolde daha yüksek sinyal) temsil eder. Renk yoğunluğu ise istatistiğin büyüklüğünü yansıtır, etkinin biyolojik büyüklüğünü değil.\n\n### Çeldiriciler neden yanlış?\n- **T1 gevşeme süresinin uzun olması:** T1 kontrastı yapısal görüntünün konusudur; haritanın gri arka planı budur, renkli katman değil.\n- **Bölgesel kan akımının belirgin azalması:** Bu durum tam tersidir; varsa genellikle soğuk renklerle gösterilir. Ayrıca BOLD, kan akımının doğrudan ölçüsü değildir (bu ölçüm ASL gibi yöntemlerle yapılır).\n- **Gri madde hacminin ortalamadan fazla olması:** Bu, voksel tabanlı morfometrinin (VBM) yanıtladığı yapısal bir sorudur; işlevsel kontrastla ilgisi yoktur.\n- **Nöronal elektriksel etkinliğin doğrudan ölçümü:** Doğrudan elektriksel ölçüm EEG, MEG ya da invazif kayıtlarla yapılır. BOLD ise dolaylı ve saniyeler ölçeğinde hemodinamik bir izdir.\n\n### Araştırmalardan\nOgawa ve arkadaşları, sıçan beyninde kan oksijenlenmesinin MR sinyal kontrastını değiştirdiğini gösterdi. Deoksihemoglobinin doğal bir kontrast ajanı gibi davrandığını ortaya koyarak BOLD kavramını tanımladılar [1]. Logothetis ve arkadaşları ise maymun görsel korteksinde fMRI ile eşzamanlı elektrofizyolojik kayıt yaptı. BOLD yanıtını, aksiyon potansiyeli ateşlemesinden çok yerel alan potansiyellerinin (sinaptik girdi ve yerel işlemlemeyi yansıtan sinyaller) yordadığını buldular [2]. Bu nedenle \"daha çok sarı\" ifadesi \"daha çok ateşleyen nöron\" anlamına gelmez.\n\n### Akılda kalsın\nfMRI haritası bir hava durumu haritasına benzer: sıcak renkler ölçülen bir artışı, soğuk renkler bir azalışı gösterir. Ancak gösterilen şey yağmurun kendisi değil, istatistiksel olarak güvenilir bir tahmindir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Ogawa ve ark.",
+      "yil": 1990,
+      "baslik": "Brain magnetic resonance imaging with contrast dependent on blood oxygenation.",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.87.24.9868",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Logothetis ve ark.",
+      "yil": 2001,
+      "baslik": "Neurophysiological investigation of the basis of the fMRI signal",
+      "dergi": "Nature",
+      "doi": "10.1038/35084005",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1292,
+     2367
+    ]
+   }
   },
   {
    "no": 20,

@@ -122,7 +122,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **DEHB, birleşik görünüm**: hem dikkatsizlik hem hiperaktivite-dürtüsellik alanında belirtiler var ve süre, ortam ve başlangıç yaşı ölçütleri karşılanıyor.\n\n### Neden böyle?\nDSM-5-TR'de DEHB (dikkat eksikliği/hiperaktivite bozukluğu) tanısı beş ölçüte dayanır:\n\n- **A ölçütü:** Dikkatsizlik ve/veya hiperaktivite-dürtüsellik alanının her birinde dokuzar belirti tanımlanır. 17 yaş altında, bir alanda en az altı belirtinin en az altı aydır, gelişim düzeyiyle uyumsuz biçimde sürmesi gerekir.\n- **B ölçütü:** Birkaç belirti 12 yaşından önce başlamış olmalıdır.\n- **C ölçütü:** Belirtiler en az iki ortamda görülmelidir.\n- **D ölçütü:** İşlevselliği bozduğuna dair açık kanıt bulunmalıdır.\n- **E ölçütü:** Tablo başka bir bozuklukla daha iyi açıklanmamalıdır.\n\nVakada dikkatsizlik tarafında yönergeyi izleyip işi bitirememe, işte dikkati sürdürememe, eşya kaybetme ve dinliyormuş gibi görünüp aklının başka yerde olması yer alıyor. Hiperaktivite-dürtüsellik tarafında ise yerinden kalkma, sırasını beklemeden cevap verme, söz kesme ve 'motor takılmış gibi' sürekli hareket hâli var. Vaka metni belirtileri özetliyor; klinik pratikte her alanda altı belirtinin varlığı yapılandırılmış görüşme ve öğretmen/ebeveyn ölçekleriyle doğrulanır.\n\n**Görünüm belirleyicisi** (presentation specifier), son altı aydaki tabloyu tanımlar. A1 (dikkatsizlik) ve A2 (hiperaktivite-dürtüsellik) birlikte karşılanıyorsa birleşik görünüm söz konusudur. DSM-5'in 'alt tip' yerine 'görünüm' terimini seçmesi bilinçlidir: belirti profili zamanla değişebilir. Kız çocuklarında DEHB daha az tanınır ve daha çok dikkatsiz profille ilişkilendirilir. Bu vaka, bu klişenin tanıyı yönlendirmemesi gerektiğini de hatırlatıyor.\n\n### Çeldiriciler neden yanlış?\n- **DEHB, ağırlıklı dikkatsiz görünüm:** Bu belirleyici için hiperaktivite-dürtüsellik eşiğinin son altı ayda karşılanmamış olması gerekir; burada bu alan belirgin biçimde dolu.\n- **Karşıt olma-karşı gelme bozukluğu:** Öfkeli/irritabl duygudurum, tartışmacı-meydan okuyucu davranış ya da kincilikten en az dört belirti ister. Söz kesmek dürtüseldir, kasıtlı karşı gelme değildir.\n- **Özgül öğrenme bozukluğu:** Okuma, yazma ya da matematik becerisinde, müdahaleye karşın süren ve yaş beklentisinin belirgin altında kalan bir güçlük gerektirir. Burada sorun beceride değil, davranış düzenlemede.\n- **Yıkıcı duygudurum düzenleyememe bozukluğu:** Haftada üç veya daha fazla şiddetli öfke patlaması, aralarda kalıcı irritabilite, en az 12 aylık süre ve 10 yaştan önce başlangıç ister. Vakada öfke patlaması tanımlanmıyor.\n\n### Araştırmalardan\nWillcutt ve arkadaşlarının 546 çalışmayı kapsayan meta-analizi, dikkatsizlik ve hiperaktivite-dürtüsellik boyutlarının ayrı ayrı geçerli olduğunu gösterdi. Aynı çalışma, kategorik alt tiplerin zaman içinde kararsız olduğunu da ortaya koydu [1]. Lahey ve arkadaşları, okul öncesinden ilkokula izlenen çocuklarda pek çoğunun alt tip değiştirdiğini buldu [2]. Bu bulgu, DSM-5'teki 'görünüm' terimine geçişi destekleyen kanıtlardan biri oldu.\n\n### Akılda kalsın\nDEHB'yi iki göstergeli bir pano gibi düşünmek işe yarar: iki gösterge de kırmızı çizgiyi geçmişse 'birleşik'. Kontrol listesi kısa: altı belirti, altı ay, iki ortam, on iki yaş.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Willcutt ve ark.",
+      "yil": 2012,
+      "baslik": "Validity of DSM-IV attention deficit/hyperactivity disorder symptom dimensions and subtypes.",
+      "dergi": "Journal of Abnormal Psychology",
+      "doi": "10.1037/a0027347",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Lahey ve ark.",
+      "yil": 2005,
+      "baslik": "Instability of the DSM-IV Subtypes of ADHD From Preschool Through Elementary School",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.62.8.896",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1659,
+     2912
+    ]
+   }
   },
   {
    "no": 2,

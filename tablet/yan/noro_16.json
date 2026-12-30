@@ -122,7 +122,35 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 22-23; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 12",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Lateral genikulat çekirdektir: talamusun arka-alt-dış köşesinde, optik traktusun sonlandığı yerde oturan ve retinadan gelen görsel bilgiyi birincil görme korteksine aktaran altı katmanlı talamik röle çekirdeğidir.\n\n### Neden böyle?\nMR kesitlerinde lateral genikulat çekirdek (LGN), pulvinarın hemen altında ve medial genikulat çekirdeğin dışında, serebral pedinkülün lateralinde küçük bir kabarıntı olarak izlenir. Koronal kesitte optik traktus temporal boynuzun üstünden geriye doğru kıvrılarak bu çekirdeğe ulaşır. Aksiyal kesitte ise yapı, posterior talamusun en dış kenarında, ambiyens sisternine komşu biçimde seçilir.\n\nPrimatlarda LGN altı katmanlıdır. Ventraldeki 1–2. katmanlar magnoselülerdir (büyük hücreli; hareket ve kontrast duyarlılığı). Dorsaldeki 3–6. katmanlar parvoselülerdir (küçük hücreli; ince ayrıntı ve kırmızı-yeşil renk karşıtlığı). Katmanlar arasındaki koniyoselüler hücreler ise mavi-sarı kanalı taşır. Karşı göz 1, 4 ve 6. katmanlara, aynı taraftaki göz 2, 3 ve 5. katmanlara projeksiyon yapar; böylece iki gözün bilgisi bu düzeyde henüz ayrı tutulur. Çıkışlar optik radyasyon (genikülokalkarin yol; alt lifleri temporal lobda Meyer halkasını oluşturur) aracılığıyla V1'in 4C katmanına ulaşır.\n\nLGN'yi basit bir aktarma istasyonu saymak eksik kalır. Sinapslarının ancak küçük bir bölümü retinadan gelir; çoğunluğu korteksin 6. katmanından gelen geri bildirim ve beyin sapı girdileridir. Bu düzenek, dikkat ve uyanıklık durumuna göre görsel akışın kazancını ayarlar.\n\n### Çeldiriciler neden yanlış?\n- **Substantia nigra:** Mezensefalonun ventralinde, serebral pedinkülün hemen arkasında yer alır; dopaminerjik bir bazal ganglion bileşenidir, görsel röle değildir.\n- **Superior kollikulus:** Orta beyin tavanında (tektum), dorsal yüzde bulunur. Retinadan girdi alsa da göz ve baş yönelimini (sakkadlar) düzenler; talamik bir çekirdek değildir.\n- **Amigdala:** Temporal lobun ön-iç kısmında, hipokampusun önünde ve unkusun altında yer alır; konum olarak talamustan oldukça uzaktır.\n- **Medial genikulat çekirdek:** LGN'nin hemen medialinde bulunduğu için en güçlü çeldiricidir; ancak inferior kollikulus brakiyumundan girdi alan işitsel talamik röledir.\n\n### Araştırmalardan\nLivingstone ve Hubel, magnoselüler ve parvoselüler kanalların biçim, renk, hareket ve derinlik algısında görece ayrışmış yollar oluşturduğunu anatomik, fizyolojik ve psikofizik verilerle bir araya getirdi [1]. Schiller, Logothetis ve Charles, maymunlarda LGN'nin parvo ya da magno katmanlarını seçici olarak hasarladı. Parvo hasarı renk ve ince doku ayrımını, magno hasarı ise hızlı titreşim ve hareket algısını bozdu [2].\n\n### Akılda kalsın\nLateral genikulat \"Light\", medial genikulat \"Music\": dışarıdaki çekirdek ışığı, içerideki sesi taşır. LGN hasarında pupil ışık refleksi korunur, çünkü bu refleks yolu LGN'ye uğramadan pretektuma gider.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Livingstone ve Hubel",
+      "yil": 1988,
+      "baslik": "Segregation of Form, Color, Movement, and Depth: Anatomy, Physiology, and Perception",
+      "dergi": "Science",
+      "doi": "10.1126/science.3283936",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Schiller ve ark.",
+      "yil": 1990,
+      "baslik": "Functions of the colour-opponent and broad-band channels of the visual system",
+      "dergi": "Nature",
+      "doi": "10.1038/343068a0",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1284,
+     2499
+    ]
+   }
   },
   {
    "no": 2,
@@ -231,7 +259,35 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), nöronlar ve glia bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Dendrit'tir: Nöronun gövdesinden ağaç dalları gibi ayrılan bu uzantılar, diğer nöronlardan gelen sinaptik girdilerin büyük çoğunluğunu alır ve hücre gövdesine iletir.\n\n### Neden böyle?\nKlasik nöron doktrininde bilgi tek yönlü akar: dendrit ve hücre gövdesi (soma) girdiyi alır, akson çıktıyı taşır. Dendritlerin zarında yoğun biçimde nörotransmiter reseptörleri bulunur. Uyarıcı sinapslar çoğunlukla dendritik dikenler (spine; sinaptik teması taşıyan mantar biçimli küçük çıkıntılar) üzerinde yer alır. Transmiterin bağlanmasıyla uyarıcı ya da ketleyici postsinaptik potansiyeller (EPSP/IPSP; zarın kısa süreli ve dereceli voltaj değişimleri) oluşur.\n\nBu potansiyeller dendrit boyunca ilerlerken kablo özellikleri (cable properties; zar direnci ve kapasitansının sinyali uzaklıkla zayıflatması) nedeniyle söner. Binlerce girdi zamansal ve uzamsal olarak toplanır (summation). Toplam, akson başlangıç segmentinde (axon initial segment; voltaj kapılı Na⁺ kanallarının en yoğun olduğu bölge) eşiği aşarsa aksiyon potansiyeli doğar. Dendritik ağacın dallanma deseni bu nedenle nöronun hangi girdileri ve kaç tane girdiyi bütünleştirebileceğini belirler.\n\nModern görüş dendritleri edilgen birer kablo olarak görmez. Dendritler voltaj kapılı Na⁺, Ca²⁺ ve NMDA kanalları taşır, yerel ‘dendritik spike’lar üretebilir ve hesaplama yapan alt birimler gibi davranabilir. Bazı istisnalar da vardır; örneğin koku soğanında dendrodendritik sinapslar bulunur ve buradaki dendritler transmiter salabilir.\n\n### Çeldiriciler neden yanlış?\n- **Ranvier boğumu:** Miyelinli aksonda kılıfın kesintiye uğradığı, Na⁺ kanallarınca zengin aralıklardır. Sıçramalı iletimi (saltatory conduction) sağlar, girdi almaz.\n- **Akson:** Genellikle tek ve dallanmadan uzanan çıktı uzantısıdır. Aksiyon potansiyelini hedefe taşır.\n- **Miyelin kılıf:** Nöronun kendi uzantısı değildir. Oligodendrosit (MSS) ya da Schwann hücresinin (PSS) yalıtıcı zarıdır.\n- **Akson ucu:** Transmiterin salındığı presinaptik terminaldir; bilgi buradan gönderilir.\n\n### Araştırmalardan\nStuart ve Sakmann, sıçan neokorteksindeki piramidal hücrelerde soma ve dendritten eşzamanlı yama kenetleme (patch-clamp) kaydı aldı. Aksiyon potansiyellerinin aksonda başladığını, ardından Na⁺ kanalları aracılığıyla dendritlere geri yayıldığını gösterdiler [1]. Larkum, Zhu ve Sakmann, geri yayılan aksiyon potansiyeli ile distal dendritik girdinin çakışmasının apikal dendritte Ca²⁺ spike'ı tetiklediğini ve bunun farklı korteks katmanlarından gelen girdileri birleştirdiğini buldu [2]. Polsky, Mel ve Schiller ise ince dendrit dallarının girdileri doğrusal olmayan biçimde topladığını ve bağımsız hesaplama alt birimleri gibi çalıştığını gösterdi .\n\n### Akılda kalsın\nDendrit ağacın kökleri gibidir; çevreden toplar. Akson ise gövdeden çıkan tek kablodur; iletir. Kısacası dendrit dinler, akson konuşur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Stuart ve Sakmann",
+      "yil": 1994,
+      "baslik": "Active propagation of somatic action potentials into neocortical pyramidal cell dendrites",
+      "dergi": "Nature",
+      "doi": "10.1038/367069a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Larkum ve ark.",
+      "yil": 1999,
+      "baslik": "A new cellular mechanism for coupling inputs arriving at different cortical layers",
+      "dergi": "Nature",
+      "doi": "10.1038/18686",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1152,
+     2436
+    ]
+   }
   },
   {
    "no": 3,
@@ -340,7 +396,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), nöron ve glia bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Oligodendrosit'tir; merkezî sinir sisteminde (MSS) aksonların çevresine miyelin kılıfı saran glia hücresi budur.\n\n### Neden böyle?\nMiyelin, glia hücresinin zarının akson etrafına defalarca sarılmasıyla oluşan, lipitçe zengin yalıtkan bir tabakadır. Bu kılıf, aksonu düzenli aralıklarla kesintiye uğrayan bölümler hâlinde örter; aradaki çıplak bölgelere Ranvier düğümleri denir. Voltaj kapılı sodyum kanalları bu düğümlerde yoğunlaştığı için aksiyon potansiyeli düğümden düğüme \"atlar\" (sıçramalı ya da saltatorik iletim). Böylece iletim hızı büyük ölçüde artar, enerji tüketimi azalır.\n\nOligodendrositlerin ayırt edici özelliği, tek bir hücrenin uzantılarıyla birçok farklı aksonda (çok sayıda internodda) miyelin segmenti oluşturabilmesidir. Çevresel sinir sisteminde (ÇSS) aynı görevi üstlenen Schwann hücresi ise tek bir aksonun yalnızca bir segmentini sarar. İki kılıfın moleküler yapısı da farklıdır: MSS miyelininde proteolipid protein (PLP) baskınken, ÇSS miyelininde protein sıfır (P0) öne çıkar. Bu ayrım klinik açıdan da önemlidir: multipl skleroz MSS miyelinini, Guillain-Barré sendromu ise çevresel miyelini hedef alır.\n\nGüncel görüş, oligodendrositi yalnızca pasif bir yalıtkan olarak görmez; bu hücreler aksona laktat gibi metabolik destek sağlar ve nöral aktiviteye yanıt olarak miyelini yeniden şekillendirebilir (uyumsal miyelinasyon).\n\n### Çeldiriciler neden yanlış?\n- **Mikroglia:** MSS'nin yerleşik bağışıklık hücresidir; hasarlı dokuyu ve sinapsları fagositozla temizler, miyelin üretmez.\n- **Astrosit:** Kan-beyin bariyerine destek verir, hücre dışı potasyumu tamponlar, sinaptik glutamatı geri alır; miyelin sarmaz.\n- **Ependim hücresi:** Beyin ventriküllerini ve omurilik kanalını döşer, beyin omurilik sıvısının dolaşımına katkıda bulunur.\n- **Purkinje hücresi:** Bir glia değil, beyinciğin büyük ve inhibitör çıkış nöronudur; aksonları miyelinlidir ama miyelini kendisi yapmaz.\n\n### Araştırmalardan\nNave, kapsamlı derlemesinde gliaların miyelin üretmenin ötesinde akson bütünlüğünü uzun vadede koruduğunu gösteren kanıtları bir araya getirdi [1]. Lee ve arkadaşları, oligodendrositlerin monokarboksilat taşıyıcısı MCT1 aracılığıyla aksonlara laktat aktardığını; bu taşıyıcının bozulmasının akson hasarına yol açtığını gösterdi [2]. Gibson ve arkadaşları ise optogenetik yöntemle motor korteksi uyardıklarında oligodendrosit öncü hücrelerinin çoğaldığını ve miyelinin kalınlaştığını, yani miyelinin aktiviteye bağlı biçimde değişebildiğini buldu [3].\n\n### Akılda kalsın\n\"Oligo = Orta, Schwann = Sınır dışı\": Oligodendrosit, merkezde birçok kabloyu aynı anda saran bir ahtapot; Schwann hücresi ise çevrede tek kabloya tek bant saran bir elektrik bandı gibidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Nave",
+      "yil": 2010,
+      "baslik": "Myelination and support of axonal integrity by glia",
+      "dergi": "Nature",
+      "doi": "10.1038/nature09614",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Lee ve ark.",
+      "yil": 2012,
+      "baslik": "Oligodendroglia metabolically support axons and contribute to neurodegeneration",
+      "dergi": "Nature",
+      "doi": "10.1038/nature11314",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Gibson ve ark.",
+      "yil": 2014,
+      "baslik": "Neuronal Activity Promotes Oligodendrogenesis and Adaptive Myelination in the Mammalian Brain",
+      "dergi": "Science",
+      "doi": "10.1126/science.1252304",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1123,
+     2400
+    ]
+   }
   },
   {
    "no": 4,
@@ -558,7 +651,35 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), ağrı bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Endorfin'dir; çünkü vücudun kendi ürettiği bu peptitler, morfinin bağlandığı opioid reseptörlerine bağlanarak ağrı iletimini baskılar.\n\n### Neden böyle?\n\"Endorfin\" adı *endojen morfin* ifadesinden türetilmiştir. Geniş anlamda endojen opioid peptitler (vücutta üretilen, opioid reseptörlerini uyaran kısa amino asit zincirleri) üç ana aileden oluşur: β-endorfin, enkefalinler ve dinorfinler. Bu peptitler en çok μ (mü), δ (delta) ve κ (kappa) reseptörlerine bağlanır. Bu reseptörler G proteinine bağlı reseptörlerdir (hücre içi sinyali G proteinleri aracılığıyla ileten zar proteinleri). Uyarıldıklarında adenilat siklazı baskılarlar, potasyum kanallarını açarak nöronu hiperpolarize ederler (zar potansiyelini daha negatif hâle getirirler) ve kalsiyum kanallarını kapatarak nörotransmitter salınımını azaltırlar.\n\nAğrı açısından iki düzey öne çıkar. Omurilik arka boynuzunda (ağrı sinyalinin beyne ilk aktarıldığı bölge) enkefalinler, ağrı liflerinden P maddesi ve glutamat salınımını azaltır. Beyin sapında ise periakuaduktal gri madde (PAG) ve rostral ventromedial medulla (RVM) inen ağrı kontrol yolunu oluşturur. Opioidler bu yolda GABA'lı ara nöronların ketleyici etkisini kaldırır ve böylece omuriliğe uzanan ağrı baskılayıcı yolu serbest bırakır.\n\n\"İyi oluş\" hissinin kaynağı da benzer bir mekanizmadır. Ventral tegmental alanda (VTA) μ-reseptörleri GABA nöronlarını baskılar ve dopamin nöronları ketlenmeden kurtulur. Bu durum, opioid ile dopamin arasındaki karışıklığın biyolojik zeminini açıklar.\n\n### Çeldiriciler neden yanlış?\n- **Glutamat:** Başlıca uyarıcı nörotransmitterdir; ağrıyı hafifletmez, aksine nosisepsiyonu (ağrı uyaranının algılanıp iletilmesini) ve merkezi duyarlılaşmayı taşır.\n- **Dopamin:** Ödül, motivasyon ve hareketle ilişkili bir monoamindir; opioid reseptörlerine bağlanmaz. Opioidlerin haz etkisinde dolaylı bir aracıdır, ancak kendisi opioid değildir.\n- **Asetilkolin:** Nöromüsküler kavşakta, otonom sistemde, dikkat ve bellekte rol oynar; endojen opioid değildir.\n- **Histamin:** Uyanıklık, inflamasyon ve kaşıntıyla ilişkilidir; periferde ağrıyı artırabilir.\n\n### Araştırmalardan\nPert ve Snyder, radyoaktif işaretli nalokson kullanarak memeli beyin dokusunda stereospesifik (yalnızca belirli molekül biçimini tanıyan) opiat reseptörlerinin varlığını gösterdi [1]. Beynin bir \"morfin kilidine\" sahip olması, bu kilidi açan doğal bir anahtarın da bulunması gerektiği sorusunu doğurdu. Hughes ve arkadaşları kısa süre sonra domuz beyninden güçlü opiat agonist etkisi olan iki pentapeptidi, met- ve leu-enkefalini tanımladı [2]. Bunu β-endorfinin keşfi izledi. Klinik açıdan önemli bir bulgu da plasebo analjezisinin bir kısmının opioid antagonisti naloksonla ortadan kalkabilmesidir. Bu bulgu, beklentinin endojen opioid sistemini harekete geçirebildiğini düşündürür.\n\n### Akılda kalsın\nMorfin, beynin kendi anahtarı için yapılmış kilide uyan bir kopya anahtardır. Asıl anahtar endorfindir: *endo* (iç) + *morfin*.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Pert ve Snyder",
+      "yil": 1973,
+      "baslik": "Opiate Receptor: Demonstration in Nervous Tissue",
+      "dergi": "Science",
+      "doi": "10.1126/science.179.4077.1011",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Hughes ve ark.",
+      "yil": 1975,
+      "baslik": "Identification of two related pentapeptides from the brain with potent opiate agonist activity",
+      "dergi": "Nature",
+      "doi": "10.1038/258577a0",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1227,
+     2466
+    ]
+   }
   },
   {
    "no": 6,
@@ -667,7 +788,44 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), somatik duyu sistemi bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap hayalet (fantom) uzuvdur; uzuv kesilse bile beyindeki vücut temsili varlığını sürdürür ve bu temsil etkinleştiğinde kişi olmayan uzvu, bazen de ondaki ağrıyı hisseder.\n\n### Neden böyle?\nPrimer somatosensoriyel korteks (S1; postsantral girusta dokunma, basınç ve ağrı bilgisini işleyen alan), vücudun topografik bir haritasını, yani homunkulusu (vücut bölgelerinin korteks yüzeyine sırayla dizildiği temsil) barındırır. Bu haritada el bölgesi ile yüz bölgesi komşudur. Amputasyon sonrasında el alanına gelen periferik girdi kesilir, ancak kortikal temsil bir anda silinmez. Bu temsil, kalan sinir uçlarından (örneğin güdük nöromalarından), komşu bölgelerden ya da merkezî kendiliğinden etkinlikten gelen sinyallerle uyarıldığında beyin bu etkinliği \"el\" olarak yorumlar.\n\nİşin bir de yeniden düzenlenme (reorganizasyon; girdisini kaybeden kortikal alanın komşu temsillerce kısmen devralınması) boyutu vardır. Yüze dokunmak, bazı hastalarda hayalet elde düzenli biçimde haritalanmış duyumlar uyandırabilir. Hayalet ağrı (fantom ağrı; kayıp uzuvda hissedilen yanıcı, kramp tarzı ya da batıcı ağrı) ise amputelerin önemli bir bölümünde görülür. Ağrının, haritanın ne kadar \"kaydığına\" mı yoksa eski temsilin ne kadar korunduğuna mı bağlı olduğu hâlâ tartışmalıdır.\n\nKlinik açıdan hayalet uzuv bir DSM-5-TR tanısı değildir; nörolojik ve somatosensoriyel bir olgudur. Ancak ayırıcı tanıda bedensel belirti bozukluğu (DSM-5-TR'de sıkıntı veren bedensel belirtiler ile bunlara ilişkin aşırı düşünce, duygu ve davranışlarla tanımlanan bozukluk) ile karıştırılmaması gerekir.\n\n### Çeldiriciler neden yanlış?\n- **Sinestezi:** Bir duyunun uyarılmasının başka bir duyuda da algı oluşturmasıdır (örneğin seslerin renkli görülmesi); kayıp uzuvla ilgisi yoktur.\n- **İhmal sendromu:** Genellikle sağ parietal hasar sonrası uzayın karşı yarısını fark etmemektir; burada var olan bir şey yok sayılır, olmayan bir şey hissedilmez.\n- **Yüz körlüğü (prosopagnozi):** Fusiform yüz alanı ile ilişkili, tanıdık yüzleri tanıyamamadır; bir görsel tanıma bozukluğudur.\n- **Afazi:** Dil üretimi ya da anlamasındaki edinilmiş bozukluktur (Broca, Wernicke vb.); somatik duyu ile ilgisi yoktur.\n\n### Araştırmalardan\nRamachandran ve arkadaşları, kolu kesilmiş hastalarda yüzün belirli noktalarına dokunulduğunda hayalet elin belirli parmaklarında duyum oluştuğunu göstermiş ve bunu kortikal yeniden düzenlenmenin algısal karşılığı olarak yorumlamıştır [1]. Flor ve arkadaşları, nöromanyetik görüntülemeyle S1'deki yeniden düzenlenme miktarının hayalet ağrının şiddetiyle güçlü biçimde ilişkili olduğunu bulmuştur [2]. Makin ve arkadaşları ise fMRI ile daha şiddetli hayalet ağrı yaşayanlarda eski el alanının yapısının ve işlevinin daha iyi korunduğunu göstererek \"kaybolan değil, kalan harita\" yorumunu güçlendirmiştir [3].\n\n### Akılda kalsın\nKol gitti, beyindeki kol haritası kaldı: Haritadaki şehir hâlâ işaretlidir, yalnızca ona giden yol yıkılmıştır ve beyin haritaya bakmayı sürdürür.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Ramachandran ve ark.",
+      "yil": 1992,
+      "baslik": "Perceptual Correlates of Massive Cortical Reorganization",
+      "dergi": "Science",
+      "doi": "10.1126/science.1439826",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Flor ve ark.",
+      "yil": 1995,
+      "baslik": "Phantom-limb pain as a perceptual correlate of cortical reorganization following arm amputation",
+      "dergi": "Nature",
+      "doi": "10.1038/375482a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Makin ve ark.",
+      "yil": 2013,
+      "baslik": "Phantom pain is associated with preserved structure and function in the former hand area",
+      "dergi": "Nature Communications",
+      "doi": "10.1038/ncomms2571",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1159,
+     2401
+    ]
+   }
   },
   {
    "no": 7,
@@ -776,7 +934,44 @@
    },
    "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), dil bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Kesik kesik konuşma**dır; çünkü Wernicke afazisi akıcı bir afazidir, duraksamalı ve telgraf üslubundaki konuşma ise Broca tipi (akıcı olmayan) afazinin işaretidir.\n\n### Neden böyle?\nWernicke alanı, klasik tanımıyla sol üst temporal girusun arka kısmında, işitsel korteksin hemen komşuluğunda yer alır. Bu bölge, duyulan ses dizilerini sözcüklerin fonolojik (ses yapısına ait) temsilleriyle eşleştirmede kritik rol oynar. Hasar gördüğünde konuşmanın motor ve dilbilgisel iskeleti büyük ölçüde korunur. Prozodi (vurgu ve tonlama) normaldir, cümleler uzun ve zahmetsizdir. Ancak içerik boşalır: kişi yanlış sözcük seçer (semantik parafazi), seslerin yerini karıştırır (fonemik parafazi) ve hiçbir dilde karşılığı olmayan uydurma sözcükler (neolojizm) üretir. Ağır olgularda konuşma, anlaşılmaz bir *jargon* akışına dönüşür.\n\nAnlama bozukluğu tablonun merkezindedir. Sözel komutları izleme ve tekrarlama zayıflar. Kişi kendi konuşmasını da yeterince izleyemediği için hatalarının çoğu zaman farkında değildir. Bu durum anozognoziyi (hastalığın farkında olmama) andırır ve hastanın sıkıntılı görünmemesine yol açabilir.\n\nKarşıt tabloda, yani Broca afazisinde konuşma çaba gerektirir, kısa ve kesiktir. İşlev sözcükleri ile çekim ekleri düşer (agramatizm) ve anlama görece korunur. Akıcılık ekseni, iki sendromu ayırt etmenin en hızlı klinik ölçütüdür.\n\n### Çeldiriciler neden yanlış?\n- **Konuşulanı anlamada güçlük:** Sendromun tanımlayıcı özelliğidir; sözcük düzeyinde anlama belirgin biçimde bozulur.\n- **Akıcı ama anlamsız konuşma:** Wernicke afazisinin ders kitabı tanımıdır.\n- **Yanlış sözcük kullanımı:** Semantik ve fonemik parafaziler tablonun tipik bulgusudur.\n- **Hatalarının farkında olmamak:** Bozulmuş işitsel geri bildirim ve izleme nedeniyle sık görülür.\n\n### Araştırmalardan\nDronkers ve arkadaşları, inme geçirmiş 64 hastada vokselden-vokselden lezyon–semptom haritalaması yaptı. Cümle anlama bozukluğunun en güçlü ilişkisini klasik Wernicke alanıyla değil, sol orta temporal girusla buldular [1]. Hickok ve Poeppel'in ikili akış modeli bu tabloyu çerçeveler: ventral akış sesi anlama bağlar, dorsal akış ise sesi artikülasyona eşler. Posterior üst temporal bölge, iki akışın kesiştiği bir düğüm noktasıdır [2]. Binder de güncel kanıtları derleyerek dar anlamdaki Wernicke alanının daha çok fonolojik geri getirmeyle ilgili olduğunu ileri sürdü. Bu bölgenin hasarının parafazileri açıkladığını, ağır anlama kaybının ise daha geniş temporal hasar gerektirdiğini savundu [3].\n\n### Akılda kalsın\nWernicke afazisi, motoru sağlam ama haritası kaybolmuş bir araba gibidir: hızla ilerler, fakat hiçbir yere varmaz. Broca afazisinde ise harita yerindedir, motor teklemektedir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Dronkers ve ark.",
+      "yil": 2004,
+      "baslik": "Lesion analysis of the brain areas involved in language comprehension",
+      "dergi": "Cognition",
+      "doi": "10.1016/j.cognition.2003.11.002",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Hickok ve Poeppel",
+      "yil": 2007,
+      "baslik": "The cortical organization of speech processing",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn2113",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Binder",
+      "yil": 2015,
+      "baslik": "The Wernicke area",
+      "dergi": "Neurology",
+      "doi": "10.1212/wnl.0000000000002219",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1236,
+     2280
+    ]
+   }
   },
   {
    "no": 8,
@@ -994,7 +1189,35 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), gelişim ve plastisite bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap **Gebelikte dengeli beslenme**dir; bu etken gelişen beyne zarar vermez, aksine nöronların çoğalması, göçü ve miyelinleşmesi için gereken yapı taşlarını sağlar.\n\n### Neden böyle?\nGelişen beyin, nöron üretiminin, göçünün, sinaps oluşumunun (sinaptogenez) ve miyelinleşmenin hızla ilerlediği **kritik dönemlerde** (dış etkenlere duyarlılığın en yüksek olduğu zaman pencereleri) dış etkenlere son derece açıktır. Alkol bu süreçlerde iki yoldan zarar verir. Birincisi NMDA glutamat reseptörlerini baskılar. İkincisi GABA-A reseptörlerini güçlendirir. Sonuçta nöronlar hayatta kalma sinyali alamaz ve **apoptoza** (programlı hücre ölümü) yönelir. Klinik tablo, fetal alkol spektrum bozukluklarıdır. DSM-5-TR, *prenatal alkol maruziyetiyle ilişkili nörodavranışsal bozukluğu* \"ileri araştırma gerektiren durumlar\" arasında sayar ve onu \"başka türlü adlandırılmış nörogelişimsel bozukluk\" için örnek olarak verir.\n\nSigaradaki nikotin, fetal beyindeki nikotinik asetilkolin reseptörlerine bağlanır. Bu reseptörler normalde hücre çoğalması ve farklılaşmasını yönlendirir; nikotin bu zamanlamayı bozar. Karbonmonoksit ise fetal oksijenlenmeyi azaltır. Kurşun kalsiyumu taklit eder. Bu yolla NMDA reseptör işlevini ve sinaptik budamayı aksatır ve bilinen güvenli bir eşiği yoktur. Ağır yetersiz beslenme ise nöron sayısını, dendrit dallanmasını ve miyelin üretimini kısıtlar. Demir, iyot ve folat eksikliği bu tabloyu özellikle ağırlaştırır. Dengeli beslenme bu eksiklikleri önler; örneğin yeterli folik asit nöral tüp defekti riskini düşürür.\n\n### Çeldiriciler neden yanlış?\n- **Gebelikte alkol kullanımı:** Sinaptogenez döneminde yaygın nöronal apoptoza yol açar ve FASD'nin nedenidir.\n- **Ağır yetersiz beslenme:** Beyin büyümesini, miyelinleşmeyi ve bilişsel gelişimi kalıcı olarak etkileyebilir.\n- **Gebelikte sigara içme:** Düşük doğum ağırlığıyla ilişkilidir ve kolinerjik gelişim sinyallerini bozar; dikkat ve davranış sorunlarıyla da ilişkilendirilmiştir.\n- **Kurşuna maruz kalma:** Düşük düzeylerde bile IQ kaybıyla bağlantılı bir nörotoksindir.\n\n### Araştırmalardan\nIkonomidou ve arkadaşları, sinaptogenez dönemindeki yavru sıçanlara etanol verdi. Yalnızca birkaç saatlik yüksek kan alkol düzeyinin ön beyinde milyonlarca nöronun apoptozla ölmesine yettiğini gösterdiler. Bu etki NMDA blokajı ve GABA-A aktivasyonu aracılığıyla ortaya çıkıyordu [1]. Canfield ve arkadaşları ise çocukları 5 yaşına kadar izledi. Kan kurşun düzeyi 10 µg/dL'nin altında kaldığında bile, ömür boyu ortalama düzeydeki artışın IQ'da belirgin düşüşle ilişkili olduğunu buldular. Hatta ilk mikrogramların etkisi orantısal olarak en büyüktü [2].\n\n### Akılda kalsın\nGelişen beyin genç bir fidana benzer: alkol, sigara ve kurşun köklerine dökülen zehir, açlık kuraklıktır; dengeli beslenme ise o fidanın suyudur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Ikonomidou ve ark.",
+      "yil": 2000,
+      "baslik": "Ethanol-Induced Apoptotic Neurodegeneration and Fetal Alcohol Syndrome",
+      "dergi": "Science",
+      "doi": "10.1126/science.287.5455.1056",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Canfield ve ark.",
+      "yil": 2003,
+      "baslik": "Intellectual Impairment in Children with Blood Lead Concentrations below 10 μg per Deciliter",
+      "dergi": "New England Journal of Medicine",
+      "doi": "10.1056/nejmoa022848",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1199,
+     2436
+    ]
+   }
   },
   {
    "no": 10,
@@ -1212,7 +1435,35 @@
    },
    "kaynak": "Blumenfeld, Neuroanatomy through Clinical Cases, 2. bs. (2010), Böl. 2 ve 4",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Koronal (frontal) düzlemdir. Kesitte iki yarıküre yan yana, tepe (vertex) yukarıda, temporal loblar aşağıda yer alır; bu, üst-alt ve sağ-sol eksenlerin birlikte göründüğü tek düzlemdir.\n\n### Neden böyle?\nMR görüntüleri üç ortogonal (birbirine dik) düzlemde incelenir. Koronal düzlem, beyni yüze paralel biçimde, ön-arka eksene dik olarak dilimler. Bu nedenle görüntüde üst-alt (dorsal-ventral) ve sağ-sol eksenler bulunur. Aksiyal düzlem ise sağ-sol ve ön-arka eksenleri içerir, sagital düzlem de ön-arka ve üst-alt eksenleri.\n\nÖn komissür (anterior commissure; iki temporal lobu ve olfaktör yapıları birbirine bağlayan beyaz cevher demeti) düzeyindeki koronal kesitte orta hatta bu demetin iki yarıküre arasında uzandığı görülür. Bu kesitte lateral ventriküllerin ön boynuzları, kaudat çekirdek, putamen ve globus pallidus (birlikte bazal gangliyonların ana bileşenleri) ile altta temporal loblar seçilir. Ön komissür, nörogörüntülemede ayrıca bir referans noktasıdır. AC-PC çizgisi (ön ve arka komissürü birleştiren hat), Talairach koordinat sisteminin ve aksiyal kesitlerin standart hizalamasının temelidir.\n\nKoronal kesit, iki yarıkürenin simetrik olarak aynı anda görülmesini sağladığı için klinikte özellikle değerlidir. Hipokampal atrofi ve mezial temporal skleroz (temporal lob epilepsisinde hipokampusta nöron kaybı ve gliozis) bu düzlemde en iyi değerlendirilir.\n\n### Çeldiriciler neden yanlış?\n- **Aksiyal (yatay):** Bu düzlemde de iki yarıküre yan yanadır, ancak görüntünün dikey ekseni ön-arka yönüdür. Frontal lob yukarıda, oksipital lob aşağıda kalır ve tepe görülmez.\n- **Sagital (yan):** Beyin yandan kesildiği için yalnızca tek bir yarıküre (orta hatta korpus kallozum ve beyin sapıyla birlikte) görünür; iki yarıküre yan yana yer almaz.\n- **Parasagital (orta hattan uzak):** Sagital düzleme paralel, ancak orta hattan uzak bir kesittir. İnsula ve lateral yapılar öne çıkar, yine tek yarıküre izlenir.\n- **Oblik (eğik):** Standart eksenlerin hiçbirine paralel değildir ve anatomik simetri bozulur. Sorudaki düzenli sağ-sol simetrisiyle uyuşmaz.\n\n### Araştırmalardan\nMazziotta ve arkadaşları, Uluslararası Beyin Haritalama Konsorsiyumu (ICBM) kapsamında yüzlerce sağlıklı bireyin MR görüntülerini ortak bir uzaya hizalayarak olasılıksal bir beyin atlası oluşturdu. Bu çalışma, AC-PC temelli standart koordinatların grup analizlerinde nasıl kullanılacağını sistemleştirdi [1]. Fischl ve arkadaşları ise kaudat, putamen, hipokampus gibi yapıları MR görüntülerinde otomatik olarak etiketleyen bir yöntem geliştirdi. Bu yöntemin doğruluğu elle yapılan segmentasyona yakındı ve bugün FreeSurfer'ın temelini oluşturuyor [2].\n\n### Akılda kalsın\nKoronal, taç (corona) gibi kulaktan kulağa uzanan bir düzlemdir: tepe yukarıda, temporal loblar \"kulak hizasında\" aşağıdadır. Aksiyal ise yukarıdan bakılan bir şapkaya benzer.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Mazziotta ve ark.",
+      "yil": 2001,
+      "baslik": "A probabilistic atlas and reference system for the human brain: International Consortium for Brain Mapping (ICBM)",
+      "dergi": "Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences",
+      "doi": "10.1098/rstb.2001.0915",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Fischl ve ark.",
+      "yil": 2002,
+      "baslik": "Whole Brain Segmentation",
+      "dergi": "Neuron",
+      "doi": "10.1016/s0896-6273(02)00569-x",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1317,
+     2316
+    ]
+   }
   },
   {
    "no": 12,
@@ -1430,7 +1681,44 @@
    },
    "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 18; Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 38",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık kaudat çekirdeğin başıdır, çünkü lateral ventrikül ön boynuzunun dış-yan duvarını bu yapı oluşturur; Huntington hastalığında kaudat başı küçüldükçe bu duvar çekilir ve ön boynuz dışa doğru köşeli bir \"kutu\" biçimi alır.\n\n### Neden böyle?\nKaudat çekirdek, C harfi biçiminde lateral ventrikülü izler. En kalın bölümü olan baş, ön boynuzun lateral duvarına ventrikül içine doğru kabarık bir çıkıntı yapar. Bu nedenle sağlıklı beyinde ön boynuzun dış kenarı içbükeydir. Kaudat başı eridiğinde bu çıkıntı düzleşir ya da dışbükeyleşir. Radyolojide bu değişim, iki kaudat arası mesafenin ön boynuz genişliğine oranıyla (bikaudat ya da FH/CC indeksi) sayısallaştırılır.\n\nHuntington hastalığı, HTT genindeki CAG tekrar uzamasıyla ortaya çıkan otozomal dominant bir hastalıktır. En erken ve en ağır kayıp striatumun orta boy dikenli nöronlarında (GABAerjik projeksiyon nöronları) görülür. Kayıp kaudatta putamenden belirgindir ve dorsomedialden ventrolaterale doğru ilerler. Önce enkefalin içeren, dış pallidusa uzanan dolaylı yol nöronları etkilenir. Bu yolun zayıflaması talamokortikal çıkışın baskılanmasını azaltır ve koreyi açıklayan başlıca mekanizma olarak kabul edilir.\n\nKlinik tarafta DSM-5-TR, motor, bilişsel ve davranışsal bulguların kanıtlanmış Huntington hastalığına bağlandığı durumda \"Huntington hastalığına bağlı majör ya da hafif nörobilişsel bozukluk\" tanısını tanımlar. Yürütücü işlev kaybı sıklıkla koreden önce belirir. Bu sıralama, kaudatın prefrontal korteksle kurduğu döngülerle uyumludur.\n\n### Çeldiriciler neden yanlış?\n- **Talamusun ön çekirdekleri:** Üçüncü ventrikül ve lateral ventrikül gövdesi düzeyinde yer alır. Ön boynuzun lateral duvarına katkısı yoktur.\n- **Globus pallidusun iç segmenti:** Ventrikül duvarından uzakta, iç kapsülün medialinde bulunur. Huntington hastalığında birincil hasar bu yapıda değil, striatumdadır.\n- **Subtalamik çekirdek:** Diensefalon-orta beyin sınırında küçük bir yapıdır. Hasarı hemiballismusa yol açar ve ventrikül biçimini etkilemez.\n- **Korpus kallozumun genu bölümü:** Ön boynuzun tavanını ve ön duvarını oluşturur, dış-yan duvarını oluşturmaz. Kutu biçimi ise lateral duvarın kaybını yansıtır.\n\n### Araştırmalardan\nVonsattel ve arkadaşları, otopsi serisinde striatal nöron kaybını derecelendirerek 0–4 arası bir evreleme geliştirdi. Hasarın kaudat başının dorsomedialinden başlayıp yayıldığını gösterdiler [1]. Reiner ve arkadaşları, enkefalinerjik ve dış pallidusa uzanan nöronların, madde P içeren nöronlardan daha erken kaybolduğunu ortaya koydu [2]. Aylward ve arkadaşları, MR ile striatal hacim kaybının klinik başlangıçtan yıllar önce saptanabildiğini bildirdi [3].\n\n### Akılda kalsın\nKaudat başı ön boynuzun dış duvarındaki bir yastık gibidir; yastık söndüğünde oda köşeli bir kutuya döner. Kutu biçimli ön boynuz, kaudat başı atrofisini ve dolayısıyla Huntington hastalığını düşündürür.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Vonsattel ve ark.",
+      "yil": 1985,
+      "baslik": "Neuropathological Classification of Huntingtonʼs Disease",
+      "dergi": "Journal of Neuropathology and Experimental Neurology",
+      "doi": "10.1097/00005072-198511000-00003",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Reiner ve ark.",
+      "yil": 1988,
+      "baslik": "Differential loss of striatal projection neurons in Huntington disease.",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.85.15.5733",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Aylward ve ark.",
+      "yil": 2004,
+      "baslik": "Onset and rate of striatal atrophy in preclinical Huntington disease",
+      "dergi": "Neurology",
+      "doi": "10.1212/01.wnl.0000132965.14653.d1",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1391,
+     2367
+    ]
+   }
   },
   {
    "no": 14,
@@ -1648,7 +1936,35 @@
    },
    "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), nörotransmitter reseptörleri bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık, reseptörün hem bağlanma yerini hem iyon gözeneğini taşıdığını ve kürarın bağlanma yerinde yarıştığını belirten seçenektir. Milisaniyelik ve G proteininden bağımsız yanıt doğrudan kapılanmayı (*gating*), derişimle aşılabilen blok ise yarışmalı antagonizmayı gösterir.\n\n### Neden böyle?\nKas tipi nikotinik reseptör, beş alt birimden oluşan bir pentamerdir (yetişkinde iki α1, bir β1, bir δ ve bir ε). Cys-loop ailesinden bir **ligand kapılı iyon kanalıdır** (iyonotropik reseptör: verici bağlanınca kanalı kendisi açan reseptör). Asetilkolin, α–ε ve α–δ arayüzlerindeki iki bağlanma cebine oturur. Bu bağlanmanın yol açtığı yapısal değişiklik, gözeneği döşeyen M2 sarmallarını döndürerek kapıyı açar. Kanal katyonlara seçicidir ve Na⁺ ile K⁺'yı neredeyse eşit geçirir. Tersine dönme potansiyeli yaklaşık 0 mV olduğundan dinlenim potansiyelinde Na⁺ girişi baskın çıkar ve son plak potansiyeli (kas zarındaki yerel depolarizasyon) oluşur. Ara basamak bulunmadığı için gecikme milisaniyenin altındadır.\n\nG proteini ve ikinci haberci yolaklarının bloke edilmesinin yanıtı bozmaması, sinyalin zar içinde tek bir molekülde tamamlandığını gösterir. **Tübokürarin**, asetilkolinle aynı cebe bağlanan ama kanalı açmayan bir **yarışmalı antagonisttir**. Agonist derişimi artınca bağlanma yerleri için rekabeti asetilkolin kazanır ve yanıt geri gelir. Farmakolojide bu durum, doz–yanıt eğrisinin maksimum düşmeden sağa kayması olarak görülür.\n\n### Çeldiriciler neden yanlış?\n- **G proteinine eşleşen yavaş yapı:** Bu tanım muskarinik reseptörlere (metabotropik) uyar. Onların yanıtı yüzlerce milisaniye ile saniyeler arasında gelişir ve G proteini blokuyla ortadan kalkar.\n- **Siklik AMP artışı:** İkinci haberci yolları kapatıldığı hâlde yanıt sürmektedir. Ayrıca cAMP kaskadı milisaniyelik bir akımı açıklayamayacak kadar yavaştır.\n- **Kürarın gözeneği geri dönüşsüz tıkaması:** Agonist derişimi artırılarak aşılabilen bir blok geri dönüşlü ve yarışmalıdır. Geri dönüşsüz bağlanma, örneğin α-bungarotoksin için daha uygun bir tanımdır.\n- **Reseptörün kendi esteraz etkinliği:** Asetilkolini yıkan, ayrı bir enzim olan asetilkolinesterazdır. Bu enzim sinaptik yarıktaki bazal laminaya bağlıdır.\n\n### Araştırmalardan\nNeher ve Sakmann, patch-clamp (yama kenetleme) tekniğiyle denerve kurbağa kasında tek bir asetilkolin kanalının kare dalga biçimli, pikoamper düzeyindeki akımlarını ilk kez kaydetti [1]. Bu çalışma, kanal açılmasının ikinci haberci gerektirmeyen doğrudan bir olay olduğunu kanıtladı ve 1991 Nobel Ödülü'ne zemin hazırladı. Unwin, *Torpedo* reseptörünü kriyo-elektron mikroskopisiyle 4 Å çözünürlükte inceledi [2]. Bağlanma cebinin hücre dışı bölgede, iyon gözeneğinin ise M2 sarmallarının oluşturduğu zar içi bölgede aynı molekülde yer aldığını gösterdi.\n\n### Akılda kalsın\nNikotinik reseptör, anahtarı takınca hemen açılan bir kapıdır. Kürar ise anahtar deliğine sıkışmış sahte bir anahtar gibidir: gerçek anahtarlar çoğaldıkça deliği geri kazanırlar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Neher ve Sakmann",
+      "yil": 1976,
+      "baslik": "Single-channel currents recorded from membrane of denervated frog muscle fibres",
+      "dergi": "Nature",
+      "doi": "10.1038/260799a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Unwin",
+      "yil": 2004,
+      "baslik": "REFINED STRUCTURE OF THE NICOTINIC ACETYLCHOLINE RECEPTOR AT 4A RESOLUTION.",
+      "dergi": "Worldwide Protein Data Bank",
+      "doi": "10.2210/pdb2bg9/pdb",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1658,
+     2385
+    ]
+   }
   },
   {
    "no": 16,
@@ -1757,7 +2073,44 @@
    },
    "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 18 ve 21; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 9",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"Koku dışı duyuların kortekse kapılanması; kortikal döngülerin merkezi\"dir. Talamus, koku dışındaki tüm duyusal girdilerin kortekse ulaşmadan önce geçtiği ve hangi bilginin geçeceğini düzenleyen diensefalik merkezdir.\n\n### Neden böyle?\nTalamus, üçüncü ventrikülün iki yanında yer alan çift taraflı bir çekirdekler topluluğudur. Görme bilgisi lateral genikulat çekirdekten (LGN), işitme medial genikulat çekirdekten, somatik duyu ise ventral posterior çekirdekten geçer. Koku ise birincil yolunda talamusu atlar; olfaktör bulbustan doğrudan piriform kortekse ulaşır. Mediodorsal çekirdek üzerinden ikincil bir talamik koku yolu da bulunur, ancak klasik kural değişmez.\n\nBu yapıyı basit bir aktarma istasyonu olarak görmek yanıltıcıdır. Talamusa gelen sinapsların yalnızca küçük bir kısmı periferden taşınan \"sürücü\" (driver) girdilerdir. Büyük çoğunluk, korteksin 6. katmanından gelen geri bildirim ile beyin sapı kaynaklı \"düzenleyici\" (modulator) girdilerden oluşur. Talamik retiküler çekirdek (talamusu kabuk gibi saran GABAerjik nöron tabakası) röle nöronlarını seçici olarak baskılar. Böylece hangi sinyalin kortekse ulaşacağı belirlenir; bu sürece kapılama (gating) denir.\n\nTalamik nöronların iki ateşleme modu vardır: uyanıklıkta baskın olan tonik mod ve uykuda belirginleşen patlama (burst) modu. Bu modlar arasındaki geçiş, talamusu uyku iğcikleri, dikkat ve bilinç düzeyiyle doğrudan ilişkilendirir. Ayrıca yüksek dereceli çekirdekler (ör. pulvinar, mediodorsal) kortikal alanlar arasında trans-talamik iletişim sağlar. Kortiko-talamo-kortikal döngülerin merkezi olması bundan kaynaklanır.\n\n### Çeldiriciler neden yanlış?\n- **Retinadan V1'e görsel röle:** Bu işlev LGN'ye aittir. LGN talamusun yalnızca bir çekirdeğidir; soru ise bütün yapının işlevini sorar.\n- **Bazal ganglion çıkışı:** Talamusu tonik olarak baskılayan yapı globus pallidus internadır (GPi). Talamus bu baskının kaynağı değil, hedefidir.\n- **Hareket zamanlaması ve hata temelli motor öğrenme:** Bunlar beyinciğin (serebellum) işlevleridir. Talamusun ventrolateral çekirdeği bu bilgiyi yalnızca motor kortekse taşır.\n- **Homeostaz ve hipofiz denetimi:** Bu işlevler talamusun hemen altındaki hipotalamusa aittir.\n\n### Araştırmalardan\nCrick, talamik retiküler çekirdeğin dikkati belirli girdilere yönelten bir \"ışıldak\" gibi çalıştığını öne sürdü [1]. Sherman ve Guillery, talamik girdileri sürücü ve düzenleyici olarak sınıflandırdı. Bu sınıflandırma, talamusun bilgiyi yalnızca aktarmadığını, aktarımı biçimlendirdiğini kuramsal olarak temellendirdi [2]. McAlonan, Cavanaugh ve Wurtz, maymunlarda dikkatin LGN ve retiküler çekirdek aktivitesini daha korteks düzeyine varmadan değiştirdiğini gösterdi. Bu bulgu, kapılamanın talamus düzeyinde gerçekleştiğini doğruladı [3].\n\n### Akılda kalsın\nTalamus bir santral memuruna benzer: koku hariç bütün hatlar ondan geçer, ama hangi aramanın bağlanacağına korteksten gelen talimatla kendisi karar verir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Crick",
+      "yil": 1984,
+      "baslik": "Function of the thalamic reticular complex: the searchlight hypothesis.",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.81.14.4586",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Sherman ve Guillery",
+      "yil": 1998,
+      "baslik": "On the actions that one nerve cell can have on another: Distinguishing “drivers” from “modulators”",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.95.12.7121",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "McAlonan, Cavanaugh ve Wurtz",
+      "yil": 2008,
+      "baslik": "Guarding the gateway to cortex with attention in visual thalamus",
+      "dergi": "Nature",
+      "doi": "10.1038/nature07382",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1374,
+     2370
+    ]
+   }
   },
   {
    "no": 17,
@@ -1975,7 +2328,44 @@
    },
    "kaynak": "Blumenfeld, Neuroanatomy through Clinical Cases, 2. bs. (2010), Böl. 6; Kandel ve ark., 6. bs. (2021), Böl. 15",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Kortikospinal ve talamokortikal projeksiyon liflerinin geçidi**: iç kapsül bir çekirdek ya da korteks alanı değildir; korteksi beyin sapı, omurilik ve talamusla bağlayan liflerin sıkıştığı beyaz madde koridorudur.\n\n### Neden böyle?\nİç kapsül, medialde kaudat çekirdek ile talamus, lateralde lentiform çekirdek (putamen ve globus pallidus) arasında yer alan V biçimli bir beyaz madde yaprağıdır. Aksiyal kesitte üç bölümü vardır: ön bacak (anterior limb), diz (genu) ve arka bacak (posterior limb). Buradaki lifler **projeksiyon lifleridir** (korteksi subkortikal yapılara bağlayan, yukarı ya da aşağı yönlü aksonlar). Ön bacakta frontopontin ve talamokortikal (ön talamik radyasyon) lifler, dizde kortikobulber (kranial sinir motor çekirdeklerine giden) lifler, arka bacakta ise kortikospinal yol ile ventral posterior talamustan duyu korteksine çıkan talamokortikal lifler bulunur. Arka bacağın en arka (retrolentiküler ve sublentiküler) kısımları görsel ve işitsel radyasyonları taşır.\n\nKlinik önemi bu yoğunluktan gelir. Korteksin geniş bir alanına yelpaze gibi yayılan lifler (korona radiata) iç kapsülde birkaç milimetrelik bir alana toplanır. Bu nedenle lentikülostriat arterlerin (orta serebral arterin derin, uç dalları) tıkanmasıyla oluşan küçük bir laküner enfarkt (derin, 15 mm'den küçük infarkt), karşı tarafta yüz, kol ve bacağı eşit ölçüde tutan ağır bir hemipareziye yol açabilir. Kortikal inmelerin aksine afazi ya da ihmal gibi kortikal bulgular genellikle eşlik etmez.\n\n### Çeldiriciler neden yanlış?\n- **Koku dışı duyuların kortekse kapılanması; kortikal döngülerin merkezi:** Bu, talamusu tanımlar. Talamokortikal lifler iç kapsülden geçer, ancak röle görevi talamusa aittir.\n- **Motor kortikal girdiyle hareket dizisi ve alışkanlık seçimi (motor döngü):** Bu, putamenin (bazal ganglionlar) işlevidir. Putamen iç kapsülün komşusudur ama gri maddedir.\n- **İstemli hareket komutlarının kaynağı (kortikospinal yol), karşı taraf:** Komutların kaynağı birincil motor korteks ve premotor alanlardır. İç kapsül yalnızca bu aksonların geçtiği yoldur.\n- **Korteks-beyincik köprüsü; 5-8. sinir çekirdekleri; REM uykusu üretimi:** Bu, ponsu tanımlar.\n\n### Araştırmalardan\nFisher ve Curry, otopsi ile doğrulanmış olgularda \"saf motor hemipleji\" tablosunu tanımladı ve bu tablonun çoğunlukla iç kapsül ya da pons düzeyindeki küçük laküner infarktlardan kaynaklandığını gösterdi [1]. Fries ve arkadaşları kapsüler inme sonrası motor iyileşmeyi inceledi. Lezyon arka bacağı tümüyle kapladığında iyileşmenin zayıf kaldığını, inen yolların bir bölümü korunduğunda ise iyileşmenin belirgin olduğunu buldular [2]. Stinear ve arkadaşları transkraniyal manyetik uyarım ve difüzyon tensör görüntülemeyi birlikte kullandı. Kronik inmede arka bacaktaki kortikospinal yol bütünlüğünün işlevsel iyileşme potansiyelini güçlü biçimde öngördüğünü raporladılar [3].\n\n### Akılda kalsın\nİç kapsül, bütün otoyolların tek bir boğazdan geçtiği bir köprüye benzer. Köprüdeki küçük bir çukur bile karşı yarı bedenin trafiğini durdurabilir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Fisher ve Curry",
+      "yil": 1965,
+      "baslik": "Pure Motor Hemiplegia of Vascular Origin",
+      "dergi": "Archives of Neurology",
+      "doi": "10.1001/archneur.1965.00470010034005",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Fries ve ark.",
+      "yil": 1993,
+      "baslik": "Motor recovery following capsular stroke",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/116.2.369",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Stinear ve ark.",
+      "yil": 2006,
+      "baslik": "Functional potential in chronic stroke patients depends on corticospinal tract integrity",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/awl333",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1419,
+     2449
+    ]
+   }
   },
   {
    "no": 19,
@@ -2084,7 +2474,35 @@
    },
    "kaynak": "Mori ve Tournier, Introduction to Diffusion Tensor Imaging, 2. bs. (2014), Böl. 4 ve 10",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **liflerin ağırlıklı ön-arka yönelimi**dir; DTI renk geleneğinde yeşil, ana difüzyon yönünün ön-arka (y) ekseni boyunca olduğunu gösterir.\n\n### Neden böyle?\nDifüzyon tensör görüntüleme (DTI), su moleküllerinin dokudaki rastgele hareketini her voksel için bir tensörle (üç boyutlu difüzyonu tanımlayan 3×3 matematiksel nesne) modeller [1]. Beyaz cevherde aksonal zarlar ve miyelin, suyun liflere dik hareketini kısıtlar. Bu nedenle difüzyon en kolay lif boyunca gerçekleşir. Tensörün en büyük özdeğerine karşılık gelen özvektör (birincil difüzyon yönü, ε1), lifin yerel yönelimine dair en iyi tahmindir.\n\nRenkli FA haritalarında ε1'in x, y ve z bileşenlerinin mutlak değerleri sırasıyla kırmızı, yeşil ve maviye atanır. Böylece kırmızı sağ-sol, yeşil ön-arka, mavi alt-üst yönelimi gösterir. Rengin parlaklığı ise genellikle fraksiyonel anizotropi (FA; difüzyonun ne kadar yöne bağımlı olduğunu gösteren 0–1 arası indeks) ile ağırlıklandırılır . Kısacası renk tonu yönü, parlaklık ise anizotropinin derecesini kodlar.\n\nBroca ve Wernicke alanlarını bağlayan arkuat fasikül, perisilviyen bölgede büyük ölçüde frontal-parietal-temporal hat boyunca, yani ön-arka doğrultuda ilerler. Bu yüzden traktografide ağırlıklı olarak yeşil görünür. Temporal loba kıvrılan kısmı ise mavi-yeşil karışık tonlar alabilir. Önemli bir nokta da şudur: renk, demetin kimliğini değil yalnızca yönünü bildirir. Örneğin inferior fronto-oksipital fasikül de yeşildir.\n\n### Çeldiriciler neden yanlış?\n- **Liflerin ağırlıklı sağ-sol yönelimi:** Kırmızıyla kodlanır; korpus kallozum tipik örnektir.\n- **Liflerin ağırlıklı alt-üst yönelimi:** Maviyle kodlanır; kortikospinal yol bu renkte görünür.\n- **Demette miyelin yoğunluğunun yüksek olması:** DTI miyelini doğrudan ölçmez. Renk tonu miyelin miktarına değil, yöne karşılık gelir.\n- **Fraksiyonel anizotropinin düşük olması:** Düşük FA rengi değiştirmez, yalnızca karartır. Gri cevher ve beyin-omurilik sıvısı bu nedenle koyu görünür.\n\n### Araştırmalardan\nBasser, Mattiello ve LeBihan, difüzyon tensörünün MR verisinden kestirilebileceğini göstererek DTI'ın kuramsal temelini attı [1]. Pajevic ve Pierpaoli, ana özvektörü RGB renklerine eşleyen ve FA ile ağırlıklandırılan şemaları sistematik biçimde tanımladı. Bu çalışma bugünkü renk standardının dayanağı oldu . Catani, Jones ve ffytche, traktografiyle arkuat fasikülün doğrudan uzun segmentinin yanı sıra Geschwind alanı üzerinden geçen dolaylı ön ve arka segmentlerini tanımladı. Böylece klasik Broca-Wernicke modelini genişletti [3].\n\n### Akılda kalsın\nK-Y-M = x-y-z: Kırmızı kulaktan kulağa, Yeşil yüzden enseye, Mavi tepeden çeneye. Renk pusula gibi yönü gösterir, yolun adını söylemez.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Basser ve ark.",
+      "yil": 1994,
+      "baslik": "MR diffusion tensor spectroscopy and imaging",
+      "dergi": "Biophysical Journal",
+      "doi": "10.1016/s0006-3495(94)80775-1",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Catani ve ark.",
+      "yil": 2004,
+      "baslik": "Perisylvian language networks of the human brain",
+      "dergi": "Annals of Neurology",
+      "doi": "10.1002/ana.20319",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1346,
+     2334
+    ]
+   }
   },
   {
    "no": 20,
@@ -2193,7 +2611,44 @@
    },
    "kaynak": "Striedter, Principles of Brain Evolution, 1. bs. (2005), Böl. 4; Jerison, Evolution of the Brain and Intelligence, 1. bs. (1973)",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık D'dir: Beyin kütleleri eşitken vücudu dört kat küçük olan Y türünün allometrik olarak beklenen beyin kütlesi daha düşüktür; bu yüzden gerçek beyni beklenenin üstünde kalır ve EQ'su daha yüksektir.\n\n### Neden böyle?\nMemelilerde beyin kütlesi vücut kütlesiyle doğrusal değil, allometrik (orantısız, üslü) bir ilişki içinde büyür: E = k·P^α. Jerison bu üssü yaklaşık 2/3 olarak kullanmıştır; sonraki çalışmalar 0,75'e yakın değerler de bildirmiştir. Üs 1'den küçük olduğu için vücut büyüdükçe beyin de büyür, ancak daha yavaş. Bu nedenle küçük hayvanların ham beyin/vücut oranı doğal olarak yüksek çıkar.\n\nEnsefalizasyon katsayısı (EQ), bir türün gerçek beyin kütlesinin, aynı vücut kütlesindeki \"ortalama\" bir memeli için regresyon doğrusundan beklenen beyin kütlesine oranıdır. EQ = 1, türün eğrinin tam üzerinde olduğunu; 1'in üstü ise beklenenden büyük bir beyni gösterir. Jerison'ın denklemiyle (E = 0,12·P^(2/3), gram cinsinden) insanın EQ'su yaklaşık 7 çıkar.\n\nSoruya uygulandığında, X'in vücudu 4 kat büyükse beklenen beyni 4^(2/3) ≈ 2,5 kat (α = 0,75 alınırsa ≈ 2,8 kat) daha büyüktür. Pay (400 g) sabit, payda X için büyük olduğundan Y'nin EQ'su X'inkinin yaklaşık 2,5 katıdır.\n\n### Çeldiriciler neden yanlış?\n- **\"İki türün EQ değeri eşittir\"**: EQ mutlak beyin kütlesine değil, vücuda göre beklenen değerden sapmaya bakar; paydalar farklı olduğundan oranlar da farklıdır.\n- **\"X türünün EQ değeri daha yüksektir\"**: Büyük vücut, beklenen beyni büyütür; aynı gerçek beyinle EQ düşer, yükselmez.\n- **\"EQ nöron sayısından hesaplandığı için bulunamaz\"**: EQ yalnızca beyin ve vücut kütlesinden hesaplanır; nöron sayısı ayrı bir ölçüttür.\n- **\"Y türünün EQ değeri daha düşüktür\"**: Y'nin ham beyin/vücut oranı da aslında daha büyüktür; üstelik EQ bu ham orana indirgenemez.\n\n### Araştırmalardan\nJerison, omurgalı beyin-vücut verilerini log-log düzlemde inceleyip EQ kavramını sistematik hâle getirmiş ve \"fazla nöron\" fikriyle ilişkilendirmiştir [1]. Deaner ve arkadaşları, primatlarda bilişsel performansı en iyi EQ'nun değil, mutlak beyin büyüklüğünün yordadığını göstermiştir [2]. Herculano-Houzel ise izotropik fraksiyonlayıcı yöntemiyle insan beyninin yaklaşık 86 milyar nöron içerdiğini ve doğrusal ölçeklenmiş bir primat beyni olduğunu bildirerek nöron sayısını alternatif bir ölçüt olarak öne çıkarmıştır [3].\n\n### Akılda kalsın\nEQ bir maaş-bordrosu karşılaştırması gibidir: Aynı maaş, küçük bir şehirde \"beklenenin üstünde\", büyük bir metropolde \"ortalamanın altında\" sayılır; beyin de vücudun büyüklüğüne göre değerlendirilir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Jerison",
+      "yil": 1973,
+      "baslik": "Brain Evolution and Biological Intelligence",
+      "dergi": "PsycEXTRA Dataset",
+      "doi": "10.1037/e665992011-178",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Deaner ve ark.",
+      "yil": 2007,
+      "baslik": "Overall Brain Size, and Not Encephalization Quotient, Best Predicts Cognitive Ability across Non-Human Primates",
+      "dergi": "Brain, Behavior and Evolution",
+      "doi": "10.1159/000102973",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Herculano-Houzel",
+      "yil": 2009,
+      "baslik": "The human brain in numbers: a linearly scaled-up primate brain",
+      "dergi": "Frontiers in Human Neuroscience",
+      "doi": "10.3389/neuro.09.031.2009",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1580,
+     2491
+    ]
+   }
   }
  ]
 }

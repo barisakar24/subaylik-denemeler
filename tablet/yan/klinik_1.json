@@ -377,7 +377,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), İkiuçlu ve İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık 1 haftadır: DSM-5-TR, manik epizod için belirtilerin en az bir hafta sürmesini ister; hastaneye yatış gerekiyorsa süre koşulu ortadan kalkar.\n\n### Neden böyle?\nDSM-5-TR'de manik epizodun A ölçütü iki bileşenlidir. Birincisi, anormal ve süreğen biçimde yükselmiş, taşkın (expansive; çevreye yayılan, sınır tanımayan coşku) ya da irritabl duygudurumdur. İkincisi, buna eşlik eden anormal ve süreğen etkinlik ya da enerji artışıdır. Bu tablonun en az bir hafta boyunca, günün büyük bölümünde ve neredeyse her gün bulunması gerekir. DSM-5 ile eklenen enerji/etkinlik koşulu, yalnız duygudurum dalgalanmasına dayanan yanlış pozitif tanıları azaltmak amacını taşır. B ölçütü, en az üç belirti (duygudurum yalnız irritabl ise dört) arar: büyüklenmecilik, uyku gereksiniminde azalma, konuşma baskısı, düşünce uçuşması, çeldirilebilirlik, amaca yönelik etkinlikte artış ve riskli davranışlar. C ölçütü belirgin işlevsel bozulma, hastaneye yatış gereksinimi ya da psikotik özellik bulunmasını, D ölçütü ise tablonun bir maddeye ya da başka bir tıbbi duruma bağlanamamasını şart koşar.\n\nSüre istisnasının mantığı açıktır. Ağır mani çoğu kez birkaç gün içinde yatışı zorunlu kılar ve tedavi epizodu kısaltır. Bu durumda yedi gün beklemek klinik olarak anlamsız olurdu. Bu nedenle yatış varsa \"herhangi bir süre\" yeterli kabul edilir.\n\nHipomanik epizod da aynı belirti listesini kullanır, ancak en az dört gün sürmesi yeterlidir. Belirgin işlevsel bozulma, yatış ya da psikoz bulunmamalıdır. Psikotik özellik varsa epizod tanımı gereği manidir.\n\n### Çeldiriciler neden yanlış?\n- **2 gün:** Resmî bir epizod eşiği değildir. 2–3 günlük hipomanik dönemler ancak \"diğer belirlenmiş ikiuçlu bozukluk\" (kısa süreli hipomani) kapsamında değerlendirilir.\n- **4 gün:** Hipomanik epizodun süre eşiğidir.\n- **2 hafta:** Majör depresif epizodun süre eşiğidir.\n- **1 ay:** Kısa psikotik bozukluğun üst sınırı, şizofreniform bozukluğun alt sınırıdır.\n\n### Araştırmalardan\nAngst ve arkadaşları, Zürih kohortunda bir–üç gün süren hipomanik dönemleri olan kişilerin aile öyküsü, işlevsellik ve gidiş açısından DSM ölçütlerini karşılayan ikiuçlu II hastalarına benzediğini göstermiştir. Bu bulgu, süre eşiklerinin bir ölçüde uzlaşıya dayalı olduğunu düşündürür [1]. Merikangas ve arkadaşları ise ABD'deki NCS-R örnekleminde yaşam boyu yaygınlığı ikiuçlu I için yaklaşık %1,0, ikiuçlu II için %1,1, eşik altı ikiuçlu tablolar için %2,4 olarak bildirmiştir. Eşik altı olguların da klinik açıdan anlamlı yük taşıdığını ortaya koymuşlardır [2].\n\n### Akılda kalsın\nMani bir haftalık bir bilettir, ambulans gelirse bilet beklenmez. Hipomani ise dört günlük kısa bir yolculuktur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Angst ve ark.",
+      "yil": 2003,
+      "baslik": "Toward a re-definition of subthreshold bipolarity: epidemiology and proposed criteria for bipolar-II, minor bipolar disorders and hypomania",
+      "dergi": "Journal of Affective Disorders",
+      "doi": "10.1016/s0165-0327(02)00322-1",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Merikangas ve ark.",
+      "yil": 2007,
+      "baslik": "Lifetime and 12-Month Prevalence of Bipolar Spectrum Disorder in the National Comorbidity Survey Replication",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.64.5.543",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1324,
+     2446
+    ]
+   }
   },
   {
    "no": 4,
@@ -1031,7 +1059,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Şizofreni Spektrumu ve Diğer Psikotik Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık C'dir: bir aydan uzun süren belirgin işitsel varsanılar ile dağınık konuşma, şizofreninin A ölçütünü karşılar ve DSM-5-TR'de sanrısal bozukluk tanısını doğrudan dışlar.\n\n### Neden böyle?\nDSM-5-TR'ye göre sanrısal bozukluk (delusional disorder) dört temel ölçüte dayanır. Birincisi, en az bir ay süren bir ya da daha fazla sanrı (yanlış olduğuna dair kanıta karşın sarsılmayan inanç) bulunur. İkincisi, şizofreninin A ölçütü hiçbir zaman karşılanmamıştır. Varsanı (algılanan bir uyaran olmadan oluşan algı) varsa belirgin değildir ve sanrı temasıyla ilişkilidir; örneğin parazit sanrısı taşıyan birinin derisinde böcek kıpırtısı hissetmesi gibi. Üçüncüsü, sanrının doğrudan etkileri dışında işlevsellik belirgin biçimde bozulmamıştır ve davranış açıkça tuhaf değildir. Dördüncüsü, duygudurum dönemleri varsa sanrılı döneme göre kısa sürmüştür ve tablo bir madde, tıbbi durum ya da başka bir ruhsal bozuklukla daha iyi açıklanamaz.\n\nA ölçütü sanrı, varsanı, dağınık konuşma, ileri derecede dağınık ya da katatonik davranış ve negatif belirtilerden en az ikisinin bir ay boyunca bulunmasını gerektirir. C şıkkındaki tablo bu eşiği açıkça aşar. Bu nedenle tanı sanrısal bozukluk olamaz; süre ve işlevselliğe bağlı olarak şizofreniform bozukluk ya da şizofreni düşünülür.\n\nTarihsel açıdan önemli bir ayrıntı daha vardır: DSM-IV, sanrısal bozukluk için sanrının 'tuhaf olmayan' (non-bizarre) nitelikte olmasını şart koşuyordu. DSM-5 bu koşulu kaldırdı. Artık tuhaf içerikli sanrılar da bu tanıya alınabiliyor ve 'tuhaf içerikli' (with bizarre content) belirleyicisiyle işaretleniyor.\n\n### Çeldiriciler neden yanlış?\n- **Sanrıların en az bir aydır sürmesi:** Tanının temel süre ölçütüdür; tanıyla bağdaşır.\n- **Sanrı temasıyla ilişkili, belirgin olmayan dokunsal varsanılar:** DSM-5-TR bu tür silik ve temaya bağlı varsanılara açıkça izin verir.\n- **İşlevselliğin sanrı dışındaki alanlarda görece korunması:** Sanrısal bozukluğun ayırt edici özelliklerinden biridir.\n- **Sanrının içeriğinin tuhaf (bizar) nitelikte olması:** DSM-5'ten bu yana dışlayıcı değildir, yalnızca belirleyici olarak kaydedilir.\n\n### Araştırmalardan\nMojtabai ve Nicholson, klinisyenlerden sanrıların tuhaf olup olmadığını değerlendirmelerini istedi. Değerlendiriciler arası uyumun tuhaflık yargısında belirgin biçimde düşük olduğunu buldular [1]. Cermolacce, Sass ve Parnas ise 'tuhaf sanrı' kavramını eleştirel bir gözle inceledi. Kavramın kuramsal açıdan belirsiz kaldığını ve güvenilirliğinin zayıf olduğunu gösterdiler [2]. Bu bulgular, DSM-5'in tuhaflığı dışlama ölçütü olmaktan çıkarıp belirleyiciye dönüştürmesinin gerekçeleri arasında yer aldı.\n\n### Akılda kalsın\nSanrısal bozukluk tek odalı bir evdir: Sanrı odası istediği kadar tuhaf döşenebilir ve içinden silik, ona ait sesler gelebilir. Ancak varsanılar ve dağınık konuşma evin geri kalanına yayıldığında artık A ölçütünün sınırları içindeyizdir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Mojtabai ve Nicholson",
+      "yil": 1995,
+      "baslik": "Interrater reliability of ratings of delusions and bizarre delusions",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/ajp.152.12.1804",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Cermolacce ve ark.",
+      "yil": 2010,
+      "baslik": "What is Bizarre in Bizarre Delusions? A Critical Review",
+      "dergi": "Schizophrenia Bulletin",
+      "doi": "10.1093/schbul/sbq001",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1614,
+     2322
+    ]
+   }
   },
   {
    "no": 10,

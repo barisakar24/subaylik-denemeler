@@ -122,7 +122,44 @@
    },
    "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), aksiyon potansiyeli bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Sinyal iletimini hızlandırmak**: Miyelin aksonu yalıtır ve aksiyon potansiyelinin Ranvier boğumları arasında sıçrayarak ilerlemesini sağlar.\n\n### Neden böyle?\nMiyelin, merkezi sinir sisteminde oligodendrositlerin, periferik sinir sisteminde Schwann hücrelerinin akson çevresine defalarca sarılan zar katmanlarından oluşur. Bu katmanlar iki elektriksel özelliği değiştirir: zar direncini (iyonların zardan sızmasına karşı direnç) artırır, zar kapasitansını (zarın yük depolama kapasitesi) düşürür. Böylece akım akson boyunca dışarı kaçmadan daha uzağa yayılır ve zarı eşiğe getirmek için daha az yük gerekir.\n\nMiyelin kesintisizdir ama aralıklı olarak açık kalan küçük bölgeler vardır: Ranvier boğumları (miyelinsiz, voltaj kapılı Na+ kanallarınca zengin kısa akson segmentleri). Aksiyon potansiyeli yalnızca bu boğumlarda yeniden üretilir; aradaki miyelinli bölümü elektrotonik (pasif) iletimle hızla geçer. Bu sürece sıçramalı (saltatoryal) iletim denir. Sonuçta miyelinsiz ince C liflerinde yaklaşık 0,5–2 m/s olan hız, kalın miyelinli liflerde 100 m/s'yi aşabilir. Üstelik iyon akışı boğumlarla sınırlı kaldığı için Na+/K+ pompasının harcadığı enerji de azalır.\n\nKlinik önemi büyüktür: Multipl skleroz gibi demiyelinizan hastalıklarda iletim yavaşlar ya da tamamen bloke olur. Görsel uyarılmış potansiyellerdeki gecikme bunun ölçülebilir bir göstergesidir.\n\n### Çeldiriciler neden yanlış?\n- **Nörotransmitter üretmek:** Nörotransmitterler nöronun hücre gövdesinde ve akson uçlarında sentezlenir. Miyelin bu sürece katılmaz.\n- **Gelen sinyalleri toplamak:** Bu bütünleştirme işlevi dendritlere ve hücre gövdesine aittir; eşik kararı akson başlangıç segmentinde verilir.\n- **Hücre artıklarını temizlemek:** Bu, başta mikroglia olmak üzere fagositik hücrelerin görevidir.\n- **Yeni nöronlar oluşturmak:** Nörogenez, dentat girusun subgranüler bölgesi ve subventriküler bölge gibi nişlerdeki sinir kök hücrelerinden kaynaklanır.\n\n### Araştırmalardan\nHursh, kedi sinirlerinde iletim hızının miyelinli lif çapıyla doğrusal arttığını gösterdi (yaklaşık 6 m/s/µm) [1]. Huxley ve Stämpfli, tek miyelinli liflerde akımın yalnızca boğumlarda üretildiğini kaydederek sıçramalı iletimin doğrudan kanıtını sundu [2]. Nave'nin derlemesi ise tablonun daha zengin olduğunu vurgular: Miyelinleyen glia, hızın ötesinde aksonları metabolik olarak da destekler ve akson bütünlüğünü korur [3]. Yani besleyici rol tümüyle yanlış değildir, ancak temel işlev hızdır.\n\n### Akılda kalsın\nMiyelin, kablonun plastik kaplaması gibi akımı içeride tutar. Ranvier boğumları ise basamak taşlarıdır; sinyal taştan taşa sıçrayarak dereyi hızla geçer.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hursh",
+      "yil": 1939,
+      "baslik": "CONDUCTION VELOCITY AND DIAMETER OF NERVE FIBERS",
+      "dergi": "American Journal of Physiology-Legacy Content",
+      "doi": "10.1152/ajplegacy.1939.127.1.131",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Huxley ve Stämpfli",
+      "yil": 1949,
+      "baslik": "Evidence for saltatory conduction in peripheral myelinated nerve fibres",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1949.sp004335",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Nave",
+      "yil": 2010,
+      "baslik": "Myelination and support of axonal integrity by glia",
+      "dergi": "Nature",
+      "doi": "10.1038/nature09614",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1197,
+     2452
+    ]
+   }
   },
   {
    "no": 2,
@@ -231,7 +268,35 @@
    },
    "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), sinaptik toplama bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Ya hep ya hiç kuralına uyar** ifadesidir; bu kural aksiyon potansiyeline özgüdür, EPSP ise büyüklüğü değişebilen dereceli (graded) bir potansiyeldir.\n\n### Neden böyle?\nUyarıcı postsinaptik potansiyel (EPSP), presinaptik uçtan salınan nörotransmiterin postsinaptik zardaki iyonotropik reseptörlere (doğrudan iyon kanalı olan reseptörler) bağlanmasıyla oluşur. Merkezi sinir sisteminde bu işi çoğunlukla glutamat, AMPA ve NMDA reseptörleri üzerinden yapar. Açılan katyon kanalları Na⁺ girişine izin verir. Bu kanalların geri dönüş potansiyeli (net akımın sıfırlandığı voltaj) yaklaşık 0 mV olduğundan, dinlenim potansiyelindeki zar pozitif yöne kayar, yani depolarize olur.\n\nEPSP'nin genliği salınan transmiter miktarına, açılan kanal sayısına ve sinapsın dendrit üzerindeki konumuna bağlıdır. Sinyal elektrotonik (pasif) biçimde yayılır ve uzaklıkla birlikte zayıflar. Bu yüzden tek bir EPSP genellikle birkaç milivoltla sınırlı kalır. Nöronun ateşleyip ateşlemeyeceğine, voltaj kapılı Na⁺ kanallarının yoğun bulunduğu akson başlangıç segmentinde (axon initial segment) karar verilir.\n\nBurada iki toplama türü devreye girer. Uzaysal toplamada (spatial summation) farklı sinapslardan gelen EPSP'ler eş zamanlı olarak birleşir. Zamansal toplamada (temporal summation) ise aynı sinapstan art arda gelen EPSP'ler, zar zaman sabiti içinde üst üste biner. Toplam depolarizasyon eşiği aşarsa, artık dereceli olmayan ve ya hep ya hiç ilkesine uyan aksiyon potansiyeli tetiklenir.\n\n### Çeldiriciler neden yanlış?\n- **Depolarizasyon yaratır:** EPSP'nin tanımı budur; katyon girişi zarı daha az negatif hâle getirir.\n- **Zarı eşiğe yaklaştırır:** Depolarizasyon, membran potansiyelini ateşleme eşiğine doğru iter; adındaki \"uyarıcı\" sözcüğü bu yüzden kullanılır.\n- **Başka EPSP'lerle toplanabilir:** Dereceli olmanın doğal sonucudur; uzaysal ve zamansal toplama nöral bütünleştirmenin temelidir.\n- **Glutamatla oluşabilir:** Glutamat, beyindeki başlıca uyarıcı nörotransmiterdir ve AMPA/NMDA reseptörleri aracılığıyla EPSP üretir.\n\n### Araştırmalardan\nBrock, Coombs ve Eccles, kedi spinal motor nöronlarından hücre içi elektrotla ilk kayıtları alarak EPSP'yi doğrudan gösterdi. Bu potansiyelin uyaran gücüyle kademeli olarak büyüdüğünü ve eşiği aştığında aksiyon potansiyeline dönüştüğünü ortaya koydular [1]. Del Castillo ve Katz, kurbağa nöromüsküler kavşağında son plak potansiyelinin kuantal birimlerden oluştuğunu buldu. Potansiyelin büyüklüğü, salınan veziküllerin sayısına göre basamak basamak değişiyordu. Bu bulgu, sinaptik potansiyellerin neden dereceli olduğunu açıklayan kuantal salınım modelinin temelini attı [2].\n\n### Akılda kalsın\nEPSP bir ses kısma düğmesine benzer: yavaş yavaş açılır ve diğer seslerle karışır. Aksiyon potansiyeli ise bir ışık anahtarıdır: ya yanar ya söner.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Brock, Coombs ve Eccles",
+      "yil": 1952,
+      "baslik": "The recording of potentials from motoneurones with an intracellular electrode",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1952.sp004759",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Del Castillo ve Katz",
+      "yil": 1954,
+      "baslik": "Quantal components of the end‐plate potential",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1954.sp005129",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1270,
+     2337
+    ]
+   }
   },
   {
    "no": 3,
@@ -778,7 +843,44 @@
    },
    "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), uyku ve biyolojik ritimler bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Melatonin'dir; epifiz bezi onu yalnızca karanlıkta yüksek düzeyde salgılar ve beden bu sinyali 'biyolojik gece başladı' bilgisi olarak okur.\n\n### Neden böyle?\nYolculuk retinada başlar. Çubuk ve konilerden farklı olarak melanopsin (kısa dalga boylu, yaklaşık 480 nm mavi ışığa duyarlı fotopigment) içeren ipRGC'ler (içsel olarak ışığa duyarlı retina gangliyon hücreleri), çevredeki ışık düzeyini retinohipotalamik yol üzerinden suprakiazmatik çekirdeğe (SCN; beynin ana saati) iletir. SCN, paraventriküler çekirdek, omuriliğin intermediolateral kolonu ve süperior servikal gangliyon üzerinden dolambaçlı bir sempatik zincirle epifizi denetler. Karanlıkta bu zincirin sonunda salınan noradrenalin, epifiz hücrelerindeki β1 reseptörlerini uyarır. Böylece AANAT (arilalkilamin N-asetiltransferaz; sentezde hız kısıtlayıcı enzim) etkinleşir ve serotonin melatonine dönüştürülür. Işık bu süreci dakikalar içinde baskılar.\n\nMelatonin, MT1 ve MT2 reseptörleri aracılığıyla etki gösterir. MT1, SCN'nin uyanıklığı destekleyen ateşlemesini azaltırken MT2 ritmin faz kaymasına (saatin ileri ya da geri alınması) katkıda bulunur. Melatoninin loş ışıkta yükselmeye başladığı an, yani DLMO (loş ışıkta melatonin başlangıcı), klinik ve araştırma ortamında sirkadiyen fazın altın standart göstergesi kabul edilir.\n\nTuzak da tam burada yatar: Melatonin güçlü bir hipnotik değildir. Uyku başlangıç süresine etkisi mütevazıdır. Asıl işlevi kronobiyotiktir (zamanlayıcıdır) ve bu nedenle jet lag ile gecikmiş uyku-uyanıklık fazı bozukluğunda doğru saatte verildiğinde daha anlamlı sonuç alınır.\n\n### Çeldiriciler neden yanlış?\n- **Tiroksin:** Tiroit bezinden salgılanır ve bazal metabolizma hızını düzenler. Salgısını karanlık değil, TSH ekseni belirler.\n- **Kortizol:** Adrenal korteks kaynaklıdır ve sabaha karşı yükselerek uyanmadan sonra doruğa ulaşır (kortizol uyanma yanıtı). Melatonine ters fazda seyreden bir uyanıklık hormonudur.\n- **Adrenalin:** Adrenal medulladan salınır ve savaş-kaç uyarılmasını başlatır, dolayısıyla uykuyu zorlaştırır.\n- **İnsülin:** Pankreasın beta hücrelerinden salgılanır ve kan glukozunu düzenler. Işık-karanlık döngüsüyle doğrudan bir bağı yoktur.\n\n### Araştırmalardan\nLewy ve arkadaşları, parlak ışığın insanlarda gece melatonin salgısını baskıladığını gösterdi. Önceki çalışmalarda kullanılan sıradan oda ışığı bu etkiyi göstermekte yetersiz kalmıştı [1]. Berson ve arkadaşları, SCN'ye uzanan retina gangliyon hücrelerinin ışığı kendi başlarına algılayabildiğini kanıtlayarak sirkadiyen fotoalımın 'üçüncü fotoreseptörünü' tanımladı [2]. Chang ve arkadaşları ise yatmadan önce ışık yayan e-okuyucu kullanan katılımcılarda melatonin yükselişinin gecikip baskılandığını, uykuya dalışın uzadığını ve sabah uyanıklığın azaldığını bildirdi [3].\n\n### Akılda kalsın\nMelatonin bir uyku düğmesi değil, beynin duvar saatidir: 'Uyu!' diye emretmez, 'Gece oldu' diye haber verir. Ekran ışığı ise bu saatin camına tutulmuş bir el feneri gibidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Lewy ve ark.",
+      "yil": 1980,
+      "baslik": "Light Suppresses Melatonin Secretion in Humans",
+      "dergi": "Science",
+      "doi": "10.1126/science.7434030",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Berson ve ark.",
+      "yil": 2002,
+      "baslik": "Phototransduction by Retinal Ganglion Cells That Set the Circadian Clock",
+      "dergi": "Science",
+      "doi": "10.1126/science.1067262",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Chang ve ark.",
+      "yil": 2014,
+      "baslik": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.1418490112",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1160,
+     2485
+    ]
+   }
   },
   {
    "no": 7,
@@ -1608,7 +1710,35 @@
    },
    "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), işitme bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Yarasa'dır; çünkü yarasalar gırtlaklarında ürettikleri yüksek frekanslı sesleri yayar ve geri dönen yankıların zamanlamasını, frekansını ve şiddetini çözümleyerek avlarını ve engelleri karanlıkta konumlandırır.\n\n### Neden böyle?\nEkolokasyon (hayvanın kendi çıkardığı sesin yankısından çevresinin haritasını çıkarması), aktif bir algı biçimidir. Böceklerle beslenen yarasaların çoğu yaklaşık 20–200 kHz aralığında, yani ultrasonik (insan işitme sınırının üstündeki) çağrılar üretir. Kısa dalga boyu, küçük bir sivrisineğin bile yankı vermesini sağlar. Yarasa ses yayımı ile yankının dönüşü arasındaki gecikmeden mesafeyi, iki kulak arasındaki zaman ve şiddet farklarından yönü, Doppler kaymasından (hareketli bir kaynağın frekansının algılanan değişimi) ise hedefin hızını kestirir.\n\nBu hesaplamalar için işitme sistemi baştan sona özelleşmiştir. Alt kollikulus (orta beyinde işitsel bilgiyi bütünleştiren çekirdek) belirgin biçimde büyüktür. Bıyıklı yarasada (Pteronotus parnellii) işitsel korteksteki FM-FM nöronları belirli çağrı-yankı gecikmelerine seçici yanıt verir ve hedef mesafesinin topografik bir haritasını oluşturur. Nal burunlu yarasalarda koklea, kendi sabit frekanslı çağrısının yankısına aşırı duyarlı bir akustik fovea (frekans uzayında yüksek çözünürlüklü bölge) içerir. Hayvan, uçuşun yarattığı Doppler kaymasını çağrı frekansını düşürerek telafi eder ve yankıyı bu bölgede tutar.\n\nSorunun kara memelisi vurgusu, ekolokasyonu yunus gibi deniz memelilerinden ayırmaya yöneliktir. Bazı sivri fareler ve tenrekler de basit bir ekolokasyon kullanır; ancak gelişmiş, uçuşta av yakalamaya yetecek düzeyde biyosonar karadaki memelilerde yarasalara özgüdür.\n\n### Çeldiriciler neden yanlış?\n- **Köstebek:** Karanlık ortamda yaşar; ancak yön bulmada dokunma, titreşim ve kokuya dayanır. Yıldız burunlu köstebeğin Eimer organları, somatosensoriyel korteksinde geniş bir temsil alanına sahiptir.\n- **Kirpi:** Gececidir; besin bulmada büyük ölçüde koku ve işitmeyi kullanır, ancak yankıya dayalı bir sistemi yoktur.\n- **Tavşan:** Geniş görüş alanı ve hareketli kulaklarla yırtıcıları pasif olarak algılar; ses yayıp yankı dinlemez.\n- **Sincap:** Gündüz etkin, görsel ağırlıklı bir türdür; ağaçta gezinmede görme ve vestibüler sisteme güvenir.\n\n### Araştırmalardan\nGriffin ve Galambos, yarasaların ağızları ya da kulakları kapatıldığında engellere çarptığını, açık olduklarında ise ultrasonik çağrılar eşliğinde engellerden kaçındığını göstererek ekolokasyonun duyusal temelini ortaya koymuştur [1]. Suga ve O'Neill, bıyıklı yarasanın işitsel korteksinde yankı gecikmesine göre düzenlenmiş nöronlardan oluşan bir mesafe ekseni bulmuş ve hesaplamalı bir haritanın ilk örneklerinden birini tanımlamıştır [2].\n\n### Akılda kalsın\nYarasa karanlığa el feneri değil, ses feneri tutar: çığlık atar, yankıyı dinler ve gecikmeyi mesafeye çevirir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Griffin ve Galambos",
+      "yil": 1941,
+      "baslik": "The sensory basis of obstacle avoidance by flying bats",
+      "dergi": "Journal of Experimental Zoology",
+      "doi": "10.1002/jez.1400860310",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Suga ve O'Neill",
+      "yil": 1979,
+      "baslik": "Neural Axis Representing Target Range in the Auditory Cortex of the Mustache Bat",
+      "dergi": "Science",
+      "doi": "10.1126/science.482944",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1175,
+     2461
+    ]
+   }
   },
   {
    "no": 13,
