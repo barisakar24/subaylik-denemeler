@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 18,
+ "tarih": "2026-12-30",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    13
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    2
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    3,
+    14
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    4,
+    15
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    5,
+    16
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    6,
+    17
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    7,
+    8
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    9,
+    18
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    19
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    10,
+    20
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    11,
+    12
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Miyelinin işlevi",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nB-503"
+  },
+  {
+   "no": 2,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "EPSP'nin özellikleri",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nC-513"
+  },
+  {
+   "no": 3,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Agonist kavramı",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nD-509"
+  },
+  {
+   "no": 4,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Duyusal homunkulus",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nE-510"
+  },
+  {
+   "no": 5,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Uzun süreli bellek türleri",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nF-505"
+  },
+  {
+   "no": 6,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Melatonin ve uyku",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nG-514"
+  },
+  {
+   "no": 7,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Nöroplastisite kavramı",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nH-501"
+  },
+  {
+   "no": 8,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Dil öğreniminde duyarlı dönem",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nH-516"
+  },
+  {
+   "no": 9,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Hipotalamus: sinir-hormon köprüsü",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nI-502"
+  },
+  {
+   "no": 10,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Lezyon yöntemi",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nK-511"
+  },
+  {
+   "no": 11,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Neokorteks — en yeni yapı",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nL-501"
+  },
+  {
+   "no": 12,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Yarasa ve ekolokasyon",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nL-517"
+  },
+  {
+   "no": 13,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Akuadukt darlığı ve hidrosefali",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nA-002"
+  },
+  {
+   "no": 14,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Katekolamin sentezinde hız kısıtlayıcı basamak",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nD-001"
+  },
+  {
+   "no": 15,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Görsel: Putamen",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nV-035"
+  },
+  {
+   "no": 16,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Görsel: Dorsolateral prefrontal korteks",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nV-111"
+  },
+  {
+   "no": 17,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Görsel: İnsula",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nV-028"
+  },
+  {
+   "no": 18,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Kortizolün günlük ritmi",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nI-002"
+  },
+  {
+   "no": 19,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Arka serebral arter ve görme alanı",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nJ-002"
+  },
+  {
+   "no": 20,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Yöntemlerin çözünürlük ödünleşimi",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nK-005"
+  }
+ ]
+}
