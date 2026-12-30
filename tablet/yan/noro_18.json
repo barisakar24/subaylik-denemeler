@@ -1984,7 +1984,44 @@
    },
    "kaynak": "Siegel ve Albers, Basic Neurochemistry, 8. bs. (2012), katekolaminler bölümü",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık, tirozinin L-DOPA'ya çevrildiği basamağın sentez hızını kısıtlaması ve ürünle geri bildirime açık olmasıdır. Tirozin hidroksilaz doygun çalışan bir dar boğaz olduğundan tirozin eklemek akışı artırmaz; L-DOPA ise bu dar boğazı atlar.\n\n### Neden böyle?\nKatekolamin yolağı tirozin → L-DOPA → dopamin → noradrenalin → adrenalin sırasını izler. İlk basamağı tirozin hidroksilaz (TH) yürütür. Bu enzim, demir içeren ve tetrahidrobiyopterin (BH4, hidroksilasyon için elektron sağlayan kofaktör) gerektiren bir monooksijenazdır. TH'nin tirozine afinitesi yüksektir; yani Km değeri (enzimin yarı-maksimal hıza ulaştığı substrat derişimi) düşüktür. Beyindeki fizyolojik tirozin düzeyleri bu değerin üzerinde seyreder. Enzim zaten doygunluğa yakın çalıştığı için substrat eklemek hızı anlamlı ölçüde değiştirmez.\n\nİkinci düzenleyici katman son ürün geri bildirimidir. Sitoplazmadaki dopamin ve noradrenalin, TH'nin aktif bölgesindeki demire bağlanır ve BH4 ile yarışarak enzimi baskılar. Serin-40'ın PKA (cAMP'ye bağımlı protein kinaz) tarafından fosforillenmesi bu baskıyı gevşetir. Böylece hücre, nöron ateşlemesi arttığında sentezi hızlandırabilir. Uzun vadede TH gen ifadesi de değişir.\n\nBuna karşılık aromatik L-amino asit dekarboksilaz (AADC; L-DOPA'yı dopamine çeviren enzim) çok yüksek kapasitelidir ve doygun değildir. Dışarıdan verilen L-DOPA bu yüzden saniyeler-dakikalar içinde dopamine dönüşür. Parkinson hastalığında levodopa tedavisinin mantığı da budur.\n\n### Çeldiriciler neden yanlış?\n- **Dopamin β-hidroksilaz basamağının hız belirleyici olması:** Bu enzim veziküllerde dopamini noradrenaline çevirir; dopaminin oluşumunu sınırlamaz. Hız belirleyici olsaydı dopamin azalmaz, tersine birikirdi.\n- **Dekarboksilasyonun yavaş basamak olması:** AADC hızlı ve yüksek kapasitelidir. L-DOPA eklenince dopaminin hemen yükselmesi bunun doğrudan kanıtıdır.\n- **Tirozin taşınmasının doygunluğa ulaşması:** Büyük nötr amino asit taşıyıcıları (LAT1) sınırlayıcı değildir. Asıl doygun olan TH'dir; sitoplazmik tirozin artsa bile sonuç değişmez.\n- **Yeni dopaminin COMT ile hızla yıkılması:** COMT varsa L-DOPA'dan türeyen dopamini de yıkardı. İki koşul arasındaki farkı açıklayamaz.\n\n### Araştırmalardan\nLevitt, Spector, Sjoerdsma ve Udenfriend, perfüze kobay kalbine işaretli tirozin, L-DOPA ve dopamin verdi. Noradrenalin sentezinde hızı kısıtlayan basamağın tirozin hidroksilasyonu olduğunu gösterdiler [1]. Kumer ve Vrana, TH'nin fosforilasyon, son ürün baskılaması ve gen ifadesi düzeyindeki çok katmanlı düzenlenmesini derledi [2]. Daubner, Le ve Wang ise BH4 bağımlılığını, katekolaminlerin demire bağlanarak yaptığı geri bildirimi ve Ser40 fosforilasyonunun bu baskıyı nasıl kaldırdığını ayrıntılandırdı [3].\n\n### Akılda kalsın\nTirozin hidroksilaz bir huninin dar ağzıdır. Huniye üstten ne kadar tirozin dökülürse dökülsün akış aynı kalır; L-DOPA ise doğrudan dar ağzın altına dökülen sudur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Levitt ve ark.",
+      "yil": 1965,
+      "baslik": "ELUCIDATION OF THE RATE-LIMITING STEP IN NOREPINEPHRINE BIOSYNTHESIS IN THE PERFUSED GUINEA-PIG HEART",
+      "dergi": "The Journal of Pharmacology and Experimental Therapeutics",
+      "doi": "10.1016/s0022-3565(25)27006-9",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Kumer ve Vrana",
+      "yil": 1996,
+      "baslik": "Intricate Regulation of Tyrosine Hydroxylase Activity and Gene Expression",
+      "dergi": "Journal of Neurochemistry",
+      "doi": "10.1046/j.1471-4159.1996.67020443.x",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Daubner ve ark.",
+      "yil": 2011,
+      "baslik": "Tyrosine hydroxylase and regulation of dopamine synthesis",
+      "dergi": "Archives of Biochemistry and Biophysics",
+      "doi": "10.1016/j.abb.2010.12.017",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1786,
+     2677
+    ]
+   }
   },
   {
    "no": 15,

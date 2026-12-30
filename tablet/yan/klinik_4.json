@@ -122,7 +122,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), İkiuçlu ve İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **İlacın yol açtığı bipolar ve ilişkili bozukluk**tur, çünkü önceden ruhsal öyküsü olmayan bir hastada belirgin manik sendrom, yüksek doz prednizolon başlandıktan günler sonra ve bilinç bulanıklığı olmadan ortaya çıkmıştır.\n\n### Neden böyle?\nDSM-5-TR'ye göre bu tanı şu ölçütleri gerektirir: (A) yükselmiş, taşkın ya da irritabl duygudurum ve artmış etkinlik ya da enerjinin klinik tabloya egemen olması; (B) belirtilerin madde ya da ilaç maruziyeti sırasında veya hemen sonrasında başladığına dair öykü, muayene ya da laboratuvar kanıtı ve söz konusu ilacın bu belirtileri oluşturabilecek nitelikte olması; (C) tablonun bağımsız bir bipolar bozuklukla daha iyi açıklanamaması (örneğin ilaç öncesi epizod öyküsünün olmaması, ilaç kesildikten sonra belirtilerin yaklaşık bir aydan uzun sürmemesi); (D) tablonun yalnızca deliryum sırasında ortaya çıkmaması; (E) klinik olarak anlamlı sıkıntı ya da işlev kaybı. Vakada uyku gereksiniminde azalma, konuşma baskısı, fikir uçuşması (düşüncelerin hızla birinden ötekine atlaması) ve büyüklenme bulunmaktadır; başlangıç zamanı ilaçla örtüşmektedir.\n\nKortikosteroidler hipotalamus-hipofiz-adrenal eksenini (stres hormonlarını düzenleyen beyin-böbreküstü bezi döngüsünü) baskılar. Ayrıca hipokampus, amigdala ve prefrontal kortekste yoğun bulunan glukokortikoid ve mineralokortikoid reseptörleri aracılığıyla duygudurum devrelerini etkiler. Dopaminerjik iletimin artışı da öne sürülen mekanizmalardandır. Klinik gözlemler, steroid tedavisinin erken döneminde hipomani ve mani tablolarının, uzun süreli kullanımda ise depresyonun öne çıktığını göstermektedir.\n\n### Çeldiriciler neden yanlış?\n- **Başka bir sağlık durumuna bağlı bipolar ve ilişkili bozukluk:** Astımın kendisi maniye yol açan bir fizyopatoloji taşımaz; tabloyu açıklayan etken hastalık değil, tedavide kullanılan ilaçtır.\n- **Kısa psikotik bozukluk, belirgin stresörle:** Tabloya sanrı ya da varsanı değil, duygudurum sendromu egemendir. Ayrıca bu tanı, belirtiler bir ilacın etkisiyle açıklanabiliyorsa konamaz.\n- **Deliryum, ilaca bağlı:** Deliryum, dikkat ve farkındalıkta bozulma ile gün içinde dalgalanma gerektirir. Bu hastada bilinç açık, yönelim tamdır ve dalgalanma görülmemektedir.\n- **Bipolar I bozukluğu, güncel epizod manik:** Manik epizod ölçütleri, belirtilerin bir maddenin fizyolojik etkisine bağlanabildiği durumları dışlar. Belirtiler ilaç kesildikten sonra da sürerse bu tanı yeniden değerlendirilir.\n\n### Araştırmalardan\nWarrington ve Bostwick [1], kortikosteroidlerin psikiyatrik yan etkilerine ilişkin literatürü derlemiştir. Derlemede en güçlü risk etkeninin doz olduğu, belirtilerin çoğunlukla tedavinin ilk haftalarında başladığı ve erken dönemde mani ile hipomaninin öne çıktığı vurgulanmaktadır. Fardet, Petersen ve Nazareth [2], Birleşik Krallık birinci basamak veritabanında glukokortikoid kullananları aynı altta yatan hastalığa sahip ancak bu ilacı kullanmayan hastalarla karşılaştırmıştır. Glukokortikoid kullananlarda mani, depresyon, deliryum ve intihar davranışı riskinin belirgin biçimde arttığı, bu artışın doza bağlı olduğu ve tedavinin başlarında yoğunlaştığı saptanmıştır.\n\n### Akılda kalsın\nSteroid, duygudurumun gaz pedalına basar; bilinç açıksa ve ilaç yeni başlandıysa önce 'ilaç' denir, 'deliryum' ya da 'bipolar I' sonra düşünülür.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Warrington ve Bostwick",
+      "yil": 2006,
+      "baslik": "Psychiatric Adverse Effects of Corticosteroids",
+      "dergi": "Mayo Clinic Proceedings",
+      "doi": "10.4065/81.10.1361",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Fardet ve ark.",
+      "yil": 2012,
+      "baslik": "Suicidal Behavior and Severe Neuropsychiatric Disorders Following Glucocorticoid Therapy in Primary Care",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.2011.11071009",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1968,
+     3352
+    ]
+   }
   },
   {
    "no": 2,
