@@ -122,7 +122,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt Otizm spektrum bozukluğudur (OSB): Çocukta hem sosyal iletişimin üç alanında belirgin güçlük hem de kısıtlı ve yineleyici davranışların en az iki biçimi, erken gelişim döneminde ve işitme kaybı dışlanmış olarak bir arada görülmektedir.\n\n### Neden böyle?\nDSM-5-TR'de OSB tanısı iki ana ölçüt kümesine dayanır. A ölçütünün üç alanının da karşılanması gerekir: sosyal-duygusal karşılıklılıkta güçlük (adına dönmeme), sosyal etkileşimde kullanılan sözel olmayan iletişim davranışlarında güçlük (göz temasını sürdürmeme, işaret etmeme) ve ilişki geliştirme ile sürdürmede güçlük. B ölçütü için dört maddeden en az ikisi aranır: stereotipik motor hareketler (el çırpma), aynılıkta ısrar (rutin değişince öfke nöbeti), alışılmadık yoğunlukta kısıtlı ilgi ve duyusal uyaranlara aşırı ya da az tepki. Tekerlek çevirme, nesnenin bir parçasıyla takıntılı uğraşı yansıtır; duyusal ilgi olarak da okunabilir. Ölçütleri tamamlayan diğer koşullar şunlardır: belirtiler erken gelişim döneminde başlamıştır (C), işlevselliği bozar (D) ve zihinsel yetiyitimiyle daha iyi açıklanamaz (E).\n\nVakanın kilit ayrıntısı, annenin elini nesneye götürmesidir. Bu davranışta çocuk ötekinin bedenini bir araç gibi kullanır. Buna karşılık ortak dikkat (joint attention; bakışı ve işaret parmağını bir başkasıyla aynı nesneye yöneltme) eksiktir. Özellikle ilgiyi paylaşmak için yapılan işaret etme (protodeklaratif işaret), OSB'nin en erken ve en güvenilir ayırt edicilerinden biridir.\n\nBu vakada konuşma gecikmesi tanının özü değil, OSB'ye eşlik eden bir özelliktir. DSM-5-TR bunu \"dil bozukluğuyla birlikte\" belirleyicisiyle kaydeder.\n\n### Çeldiriciler neden yanlış?\n- **Sosyal (edimsel) iletişim bozukluğu:** Kısıtlı ve yineleyici davranışların varlığı bu tanıyı açıkça dışlar. Ayrıca bu tanı, dilin yapısal gelişimi görece korunmuş çocuklarda düşünülür.\n- **Dil bozukluğu:** Bu bozuklukta çocuklar jest, bakış ve işaretle iletişimi telafi etmeye çalışır. Burada ise sözel olmayan iletişim de bozuktur ve stereotipiler vardır.\n- **Zihinsel yetiyitimi:** Bu tanıda sosyal iletişim, genel gelişim düzeyiyle uyumludur. Burada ise sosyal iletişimdeki bozulma orantısızdır; yineleyici örüntüler de bu tanıyla açıklanamaz.\n- **Tepkisel bağlanma bozukluğu:** Bu tanı için ağır bakım yoksunluğu öyküsü gerekir. Ayrıca OSB ölçütleri karşılanıyorsa bu tanı konmaz.\n\n### Araştırmalardan\nBaron-Cohen, Allen ve Gillberg, 18 aylık çocuklara CHAT tarama aracını uyguladı. Protodeklaratif işaret etme, bakış izleme ve sembolik oyundan oluşan üçlüyü göstermeyen çocukların sonradan otizm tanısı aldığını buldular [1]. Osterling ve Dawson, birinci yaş günü ev videolarını inceledi. Daha sonra otizm tanısı alan bebeklerin daha az işaret ettiğini, daha az nesne gösterdiğini, yüzlere daha az baktığını ve adlarına daha az döndüğünü saptadılar [2].\n\n### Akılda kalsın\nOSB'li çocuk annesinin elini bir kumanda gibi kullanır; dil bozukluğu olan çocuk ise konuşamasa da parmağıyla gösterip annesinin gözlerine bakar. Kural basittir: işaret yoksa ve döngü varsa, OSB düşünülür.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Baron-Cohen ve ark.",
+      "yil": 1992,
+      "baslik": "Can Autism be Detected at 18 Months?",
+      "dergi": "British Journal of Psychiatry",
+      "doi": "10.1192/bjp.161.6.839",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Osterling ve Dawson",
+      "yil": 1994,
+      "baslik": "Early recognition of children with autism: A study of first birthday home videotapes",
+      "dergi": "Journal of Autism and Developmental Disorders",
+      "doi": "10.1007/bf02172225",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1628,
+     2511
+    ]
+   }
   },
   {
    "no": 2,
@@ -231,7 +259,44 @@
    },
    "kaynak": "Stahl, Stahl's Essential Psychopharmacology, 5. bs. (2021), Antidepresanlar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Reseptör duyarlılığı ve nöroplastisitede aşağı akım uyarlanmaları**dır; çünkü saatler içinde yükselen monoamin düzeyi ile haftalar sonra gelen klinik düzelme arasındaki zaman farkı, asıl terapötik etkinin bu artışı izleyen yavaş uyarlanmalardan kaynaklandığını gösterir.\n\n### Neden böyle?\nSeçici serotonin geri alım inhibitörleri (SSRI) serotonin taşıyıcısını (SERT) ilk dozdan itibaren bloke eder. Ancak artan serotonin önce rafe çekirdeklerindeki somatodendritik 5-HT1A otoreseptörlerini (nöronun kendi ateşlemesini frenleyen reseptörler) uyarır. Bunun sonucunda ateşleme hızı başlangıçta düşer ve terminal bölgelerdeki net serotonin aktarımı beklenenden az artar. Süreğen uyarım sonucunda bu otoreseptörler duyarsızlaşır (desensitizasyon, yani yanıt verme kapasitesinin azalması). Fren kalkınca serotonerjik iletim gerçekten güçlenir. Bu süreç yaklaşık 2–3 hafta sürer.\n\nİkinci katmanda hücre içi sinyal yolakları yer alır. Kronik tedavi, cAMP–CREB yolağı (gen ifadesini düzenleyen transkripsiyon faktörü zinciri) üzerinden BDNF (beyin kaynaklı nörotrofik faktör) ifadesini artırır. BDNF; sinaps oluşumunu, dendritik dallanmayı ve hipokampusun dentat girusunda yeni nöron üretimini (nörogenez) destekler. Gen ifadesi, protein sentezi ve yeni nöronların devreye entegre olması doğası gereği haftalar alan süreçlerdir. Klinik iyileşmenin zaman çizelgesi de bununla örtüşür.\n\nBu tablo klasik monoamin hipotezini (depresyonu yalnızca monoamin eksikliğine bağlayan model) tek başına yetersiz kılar. Monoamin artışı gereklidir ama yeterli değildir; bir tetikleyici işlevi görür. Klinik açıdan da süre önemlidir: DSM-5-TR'ye göre majör depresif bozukluk, en az iki hafta boyunca dokuz belirtiden en az beşinin bulunmasını gerektirir ve bunlardan biri depresif duygudurum ya da anhedoni olmalıdır. Bu nedenle tedavi yanıtı da haftalar ölçeğinde değerlendirilir.\n\n### Çeldiriciler neden yanlış?\n- **Kan-beyin bariyerini haftalar içinde geçme:** Antidepresanlar lipofiliktir ve bariyeri saatler içinde geçer. Merkezî yan etkilerin ilk günlerde görülmesi de bunu kanıtlar.\n- **Monoamin oksidazın yavaş tükenmesi:** SSRI'lar MAO'ya etki etmez. Geri dönüşümsüz MAO inhibitörlerinde ise yavaş olan, ilaç kesildikten sonra enzimin yeniden sentezlenmesidir; etkinin başlaması bu yolla açıklanamaz.\n- **Hepatik enzim indüksiyonuyla metabolit birikimi:** Birçok antidepresan CYP enzimlerini indüklemez, aksine inhibe eder (örneğin fluoksetin CYP2D6'yı). Kararlı durum düzeyine çoğunlukla yaklaşık bir haftada ulaşılır.\n- **Trombosit serotonininin boşalması:** Bu süreç gerçekten haftalar alır, ancak periferiktir. Duygudurumla değil, kanama riskindeki artışla ilişkilidir.\n\n### Araştırmalardan\nDuman, Heninger ve Nestler, kronik antidepresan tedavisinin cAMP–CREB yolağı üzerinden BDNF'yi artırdığını öne süren moleküler-hücresel kuramı ortaya koydu [1]. Blier ve de Montigny, elektrofizyolojik kayıtlarla 5-HT1A otoreseptör duyarsızlaşmasının gecikmiş etkiyi açıkladığını gösterdi [2]. Santarelli ve arkadaşları ise farelerde hipokampal nörogenez ışınlamayla engellendiğinde fluoksetinin davranışsal etkisinin ortadan kalktığını buldu [3].\n\n### Akılda kalsın\nAntidepresan bir tohum gibidir: su (monoamin) hemen verilir, ama filiz (BDNF, yeni sinapslar, yeni nöronlar) haftalar sonra toprağı deler.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Duman, Heninger ve Nestler",
+      "yil": 1997,
+      "baslik": "A Molecular and Cellular Theory of Depression",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.1997.01830190015002",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Blier ve de Montigny",
+      "yil": 1994,
+      "baslik": "Current advances and trends in the treatment of depression",
+      "dergi": "Trends in Pharmacological Sciences",
+      "doi": "10.1016/0165-6147(94)90315-8",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Santarelli ve ark.",
+      "yil": 2003,
+      "baslik": "Requirement of Hippocampal Neurogenesis for the Behavioral Effects of Antidepressants",
+      "dergi": "Science",
+      "doi": "10.1126/science.1083328",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1520,
+     2690
+    ]
+   }
   },
   {
    "no": 3,
@@ -477,7 +542,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Maddeyle İlişkili ve Bağımlılık Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **stimülan (amfetamin tipi) entoksikasyonudur**: 'kristal' (metamfetamin) kullanımından kısa süre sonra gelişen paranoya ve ajitasyona taşikardi, hipertansiyon, midriyazis, terleme ve hipertermi eşlik etmektedir. Bu tablo, sempatik sinir sisteminin aşırı uyarılmasını yansıtan klasik sempatomimetik toksidromdur.\n\n### Neden böyle?\nAmfetaminler yalnızca geri alımı engellemekle kalmaz. Dopamin, noradrenalin ve serotonin taşıyıcılarına substrat olarak girerler ve veziküler monoamin taşıyıcısını (VMAT2) bozarlar. Böylece taşıyıcıyı tersine çalıştırarak monoaminleri sinaptik aralığa 'pompalarlar' (ters taşıma). Noradrenalin fazlalığı taşikardi, hipertansiyon, terleme ve geniş pupile (midriyazis) yol açar. Kas aktivitesi ve ajitasyonla artan ısı üretimi ise hipertermiyi besler. Mezolimbik dopamin artışı da ajitasyon, logore (hızlı ve bol konuşma), stereotipiler ve dişlerin gıcırdatılması (bruksizm) ile paranoid düşünceye zemin hazırlar.\n\nDSM-5-TR'ye göre stimülan entoksikasyonu için şu ölçütler aranır:\n- **A:** Yakın zamanda uyarıcı kullanımı.\n- **B:** Klinik açıdan anlamlı davranışsal ya da psikolojik değişiklikler (aşırı uyanıklık, kişilerarası duyarlılık, gerginlik, yargıda bozulma gibi).\n- **C:** Kullanım sırasında ya da kısa süre sonra en az **iki** fiziksel bulgu (taşikardi ya da bradikardi, pupil genişlemesi, kan basıncı değişikliği, terleme ya da titreme, bulantı, psikomotor ajitasyon, göğüs ağrısı ya da aritmi, nöbet vb.).\n- **D:** Tablonun başka bir tıbbi durum ya da ruhsal bozuklukla daha iyi açıklanamaması.\n\nBu vaka ölçütleri fazlasıyla karşılamaktadır. Sanrılar baskın ve klinik ilginin odağı hâline gelirse **stimülanın yol açtığı psikotik bozukluk** ayırıcı tanıda düşünülür. İlk atak, yakın madde öyküsü ve belirgin otonom bulgular birincil psikozdan uzaklaştırır. Göğüs ağrısı (vazospazm, iskemi) ve hipertermi ise tıbbi aciliyet göstergesidir.\n\n### Çeldiriciler neden yanlış?\n- **Alkol entoksikasyonu:** Alkol kokusu yoktur. Beklenen tablo dizartri, ataksi, nistagmus ve dalgın bilinçtir; hipertermi ve belirgin hipertansiyon beklenmez.\n- **Kannabis entoksikasyonu:** Taşikardi ve paranoya görülebilir. Ancak tipik bulgular konjonktival kızarıklık, iştah artışı ve ağız kuruluğudur; midriyazis, hipertermi ve bruksizm beklenmez.\n- **Opioid entoksikasyonu:** Tablo tam tersidir: dar pupil (miyozis), sedasyon ve solunum depresyonu.\n- **Sedatif, hipnotik ya da anksiyolitik entoksikasyonu:** Sedasyon, ataksi ve konuşmada peltekleşme görülür; otonom uyarılma ve ajitasyon beklenmez.\n\n### Araştırmalardan\nSulzer ve arkadaşları, amfetaminlerin monoamin salınımını VMAT2 ile hücre zarı taşıyıcılarının tersine çalıştırılması üzerinden nasıl sağladığını kapsamlı biçimde derlemiştir [1]. Darke ve arkadaşlarının derlemesi, metamfetaminin başlıca zararları arasında kardiyovasküler toksisite, hipertermi ve psikozu öne çıkarmıştır [2]. McKetin ve arkadaşlarının boylamsal çalışması, metamfetamin kullanılan dönemlerde psikotik belirtilerin belirgin ve doza bağlı biçimde arttığını göstermiştir [3].\n\n### Akılda kalsın\nStimülan entoksikasyonu, gaz pedalı sonuna kadar basılı bir motora benzer: devir (nabız) yüksek, motor (vücut) ısınmış, farlar (pupiller) açık, sürücü ise tedirgin ve şüphecidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Sulzer ve ark.",
+      "yil": 2005,
+      "baslik": "Mechanisms of neurotransmitter release by amphetamines: A review",
+      "dergi": "Progress in Neurobiology",
+      "doi": "10.1016/j.pneurobio.2005.04.003",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Darke ve ark.",
+      "yil": 2008,
+      "baslik": "Major physical and psychological harms of methamphetamine use",
+      "dergi": "Drug and Alcohol Review",
+      "doi": "10.1080/09595230801923702",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "McKetin ve ark.",
+      "yil": 2013,
+      "baslik": "Dose-Related Psychotic Symptoms in Chronic Methamphetamine Users",
+      "dergi": "JAMA Psychiatry",
+      "doi": "10.1001/jamapsychiatry.2013.283",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1690,
+     3049
+    ]
+   }
   },
   {
    "no": 5,
@@ -586,7 +688,35 @@
    },
    "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Nörobilişsel Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Korsakoff sendromudur: Tiaminle düzelen bir Wernicke atağının ardından kalıcılaşan ağır anterograd amnezi, retrograd bellek boşlukları ve konfabulasyon, korunmuş dikkat ve dalgalanmayan bilinçle birlikte bu tabloyu tanımlar.\n\n### Neden böyle?\nTiamin (B1 vitamini), piruvat dehidrogenaz, alfa-ketoglutarat dehidrogenaz ve transketolaz gibi enerji metabolizması enzimlerinin kofaktörüdür. Kronik alkol kullanımı tiaminin hem alımını hem emilimini hem de depolanmasını bozar. Metabolik talebi yüksek diensefalik yapılar bu durumdan en çok etkilenir: mamiller cisimler, talamusun mediodorsal ve anterior çekirdekleri ile periakuaduktal gri madde. Akut evre Wernicke ensefalopatisidir (oftalmopleji/nistagmus, ataksi, konfüzyon). Tedavi gecikir ya da yetersiz kalırsa hasar kalıcılaşır ve Papez devresi (hipokampus, forniks, mamiller cisimler ve anterior talamusu birbirine bağlayan bellek devresi) üzerindeki kesintiler Korsakoff tablosunu doğurur.\n\nVakada yeni bilginin kaydedilememesi anterograd amneziyi gösterir. Son yılların karışması ise retrograd amnezi ile açıklanır; bu amnezi çoğu zaman zamansal gradyan taşır, yani yakın geçmiş uzak geçmişe göre daha çok etkilenir. Konfabulasyon (bellek boşluklarının, aldatma niyeti olmadan gerçek dışı ama inandırıcı anlatılarla doldurulması) ise frontal-yürütücü işlev bozukluğu ve kaynak izleme hatalarıyla ilişkilendirilir. Eski bir anının parçaları yanlış zamana yerleştirilir.\n\nDSM-5-TR bu tabloyu \"alkolün yol açtığı majör nörobilişsel bozukluk, amnestik-konfabulatuvar tip\" olarak sınıflar. Ölçütler şunlardır: bir ya da daha fazla bilişsel alanda belirgin gerileme, bu gerilemenin bağımsız yaşamı bozması, belirtilerin yalnızca deliryum sırasında ortaya çıkmaması ve tablonun olağan zehirlenme ya da yoksunluk süresinin ötesinde sürmesi.\n\n### Çeldiriciler neden yanlış?\n- **Wernicke ensefalopatisi:** Akut evredir. Göz bulguları ve bilinç bulanıklığı tiaminle düzelmiştir; geriye kalan kalıcı amnezi artık Korsakoff evresidir.\n- **Geçici global amnezi:** Ani başlar, 24 saat içinde kendiliğinden düzelir ve konfabulasyon içermez.\n- **Alkol yoksunluğu deliryumu:** Dikkat bozukluğu, gün içi dalgalanma, otonomik hiperaktivite ve varsanılar beklenir; burada dikkat korunmuştur ve dalgalanma yoktur.\n- **Alzheimer hastalığına bağlı hafif nörobilişsel bozukluk:** Sinsi ve ilerleyici seyirlidir. Ağır bir amnezi tablosu \"hafif\" düzeye uymaz ve bu tabloda belirgin konfabulasyon beklenmez.\n\n### Araştırmalardan\nHarper ve arkadaşları, otopside Wernicke-Korsakoff tanısı alan 131 olguyu geriye dönük incelemiştir. Klasik üçlü olguların yalnızca yaklaşık %16'sında görülmüş, olguların büyük çoğunluğu yaşamdayken tanı almamıştır [1]. Bu bulgu, üçlünün eksik olmasının tanıyı dışlamadığını gösterir. Kopelman'ın kapsamlı derlemesi ise sendromdaki anterograd ve retrograd amnezinin özelliklerini ortaya koymuştur. Derlemeye göre spontan konfabulasyon frontal işlev bozukluğuyla daha yakından ilişkilidir [2].\n\n### Akılda kalsın\nWernicke yangının kendisidir, Korsakoff ise geride kalan kül. Hafıza defterinin sayfaları yanmıştır ve beyin boş sayfalara iyi niyetle hikâye yazar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Harper ve ark.",
+      "yil": 1986,
+      "baslik": "Clinical signs in the Wernicke-Korsakoff complex: a retrospective analysis of 131 cases diagnosed at necropsy.",
+      "dergi": "Journal of Neurology, Neurosurgery &amp; Psychiatry",
+      "doi": "10.1136/jnnp.49.4.341",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Kopelman",
+      "yil": 1995,
+      "baslik": "The Korsakoff Syndrome",
+      "dergi": "British Journal of Psychiatry",
+      "doi": "10.1192/bjp.166.2.154",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1733,
+     2741
+    ]
+   }
   },
   {
    "no": 6,
@@ -695,7 +825,44 @@
    },
    "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Kişilik Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap diyalektik davranış terapisidir (DBT); sınırda kişilik bozukluğunda kendine zarar verme ve intihar davranışını azalttığı randomize kontrollü çalışmalarla en tutarlı biçimde gösterilmiş tedavidir.\n\n### Neden böyle?\nDSM-5-TR'ye göre sınırda kişilik bozukluğu, ilişkilerde, benlik algısında ve duygulanımda süregen dengesizlik ile belirgin dürtüsellik örüntüsüdür. Tanı için dokuz ölçütten en az beşi gerekir. Beşinci ölçüt yineleyen intihar davranışı, girişimi, tehdidi ya da kendine zarar vermedir; duygusal dengesizlik, kronik boşluk duygusu ve yoğun öfke de ölçütler arasındadır. Linehan'ın biyososyal kuramına göre çekirdek sorun duygu düzensizliğidir (duyguları algılama, yoğunluğunu ayarlama ve ardından dengeye dönme güçlüğü). Bu düzensizlik, duyguları geçersiz kılan (invalidating) bir çevreyle birleşince kendine zarar verme kısa vadede işe yarayan bir duygu düzenleme stratejisine dönüşür.\n\nDBT, bu döngüyü hedef alan yapılandırılmış bir bilişsel-davranışçı modeldir. Bireysel terapi, beceri grubu, telefon koçluğu ve terapist ekip danışmanlığından oluşur. Beceri grubunda dört modül öğretilir: farkındalık (mindfulness), sıkıntıya dayanma, duygu düzenleme ve kişilerarası etkililik. \"Diyalektik\" terimi, kabul ile değişim arasındaki dengeyi anlatır. Terapist hastanın deneyimini geçerli kılar (validasyon), öte yandan davranış zinciri analiziyle (davranışı tetikleyen olayların adım adım çözümlenmesi) değişimi zorlar. Tedavide hedefler hiyerarşiktir ve yaşamı tehdit eden davranışlar her zaman ilk sıradadır.\n\nİlaçların rolü sınırlıdır. Sınırda kişilik bozukluğu için düzenleyici kurumlarca onaylanmış bir ilaç bulunmaz. Farmakoterapi yalnızca hedef belirtilere ya da eşlik eden bozukluklara yönelik, yardımcı bir araçtır. Çoklu ilaç kullanımından kaçınılması önerilir.\n\n### Çeldiriciler neden yanlış?\n- **Uzun süreli benzodiazepin tedavisi:** Ketlenmeyi azaltabilir ve dürtüselliği artırabilir. Bağımlılık riski taşır; aşırı dozda başka maddelerle birlikte alındığında tehlikelidir.\n- **Tek başına atipik antipsikotik:** Geçici paranoid düşünceler ya da öfke gibi belirtilerde yardımcı olabilir. Ancak çekirdek patolojiyi ve intihar davranışını tutarlı biçimde azalttığına dair kanıt yoktur.\n- **Lityum ile duygudurum düzenleme:** İntihar karşıtı etkisi duygudurum bozukluklarında gösterilmiştir, sınırda kişilik bozukluğunda gösterilmemiştir. Dar terapötik aralığı nedeniyle aşırı dozda öldürücü olabilir.\n- **Elektrokonvülsif tedavi (EKT):** Ağır depresyon gibi eşlik eden bozukluklarda kullanılabilir. Kişilik patolojisinin kendisini hedeflemez.\n\n### Araştırmalardan\nLinehan ve arkadaşları, kronik olarak kendine zarar veren sınırda kişilik bozukluğu tanılı kadınları DBT ya da olağan tedaviye randomize etti. DBT grubunda kendine zarar verme eylemleri ve yatarak tedavi günleri daha azdı, tedaviyi bırakma oranı daha düşüktü [1]. Aynı grubun iki yıllık çalışmasında DBT, uzman terapistlerce verilen toplum temelli tedaviyle karşılaştırıldı. DBT intihar girişimlerini yaklaşık yarıya indirdi; acil başvurusu ve yatış da daha azdı [2]. Storebø ve arkadaşlarının Cochrane derlemesi, psikoterapilerin, özellikle DBT'nin, kendine zarar vermede yararlı olduğunu doğruladı. Ancak kanıtın kesinliğini düşük olarak değerlendirdi [3].\n\n### Akılda kalsın\nSınırda kişilik bozukluğunda ilaç yangın sırasında kullanılan bir kova suya benzer. DBT ise binaya yangın alarmı ve kaçış planı kurmaktır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Linehan ve ark.",
+      "yil": 1991,
+      "baslik": "Cognitive-Behavioral Treatment of Chronically Parasuicidal Borderline Patients",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.1991.01810360024003",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Linehan ve ark.",
+      "yil": 2006,
+      "baslik": "Two-Year Randomized Controlled Trial and Follow-up of Dialectical Behavior Therapy vs Therapy by Experts for Suicidal Behaviors and Borderline Personality Disorder",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.63.7.757",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Storebø ve ark.",
+      "yil": 2020,
+      "baslik": "Psychological therapies for people with borderline personality disorder",
+      "dergi": "Cochrane Database of Systematic Reviews",
+      "doi": "10.1002/14651858.cd012955.pub2",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1506,
+     2868
+    ]
+   }
   },
   {
    "no": 7,
@@ -804,7 +971,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar – Tik Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Tourette bozukluğudur: çoklu motor tikler ve en az bir vokal tik hastalık seyrinde bulunmuş, ilk tikten bu yana bir yıldan uzun süre geçmiş ve başlangıç 18 yaşından önce olmuştur.\n\n### Neden böyle?\nDSM-5-TR'de Tourette bozukluğu dört ölçütle tanımlanır. A: Hastalığın herhangi bir döneminde hem çoklu motor tikler hem de en az bir vokal tik bulunmuştur; ikisinin eş zamanlı olması gerekmez. B: Tikler sıklık açısından inip çıkabilir, ancak ilk başlangıçtan itibaren bir yıldan uzun süredir devam etmektedir. C: Başlangıç 18 yaşından öncedir. D: Tablo bir maddeye (örneğin kokain) ya da başka bir tıbbi duruma (örneğin Huntington hastalığı, viral ensefalit) bağlanamaz. Vakada iki yıllık motor, bir buçuk yıllık vokal öykü bu ölçütlerin tamamını karşılar.\n\nTik bozuklukları hiyerarşik olarak tanılanır. Tourette ölçütleri karşılandığında artık kalıcı ya da geçici tik bozukluğu tanısı konmaz. Tikler (ani, hızlı, yineleyen, ritmik olmayan hareket ya da sesler) çoğunlukla öncü dürtüyle (premonitory urge: tikten hemen önce hissedilen kaşıntı, gerginlik benzeri bedensel duyum) gelir. Tik bu gerginliği geçici olarak giderir. Bu döngü, kısa süreli bastırılabilirliği ve ardından gelen \"boşalma\" ihtiyacını açıklar. Belirtilerin heyecanla artması, uykuda azalması ve ailesel yüklülük de tipik özelliklerdir.\n\nNörobiyolojik modeller, kortiko-striato-talamo-kortikal döngülerde (korteks, bazal ganglionlar ve talamus arasındaki geri bildirim halkaları) inhibisyon yetersizliğini ve dopaminerjik aşırı duyarlılığı merkeze koyar. Öncü dürtünün insula ve ek motor alanla ilişkili olduğu düşünülmektedir.\n\n### Çeldiriciler neden yanlış?\n- **Stereotipik hareket bozukluğu:** Hareketler ritmik, amaçsız görünümlüdür (sallanma, el çırpma) ve genellikle üç yaşından önce başlar. Öncü dürtü yoktur, dikkat dağıtmayla kesilir ve vokal tik ölçütü bulunmaz.\n- **Kalıcı (süregiden) motor tik bozukluğu:** Bir yılı aşan seyirde yalnız motor ya da yalnız vokal tik bulunmasını gerektirir. Burada ikisi de vardır.\n- **Geçici tik bozukluğu:** Tikler ilk başlangıçtan itibaren bir yıldan kısa süredir vardır. Bu vakada süre iki yıldır.\n- **Takıntı-zorlantı bozukluğu (OKB):** Zorlantılar bir obsesyonu ya da katı kuralları yatıştırmaya yöneliktir. Tikler ise duyusal bir dürtüye yanıttır. OKB, Tourette ile sık görülen bir eş tanıdır, ancak tabloyu açıklamaz.\n\n### Araştırmalardan\nLeckman ve arkadaşları, 42 Tourette hastasını ilk 20 yaşları boyunca izlemiştir. Tik şiddeti ortalama 10–11 yaşlarında doruğa ulaşmış, ergenlikte belirgin biçimde azalmış ve 18 yaşına gelindiğinde hastaların neredeyse yarısında tikler büyük ölçüde kaybolmuştur [1]. Woods ve arkadaşları, Öncü Dürtü Ölçeği'ni (PUTS) geliştirmiştir. Bu çalışmada öncü dürtülerin özellikle 10 yaş civarından itibaren güvenilir biçimde bildirildiği görülmüştür [2]. Piacentini ve arkadaşları, 9–17 yaş arası 126 çocukla yürüttükleri randomize kontrollü çalışmada kapsamlı davranışsal müdahaleyi (CBIT: farkındalık eğitimi ve rakip yanıt geliştirmeye dayalı yöntem) destekleyici terapiyle karşılaştırmıştır. Belirgin düzelme oranı CBIT grubunda %52,5, destekleyici terapi grubunda %18,5 bulunmuştur [3].\n\n### Akılda kalsın\nTourette'i, bir yıldan uzun süren ve 18 yaşından önce başlayan bir konsere benzetmek mümkündür: sahnede birden çok motor çalgı ve en az bir ses vardır, ama hepsinin aynı anda çalması gerekmez.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Leckman ve ark.",
+      "yil": 1998,
+      "baslik": "Course of Tic Severity in Tourette Syndrome: The First Two Decades",
+      "dergi": "Pediatrics",
+      "doi": "10.1542/peds.102.1.14",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Woods ve ark.",
+      "yil": 2005,
+      "baslik": "Premonitory Urge for Tics Scale (PUTS)",
+      "dergi": "Journal of Developmental &amp; Behavioral Pediatrics",
+      "doi": "10.1097/00004703-200512000-00001",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Piacentini ve ark.",
+      "yil": 2010,
+      "baslik": "Behavior Therapy for Children With Tourette Disorder",
+      "dergi": "JAMA",
+      "doi": "10.1001/jama.2010.607",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1867,
+     3112
+    ]
+   }
   },
   {
    "no": 8,
@@ -1041,7 +1245,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), İkiuçlu ve İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap \"Geçmişte en az bir kez dört gün süren tam hipomanik epizod öyküsü\" şıkkıdır; siklotimik bozukluk bunu gerektirmez, aksine tam hipomanik epizod hiç karşılanmamış olmalıdır.\n\n### Neden böyle?\nDSM-5-TR'de siklotimik bozukluk, duygudurum dalgalanmalarının kronik ama \"eşik altı\" (sendrom düzeyine ulaşmayan) seyrini tanımlar. A ölçütü, erişkinde en az iki yıl (çocuk ve ergende bir yıl) boyunca hipomanik epizod ölçütlerini karşılamayan çok sayıda hipomanik belirti dönemi ile majör depresif epizod ölçütlerini karşılamayan çok sayıda depresif belirti dönemini ister. B ölçütüne göre belirtiler bu sürenin en az yarısında bulunmalı ve kişi bir seferde iki aydan uzun süre belirtisiz kalmamalıdır. C ölçütü ise kritik dışlamadır: majör depresif, manik ya da hipomanik epizod ölçütleri **hiç** karşılanmamış olmalıdır.\n\nBu nedenle siklotimi bir \"hafif bipolar II\" değildir. Bipolar II bozukluk en az bir hipomanik epizod (en az dört gün süren, işlevde gözlenebilir değişiklik yaratan tam tablo) ve en az bir majör depresif epizod gerektirir. Tam bir hipomanik epizod saptandığında tablo tanımı gereği siklotimiden çıkar. DSM-5-TR, ilk iki yıldan (çocukta bir yıldan) sonra tam epizodlar ortaya çıkarsa tanının ilgili bozukluğa (ör. bipolar I, majör depresif bozukluk ya da başka tanımlanmış bipolar bozukluk) dönüştürüleceğini belirtir.\n\nTanı için ayrıca belirtilerin şizoaffektif bozukluk ya da başka bir psikotik bozuklukla daha iyi açıklanamaması, bir madde veya tıbbi duruma bağlı olmaması ve klinik açıdan belirgin sıkıntı ya da işlev kaybı yaratması gerekir.\n\n### Çeldiriciler neden yanlış?\n- **Erişkinde en az iki yıl süren çok sayıda hipomanik ve depresif belirti dönemi:** A ölçütünün kendisidir; gereklidir.\n- **Belirtisiz dönemlerin iki ayı aşmaması:** B ölçütünün parçasıdır; kronisitenin göstergesidir.\n- **Belirtilerin sürenin en az yarısında bulunması:** Yine B ölçütüdür; ara sıra yaşanan dalgalanmaları bozukluktan ayırır.\n- **Dönemlerin epizod ölçütlerini karşılamamış olması:** A ve C ölçütlerinin özüdür; siklotimiyi bipolar I/II ve majör depresyondan ayıran sınır budur.\n\n### Araştırmalardan\nAkiskal ve arkadaşları, siklotimik hastaları kontrol grubuyla karşılaştırarak izlemiş; siklotimik grupta ailede bipolar bozukluk öyküsünün daha sık olduğunu ve izlem sırasında hastaların yaklaşık üçte birinin sendrom düzeyinde manik, hipomanik ya da depresif epizod geliştirdiğini bildirmiştir. Bu bulgu, siklotiminin bipolar yelpazede yer aldığı görüşünü desteklemiştir [1]. Van Meter, Youngstrom ve Findling'in kapsamlı derlemesi ise siklotiminin klinikte yetersiz tanındığını, yüksek eş tanı oranlarıyla seyrettiğini ve bipolar I/II'ye ilerleme riski taşıdığını vurgulamıştır [2].\n\n### Akılda kalsın\nSiklotimi, iki yıl boyunca hiç taşmadan kıyıya vuran dalgalar gibidir; bir kez tam dalga (epizod) karayı basarsa adı artık siklotimi değildir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Akiskal ve ark.",
+      "yil": 1977,
+      "baslik": "Cyclothymic disorder: validating criteria for inclusion in the bipolar affective group",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/ajp.134.11.1227",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Van Meter ve ark.",
+      "yil": 2012,
+      "baslik": "Cyclothymic disorder: A critical review",
+      "dergi": "Clinical Psychology Review",
+      "doi": "10.1016/j.cpr.2012.02.001",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1487,
+     2891
+    ]
+   }
   },
   {
    "no": 10,
@@ -1296,7 +1528,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Takıntı-Zorlantı Bozukluğu ve İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık beden algısı bozukluğu, kas dismorfisiyle: Kaslı bir beden başkalarına görünmeyen bir \"çelimsizlik\" kusuru olarak algılanıyor, buna tekrarlayıcı davranışlar ve işlev kaybı eşlik ediyor; kaygı kilo vermeye değil, yetersiz kas kütlesine odaklanıyor.\n\n### Neden böyle?\nDSM-5-TR'de beden algısı bozukluğu (BDD) takıntı-zorlantı ilişkili bozukluklar arasında yer alır. A ölçütü, başkalarınca fark edilmeyen ya da çok hafif görülen algılanan kusurlarla meşguliyettir. B ölçütü, buna yanıt olarak tekrarlayıcı davranışlar (ayna kontrolü, aşırı bakım, güvence arama) ya da zihinsel eylemlerdir (başkalarıyla kıyaslama). C ölçütü klinik olarak belirgin sıkıntı ya da işlev kaybını, D ölçütü ise kaygının yeme bozukluğu ölçütlerini karşılayan birinde yağ ya da kilo kaygısıyla daha iyi açıklanmamasını arar. Vakada saatlik ayna denetimi, protein tartısı, dört saatlik antrenman ve havuz ya da sahilden kaçınma B ölçütünü; ilişki ve iş sorunları C ölçütünü karşılar.\n\n\"Kas dismorfisiyle\" belirleyicisi (specifier), bedenin fazla küçük ya da yetersiz kaslı olduğu düşüncesiyle meşguliyet varsa eklenir. Ayrıca içgörü düzeyi de belirtilir: iyi/orta, zayıf ya da yok/sanrısal. Bu tablo ağırlıklı olarak erkeklerde görülür. Anabolik-androjenik steroid kullanımı en önemli tıbbi risklerinden biridir. Bu nedenle hastanın steroid düşüncesi, sevk için bir ayrıntıdan çok klinik bir alarmdır.\n\n### Çeldiriciler neden yanlış?\n- **Anoreksiya nervoza, kısıtlayıcı tip:** Belirgin düşük vücut ağırlığı ve kilo alma korkusu gerekir. Burada VKİ 26'dır ve amaç kütle kazanmaktır; yön tersinedir.\n- **Obsesif kompulsif bozukluk:** Tekrarlayıcı davranışlar vardır, ancak obsesyonların içeriği yalnızca görünüşe odaklıdır. Bu durumda tanı BDD'dir; ayrı bir OKB tanısı gerekmez.\n- **Sosyal kaygı bozukluğu:** Havuzdan kaçınma, olumsuz değerlendirilme korkusundan değil, algılanan beden kusurundan kaynaklanır. Kaçınma BDD'nin ikincil bir sonucudur.\n- **Hastalık kaygısı bozukluğu:** Odak ciddi bir hastalığa sahip olma ya da yakalanma kaygısıdır; görünüş kusuru değildir.\n\n### Araştırmalardan\nPope ve arkadaşları 108 erkek vücut geliştiriciyi görüştü. Bir alt grubun belirgin kaslı olmasına karşın kendini küçük ve zayıf algıladığını gösterdiler ve bunu \"ters anoreksiya\" olarak adlandırdılar [1]. Aynı ekip daha sonra tabloyu \"kas dismorfisi\" adıyla yeniden kavramsallaştırdı ve onu bir yeme bozukluğu olarak değil, BDD'nin bir biçimi olarak önerdi [2]. Olivardia ve arkadaşları vaka-kontrol çalışmasında kas dismorfisi olan halterci erkekleri olmayanlarla karşılaştırdı. Kas dismorfisi grubunda beden memnuniyetsizliği, yeme patolojisi, steroid kullanımı ve yaşam boyu duygudurum, kaygı ve yeme bozukluğu oranları daha yüksekti [3].\n\n### Akılda kalsın\nAnoreksiyadaki ayna \"hep fazla\" der, kas dismorfisindeki ayna \"hep eksik\" der. İkisi de çarpıtır, ama kas dismorfisi DSM-5-TR'de yeme bozukluğu değil, BDD'nin bir belirleyicisidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Pope ve ark.",
+      "yil": 1993,
+      "baslik": "Anorexia nervosa and “reverse anorexia” among 108 male bodybuilders",
+      "dergi": "Comprehensive Psychiatry",
+      "doi": "10.1016/0010-440x(93)90066-d",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Pope ve ark.",
+      "yil": 1997,
+      "baslik": "Muscle Dysmorphia: An Underrecognized Form of Body Dysmorphic Disorder",
+      "dergi": "Psychosomatics",
+      "doi": "10.1016/s0033-3182(97)71400-2",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Olivardia ve ark.",
+      "yil": 2000,
+      "baslik": "Muscle Dysmorphia in Male Weightlifters: A Case-Control Study",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.157.8.1291",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1748,
+     2845
+    ]
+   }
   },
   {
    "no": 12,
@@ -1405,7 +1674,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Beslenme ve Yeme Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt bulimiya nervozadır. Kontrol kaybıyla giden tıkınma atakları ve kendini kusturma sekiz aydır haftada birkaç kez yinelenmekte, öz değer kilo ve beden görünümüne bağlanmaktadır. Normal BKİ ise anoreksiyayı dışlamaktadır.\n\n### Neden böyle?\nDSM-5-TR'ye göre bulimiya nervoza tanısı beş ölçüte dayanır. (A) Yineleyen tıkınma atakları gerekir: belirli bir süre içinde (örneğin iki saat) çoğu kişinin yiyebileceğinden belirgin biçimde fazla yemek ve bu sırada kontrol kaybı yaşamak. (B) Kilo almayı önlemek için yineleyen uygunsuz telafi davranışları bulunmalıdır; kusma, laksatif ya da diüretik kullanımı, açlık ve aşırı egzersiz bunlara örnektir. (C) Tıkınma ve telafi, üç ay boyunca ortalama haftada en az bir kez görülmelidir. (D) Öz değerlendirme beden biçimi ve ağırlığından orantısız etkilenmelidir. (E) Tablo yalnızca anoreksiya nervoza dönemlerinde ortaya çıkmamalıdır. Vakada bu ölçütlerin tümü karşılanmaktadır. Haftada 3–4 telafi atağı, şiddet belirtecine göre hafif-orta sınırına (1–3 hafif, 4–7 orta) düşer.\n\nFizik bulgular kusmanın \"imzasıdır\". Mide asidi diş minesini aşındırır. Tükürük bezlerinde yineleyen uyarılma, parotis hipertrofisine (bezin büyümesine) yol açar. Parmakların kesici dişlere sürtünmesi el sırtında Russell belirtisi denen nasırı oluşturur. Mide asidi kaybı metabolik alkaloza yol açar; böbrekten potasyum atımı artar ve hipokalemi gelişir. Hipokalemi, aritmi riski nedeniyle klinik açıdan en tehlikeli bulgudur.\n\nTanıyı ayıran temel unsur kilo değil, davranış döngüsüdür. Bilişsel modelde katı diyet kuralları önce tıkınmayı tetikler. Tıkınmanın ardından gelen suçluluk telafiyi, telafi de yeniden kısıtlamayı besler. Döngünün merkezinde, kişinin kendi değerini kilo ve beden biçimi üzerinden tanımlaması yer alır.\n\n### Çeldiriciler neden yanlış?\n- **Tıkınırcasına yeme bozukluğu:** Tıkınma vardır ancak düzenli telafi davranışı yoktur. Kusma, bu tanıyı dışlar.\n- **Beden algısı bozukluğu:** Algılanan bir görünüm kusuruyla uğraşı ve yineleyici davranışlar öne çıkar. Tıkınma-telafi döngüsü bu tablonun parçası değildir.\n- **Anoreksiya nervoza, tıkınırcasına yeme/çıkarma tipi:** Belirgin düşük vücut ağırlığı (A ölçütü) gerekir. BKİ 23 iken ve öyküde düşük kilo yokken bu tanı konamaz.\n- **ARFID:** Yiyecek kaçınması duyusal özellikler, ilgisizlik ya da olumsuz sonuç korkusundan kaynaklanır. Beden biçimi ve kilo kaygısı yoktur.\n\n### Araştırmalardan\nGerald Russell, kusma ve laksatif kullanımıyla seyreden 30 hastayı tanımlayarak \"bulimiya nervoza\" terimini literatüre kazandırmış ve el sırtındaki nasırı betimlemiştir [1]. Fairburn ve arkadaşları, aşırı değer biçilen beden şekli ve kilo inancını merkeze alan transdiagnostik bilişsel modeli ve bu modele dayanan BDT-E tedavisini önermiştir [2]. Hudson ve arkadaşları, ABD'de temsili bir örneklemde bulimiya nervozanın yaşam boyu yaygınlığını kadınlarda yaklaşık %1,5 bulmuş ve yüksek psikiyatrik eş tanı oranları bildirmiştir [3].\n\n### Akılda kalsın\nAnoreksiyada terazi alarm verir, bulimiyada ise ayna ve diş hekimi. Tıkınma ile kusmanın haftada bir, üç ay sürdüğü ve kilonun normal kaldığı tabloda yanıt bulimiyadır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Russell",
+      "yil": 1979,
+      "baslik": "Bulimia nervosa: an ominous variant of anorexia nervosa",
+      "dergi": "Psychological Medicine",
+      "doi": "10.1017/s0033291700031974",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Fairburn ve ark.",
+      "yil": 2003,
+      "baslik": "Cognitive behaviour therapy for eating disorders: a “transdiagnostic” theory and treatment",
+      "dergi": "Behaviour Research and Therapy",
+      "doi": "10.1016/s0005-7967(02)00088-8",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Hudson ve ark.",
+      "yil": 2007,
+      "baslik": "The Prevalence and Correlates of Eating Disorders in the National Comorbidity Survey Replication",
+      "dergi": "Biological Psychiatry",
+      "doi": "10.1016/j.biopsych.2006.03.040",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1809,
+     2639
+    ]
+   }
   },
   {
    "no": 13,
@@ -1665,7 +1971,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Kişilik Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık D'dir: Sınırda kişilik bozukluğundaki (SKB) duygudurum değişimleri saatler içinde ve kişilerarası tetikleyicilerle ortaya çıkar; bipolar II tanısı ise en az dört ardışık gün süren, ayrı bir hipomani döneminin varlığını gerektirir.\n\n### Neden böyle?\nDSM-5-TR, SKB'nin 6. ölçütünü \"duygudurumun belirgin tepkiselliğine bağlı duygusal istikrarsızlık\" olarak tanımlar. Örnek olarak yoğun epizodik disfori (huzursuz, mutsuz duygu hâli), irritabilite ya da kaygı verilir; bu hâller genellikle birkaç saat sürer, birkaç günü nadiren aşar. Burada belirleyici olan *tepkiselliktir*: Eleştiri, reddedilme ya da terk edilme algısı gibi kişilerarası bir olay duyguyu hızla yükseltir, ardından duygu taban çizgisine döner.\n\nBipolar II'de ise tablo epizodik bir yapı gösterir. Tanı için en az bir majör depresif epizod ve en az bir hipomanik epizod gerekir; kişi hiçbir zaman mani epizodu yaşamamış olmalıdır. Hipomani, olağan duygudurumdan açıkça ayrılan, en az dört ardışık gün boyunca günün büyük bölümünde ve neredeyse her gün süren, yükselmiş, coşkulu ya da irritabl duygudurum ve artmış enerjiyle tanımlanır. Bu döneme en az üç ek belirti eşlik eder (duygudurum yalnızca irritabl ise dört): uyku gereksiniminde azalma, konuşkanlık, düşünce uçuşması, hedefe yönelik etkinlikte artış gibi. Değişiklik başkalarınca gözlenebilir olmalı, ancak belirgin işlev bozulmasına yol açmamalıdır.\n\nKısacası ayrımı duygunun içeriği değil, zamansal mimarisi belirler: SKB'de dakikalar ve saatler ölçeğinde, ilişkiye bağlı dalgalanmalar; bipolar II'de ise günler ve haftalar ölçeğinde, büyük ölçüde içsel bir ritimle seyreden dönemler görülür. Hızlı döngü belirleyicisi de saatlik değişimleri değil, yılda en az dört epizodu ifade eder.\n\n### Çeldiriciler neden yanlış?\n- **Öfke, kaygı ve disfori yönünde değişim:** SKB için tipik bir özelliktir; ancak hipomani de irritabl seyredebilir ve karma özellikler tabloyu bulandırabilir. Bu nedenle duygunun niteliği destekleyici bir ipucudur, belirleyici ölçüt değildir.\n- **Ergenlik ya da genç erişkinlikte başlama:** Her iki bozukluk da çoğunlukla bu dönemde başlar.\n- **Riskli ve dürtüsel davranışlar:** Dürtüsellik SKB'nin 4. ölçütüdür; riskli etkinliklere aşırı katılım ise hipomani belirtilerinden biridir.\n- **Psikoterapiye daha iyi yanıt:** Tedavi yanıtı tanı ölçütü değildir. Bipolar II de psikoterapiden yarar görür ve iki tablo sıklıkla birlikte bulunur.\n\n### Araştırmalardan\nHenry ve arkadaşları, SKB ile bipolar II hastalarını duygusal değişkenlik ölçekleriyle karşılaştırmıştır. SKB grubunda öfke ve kaygı arasında daha fazla salınım saptanmış, bipolar II grubunda ise ötimi ile coşku ve depresyon arasında gidip gelme daha belirgin bulunmuştur [1]. Koenigsberg ve arkadaşları, SKB'deki istikrarsızlığın özellikle öfke ve kaygı alanlarında ve kaygı ile depresyon arasındaki hızlı geçişlerde yoğunlaştığını göstermiştir [2]. Trull ve arkadaşları ise ekolojik anlık değerlendirme (gün içinde tekrarlanan, gerçek zamanlı ölçüm) kullanmıştır. Bu çalışmada SKB hastalarının, depresif hastalardan ortalama duygudurumla değil, anlar arası ani ve büyük değişimlerle ayrıldığı bulunmuştur [3].\n\n### Akılda kalsın\nSKB bir rüzgâr hortumuna benzer: Bir sözle kopar, saatler içinde diner. Hipomani ise bir mevsim gibidir: Kendiliğinden gelir ve en az dört gün sürer.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Henry ve ark.",
+      "yil": 2001,
+      "baslik": "Affective instability and impulsivity in borderline personality and bipolar II disorders: similarities and differences",
+      "dergi": "Journal of Psychiatric Research",
+      "doi": "10.1016/s0022-3956(01)00038-3",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Koenigsberg ve ark.",
+      "yil": 2002,
+      "baslik": "Characterizing Affective Instability in Borderline Personality Disorder",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.159.5.784",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Trull ve ark.",
+      "yil": 2008,
+      "baslik": "Affective instability: Measuring a core feature of borderline personality disorder with ecological momentary assessment.",
+      "dergi": "Journal of Abnormal Psychology",
+      "doi": "10.1037/a0012532",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1699,
+     3367
+    ]
+   }
   },
   {
    "no": 15,
@@ -1774,7 +2117,44 @@
    },
    "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Yıkıcı, Dürtü Denetimi ve Davranım Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Öfkeli yüz ifadelerine karşı amigdala yanıtında belirgin azalma ve otonom tepkisizlik** seçeneğidir; bu profil aralıklı patlayıcı bozukluğa değil, psikopatiye (soğukkanlı-araçsal saldırganlığa) aittir.\n\n### Neden böyle?\nDSM-5-TR'ye göre aralıklı patlayıcı bozukluk (APB), saldırgan dürtülerin denetlenememesiyle ortaya çıkan, tekrarlayan öfke patlamalarıyla tanımlanır. Bu patlamalar ya üç ay boyunca haftada ortalama iki kez görülen sözel ya da hasar bırakmayan fiziksel saldırganlık biçimindedir ya da 12 ay içinde zarar veya yaralanmayla sonuçlanan üç patlama biçimindedir. Patlamalar tetikleyiciyle orantısızdır, planlanmamıştır (dürtüseldir), sıkıntıya ya da işlevsellik kaybına yol açar ve tanı için en az 6 yaş koşulu aranır. Bu tablo, tepkisel saldırganlığın (algılanan tehdide ya da kışkırtmaya anlık yanıt olarak ortaya çıkan saldırganlık) klinik örneğidir.\n\nTepkisel saldırganlığın nörobiyolojik modeli bir \"fren–gaz\" dengesine dayanır. Amigdala (tehdit algısında görev alan temporal lob çekirdeği) gaz pedalı işlevi görür. Orbitofrontal ve ventromedial prefrontal korteks (duygusal tepkileri bağlama göre düzenleyen ön beyin bölgeleri) ise fren işlevi üstlenir. APB'de öfkeli yüz gibi sosyal tehdit sinyallerine amigdala aşırı yanıt verir. Aynı zamanda amigdala ile orbitofrontal korteks arasındaki işlevsel bağlantı (iki bölgenin etkinliğinin birlikte değişmesi) zayıflamıştır. Böylece tehdit algısı büyür, fren ise tutmaz.\n\nSerotonin bu frenin kimyasal desteği olarak düşünülebilir. Merkezî serotonerjik işlevin düşüklüğü, beyin omurilik sıvısında serotonin metaboliti 5-HIAA'nın azlığı ve farmakolojik uyarıya küntleşmiş yanıt biçiminde gösterilmiştir ve dürtüsel saldırganlığın en tutarlı belirteçlerinden biridir. SSRI'ların (seçici serotonin geri alım inhibitörleri) APB'de saldırganlığı azaltabildiğini gösteren kontrollü denemeler de bu modeli destekler.\n\n### Çeldiriciler neden yanlış?\n- **Öfkeli yüz ifadelerine karşı amigdala yanıtında artış:** APB'de beklenen bulgunun ta kendisidir. Tehdide aşırı duyarlılık söz konusudur.\n- **Amigdala ile orbitofrontal korteks arasındaki işlevsel bağlantıda zayıflık:** Yukarıdan aşağıya (top-down) düzenlemenin yetersizliğini yansıtır ve beklenen bir bulgudur.\n- **Merkezî serotonerjik işlevde düşüklük:** Dürtüsel saldırganlığın yerleşik biyolojik belirtecidir.\n- **Serotonerjik ilaçların dürtüsel saldırganlığı azaltabilmesi:** Serotonin hipotezinin klinik karşılığıdır ve beklenen bir bulgudur.\n\n### Araştırmalardan\nDavidson ve arkadaşları, şiddet ve dürtüsel saldırganlığı prefrontal korteks–amigdala devresindeki duygu düzenleme bozukluğu olarak ele alan etkili bir model önerdi. Bu modelde orbitofrontal korteksin amigdala üzerindeki baskılayıcı denetiminin zayıflaması merkezde yer alır [1]. Siever'in kapsamlı derlemesi tepkisel saldırganlığı aşırı amigdala etkinliği, yetersiz prefrontal denetim ve düşük serotonerjik işlevle ilişkilendirdi [2]. Blair ise psikopatik özellikleri olan gençlerde karşıt bir profil tanımladı: başkalarının sıkıntı ve korku ifadelerine azalmış amigdala yanıtı ve araçsal saldırganlık [3].\n\n### Akılda kalsın\nAPB'li kişi duman dedektörü fazla hassas bir evdir: en küçük kıvılcımda alarm çalar. Psikopatide ise dedektörün pili çıkarılmıştır; yangın sessizce planlanır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Davidson ve ark.",
+      "yil": 2000,
+      "baslik": "Dysfunction in the Neural Circuitry of Emotion Regulation--A Possible Prelude to Violence",
+      "dergi": "Science",
+      "doi": "10.1126/science.289.5479.591",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Siever",
+      "yil": 2008,
+      "baslik": "Neurobiology of Aggression and Violence",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.2008.07111774",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Blair",
+      "yil": 2013,
+      "baslik": "The neurobiology of psychopathic traits in youths",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn3577",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1912,
+     2872
+    ]
+   }
   }
  ]
 }
