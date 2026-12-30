@@ -340,7 +340,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Örselenme ve Tetikleyici Etkenle İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Travma sonrası stres bozukluğu (TSSB)**: Ölümcül bir kazaya doğrudan maruz kalma ölçütünün yanında dört belirti kümesi eksiksiz biçimde karşılanmakta ve tablo bir aydan uzun süredir devam etmektedir.\n\n### Neden böyle?\nDSM-5-TR'de TSSB tanısı sekiz ölçüte dayanır. **A ölçütü**, gerçek ya da tehdit edici ölüm veya ağır yaralanmaya maruz kalmayı gerektirir; arkadaşının öldüğü zincirleme kaza bu ölçütü açıkça karşılar. Ardından dört küme gelir. **B (intrüzyon, istemsizce zihne giren yeniden yaşantılama)** için en az bir belirti aranır; bu vakada kâbuslar ve fren sesiyle tetiklenen fizyolojik tepki bulunmaktadır. **C (kaçınma)** için en az bir belirti gerekir; otoyoldan ve kazayı konuşmaktan kaçınma bunu sağlar. **D (biliş ve duygudurumda olumsuz değişiklikler)** için en az iki belirti aranır; “dünya güvenli değil” inancı ve ailesine yabancılaşma bu şartı karşılar. **E (uyarılma ve tepkisellikte değişiklik)** için de en az iki belirti gerekir; aşırı tetikte olma (hipervijilans), abartılı irkilme ve uykuya dalma güçlüğü bu kümeyi doldurur.\n\nTablonun geri kalanı da tanıyı destekler. **F ölçütü** belirtilerin bir aydan uzun sürmesini gerektirir; burada süre dört aydır. **G ölçütü** klinik düzeyde sıkıntı ya da işlev kaybını, **H ölçütü** ise belirtilerin bir madde ya da tıbbi durumla açıklanamamasını şart koşar. Kafa travması ve bilinç kaybının bulunmaması, travmatik beyin hasarı ayırıcı tanısını zayıflatır; madde kullanımının olmaması da H ölçütünü karşılar.\n\n### Çeldiriciler neden yanlış?\n- **Akut stres bozukluğu:** Yalnızca travmadan sonraki 3 gün ile 1 ay arasında konabilir. Dört aylık bir tabloda bu tanı zaman ölçütü nedeniyle dışlanır.\n- **Uyum bozukluğu, kaygı ve depresif duygudurumla giden:** Başka bir bozukluğun ölçütleri karşılandığında konmaz. Burada TSSB'nin tüm ölçütleri tamdır.\n- **Panik bozukluğu:** Yinelenen ve beklenmedik panik ataklarını gerektirir. Bu vakadaki tepkiler ise travma hatırlatıcılarına bağlı, yani ipucuyla tetiklenen tepkilerdir.\n- **Özgül fobi, durumsal tip:** Kaçınma ve korkuyu açıklayabilir, ancak intrüzyon, olumsuz biliş ve aşırı uyarılmayı açıklayamaz. Korku tümüyle TSSB ile açıklandığında ayrıca fobi tanısı konmaz.\n\n### Araştırmalardan\nEhlers ve Clark, TSSB'nin sürmesini iki etkene bağlayan bilişsel bir model önerdi: travmanın olumsuz değerlendirilmesi (örneğin “dünya tehlikeli”) ve otobiyografik belleğe yeterince bütünleşmemiş, bağlamından kopuk travma anıları [1]. Bu model, D kümesindeki inançların yalnızca bir sonuç olmadığını, aynı zamanda tabloyu sürdüren bir mekanizma olduğunu düşündürür. Brewin ve arkadaşlarının meta-analizi ise travma sonrasında algılanan sosyal desteğin azlığını ve süregiden yaşam stresini, TSSB için travma öncesi etkenlerden daha güçlü risk faktörleri olarak saptadı [2]. Ailesinden uzaklaşan bir hasta bu açıdan özellikle risk altındadır.\n\n### Akılda kalsın\nTSSB'yi dört ayaklı bir masa gibi düşünmek mümkündür: geri gelen anı, kaçış, kararan bakış ve gerilmiş beden. Masanın tek bir ayağı yalnızca fobiyi gösterir; dört ayağın birlikte bir aydan uzun süre durması ise TSSB'yi.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Ehlers ve Clark",
+      "yil": 2000,
+      "baslik": "A cognitive model of posttraumatic stress disorder",
+      "dergi": "Behaviour Research and Therapy",
+      "doi": "10.1016/s0005-7967(99)00123-0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Brewin ve ark.",
+      "yil": 2000,
+      "baslik": "Meta-analysis of risk factors for posttraumatic stress disorder in trauma-exposed adults.",
+      "dergi": "Journal of Consulting and Clinical Psychology",
+      "doi": "10.1037/0022-006x.68.5.748",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1833,
+     2434
+    ]
+   }
   },
   {
    "no": 4,
@@ -885,7 +913,26 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Şizofreni Spektrumu ve Diğer Psikotik Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Sanrı, varsanı ya da dağınık konuşma**'dır, çünkü DSM-5-TR, A ölçütündeki en az iki belirtiden birinin bu üç \"çekirdek pozitif belirti\"den biri olmasını zorunlu tutar.\n\n### Neden böyle?\nDSM-5-TR'de şizofreni A ölçütü beş belirti sayar: sanrılar, varsanılar (hallüsinasyonlar), dağınık konuşma, belirgin dağınık ya da katatonik davranış (motor donma, negativizm, anlamsız aşırı hareketlilik gibi psikomotor bozukluklar) ve negatif belirtiler (azalmış duygusal ifade, avolisyon yani istek ve girişim azlığı). Bunlardan en az ikisinin, tedaviyle kısalmadıysa bir aylık sürenin önemli bölümünde bulunması gerekir. Tablo bununla bitmez: B ölçütü işlevsellikte belirgin düşüş, C ölçütü en az bir ayı aktif evre olmak üzere toplam altı aylık süreklilik ister. D, E ve F ölçütleri ise şizoafektif ve duygudurum bozukluklarını, madde ya da tıbbi durum etkisini dışlar ve otizm öyküsü varsa belirgin sanrı ya da varsanı arar.\n\nZorunlu çekirdek belirti koşulu DSM-5 ile gelmiştir. DSM-IV'te herhangi iki belirti yeterliydi; ayrıca tuhaf (bizar) bir sanrı ya da kişinin davranışlarını yorumlayan veya kendi aralarında konuşan sesler gibi Schneider'in birinci sıra belirtileri tek başına A ölçütünü karşılayabiliyordu. DSM-5 bu ayrıcalığı kaldırdı, çünkü birinci sıra belirtilerin şizofreniye özgüllüğü düşük, \"tuhaflık\" yargısının değerlendiriciler arası güvenirliği ise zayıftı.\n\nYeni koşulun mantığı tanı özgüllüğünü korumaktır. Yalnızca negatif belirtiler ve dağınık ya da katatonik davranış; ağır depresyon, otizm spektrumu, katatoni ya da nörobilişsel bozukluklarla kolayca örtüşür. Psikozun açık bir pozitif göstergesini şart koşmak, bu kesişim alanında yanlış pozitif tanıyı azaltır.\n\n### Çeldiriciler neden yanlış?\n- **Katatonik davranış ya da negatif belirtiler:** İkisi de A belirtisidir ama zorunlu grupta değildir. Katatoni başlı başına bir \"belirteç\" olarak pek çok bozuklukta görülebilir.\n- **Dağınık davranış ya da negatif belirtiler:** Tuzağın tam kendisi budur. Bu ikiliyle A ölçütünün \"ikisi\" sağlanabilir, ancak çekirdek belirti olmadığı için tanı konamaz.\n- **Varsanı ya da katatonik davranış:** Varsanı doğru gruptadır, katatonik davranış ise değildir. Karışık bir küme olduğu için şık yanlıştır.\n- **Sanrı ya da dağınık davranış:** Burada dağınık *konuşma* ile dağınık *davranış* karıştırılmıştır. Zorunlu grupta yalnızca konuşma (biçimsel düşünce bozukluğu) yer alır.\n\n### Araştırmalardan\nTandon ve arkadaşları, DSM-5 Psikotik Bozukluklar Çalışma Grubu adına yazdıkları makalede değişikliklerin gerekçesini özetler: Birinci sıra belirtilere tanınan özel statü özgüllük ve güvenirlik verisi yetersiz olduğu için kaldırılmış, sanrı, varsanı ya da dağınık konuşmadan en az birinin bulunması koşulu eklenmiştir [1]. Heckers ve arkadaşları ise psikotik bozukluklar sınıflamasının genel yapısını ve şizofreni alt tiplerinin düşük geçerlik nedeniyle kaldırılmasını tartışır .\n\n### Akılda kalsın\nA ölçütü bir kapı gibi düşünülebilir: Beş anahtardan ikisi gerekir, ama kilidi açan anahtarlardan biri mutlaka \"SVK\" (Sanrı, Varsanı, Konuşma) olmalıdır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Tandon ve ark.",
+      "yil": 2013,
+      "baslik": "Definition and description of schizophrenia in the DSM-5",
+      "dergi": "Schizophrenia Research",
+      "doi": "10.1016/j.schres.2013.05.028",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1564,
+     2355
+    ]
+   }
   },
   {
    "no": 9,
@@ -1103,7 +1150,44 @@
    },
    "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Kaygı Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap **ventromedial prefrontal korteks**tir (vmPFC). Bu bölge, sönme öğrenmesi sırasında amigdaladaki ketleyici ara nöronları uyararak korku çıkışını yukarıdan aşağı baskılar.\n\n### Neden böyle?\nKorku koşullanmasında nötr bir uyaran (koşullu uyaran, KU) itici bir uyaranla eşleşir. Bu bağ, amigdalanın bazolateral kompleksinde (BLA) kodlanır. Amigdalanın santral çekirdeği (CeA) ise donma, taşikardi ve stres hormonu salınımı gibi korku yanıtlarının çıkış istasyonudur. Sönmede KU, itici uyaran olmadan tekrar tekrar sunulur. Beyin eski izi silmez; \"bu uyaran artık güvenli\" diyen yeni ve rakip bir bellek oluşturur.\n\nBu yeni belleğin geri çağrılmasında vmPFC belirleyicidir (kemirgende karşılığı infralimbik kortekstir). vmPFC'den çıkan glutamaterjik lifler, BLA ile CeA arasındaki interkale hücre kümelerini (ITC; GABA salgılayan ketleyici ara nöron grupları) uyarır. Bu hücreler de CeA'nın çıkışını frenler. Hipokampus ise bağlam bilgisini sağlar ve sönme belleğinin hangi ortamda geçerli olduğunu belirler. Bu yüzden korku, bağlam değişince geri gelebilir (yenilenme, *renewal*) ya da zamanla kendiliğinden geri dönebilir (*spontaneous recovery*).\n\nKlinik açıdan maruz bırakma tedavisi bu devreyi çalıştırır. DSM-5-TR'de kaygı bozuklukları (özgül fobi, sosyal kaygı bozukluğu, panik bozukluğu vb.) ile ayrı bir kategoride yer alan travma sonrası stres bozukluğu (TSSB), aşırı ve süreğen korku/kaçınmayı paylaşır. Bu tablolarda vmPFC'nin ketleyici denetiminin zayıf, amigdala tepkiselliğinin ise yüksek olduğu bildirilmiştir.\n\n### Çeldiriciler neden yanlış?\n- **Dorsal striatum (kaudat-putamen):** Alışkanlık ve eylem seçimiyle ilgilidir. Kaçınma davranışının otomatikleşmesine katkı verebilir, ancak amigdalayı ketleyen ana yapı değildir.\n- **Hipotalamusun paraventriküler çekirdeği:** HPA ekseninin başlatıcısıdır ve CRH salgılar. Amigdalanın aşağı akımında yer alan bir çıkış hedefidir, fren değildir.\n- **Lokus seruleus:** Noradrenerjik uyarılmanın kaynağıdır. Korku belleğinin pekişmesini güçlendirir; amigdalayı yukarıdan denetlemez.\n- **Anterior insula:** İnterosepsiyon (bedensel durumların algılanması) ve tehdit beklentisiyle ilişkilidir. Kaygı bozukluklarında sıklıkla aşırı aktiftir; ketleyici değildir.\n\n### Araştırmalardan\nMilad ve Quirk, sıçanlarda infralimbik nöronların yalnızca sönmenin geri çağrıldığı oturumda ateşlendiğini gösterdi. Bu nöronların elektriksel uyarımı, sönmemiş korkuyu bile azalttı [1]. Phelps ve arkadaşları, insanlarda fMRI ile sönmenin geç evresinde ve geri çağrılmasında vmPFC aktivitesinin arttığını buldu [2]. Milad ve arkadaşları ise TSSB hastalarında sönme belleğinin zayıf geri çağrıldığını bildirdi. Bu bulgu, düşük vmPFC/hipokampus ve yüksek dorsal ön singulat aktivitesiyle ilişkiliydi [3].\n\n### Akılda kalsın\nAmigdala gaz pedalı, vmPFC ise frendir. Maruz bırakma pedalı sökmez; frene basmayı öğretir. Bu yüzden yol (bağlam) değişince araç yeniden hızlanabilir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Milad ve Quirk",
+      "yil": 2002,
+      "baslik": "Neurons in medial prefrontal cortex signal memory for fear extinction",
+      "dergi": "Nature",
+      "doi": "10.1038/nature01138",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Phelps ve ark.",
+      "yil": 2004,
+      "baslik": "Extinction Learning in Humans",
+      "dergi": "Neuron",
+      "doi": "10.1016/j.neuron.2004.08.042",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Milad ve ark.",
+      "yil": 2009,
+      "baslik": "Neurobiological basis of failure to recall extinction memory in posttraumatic stress disorder",
+      "dergi": "PsycEXTRA Dataset",
+      "doi": "10.1037/e717692011-019",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1444,
+     2419
+    ]
+   }
   },
   {
    "no": 11,
@@ -1435,7 +1519,44 @@
    },
    "kaynak": "Kolb & Whishaw, Fundamentals of Human Neuropsychology, 8. bs. (2021), Dil",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **I ve III**'tür. Transkortikal motor ve transkortikal sensoriyel afazide lezyon perisilviyen dil halkasının dışında kalır, bu nedenle tekrarlama görece korunur.\n\n### Neden böyle?\nKlasik Wernicke–Lichtheim–Geschwind modelinde tekrarlama, sol hemisferdeki perisilviyen halkaya (Silvius yarığını çevreleyen dil bölgelerine) dayanır. İşitilen sözcük önce Wernicke alanında (posterior üst temporal girus) çözümlenir. Ardından arkuat fasikül (temporal ve frontal dil alanlarını bağlayan beyaz cevher demeti) yoluyla Broca alanına (sol alt frontal girus) iletilir ve orada artikülasyon planına dönüştürülür. Bu halkanın herhangi bir halkası hasar gördüğünde tekrarlama bozulur.\n\nTranskortikal afazilerde ise halka sağlam kalır, fakat geri kalan korteksle bağlantısı kopar. Bu tablolar çoğunlukla sınır bölgesi (watershed; büyük serebral arterlerin besleme alanlarının kesiştiği bölge) infarktlarında görülür. Transkortikal motor afazide hasar sol medial frontal bölgede, ek motor alanda (SMA) ya da Broca'nın önündeki beyaz cevherde yer alır. Sonuçta konuşma başlatma ve akıcılık bozulur, ancak tekrarlama korunur. Transkortikal sensoriyel afazide posterior temporo-parieto-oksipital birleşke etkilenir. Anlama ağır biçimde bozulur, ama hasta duyduğunu tekrarlar, hatta ekolali (duyulanın istemsizce yinelenmesi) gösterebilir.\n\nDSM-5-TR açısından afazi tipleri bağımsız tanılar değildir. Majör veya hafif nörobilişsel bozuklukta Ölçüt A'daki bilişsel alanlardan biri olan **dil** alanındaki gerilemenin nörolojik betimlemesi olarak kullanılırlar.\n\n### Çeldiriciler neden yanlış?\n- **Yalnız I:** Transkortikal sensoriyel afazideki korunmuş tekrarlamayı ve ekolaliyi atlar.\n- **II ve IV:** Tam ters bir eşleşmedir. Kondüksiyon ve Broca afazisi, tekrarlamanın bozulduğu iki prototip tablodur.\n- **I, II ve III:** Kondüksiyon afazisinin belirleyici özelliği, akıcı konuşma ve iyi anlamaya karşın orantısız biçimde bozuk tekrarlamadır.\n- **III ve IV:** \"Tutuk konuşma = Broca\" kestirmesine dayanır. Broca afazisinde perisilviyen ön uç hasarlı olduğu için tekrarlama da bozuktur.\n\n### Araştırmalardan\nGeschwind, Quadfasel ve Segarra, karbonmonoksit zehirlenmesi sonrası perisilviyen alanı sağlam kalıp çevresi yaygın hasar görmüş bir hastayı incelemiştir [1]. Hasta neredeyse hiç anlamadığı hâlde cümleleri kusursuz tekrarlıyor, şarkıları tamamlıyordu. Bu vaka \"konuşma alanının izolasyonu\" kavramını doğurdu. Damasio ve Damasio, kondüksiyon afazili hastalarda lezyonların supramarjinal girus ve altındaki arkuat fasikül çevresinde toplandığını göstermiştir [2]. Catani ve arkadaşları difüzyon tensör traktografisiyle arkuat fasikülün doğrudan bir yolun yanı sıra inferior parietal kortekse uğrayan dolaylı bir yoldan oluştuğunu ortaya koymuştur [3]. Bu bulgu, halka modelini anatomik olarak inceltmiştir.\n\n### Akılda kalsın\nPerisilviyen halka bir teyp gibi düşünülebilir. Transkortikal afazide teyp sağlamdır, yalnızca \"anlam\" kablosu kopuktur, bu yüzden kayıt eksiksiz geri çalınır. Kondüksiyon afazisinde ise teybin kendi kablosu, yani arkuat fasikül kopmuştur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Geschwind ve ark.",
+      "yil": 1968,
+      "baslik": "Isolation of the speech area",
+      "dergi": "Neuropsychologia",
+      "doi": "10.1016/0028-3932(68)90005-5",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Damasio ve Damasio",
+      "yil": 1980,
+      "baslik": "THE ANATOMICAL BASIS OF CONDUCTION APHASIA",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/103.2.337",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Catani ve ark.",
+      "yil": 2004,
+      "baslik": "Perisylvian language networks of the human brain",
+      "dergi": "Annals of Neurology",
+      "doi": "10.1002/ana.20319",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-30",
+    "token": [
+     1510,
+     2429
+    ]
+   }
   },
   {
    "no": 14,
