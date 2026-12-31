@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 19,
+ "tarih": "2026-12-31",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    13
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2,
+    3
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    4,
+    14
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    5
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    8,
+    15
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    9,
+    16
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    10,
+    17
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    18
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    11,
+    19
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    12,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Görsel: Ön singulat korteks",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nV-118"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Sinaptik aralık",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nB-508"
+  },
+  {
+   "no": 3,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Ara nöron",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nB-515"
+  },
+  {
+   "no": 4,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Dinlenimde zarın iç yükü",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nC-502"
+  },
+  {
+   "no": 5,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Opioidlerin etkileri",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nD-514"
+  },
+  {
+   "no": 6,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Diz kapağı refleksi",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nE-517"
+  },
+  {
+   "no": 7,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Karar verme ve ventromedial prefrontal korteks",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nF-519"
+  },
+  {
+   "no": 8,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Korku koşullanması",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nG-502"
+  },
+  {
+   "no": 9,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "LTP ve öğrenme",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nH-507"
+  },
+  {
+   "no": 10,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Oksitosinin işlevleri",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nI-508"
+  },
+  {
+   "no": 11,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: 10-20 sistemi",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nV-178"
+  },
+  {
+   "no": 12,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Kalamar dev aksonu",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nL-509"
+  },
+  {
+   "no": 13,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "İletim (kondüksiyon) afazisi lokalizasyonu",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nA-004"
+  },
+  {
+   "no": 14,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Hep ya hiç ilkesi ve frekans kodlaması",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nC-016"
+  },
+  {
+   "no": 15,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Görsel: Amigdala",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nV-006"
+  },
+  {
+   "no": 16,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "NMDA reseptörü: eşzamanlılık dedektörü",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nH-004"
+  },
+  {
+   "no": 17,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Oksitosin ve vazopresinin salgı yolu",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nI-006"
+  },
+  {
+   "no": 18,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Multipl sklerozun tanı mantığı",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nJ-008"
+  },
+  {
+   "no": 19,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: fMRI dil haritası",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nV-181"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Aplysia ve basit öğrenmenin hücresel modeli",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nL-004"
+  }
+ ]
+}
