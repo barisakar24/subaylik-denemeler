@@ -122,7 +122,44 @@
    },
    "kaynak": "Stahl, Stahl's Essential Psychopharmacology, 5. bs. (2021), DEHB ve tedavisi",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap psikostimülanlardır (metilfenidat, amfetaminler): Okul çağı çocuklarda DEHB'nin çekirdek belirtilerinde en büyük etki büyüklüğüne ve en sağlam kanıta sahip oldukları için kılavuzlarda ilk basamak ilaç sınıfıdırlar.\n\n### Neden böyle?\nDSM-5-TR'ye göre DEHB tanısı için şu ölçütler aranır: dikkatsizlik ve/veya hiperaktivite-dürtüsellik alanında en az altı belirti, en az altı ay süre, 12 yaşından önce başlangıç, belirtilerin en az iki ortamda (ev, okul) görülmesi ve işlevselliği belirgin biçimde bozması. Ağırlık hafif, orta ya da ağır olarak belirlenir. Orta-ağır tabloda ilaç tedavisi, davranışsal müdahalelerle birlikte merkezi bir yer tutar.\n\nMetilfenidat, dopamin taşıyıcısını (DAT) ve noradrenalin taşıyıcısını (NET) bloke eder. Amfetaminler ise taşıyıcıları tersine çevirir ve veziküler monoamin taşıyıcısı (VMAT2) üzerinden katekolamin salınımını da artırır. Sonuçta prefrontal kortekste sinaps aralığındaki dopamin ve noradrenalin düzeyi yükselir. Arnsten'in modeline göre noradrenalin α2A reseptörleri üzerinden ilgili sinyali güçlendirir, dopamin ise D1 reseptörleri üzerinden ilgisiz \"gürültüyü\" bastırır. Bu ilişki ters-U biçimlidir (çok az da çok fazla da işlevi bozar). Dolayısıyla \"uyarıcı\" ilaç çocuğu taşkınlaştırmaz; tersine, yürütücü denetimi (dikkat, ketleme, çalışma belleği) güçlendirir.\n\nÇocuklarda stimülanların standart ortalama fark cinsinden etki büyüklüğü yaklaşık 0,8–1,0 düzeyindedir; etki birkaç saat içinde başlar. Atomoksetin (seçici NET inhibitörü) ile guanfasin ve klonidin gibi α2A agonistleri, stimülan yetersiz kaldığında, tolere edilemediğinde ya da kontrendike olduğunda ikinci seçenektir.\n\n### Çeldiriciler neden yanlış?\n- **SSRI grubu:** Serotonerjik etki, çekirdek DEHB belirtilerini düzeltmez. Yalnızca eşlik eden anksiyete ya da depresyon tedavisinde yer alabilir.\n- **Atipik antipsikotikler:** Risperidon, eşlik eden ağır saldırganlıkta kullanılabilir. Ancak dikkatsizlik üzerinde etkisi yoktur ve metabolik yükü ağırdır.\n- **Benzodiazepinler:** Sedasyon ve bilişsel yavaşlama yapar, çocuklarda paradoksal ketsizleşme riski taşır. Belirtileri ağırlaştırabilir.\n- **Trisiklik antidepresanlar:** Noradrenerjik etkileri nedeniyle sınırlı bir yararları vardır. Ancak kardiyak ileti sorunları ve desipraminle bildirilen ani ölümler nedeniyle ilk basamakta yerleri yoktur.\n\n### Araştırmalardan\nMTA çalışmasında 579 çocuk 14 ay boyunca izlendi. Dikkatle titre edilen stimülan tedavisi, çekirdek belirtilerde yoğun davranışçı tedaviden ve olağan toplum bakımından üstün bulundu [1]. Volkow ve arkadaşları PET ile terapötik dozdaki oral metilfenidatın DAT'ı bloke ederek striatumda hücre dışı dopamini belirgin biçimde artırdığını gösterdi [2]. Cortese ve arkadaşlarının ağ meta-analizi, çocuk ve ergenlerde etkililik ve tolerabilite dengesi açısından metilfenidatı ilk tercih olarak önerdi [3].\n\n### Akılda kalsın\nStimülan, gürültülü bir odadaki radyonun sesini değil, ayar düğmesini çevirir: Parazit azalır, istasyon netleşir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "The MTA Cooperative Group",
+      "yil": 1999,
+      "baslik": "A 14-Month Randomized Clinical Trial of Treatment Strategies for Attention-Deficit/Hyperactivity Disorder",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.56.12.1073",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Volkow ve ark.",
+      "yil": 2001,
+      "baslik": "Therapeutic Doses of Oral Methylphenidate Significantly Increase Extracellular Dopamine in the Human Brain",
+      "dergi": "The Journal of Neuroscience",
+      "doi": "10.1523/jneurosci.21-02-j0001.2001",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Cortese ve ark.",
+      "yil": 2018,
+      "baslik": "Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis",
+      "dergi": "The Lancet Psychiatry",
+      "doi": "10.1016/s2215-0366(18)30269-4",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1410,
+     2848
+    ]
+   }
   },
   {
    "no": 2,
