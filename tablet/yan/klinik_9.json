@@ -1,0 +1,2137 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 9,
+ "tarih": "2026-12-31",
+ "baslik": "Nöropsikopatoloji Deneme 9",
+ "sure_dk": 25,
+ "sayfa_sayisi": 21,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 5,
+ "kagit_sayfa": 5,
+ "anahtar_sayfa": 6,
+ "cozum_sayfa": 7,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "pA-011",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    224.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     99.2,
+     56.6,
+     111.0
+    ],
+    "B": [
+     45.4,
+     116.4,
+     56.6,
+     128.2
+    ],
+    "C": [
+     45.4,
+     147.9,
+     56.6,
+     159.7
+    ],
+    "D": [
+     45.4,
+     165.2,
+     56.6,
+     177.0
+    ],
+    "E": [
+     45.4,
+     182.4,
+     56.0,
+     194.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     97.2,
+     284.7,
+     115.4
+    ],
+    "B": [
+     43.4,
+     114.4,
+     284.7,
+     146.9
+    ],
+    "C": [
+     43.4,
+     145.9,
+     284.7,
+     164.2
+    ],
+    "D": [
+     43.4,
+     163.2,
+     284.7,
+     181.4
+    ],
+    "E": [
+     43.4,
+     180.4,
+     284.7,
+     224.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nörogelişimsel Bozukluklar",
+   "ders_kod": "z1",
+   "konu": "Ayırıcı tanı / ölçüt · DEHB – tanı ölçütlerinin çerçevesi",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "DSM-5-TR'ye göre DEHB tanısı için aranan koşullardan hangisi <b><u>değildir</u></b>?",
+   "siklar": [
+    "Belirtilerin en az altı aydır sürmesi",
+    "Belirtilerin en az üç ortamda hem öğretmen hem ebeveyn tarafından doğrulanması",
+    "Birkaç belirtinin 12 yaşından önce bulunması",
+    "Belirtilerin en az iki ortamda görülmesi",
+    "Belirtilerin toplumsal, akademik ya da mesleki işlevselliği bozması"
+   ],
+   "aciklama": {
+    "neden": "DEHB ölçütleri: en az altı ay süren, gelişim düzeyiyle uyumsuz altı (17 yaş ve üstünde beş) belirti; birkaç belirtinin 12 yaşından önce bulunması; belirtilerin en az iki ortamda görülmesi ve işlevselliği bozması; başka bir bozuklukla daha iyi açıklanmaması. Üç ortam ya da belirli bilgi kaynağı zorunluluğu yoktur; iki ortam yeterlidir.",
+    "siklar": [
+     "Altı aylık süre ölçütü DEHB için gereklidir; daha kısa süreli dikkatsizlik geçici durumlarla açıklanabilir.",
+     "Doğru — DSM-5-TR iki ortam ister, üç ortam ya da belirli bildirici zorunluluğu yoktur; bu ifade ölçüt değildir.",
+     "Birkaç belirtinin 12 yaşından önce bulunması başlangıç ölçütüdür; DSM-IV'teki yedi yaş sınırı DSM-5 ile 12'ye çıkarılmıştır.",
+     "En az iki ortamda görülme ölçütü belirtilerin yaygınlığını gösterir; tek ortamla sınırlı sorun tanı için yetmez.",
+     "Belirtilerin işlevselliği bozduğuna ya da niteliğini düşürdüğüne ilişkin açık kanıt DSM-5-TR'nin aradığı koşullardandır."
+    ],
+    "tuzak": "İki ortam ölçütü 'ev ve okul ikisi de bildirmeli' ya da 'üç ortam' biçiminde abartılır; ölçüt iki ya da daha fazla ortamda belirti varlığıdır.",
+    "sifre": "DEHB: 6 ay, ≥6 belirti (17+ yaşta 5), 12 yaş öncesi başlangıç, ≥2 ortam, işlev kaybı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"Belirtilerin en az üç ortamda hem öğretmen hem ebeveyn tarafından doğrulanması\"dır; DSM-5-TR üç ortam ya da belirli bir bilgi kaynağının onayını şart koşmaz, iki veya daha fazla ortamda belirgin belirtilerin bulunmasını yeterli sayar.\n\n### Neden böyle?\nDSM-5-TR'de DEHB (dikkat eksikliği/hiperaktivite bozukluğu) tanısının çerçevesi beş ölçüt kümesinden oluşur. A ölçütüne göre dikkatsizlik ve/veya hiperaktivite-dürtüsellik alanında gelişim düzeyiyle uyumsuz en az altı belirti (17 yaş ve üstünde beş) en az altı aydır sürmelidir. B ölçütü, birkaç belirtinin 12 yaşından önce bulunmasını ister. C ölçütü, birkaç belirtinin iki veya daha fazla ortamda (ev, okul, iş, arkadaş ortamı gibi) görülmesini gerektirir. D ölçütü, belirtilerin toplumsal, akademik ya da mesleki işlevselliği bozduğuna ya da niteliğini düşürdüğüne dair açık kanıt arar. E ölçütü ise tablonun yalnızca şizofreni veya başka bir psikotik bozukluk sırasında ortaya çıkmamasını ve başka bir ruhsal bozuklukla daha iyi açıklanmamasını şart koşar.\n\nÇok ortamlılık (pervasiveness, belirtilerin tek bir bağlama özgü olmaması) ölçütünün işlevi, durumsal davranış sorunlarını ayıklamaktır. Yalnızca evde görülen huzursuzluk aile dinamiğine, yalnızca sınıfta görülen dikkatsizlik ise öğretim ortamına bağlı olabilir. DSM-5-TR, ortamlar arası doğrulama için öğretmen ve ebeveyn gibi bilgi verenlere başvurulmasını önerir; ancak bu bir klinik iyi uygulama önerisidir, tanı ölçütü değildir. Bilgi verenlerin sıklıkla uyuşmaması da zaten olağandır.\n\n### Çeldiriciler neden yanlış?\n- **En az altı ay süre:** A ölçütünün parçasıdır. Geçici uyum tepkilerini dışlar.\n- **Birkaç belirtinin 12 yaşından önce bulunması:** B ölçütüdür. DSM-IV'teki \"7 yaştan önce bozulmaya yol açan belirtiler\" şartı DSM-5'te gevşetilmiştir.\n- **En az iki ortamda görülme:** C ölçütünün tam ifadesidir.\n- **İşlevselliğin bozulması:** D ölçütüdür. Belirti sayısı tek başına tanı için yetmez.\n\n### Araştırmalardan\nKieling ve arkadaşları, başlangıç yaşı literatürünü gözden geçirerek 7 yaş eşiğinin ampirik dayanağının zayıf olduğunu, 12 yaşa kadar başlayan olguların klinik açıdan benzer seyrettiğini gösterdi; bu bulgu DSM-5'teki değişikliği destekledi [1]. De Los Reyes ve Kazdin, çocukluk psikopatolojisinde ebeveyn, öğretmen ve çocuk bildirimleri arasındaki uyumsuzluğun kural olduğunu, bunun ölçüm hatasından çok davranışın bağlama göre değişmesini yansıttığını ortaya koydu [2]. Polanczyk ve arkadaşlarının dünya çapındaki meta-regresyonu, DEHB yaygınlık tahminlerindeki farkların büyük ölçüde tanı ölçütü, işlev kaybı şartı ve bilgi kaynağı gibi yöntemsel tercihlerden kaynaklandığını buldu [3]. Bu da ölçütlerin harfiyen ne istediğinin neden önemli olduğunu gösteriyor.\n\n### Akılda kalsın\n\"6-6-12-2\" formülü: altı ay, altı belirti, on iki yaş, iki ortam ve üstüne işlev kaybı. Üç ortam ya da \"herkesin imzası\" bu listede yer almaz.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Kieling ve ark.",
+      "yil": 2010,
+      "baslik": "The Age at Onset of Attention Deficit Hyperactivity Disorder",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.2009.09060796",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "De Los Reyes ve Kazdin",
+      "yil": 2005,
+      "baslik": "Informant Discrepancies in the Assessment of Childhood Psychopathology: A Critical Review, Theoretical Framework, and Recommendations for Further Study.",
+      "dergi": "Psychological Bulletin",
+      "doi": "10.1037/0033-2909.131.4.483",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Polanczyk ve ark.",
+      "yil": 2007,
+      "baslik": "The Worldwide Prevalence of ADHD: A Systematic Review and Metaregression Analysis",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/ajp.2007.164.6.942",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1436,
+     2619
+    ]
+   }
+  },
+  {
+   "no": 2,
+   "id": "pB-001",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    225.9,
+    284.7,
+    497.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     413.4,
+     56.6,
+     425.2
+    ],
+    "B": [
+     45.4,
+     430.7,
+     56.6,
+     442.5
+    ],
+    "C": [
+     45.4,
+     447.9,
+     56.6,
+     459.7
+    ],
+    "D": [
+     45.4,
+     465.2,
+     56.6,
+     477.0
+    ],
+    "E": [
+     45.4,
+     482.4,
+     56.0,
+     494.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     411.4,
+     284.7,
+     429.7
+    ],
+    "B": [
+     43.4,
+     428.7,
+     284.7,
+     446.9
+    ],
+    "C": [
+     43.4,
+     445.9,
+     284.7,
+     464.2
+    ],
+    "D": [
+     43.4,
+     463.2,
+     284.7,
+     481.4
+    ],
+    "E": [
+     43.4,
+     480.4,
+     284.7,
+     497.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "ders_kod": "z1",
+   "konu": "Vaka · Şizofreni – altı ayı aşan tipik sunum",
+   "z": 1,
+   "resim": false,
+   "metin": "Yirmi yedi yaşındaki bir tersane işçisi, ailesi tarafından 'komşuların onu izlediğine inanıyor' yakınmasıyla psikiyatri polikliniğine getirilmektedir. Sekiz aydır evin dinlendiğini, yemeğine ilaç katıldığını düşünmekte, iki kişinin kendisi hakkında konuştuğunu duymaktadır. Yakınları bir yıl kadar önce içine kapandığını, bakımını aksattığını ve işten ayrıldığını belirtmektedir. Duygudurumu çökkün ya da taşkın değildir; alkol ve madde kullanımı yoktur, nörolojik muayene ve laboratuvar incelemeleri normaldir.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Kısa psikotik bozukluk",
+    "Şizofreniform bozukluk",
+    "Sanrısal bozukluk",
+    "Şizoaffektif bozukluk",
+    "Şizofreni"
+   ],
+   "aciklama": {
+    "neden": "Kötülük görme sanrıları ve işitsel varsanılar (A ölçütünden iki belirti, biri sanrı/varsanı) sekiz aydır sürmekte; içe kapanma ve bakım aksaması gibi prodromal/negatif belirtilerle birlikte toplam süre bir yıla yaklaşmakta ve altı ay eşiğini aşmaktadır. İşlevsellik belirgin düşmüş, duygudurum epizodu ve madde/tıbbi neden dışlanmıştır; tablo şizofreni ölçütlerini karşılar.",
+    "siklar": [
+     "Kısa psikotik bozukluk bir aydan kısa sürer ve tam düzelmeyle biter; sekiz aylık seyir bu tanıyı dışlar.",
+     "Şizofreniform bozuklukta toplam süre altı aydan kısadır; burada belirtiler sekiz ay, prodrom bir yıldır sürmektedir.",
+     "Sanrısal bozuklukta A ölçütü hiç karşılanmaz, varsanılar belirgin değildir ve işlevsellik görece korunur; bu hastada belirgin işitsel varsanı ve işlev kaybı vardır.",
+     "Şizoaffektif bozukluk için hastalık süresinin çoğunluğunda majör duygudurum epizodu gerekir; duygudurum olağandır.",
+     "Doğru — aktif belirtiler bir ayı, toplam süre (prodrom dahil) altı ayı aşmış, işlevsellik düşmüştür; madde ve duygudurum epizodu dışlanmıştır."
+    ],
+    "tuzak": "Aktif belirtilerin süresine bakılıp prodromal dönem hesaba katılmaz; DSM-5-TR altı aylık süreye prodromal ve rezidüel belirtileri de dahil eder.",
+    "sifre": "Psikoz süresi: <1 ay kısa psikotik, 1-6 ay şizofreniform, ≥6 ay (prodrom dahil) şizofreni.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Şizofreni Spektrumu ve Diğer Psikotik Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **şizofreni**dir: sanrı ve varsanılar sekiz aydır sürmekte, öncesindeki yaklaşık dört aylık içe kapanma ve işlev kaybı da hesaba katıldığında toplam süre DSM-5-TR'nin altı aylık eşiğini rahatça aşmaktadır.\n\n### Neden böyle?\nDSM-5-TR'de şizofreni tanısı için A ölçütü, bir aylık sürenin önemli bölümünde beş belirtiden (sanrı, varsanı, dağınık konuşma, ileri derecede dağınık ya da katatonik davranış, negatif belirtiler) en az ikisini ister. Bunlardan biri sanrı, varsanı ya da dağınık konuşma olmalıdır. Vakada kötülük görme (perseküsyon) sanrıları ve işitsel varsanılar bu koşulu karşılamaktadır. B ölçütü, iş, ilişkiler ya da öz bakım alanında belirgin işlev düşüşüdür. İşten ayrılma ve bakımın aksaması bu ölçüte karşılık gelir.\n\nAsıl ayrım C ölçütündedir. Bozukluğun sürekli belirtileri **en az altı ay** sürmelidir ve bu sürenin en az bir ayı aktif evredir (A belirtilerinin tam olarak bulunduğu dönem). Geri kalan süre prodromal (aktif psikoz öncesi) ya da rezidüel (sonrası) dönemlerden oluşabilir. Bu dönemlerde yalnızca negatif belirtiler ya da hafiflemiş A belirtileri, örneğin tuhaf inançlar, görülebilir. Bir yıl önce başlayan içe kapanma tipik bir prodromdur. Ayrıca D ölçütüne göre şizoaffektif bozukluk ve psikotik özellikli duygudurum bozuklukları, E ölçütüne göre madde ve tıbbi nedenler dışlanmıştır.\n\nKonuşan iki sesin duyulması, Schneider'in birinci sıra belirtileri arasında sayılır. Ancak DSM-5 ile birlikte bu tür varsanılara ayrıcalıklı tanısal ağırlık verilmesinden vazgeçilmiştir. Bu nedenle tanıyı belirleyen, belirtinin türünden çok süre ve işlevsellik ölçütleridir.\n\n### Çeldiriciler neden yanlış?\n- **Kısa psikotik bozukluk:** Belirtiler en az bir gün, en fazla bir ay sürer ve ardından kişi hastalık öncesi işlevselliğine tam olarak döner. Burada süre aylarla ölçülmektedir.\n- **Şizofreniform bozukluk:** Toplam süre bir ile altı ay arasındadır ve işlev kaybı zorunlu değildir. Yalnız aktif dönemin süresine bakıldığında bile bu sınır aşılmaktadır.\n- **Sanrısal bozukluk:** En az bir aylık sanrı vardır, ancak A ölçütü hiç karşılanmamıştır. Varsanılar varsa da belirgin değildir ve sanrının temasıyla ilişkilidir. İşlevsellik de görece korunur. Belirgin sesler ve ağır işlev kaybı bu tanıyla bağdaşmaz.\n- **Şizoaffektif bozukluk:** A ölçütüyle eş zamanlı bir majör duygudurum epizodu gerekir. Ayrıca duygudurum belirtileri toplam sürenin çoğunda bulunmalıdır. Bu vakada duygudurum çökkün ya da taşkın değildir.\n\n### Araştırmalardan\nYung ve McGorry, ilk epizot psikoz hastalarının öykülerini inceledi. Psikozdan önce çoğunlukla sosyal geri çekilme, rol işlevinde düşüş ve öz bakımda aksama gibi özgül olmayan değişikliklerin görüldüğünü gösterdiler [1]. Bu bulgu, DSM'nin prodromu süreye katmasının klinik temelini oluşturur. Perkins ve arkadaşlarının meta-analizi, tedavi edilmemiş psikoz süresi uzadıkça tedavi yanıtının, belirti düzeyinin ve işlevsel sonucun kötüleştiğini ortaya koydu [2]. Fusar-Poli ve arkadaşları ise klinik yüksek risk grubundaki bireylerde psikoza geçişin bir yılda yaklaşık %22, üç yılda yaklaşık %36 olduğunu bildirdi [3].\n\n### Akılda kalsın\nŞizofreni tanısında kronometre ilk sesle değil, ilk sessiz geri çekilmeyle başlar: 1 ay, 6 ay ve prodrom dahil toplam süre.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Yung ve McGorry",
+      "yil": 1996,
+      "baslik": "The Prodromal Phase of First-episode Psychosis: Past and Current Conceptualizations",
+      "dergi": "Schizophrenia Bulletin",
+      "doi": "10.1093/schbul/22.2.353",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Perkins ve ark.",
+      "yil": 2005,
+      "baslik": "Relationship Between Duration of Untreated Psychosis and Outcome in First-Episode Schizophrenia: A Critical Review and Meta-Analysis",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.162.10.1785",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Fusar-Poli ve ark.",
+      "yil": 2012,
+      "baslik": "Predicting Psychosis",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archgenpsychiatry.2011.1472",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1736,
+     3301
+    ]
+   }
+  },
+  {
+   "no": 3,
+   "id": "pC-003",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    351.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     255.2,
+     327.4,
+     267.0
+    ],
+    "B": [
+     316.2,
+     272.4,
+     327.4,
+     284.2
+    ],
+    "C": [
+     316.2,
+     289.7,
+     327.4,
+     301.5
+    ],
+    "D": [
+     316.2,
+     306.9,
+     327.4,
+     318.7
+    ],
+    "E": [
+     316.2,
+     323.4,
+     326.8,
+     335.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     253.2,
+     561.0,
+     271.4
+    ],
+    "B": [
+     314.2,
+     270.4,
+     561.0,
+     288.7
+    ],
+    "C": [
+     314.2,
+     287.7,
+     561.0,
+     305.9
+    ],
+    "D": [
+     314.2,
+     304.9,
+     561.0,
+     322.4
+    ],
+    "E": [
+     314.2,
+     321.4,
+     561.0,
+     351.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Bipolar ve İlişkili Bozukluklar",
+   "ders_kod": "z1",
+   "konu": "Vaka · Siklotimik bozukluk – eşik altı dalgalanmalar",
+   "z": 1,
+   "resim": false,
+   "metin": "Kırk bir yaşında bir esnaf erkek, eşinin 'dengesiz' bulması üzerine aile hekimine başvurmaktadır. Yaklaşık üç yıldır iki-üç gün süren, çok konuştuğu, az uyuyup dükkânı gece geç saatlere kadar açık tuttuğu, kendini 'uçuyormuş gibi' hissettiği dönemler ile bir-iki hafta süren keyifsiz, isteksiz ve karamsar dönemlerin birbirini izlediğini anlatmaktadır. Hiçbir dönemde işini bırakmamış, yatış gerekmemiş, iki hafta boyunca süren ağır bir çökkünlük ya da dört günü aşan belirgin yükselme yaşamamıştır. Kendini olağan hissettiği en uzun aralık üç-dört haftadır. Alkol kullanımı yoktur, tiroid testleri normaldir.",
+   "oncul": [],
+   "kok": "Bu tablo DSM-5-TR'de en iyi hangi tanıyla karşılanır?",
+   "siklar": [
+    "Bipolar II bozukluğu, güncel epizod depresif",
+    "Süregiden depresif bozukluk (distimi)",
+    "Bipolar I bozukluğu, hızlı döngülü",
+    "Siklotimik bozukluk",
+    "Sınırda kişilik bozukluğu"
+   ],
+   "aciklama": {
+    "neden": "Üç yıldır birbirini izleyen çok sayıda hipomanik ve depresif belirti dönemi vardır; yükselmeler dört günü, çökkünlükler iki haftalık tam epizod düzeyini hiç aşmadığı için hipomanik, manik ya da majör depresif epizod ölçütleri karşılanmamıştır. Erişkin için iki yıllık süre dolmuş, sürenin yarısından çoğunda belirti bulunmuş ve belirtisiz aralık iki ayı geçmemiştir; bu örüntü siklotimik bozukluğa karşılık gelir.",
+    "siklar": [
+     "Bipolar II için en az dört gün süren tam hipomanik epizod ve en az bir tam majör depresif epizod gerekir; ikisi de eşik altında kalmıştır.",
+     "Distimi yalnız depresif kutupta süregiden bir tablodur; buradaki belirgin yükselme dönemleri bu tanıyla bağdaşmaz.",
+     "Hızlı döngü için on iki ayda tam ölçütleri karşılayan en az dört epizod gerekir; burada hiç tam epizod yoktur ve mani öyküsü bulunmamaktadır.",
+     "Doğru — iki yılı aşan, eşik altı hipomanik ve depresif dönemler, belirtisiz aralığın iki ayı geçmemesi ve hiç tam epizod olmaması siklotimi ölçütlerini karşılar.",
+     "Sınırda kişilikte duygudurum saatler içinde değişir ve kimlik karmaşası, terk edilme korkusu, kendine zarar verme örüntüsü eşlik eder; burada günler-haftalar süren duygudurum dönemleri vardır."
+    ],
+    "tuzak": "Kısa yükselme dönemleri 'kişilik özelliği' ya da 'mizaç' sayılıp tanı atlanır; ya da tersine bipolar II denir. Anahtar, dönemlerin hiç tam epizod eşiğine ulaşmamasıdır.",
+    "sifre": "Siklotimi: 2 yıl (çocukta 1), çok sayıda eşik altı iniş-çıkış, 2 aydan uzun ara yok, hiç tam epizod yok.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), İkiuçlu ve İlişkili Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt Siklotimik bozukluktur: üç yıldır süren çok sayıda hipomanik ve depresif belirti dönemi vardır, ancak hiçbiri tam epizod eşiğine ulaşmamıştır.\n\n### Neden böyle?\nDSM-5-TR'ye göre siklotimik bozukluk tanısı için erişkinde en az iki yıl (çocuk ve ergende bir yıl) boyunca hipomani ölçütlerini karşılamayan çok sayıda hipomanik belirti dönemi ile majör depresif epizod ölçütlerini karşılamayan çok sayıda depresif belirti dönemi bulunmalıdır (A). Bu sürenin en az yarısında belirtiler olmalı ve kişi iki aydan uzun süre belirtisiz kalmamalıdır (B). Majör depresif, manik ya da hipomanik epizod ölçütleri hiçbir zaman karşılanmamış olmalıdır (C). Tablo şizoafektif bozukluk ya da psikotik bir bozuklukla daha iyi açıklanmamalı (D), madde ya da tıbbi bir durumun etkisine bağlanmamalıdır (E). Son olarak klinik açıdan belirgin bir sıkıntı ya da işlevsellikte bozulma yaratmalıdır (F).\n\nVakadaki yükselmeler iki-üç gün sürmektedir. Hipomanik epizod için en az dört ardışık gün gerekir, bu nedenle bu dönemler eşik altında kalır. Çökkünlükler de bir-iki hafta sürmekte ve ağırlık bakımından tam epizoda varmamaktadır. Belirtisiz aralık üç-dört hafta ile sınırlıdır, yani iki ayı aşmaz. Alkol kullanımı ve tiroid işlev bozukluğu dışlanmış, eşin şikâyeti de ilişkisel düzeyde bir sıkıntıya işaret etmektedir.\n\nKavramsal açıdan siklotimi, bipolar yelpazenin (iki uçlu bozuklukların hafiften ağıra uzanan sürekliliği) hafif ama süreğen ucunda yer alır. Klinik önemi, bir kısım hastada zamanla bipolar I ya da II bozukluğuna ilerleyebilmesinden gelir.\n\n### Çeldiriciler neden yanlış?\n- **Bipolar II bozukluğu, güncel epizod depresif:** En az bir hipomanik ve bir majör depresif epizod gerektirir. Bu vakada ikisi de hiç gerçekleşmemiştir.\n- **Süregiden depresif bozukluk (distimi):** Yalnızca kronik depresif belirtileri kapsar. Belirgin hipomanik belirti dönemleri bu tanıyı dışlar.\n- **Bipolar I bozukluğu, hızlı döngülü:** Bipolar I için en az bir manik epizod gerekir. Hızlı döngü belirleyicisi ise bir yılda dört ya da daha fazla tam epizodu tanımlar.\n- **Sınırda kişilik bozukluğu:** Duygudurum değişkenliği saatler içinde ve kişilerarası tetikleyicilere bağlı olarak değişir. Tabloya terk edilme korkusu ve kimlik bozukluğu eşlik eder. Burada ise günlerce süren, uyku ve enerji değişiklikleriyle seyreden dönemler vardır.\n\n### Araştırmalardan\nAkiskal ve arkadaşları, siklotimik ayaktan hastaları izleyerek bu tablonun bipolar grupla bağını sınamıştır [1]. Hastaların ailelerinde bipolar bozukluk öyküsü yüksek oranda bulunmuştur. Antidepresanlarla hipomaniye kayma sık görülmüş ve bir bölümü izlem sürecinde tam epizodlara ilerlemiştir. Bu bulgular siklotiminin \"kişilik sorunu\" değil, duygudurum bozukluğu olduğunu desteklemiştir. Van Meter, Youngstrom ve Findling'in derlemesi, siklotiminin yaygınlığının %0,4–1 dolayında olduğunu bildirmiştir [2]. Aynı derlemeye göre hastaların önemli bir kısmında (çalışmalara göre yaklaşık %15–50) bipolar I ya da II bozukluğuna geçiş görülmekte, buna karşın tablo klinikte sıklıkla atlanmaktadır.\n\n### Akılda kalsın\nSiklotimi, hiç fırtınaya dönüşmeyen ama hiç de dinmeyen bir dalgalanmadır. İki yıl boyunca deniz çalkantılıdır, durgunluk iki ayı geçmez ve dalgalar asla tam epizod boyuna ulaşmaz.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Akiskal ve ark.",
+      "yil": 1977,
+      "baslik": "Cyclothymic disorder: validating criteria for inclusion in the bipolar affective group",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/ajp.134.11.1227",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Van Meter ve ark.",
+      "yil": 2012,
+      "baslik": "Cyclothymic disorder: A critical review",
+      "dergi": "Clinical Psychology Review",
+      "doi": "10.1016/j.cpr.2012.02.001",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1908,
+     3062
+    ]
+   }
+  },
+  {
+   "no": 4,
+   "id": "pE-003",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    352.7,
+    561.0,
+    651.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     555.2,
+     327.4,
+     567.0
+    ],
+    "B": [
+     316.2,
+     572.4,
+     327.4,
+     584.2
+    ],
+    "C": [
+     316.2,
+     589.7,
+     327.4,
+     601.5
+    ],
+    "D": [
+     316.2,
+     606.9,
+     327.4,
+     618.7
+    ],
+    "E": [
+     316.2,
+     623.4,
+     326.8,
+     635.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     553.2,
+     561.0,
+     571.4
+    ],
+    "B": [
+     314.2,
+     570.4,
+     561.0,
+     588.7
+    ],
+    "C": [
+     314.2,
+     587.7,
+     561.0,
+     605.9
+    ],
+    "D": [
+     314.2,
+     604.9,
+     561.0,
+     622.4
+    ],
+    "E": [
+     314.2,
+     621.4,
+     561.0,
+     651.7
+    ]
+   },
+   "dogru": "A",
+   "ders": "Kaygı Bozuklukları",
+   "ders_kod": "z1",
+   "konu": "Vaka · Sosyal kaygı bozukluğu – tipik vaka",
+   "z": 1,
+   "resim": false,
+   "metin": "On dokuz yaşında, üniversiteye yeni başlamış bir erkek öğrenci, sağlık merkezine derslere giremediği için yönlendirilmektedir. İki yıldır sınıfta söz almak, yemekhanede başkalarının önünde yemek yemek ve yeni insanlarla tanışmak zorunda kaldığında yüzünün kızaracağından, ellerinin titreyeceğinden ve 'aptal gibi görüneceğinden' yoğun biçimde korkmaktadır. Bu korkuyla bir sunum dersini bırakmış, ödevlerini arkadaşlarına teslim ettirmektedir. Korkusunun abartılı olduğunu bilmekte, ailesiyle ve yakın iki arkadaşıyla rahatça konuşmaktadır. Madde kullanımı yoktur.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Sosyal kaygı bozukluğu",
+    "Panik bozukluğu",
+    "Çekingen kişilik bozukluğu",
+    "Özgül fobi, durumsal tip",
+    "Agorafobi"
+   ],
+   "aciklama": {
+    "neden": "Başkalarınca incelenebileceği sosyal durumlarda olumsuz değerlendirilme (kızarma, titreme, aptal görünme) korkusu iki yıldır sürmekte, bu durumlar hemen her zaman korku uyandırmakta ve kaçınmaya yol açmaktadır; süre altı ayı aşmış, işlevsellik (ders bırakma) bozulmuştur. Korku birden çok sosyal duruma yayıldığı için 'yalnız performans' belirleyicisi eklenmez. Tablo sosyal kaygı bozukluğudur (Toplumsal Kaygı Bozukluğu).",
+    "siklar": [
+     "Doğru — başkalarının önünde olumsuz değerlendirilme korkusu, bu durumlardan kaçınma, altı ayı aşan süre ve işlevsellik kaybı sosyal kaygı bozukluğunu karşılar.",
+     "Panik bozukluğunda ataklar beklenmedik gelir; burada belirtiler yalnız sosyal durumlarda ve beklenen biçimde ortaya çıkmaktadır.",
+     "Çekingen kişilik bozukluğunda yetersizlik duygusu yaygın, erken erişkinlikten beri süren ve kişiliğe yerleşmiş bir örüntüdür; burada korku belirli sosyal performans durumlarına odaklıdır ve yakın ilişkiler korunmaktadır.",
+     "Durumsal özgül fobi asansör, uçak, kapalı alan gibi belirli bir durumdan korkuyu tanımlar; sosyal inceleme korkusu bu kategoriye girmez.",
+     "Agorafobide korku, kaçışın güç olacağı ya da yardımın ulaşamayacağı durumlarla ilgilidir; burada korkulan şey başkalarının olumsuz değerlendirmesidir."
+    ],
+    "tuzak": "Utangaçlıkla sosyal kaygı bozukluğu aynı sanılır; tanı için korkunun orantısız olması, kaçınmaya yol açması, altı ayı aşması ve işlevi bozması gerekir.",
+    "sifre": "Sosyal kaygı: 'küçük düşeceğim' korkusu, 6 ay, kaçınma; yalnız sunum/konuşmaysa 'yalnız performans' belirleyicisi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Kaygı Bozuklukları",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt sosyal kaygı bozukluğudur; çünkü genç, başkalarınca incelenebileceği birden çok sosyal durumda olumsuz değerlendirilme korkusu yaşamakta, bu durumlardan kaçınmakta ve iki yıldır işlevi bozulmaktadır.\n\n### Neden böyle?\nDSM-5-TR'de sosyal kaygı bozukluğunun (toplumsal kaygı bozukluğu) ölçütleri şunlardır: başkalarınca incelenebilecek sosyal durumlara ilişkin belirgin korku (A); kaygı belirtilerinin olumsuz değerlendirileceği, yani küçük düşürücü bulunacağı korkusu (B); bu durumların hemen her zaman korku uyandırması (C); durumlardan kaçınılması ya da yoğun korkuyla katlanılması (D); korkunun gerçek tehditle orantısız olması (E); en az altı ay sürmesi (F); klinik düzeyde sıkıntı ya da işlev bozukluğu (G); madde, tıbbi durum ya da başka bir ruhsal bozuklukla daha iyi açıklanamaması (H–J). Vakada konuşma, başkalarının önünde yemek yeme ve tanışma gibi üç ayrı alan etkilendiği için \"yalnız performans\" belirleyicisi (korkunun yalnızca topluluk önünde konuşmayla sınırlı olması) uygulanmaz.\n\nTanı çekirdeğindeki kavram değerlendirilme korkusudur. Kızarma ve titreme gibi bedensel belirtiler korkunun nesnesi değil, \"herkes görecek\" kaygısının içeriğidir. Bilişsel modellere göre kişi dikkatini kendine çevirir (öz-odaklı dikkat) ve kendini dışarıdan nasıl göründüğüne dair çarpık bir zihinsel imgeyle izler. Güvenlik davranışları (gözü kaçırmak, ödevi başkasına teslim ettirmek gibi) kısa vadede rahatlatır, ancak korkunun boşa çıkmasını engellediği için bozukluğu sürdürür.\n\nKorkunun abartılı olduğunu bilmek DSM-5 ile birlikte zorunlu ölçüt olmaktan çıkmıştır; orantısızlığa artık klinisyen karar verir. Yakınlarla rahat iletişim kurabilmek ise ayırıcı tanı açısından değerlidir.\n\n### Çeldiriciler neden yanlış?\n- **Panik bozukluğu:** Beklenmedik, tekrarlayan panik atakları ve atakların kendisinden korkmayı gerektirir. Burada korku sosyal ipuçlarına bağlıdır ve odakta değerlendirilme vardır.\n- **Çekingen kişilik bozukluğu:** Yetersizlik duygusu ve reddedilme duyarlılığı yaşamın her alanına yayılmış, kalıcı bir örüntüdür. Bu gencin aile ve yakın arkadaşlarıyla rahat ilişkisi böyle yaygın bir örüntüyle bağdaşmaz.\n- **Özgül fobi, durumsal tip:** Asansör ya da uçak gibi durumların kendisinden duyulan korkudur. Başkalarının bakışı ve yargısı belirleyici değildir.\n- **Agorafobi:** Toplu taşıma veya kalabalık gibi en az iki durumda, panik benzeri belirtiler çıkarsa kaçmanın zor ya da yardımın ulaşılmaz olacağı korkusudur. Küçük düşme korkusu bu tabloyu tanımlamaz.\n\n### Araştırmalardan\nRapee ve Heimberg, sosyal kaygıda kişinin kendini izleyiciye nasıl göründüğüne ilişkin zihinsel temsilini ve tehdide yönelik dikkat yanlılığını merkeze alan bilişsel-davranışçı modeli önermiştir [1]. Stein ve Stein'ın derlemesi, bozukluğun genellikle ergenlikte başladığını, sık görüldüğünü, eğitim ve iş yaşamında ciddi kayıplara yol açtığını ve BDT ile SSRI'ların etkili olduğunu özetler [2]. Kessler ve arkadaşlarının ulusal örneklemi ise sosyal fobinin yaşam boyu yaygınlığını yaklaşık %12, ortanca başlangıç yaşını 13 olarak bulmuştur [3]. Vakadaki 17 yaşında başlangıç bu tabloyla uyumludur.\n\n### Akılda kalsın\nSosyal kaygıda kişi kendi hayatının izleyicisi değil, kendi sahnesinin acımasız eleştirmenidir. Korkulan şey olayın kendisi değil, \"ya rezil olursam\" düşüncesidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Rapee ve Heimberg",
+      "yil": 1997,
+      "baslik": "A cognitive-behavioral model of anxiety in social phobia",
+      "dergi": "Behaviour Research and Therapy",
+      "doi": "10.1016/s0005-7967(97)00022-3",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Stein ve Stein",
+      "yil": 2008,
+      "baslik": "Social anxiety disorder",
+      "dergi": "The Lancet",
+      "doi": "10.1016/s0140-6736(08)60488-2",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Kessler ve ark.",
+      "yil": 2005,
+      "baslik": "Lifetime Prevalence and Age-of-Onset Distributions of DSM-IV Disorders in the National Comorbidity Survey Replication",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.62.6.593",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1657,
+     2928
+    ]
+   }
+  },
+  {
+   "no": 5,
+   "id": "pF-012",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    652.7,
+    561.0,
+    788.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     704.4,
+     327.4,
+     716.2
+    ],
+    "B": [
+     316.2,
+     721.7,
+     327.4,
+     733.5
+    ],
+    "C": [
+     316.2,
+     738.9,
+     327.4,
+     750.7
+    ],
+    "D": [
+     316.2,
+     756.2,
+     327.4,
+     768.0
+    ],
+    "E": [
+     316.2,
+     773.4,
+     326.8,
+     785.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     702.4,
+     561.0,
+     720.7
+    ],
+    "B": [
+     314.2,
+     719.7,
+     561.0,
+     737.9
+    ],
+    "C": [
+     314.2,
+     736.9,
+     561.0,
+     755.2
+    ],
+    "D": [
+     314.2,
+     754.2,
+     561.0,
+     772.4
+    ],
+    "E": [
+     314.2,
+     771.4,
+     561.0,
+     788.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "OKB ve İlişkili Bozukluklar",
+   "ders_kod": "z1",
+   "konu": "Ayırıcı tanı / ölçüt · OKB zaman ölçütü (günde 1 saat)",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "OKB tanısında obsesyon ya da kompulsiyonların 'zaman alıcı' sayılması için DSM-5-TR'nin verdiği örnek eşik nedir?",
+   "siklar": [
+    "Günde 15 dakikadan fazla",
+    "Günde 30 dakikadan fazla",
+    "Günde 1 saatten fazla",
+    "Günde 3 saatten fazla",
+    "Haftada 10 saatten fazla"
+   ],
+   "aciklama": {
+    "neden": "DSM-5-TR, OKB için obsesyon ya da kompulsiyonların zaman alıcı olmasını (örneğin günde bir saatten fazla) ya da klinik açıdan belirgin sıkıntı veya işlevsellikte bozulmaya yol açmasını ister. Süre tek başına belirleyici değildir; bir saatin altında kalan ama belirgin sıkıntı ya da işlev kaybı yaratan belirtiler de tanıyı karşılar. Bir saat eşiği, geçici ve hafif takıntıları klinik tablodan ayırmak için konmuştur.",
+    "siklar": [
+     "On beş dakika DSM-5-TR'de kullanılan bir eşik değildir; bu kadar kısa süren takıntılar normal yaşantının parçası olabilir.",
+     "Otuz dakika da ölçütlerde yer almaz; verilen örnek eşik bir saattir.",
+     "Doğru — DSM-5-TR 'zaman alıcı' için günde bir saatten fazla örneğini verir; ayrıca belirgin sıkıntı ya da işlev kaybı tek başına yeterlidir.",
+     "Üç saat ağır olgularda görülse de tanı eşiği değildir; eşik bir saattir.",
+     "Haftalık bir süre ölçütü yoktur; ölçüt günlük zaman üzerinden verilir."
+    ],
+    "tuzak": "Bir saat eşiği 'zorunlu' sanılır; oysa 'ya da' bağlacıyla belirgin sıkıntı/işlev kaybı yeterlidir, kısa süren ama ağır sıkıntı veren obsesyonlar da OKB'dir.",
+    "sifre": "OKB süre örneği: günde >1 saat YA DA belirgin sıkıntı/işlev kaybı; biri yeter.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Takıntı-Zorlantı Bozukluğu ve İlişkili Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Günde 1 saatten fazla**: DSM-5-TR, OKB'nin B ölçütünde obsesyon ya da kompulsiyonların 'zaman alıcı' olmasına örnek olarak bu eşiği verir. Ancak bu eşik, belirgin sıkıntı ya da işlev kaybıyla 'ya da' bağlacı üzerinden birbirinin alternatifidir.\n\n### Neden böyle?\nDSM-5-TR'de OKB tanısı dört ölçüte dayanır. A ölçütü obsesyonların (istenmeyen, yineleyici, sıkıntı veren düşünce, dürtü ya da imgeler) ve/veya kompulsiyonların (kaygıyı azaltmak için yapılan yineleyici davranış ya da zihinsel eylemler) varlığını arar. B ölçütü bu belirtilerin zaman alıcı olmasını (örneğin günde bir saatten fazla) *ya da* klinik açıdan belirgin sıkıntı veya toplumsal, mesleki ya da başka önemli alanlarda işlevsellikte bozulmaya yol açmasını şart koşar. C ölçütü belirtilerin bir maddeye ya da tıbbi duruma bağlanamamasını, D ölçütü ise başka bir ruhsal bozuklukla daha iyi açıklanamamasını ister. Tanıya ek olarak içgörü düzeyi ve tikle ilişkililik belirteçleri kodlanır.\n\nBir saatlik eşiğin işlevi, klinik eşik (normal deneyimi bozukluktan ayıran sınır) çizmektir. İstenmeyen, araya giren düşünceler (intrusive thoughts) toplumda son derece yaygındır. Bu düşünceleri patolojik kılan içerikleri değil; sıklıkları, süreleri, yarattıkları sıkıntı ve kişinin onlardan kurtulmakta ne kadar zorlandığıdır. Süre, bu boyutlar arasında gözlemlenebilir ve sayılabilir olduğu için örnek olarak seçilmiştir.\n\nYine de süre tek başına belirleyici değildir. Günde yirmi dakika süren ama kişiyi işe gidemez hâle getiren bir kontrol ritüeli de B ölçütünü karşılar. Bu nedenle eşik bir 'örnek'tir, zorunlu bir kesim noktası değildir.\n\n### Çeldiriciler neden yanlış?\n- **Günde 15 dakikadan fazla:** Bu kadar düşük bir eşik, sıradan takıntıları ve gündelik titizliği patolojikleştirir; DSM-5-TR böyle bir değer vermez.\n- **Günde 30 dakikadan fazla:** Klinik olarak makul görünse de kılavuzdaki örnek bu değildir.\n- **Günde 3 saatten fazla:** Bu değer ağır olgularda sık görülür ve ölçeklerde daha yüksek şiddet basamaklarına karşılık gelir; ancak tanı eşiği değildir.\n- **Haftada 10 saatten fazla:** DSM-5-TR haftalık değil, günlük bir örnek kullanır; haftalık toplam, belirtilerin dalgalı seyrini de gizleyebilir.\n\n### Araştırmalardan\nRachman ve de Silva, klinik olmayan katılımcıların büyük çoğunluğunun OKB hastalarınınkine içerik bakımından benzeyen istenmeyen düşünceler bildirdiğini gösterdi. Klinik grup, bu düşünceleri daha sık, daha uzun, daha yoğun ve daha zor bastırılabilir biçimde yaşıyordu [1]. Goodman ve arkadaşlarının geliştirdiği Yale-Brown Obsesyon Kompulsiyon Ölçeği (Y-BOCS), şiddeti ölçerken ilk maddede obsesyonlarla geçen süreyi derecelendirir. Bu maddede 'günde 1 saatten az' ile '1–3 saat' arasındaki geçiş, hafif ile orta şiddet arasındaki sınırı belirler [2]. Leckman ve arkadaşları DSM-5 hazırlığı sürecinde tanı ölçütlerini gözden geçirdi. Zaman ya da sıkıntı/işlev kaybı ölçütünün korunmasını destekleyen kanıtları özetledi [3].\n\n### Akılda kalsın\nOKB'nin B ölçütü iki anahtarlı bir kapıya benzer: 'günde bir saat' anahtarı ya da 'sıkıntı/işlev kaybı' anahtarı; hangisi uyarsa kapı açılır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Rachman ve de Silva",
+      "yil": 1978,
+      "baslik": "Abnormal and normal obsessions",
+      "dergi": "Behaviour Research and Therapy",
+      "doi": "10.1016/0005-7967(78)90022-0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Goodman ve ark.",
+      "yil": 1989,
+      "baslik": "The Yale-Brown Obsessive Compulsive Scale",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.1989.01810110048007",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Leckman ve ark.",
+      "yil": 2010,
+      "baslik": "Obsessive-compulsive disorder: a review of the diagnostic criteria and possible subtypes and dimensional specifiers for DSM-V",
+      "dergi": "Depression and Anxiety",
+      "doi": "10.1002/da.20669",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1564,
+     2830
+    ]
+   }
+  },
+  {
+   "no": 6,
+   "id": "pH-011",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    185.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     89.4,
+     56.6,
+     101.2
+    ],
+    "B": [
+     45.4,
+     106.7,
+     56.6,
+     118.5
+    ],
+    "C": [
+     45.4,
+     123.9,
+     56.6,
+     135.7
+    ],
+    "D": [
+     45.4,
+     141.2,
+     56.6,
+     153.0
+    ],
+    "E": [
+     45.4,
+     158.4,
+     56.0,
+     170.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     87.4,
+     284.7,
+     105.7
+    ],
+    "B": [
+     43.4,
+     104.7,
+     284.7,
+     122.9
+    ],
+    "C": [
+     43.4,
+     121.9,
+     284.7,
+     140.2
+    ],
+    "D": [
+     43.4,
+     139.2,
+     284.7,
+     157.4
+    ],
+    "E": [
+     43.4,
+     156.4,
+     284.7,
+     185.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "ders_kod": "z1",
+   "konu": "Ayırıcı tanı / ölçüt · İnsomni bozukluğu sıklık ve süre eşiği",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "DSM-5-TR'ye göre insomni bozukluğu tanısı için uyku güçlüğünün en az hangi sıklık ve sürede bulunması gerekir?",
+   "siklar": [
+    "Haftada en az bir gece, en az bir ay",
+    "Haftada en az üç gece, en az bir ay",
+    "Her gece, en az iki hafta",
+    "Haftada en az üç gece, en az üç ay",
+    "Haftada en az beş gece, en az altı ay"
+   ],
+   "aciklama": {
+    "neden": "DSM-5-TR insomni bozukluğu için uykuya dalma, sürdürme ya da erken uyanma güçlüğünün haftada en az üç gece ve en az üç ay sürmesini, yeterli uyku fırsatına karşın ortaya çıkmasını ve işlevselliği bozmasını ister. Aynı 'haftada üç, üç ay' eşiği hipersomnolans bozukluğu, narkolepsi ve huzursuz bacaklar sendromunda da kullanılır. Bir-üç ay süren tablolar 'epizodik', üç ayı aşanlar 'süreğen' olarak belirlenir.",
+    "siklar": [
+     "Haftada bir gece ve bir ay eşiği DSM-5-TR'de yer almaz; bu sıklık klinik olarak anlamlı insomni için düşüktür.",
+     "Haftada üç gece doğru sıklıktır ancak bir ay, tanı için gereken üç aylık sürenin altındadır; bir-üç ay süren tablo epizodik insomni olarak belirlenir.",
+     "Her gece olma zorunluluğu yoktur ve iki haftalık süre majör depresif epizodun eşiğidir, insomninin değil.",
+     "Doğru — haftada en az üç gece ve en az üç ay, insomni bozukluğunun sıklık ve süre ölçütüdür.",
+     "Haftada beş gece ve altı ay eşiği DSM-5-TR'de tanımlanmamıştır; altı ay hastalık kaygısı ve çoğu kaygı bozukluğunun eşiğidir."
+    ],
+    "tuzak": "Uyku bozukluklarının eşikleri birbirine karıştırılır; insomni, hipersomnolans, narkolepsi ve huzursuz bacak aynı 'haftada 3, 3 ay' kalıbını paylaşır.",
+    "sifre": "Uyku bozukluklarının ortak kalıbı: haftada 3 gece/gün, 3 ay (insomni, hipersomnolans, narkolepsi, huzursuz bacak).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Uyku-Uyanıklık Bozuklukları",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Haftada en az üç gece, en az üç ay**'dır; DSM-5-TR, geçici uyku sorunlarını kronik bir bozukluktan ayırmak için hem sıklık hem süre eşiğini bu düzeyde tanımlar.\n\n### Neden böyle?\nDSM-5-TR'de insomni bozukluğu; uyku miktarı ya da niteliğinden yakınma ile birlikte uykuya dalma, uykuyu sürdürme veya erken uyanma güçlüğünden en az birini gerektirir. Bu güçlük klinik açıdan belirgin sıkıntıya ya da işlev kaybına yol açmalı, **haftada en az üç gece** görülmeli, **en az üç ay** sürmeli ve **yeterli uyku fırsatına karşın** ortaya çıkmalıdır. Ayrıca başka bir uyku-uyanıklık bozukluğuyla, bir maddenin etkisiyle ya da eşlik eden ruhsal/tıbbi durumlarla daha iyi açıklanamamalıdır.\n\nÜç aylık eşik DSM-IV'teki bir aylık ölçütün yerini almıştır. Gerekçe epidemiyolojiktir: stres, yolculuk ya da hastalık sonrasında ortaya çıkan akut insomni (kısa süreli uykusuzluk) çok yaygındır ve çoğu zaman kendiliğinden geçer. Üç ayı aşan tablolar ise kendi kendini sürdüren bir döngüye girer; yatakta uyanık geçirilen süre, koşullanmış uyarılmışlık (yatağın uyanıklıkla eşleşmesi) ve uyku hakkındaki kaygılı düşünceler sorunu tetikleyici etkenden bağımsız hâle getirir. Bu nedenle eşik, gerçekten tedavi gerektiren kronik grubu seçmeye yöneliktir. ICSD-3 ve ICD-11 de benzer bir kronik insomni tanımı kullanır.\n\nÜç aydan kısa süren ama diğer ölçütleri karşılayan tablolar \"diğer tanımlanmış insomni bozukluğu\" (ör. kısa insomni bozukluğu) başlığı altında değerlendirilebilir. Aynı \"haftada üç, üç ay\" kalıbı hipersomnolans bozukluğu, narkolepsi ve huzursuz bacaklar sendromunda da yer alır.\n\n### Çeldiriciler neden yanlış?\n- **Haftada en az bir gece, en az bir ay:** Hem sıklık hem süre çok düşüktür; toplumdaki sıradan, geçici uykusuzluğu da tanıya katar.\n- **Haftada en az üç gece, en az bir ay:** Sıklık doğrudur, süre DSM-IV'ün eski ölçütüdür; DSM-5 ile üç aya çıkarılmıştır.\n- **Her gece, en az iki hafta:** Her gece koşulu gereksiz derecede katıdır, iki hafta ise akut tepkiyle bozukluğu ayıramaz.\n- **Haftada en az beş gece, en az altı ay:** Eşik fazla yüksektir; klinik olarak anlamlı birçok kronik olguyu dışarıda bırakır.\n\n### Araştırmalardan\nOhayon'un kapsamlı derlemesi, genel nüfusun yaklaşık üçte birinin en az bir insomni belirtisi bildirdiğini, ancak tanı ölçütlerini (gündüz sonuçları ve süre dahil) karşılayanların çok daha küçük bir oranda (yaklaşık %6) kaldığını göstermiştir [1]. Bu fark, sıklık ve süre eşiklerinin ne denli belirleyici olduğunu ortaya koyar. Morin ve arkadaşlarının Kanada'da yürüttüğü üç yıllık boylamsal çalışma ise insomnisi olan bireylerin önemli bir kısmında sorunun bir yıl sonra sürdüğünü, yaklaşık yarısında da üç yıl boyunca devam ettiğini bulmuştur [2]. Bu bulgu, kronikleşen insomninin kendiliğinden geçme eğiliminin zayıf olduğunu gösterir.\n\n### Akılda kalsın\nUyku bozukluklarının ortak kalıbı \"3×3\"tür: haftada üç gece, üç ay boyunca. Bir ay geçici bir misafirliktir, üç ay ise yerleşik bir kiracılıktır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Ohayon",
+      "yil": 2002,
+      "baslik": "Epidemiology of insomnia: what we know and what we still need to learn",
+      "dergi": "Sleep Medicine Reviews",
+      "doi": "10.1053/smrv.2002.0186",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Morin ve ark.",
+      "yil": 2009,
+      "baslik": "The Natural History of Insomnia",
+      "dergi": "Archives of Internal Medicine",
+      "doi": "10.1001/archinternmed.2008.610",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1585,
+     2980
+    ]
+   }
+  },
+  {
+   "no": 7,
+   "id": "pK-004",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    186.9,
+    284.7,
+    546.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     462.9,
+     56.6,
+     474.7
+    ],
+    "B": [
+     45.4,
+     480.2,
+     56.6,
+     492.0
+    ],
+    "C": [
+     45.4,
+     497.4,
+     56.6,
+     509.2
+    ],
+    "D": [
+     45.4,
+     514.7,
+     56.6,
+     526.5
+    ],
+    "E": [
+     45.4,
+     531.2,
+     56.0,
+     543.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     460.9,
+     284.7,
+     479.2
+    ],
+    "B": [
+     43.4,
+     478.2,
+     284.7,
+     496.4
+    ],
+    "C": [
+     43.4,
+     495.4,
+     284.7,
+     513.7
+    ],
+    "D": [
+     43.4,
+     512.7,
+     284.7,
+     530.2
+    ],
+    "E": [
+     43.4,
+     529.2,
+     284.7,
+     546.0
+    ]
+   },
+   "dogru": "C",
+   "ders": "Kişilik Bozuklukları",
+   "ders_kod": "z1",
+   "konu": "Vaka · Obsesif-kompulsif kişilik bozukluğu (OKKB)",
+   "z": 1,
+   "resim": false,
+   "metin": "Otuz dokuz yaşında bir makine mühendisi erkek, iş yerindeki anlaşmazlıklar nedeniyle insan kaynaklarının yönlendirmesiyle psikiyatriste gelmektedir. Projeleri 'kusursuz' olmadığı için teslim tarihlerini sürekli kaçırdığı, hiçbir işi ekibine devredemediği, herkesin onun yöntemine birebir uymasını istediği ve ayrıntılı listeler hazırlamaktan asıl işe sıra gelmediği anlatılmaktadır. Yıllık iznini kullanmamakta, 'boş vakit' kavramını anlamsız bulmakta, maaşının çok üstünde birikimi olmasına karşın harcama yapmamakta ve on beş yıllık bozuk aletleri 'belki lazım olur' diye saklamaktadır. Ahlaki konularda son derece katıdır. Kendisi bu özellikleri sorun olarak görmemekte, 'işimi doğru yapıyorum' demektedir. İstenmeyen, zorla gelen düşünceler ya da yineleyici törensel davranışlar tanımlamamaktadır.",
+   "oncul": [],
+   "kok": "Bu tablo için en uygun tanı hangisidir?",
+   "siklar": [
+    "Takıntı-zorlantı bozukluğu (OKB)",
+    "Narsisistik kişilik bozukluğu",
+    "Obsesif-kompulsif kişilik bozukluğu",
+    "Biriktiricilik bozukluğu",
+    "Paranoid kişilik bozukluğu"
+   ],
+   "aciklama": {
+    "neden": "Ayrıntı ve listelerle aşırı uğraş, işin bitmesini engelleyen mükemmeliyetçilik, boş zaman pahasına işe adanma, ahlaki katılık, eskimiş eşyaları atamama, görev devredememe, cimrilik ve inatçılık olmak üzere sekiz ölçütün tamamı karşılanmaktadır; tanı için dördü yeterlidir. Özelliklerin benliğe uyumlu (egosintonik) olması ve gerçek obsesyon-kompulsiyon bulunmaması OKB'den ayırır.",
+    "siklar": [
+     "OKB'de kişinin istemediği, sıkıntı veren obsesyonlar ve bunları yatıştıran kompulsiyonlar vardır; burada benliğe uyumlu bir mükemmeliyetçilik örüntüsü ve törensel davranış yokluğu söz konusudur.",
+     "Narsisistik kişilik bozukluğunda büyüklenme ve hayranlık gereksinimi ön plandadır; buradaki kişi üstünlük değil doğruluk ve denetim peşindedir.",
+     "Doğru — mükemmeliyetçilik, denetim, işe adanma, katılık, cimrilik ve eşya biriktirme benliğe uyumlu bir örüntü olarak OKKB'yi tanımlar.",
+     "Biriktiricilik bozukluğunda eşya birikimi yaşam alanlarını kullanılamaz hâle getiren temel sorundur; burada biriktirme yaygın bir kişilik örüntüsünün tek bir ögesidir.",
+     "Paranoid kişilik bozukluğunun özü güvensizliktir; buradaki denetim isteği kuşkudan değil mükemmeliyetçilikten kaynaklanmaktadır."
+    ],
+    "tuzak": "OKKB ile OKB adları yüzünden eşitlenir; OKKB'de kişi özelliklerini doğru bulur (egosintonik) ve obsesyon-kompulsiyon yoktur, OKB'de belirtiler rahatsız edicidir (egodistonik).",
+    "sifre": "OKKB: 'ben haklıyım, mükemmel olmalı' (egosintonik), obsesyon yok. OKB: 'bu düşünceler beni rahatsız ediyor' (egodistonik).",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Kişilik Bozuklukları",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık obsesif-kompulsif kişilik bozukluğudur (OKKB). Tabloda DSM-5-TR'nin sekiz ölçütünün tamamı karşılanıyor, özellikler benliğe uyumlu ve gerçek obsesyon ya da kompulsiyon bulunmuyor.\n\n### Neden böyle?\nDSM-5-TR, OKKB'yi düzenlilik, mükemmeliyetçilik ve zihinsel/kişilerarası denetimle yaygın bir uğraş olarak tanımlar. Bu uğraş esneklik, açıklık ve verimlilik pahasına sürer, erken erişkinlikte başlar ve farklı bağlamlarda görülür. Tanı için sekiz ölçütten en az dördü gerekir: ayrıntı ve listelerle aşırı uğraş, işi bitirmeyi engelleyen mükemmeliyetçilik, boş zaman ve arkadaşlık pahasına işe adanma, ahlaki konularda katılık, değersiz ya da eskimiş eşyaları atamama, kendi yöntemine uyulmadıkça görev devredememe, para harcamada cimrilik, katılık ve inatçılık. Vakada her biri ayrı ayrı izlenebiliyor.\n\nAyırıcı tanının çekirdeği egosintoniktir (benliğe uyumlu; kişi özelliklerini doğru ve kendine ait bulur). OKB'deki obsesyonlar ise egodistoniktir (benliğe yabancı; istenmeyen, zorla gelen ve sıkıntı veren düşünceler). Kompulsiyonlar da bu sıkıntıyı azaltmaya yönelik yineleyici eylemlerdir. Hastanın 'işimi doğru yapıyorum' demesi ve davetsiz düşünce tanımlamaması OKB'yi dışarıda bırakır. OKKB bir belirti kümesinden çok, yaşamı düzenleyen kalıcı bir kişilik örüntüsüdür.\n\n### Çeldiriciler neden yanlış?\n- **Takıntı-zorlantı bozukluğu (OKB):** Egodistonik obsesyonlar ve/veya kompulsiyonlar gerekir. Vakada ikisi de yok. Bir kişide iki tanı birlikte bulunabilir, ancak bu tabloda OKB ölçütü karşılanmıyor.\n- **Narsisistik kişilik bozukluğu:** Büyüklenmecilik, hayranlık gereksinimi ve empati eksikliği beklenir. Buradaki denetim ihtiyacı beğenilmekten değil, 'doğru' yapma kaygısından kaynaklanıyor.\n- **Biriktiricilik bozukluğu:** Yaşam alanlarını işlevsiz kılacak düzeyde dağınıklık ve belirgin sıkıntı gerekir. Eskimiş aletleri saklamak tek başına bu düzeye ulaşmaz ve zaten bir OKKB ölçütüdür.\n- **Paranoid kişilik bozukluğu:** Temelde yaygın kuşku ve güvensizlik bulunur. Vakada başkalarının kötü niyetli olduğuna dair bir yorum yok.\n\n### Araştırmalardan\nEisen ve arkadaşları, Collaborative Longitudinal Personality Disorders Study örnekleminde OKKB ölçütlerinin OKB ile ilişkisini inceledi. OKB'li bireylerde istifçilik, mükemmeliyetçilik ve ayrıntılarla uğraş ölçütlerinin daha sık görüldüğünü, diğer ölçütlerin ise ayırt edici olmadığını buldu [1]. Mataix-Cols ve arkadaşları, biriktiriciliğin OKB ve OKKB'den ayrışan bağımsız bir tanı olarak ele alınması için kanıtları derledi [2]. Bu çalışma DSM-5'teki ayrı tanı kategorisinin dayanaklarından biri oldu. Grant ve arkadaşları NESARC verileriyle OKKB'nin genel toplumda yaklaşık %7,8 yaygınlıkla en sık görülen kişilik bozukluğu olduğunu bildirdi .\n\n### Akılda kalsın\nOKB'de kişi zihnindeki alarmın susmasını ister. OKKB'de ise alarmı doğru ayar sanır ve herkesin ona uymasını bekler.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Eisen ve ark.",
+      "yil": 2006,
+      "baslik": "Clarifying The Convergence Between Obsessive Compulsive Personality Disorder Criteria And Obsessive Compulsive Disorder",
+      "dergi": "Journal of Personality Disorders",
+      "doi": "10.1521/pedi.2006.20.3.294",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Mataix-Cols ve ark.",
+      "yil": 2010,
+      "baslik": "Hoarding disorder: a new diagnosis for DSM-V?",
+      "dergi": "Depression and Anxiety",
+      "doi": "10.1002/da.20693",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1972,
+     3057
+    ]
+   }
+  },
+  {
+   "no": 8,
+   "id": "pA-005",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    61.7,
+    561.0,
+    360.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     249.9,
+     327.4,
+     261.7
+    ],
+    "B": [
+     316.2,
+     267.2,
+     327.4,
+     279.0
+    ],
+    "C": [
+     316.2,
+     284.4,
+     327.4,
+     296.2
+    ],
+    "D": [
+     316.2,
+     301.7,
+     327.4,
+     313.5
+    ],
+    "E": [
+     316.2,
+     318.2,
+     326.8,
+     330.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     247.9,
+     561.0,
+     266.2
+    ],
+    "B": [
+     314.2,
+     265.2,
+     561.0,
+     283.4
+    ],
+    "C": [
+     314.2,
+     282.4,
+     561.0,
+     300.7
+    ],
+    "D": [
+     314.2,
+     299.7,
+     561.0,
+     317.2
+    ],
+    "E": [
+     314.2,
+     316.2,
+     561.0,
+     360.7
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nörogelişimsel Bozukluklar",
+   "ders_kod": "z2",
+   "konu": "Vaka · Sosyal (edimsel) iletişim bozukluğu – OSB ayrımı",
+   "z": 2,
+   "resim": false,
+   "metin": "Okulda arkadaş edinemediği için rehber öğretmene yönlendirilen yedi yaşındaki bir kız çocuğun söz dizimi ve sözcük dağarcığı yaşına uygundur; ancak karşısındakini selamlamadan konuya girmekte, konuşma sırasını alamamakta, dinleyicinin anlamadığını fark edip açıklamayı yeniden düzenleyememekte ve 'kulak misafiri olma' gibi deyimleri sözcük anlamıyla almaktadır. Ayrıntılı gelişim öyküsünde yineleyici hareket, kısıtlı ilgi, aynılık ısrarı ya da duyusal aşırı tepki geçmişte de şimdi de bildirilmemiştir; zekâ düzeyi normaldir.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Sosyal (edimsel) iletişim bozukluğu",
+    "Dil bozukluğu",
+    "Konuşma sesi bozukluğu",
+    "Seçici konuşmazlık",
+    "Otizm spektrum bozukluğu, zihinsel yetiyitimi olmadan"
+   ],
+   "aciklama": {
+    "neden": "Selamlaşma, sıra alma, dinleyiciye göre uyarlama ve çıkarımsal/mecaz anlamı kavrama güçlükleri dilin toplumsal kullanımındaki (edimsel) bozukluğu gösterir; yapısal dil (söz dizimi, sözcük dağarcığı) korunmuştur. Kısıtlı-yineleyici davranış örüntüsü öyküde hiç bulunmadığından OSB dışlanır ve tanı sosyal (edimsel) iletişim bozukluğudur.",
+    "siklar": [
+     "Doğru — yapısal dil korunurken dilin toplumsal kullanımı bozuktur ve yineleyici davranış öyküsü olmadığından OSB dışlanır.",
+     "Dil bozukluğunda sözcük dağarcığı ve söz dizimi gibi yapısal dil becerileri geridir; burada bunlar yaşına uygundur.",
+     "Konuşma sesi bozukluğu seslerin üretimi ve anlaşılırlığıyla ilgilidir; vakada boğumlama sorunu tanımlanmamıştır.",
+     "Seçici konuşmazlıkta çocuk belirli ortamlarda konuşmaz, konuştuğu yerlerde edimsel beceriler korunur; burada konuşma var ama kullanımı bozuktur.",
+     "OSB tanısı için kısıtlı-yineleyici davranış ya da ilgi örüntüsü gerekir; öyküde bu alan geçmişte de bugün de boştur."
+    ],
+    "tuzak": "Sosyal etkileşim güçlüğü görülünce doğrudan OSB düşünülür; DSM-5-TR, kısıtlı-yineleyici davranış hiç olmamışsa sosyal (edimsel) iletişim bozukluğu tanısını ayırır.",
+    "sifre": "Edimsel iletişim bozukluğu = OSB'nin sosyal yarısı; yineleyici davranış öyküde yoksa OSB konmaz.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt sosyal (edimsel) iletişim bozukluğudur. Çocukta dilin toplumsal kullanımı bozuktur, yapısal dil ise korunmuştur. Kısıtlı-yineleyici davranış örüntüsü hiçbir dönemde bulunmadığı için OSB ölçütleri karşılanmaz.\n\n### Neden böyle?\nDil birkaç katmanda incelenir. Biçim katmanı ses bilgisi ve söz dizimini, içerik katmanı anlambilimi (sözcük ve cümle anlamını), kullanım katmanı da edimbilimi (pragmatik; dilin bağlama ve dinleyiciye göre kullanılması) kapsar. Bu vakada biçim ve içerik yaşa uygundur, aksayan katman kullanımdır.\n\nDSM-5-TR'nin A ölçütü dört alan tanımlar ve vakadaki her bulgu bunlardan birine denk düşer:\n\n1. İletişimi selamlaşma gibi toplumsal amaçlarla kullanmada güçlük: çocuk selam vermeden konuya girmektedir.\n2. İletişimi bağlama ve dinleyiciye göre uyarlayamama.\n3. Konuşma kurallarını izlemede güçlük: sıra alamama ve yanlış anlaşıldığında anlatımı yeniden düzenleyememe bu alana girer.\n4. Açıkça söylenmeyeni ve mecazı kavrayamama: \"kulak misafiri olma\" deyimini sözcük anlamıyla almak buna örnektir.\n\nB ölçütü bu güçlüklerin arkadaşlık ve okul uyumunda işlevsel kısıtlılık yaratmasını, C ölçütü belirtilerin erken gelişim döneminde başlamasını ister. D ölçütü ise tablonun yapısal dil yetersizliği, zihinsel yetiyitimi ya da OSB ile daha iyi açıklanmamasını şart koşar.\n\nBelirleyici nokta şudur: OSB tanısı hem sosyal iletişim hem de kısıtlı-yineleyici davranış (RRB) ölçütlerini gerektirir. RRB öyküde de şimdi de yoksa DSM-5-TR tabloyu sosyal (edimsel) iletişim bozukluğu olarak sınıflar.\n\n### Çeldiriciler neden yanlış?\n- **Dil bozukluğu:** Sözcük dağarcığı ve söz diziminde yetersizlik beklenir. Bu çocukta ikisi de yaşa uygundur.\n- **Konuşma sesi bozukluğu:** Sesletim ve ses bilgisi süreçlerinde güçlük söz konusudur. Vakada böyle bir bulgu yoktur.\n- **Seçici konuşmazlık:** Belirli ortamlarda tutarlı biçimde konuşmama ile tanımlanan bir kaygı bozukluğudur. Bu çocuk konuşmaktadır, ama edimsel kurallara uymadan.\n- **Otizm spektrum bozukluğu, zihinsel yetiyitimi olmadan:** B ölçütündeki yineleyici hareket, aynılık ısrarı, kısıtlı ilgi ya da duyusal tepkisellik geçmişte ve şimdi yoktur. Bu nedenle tanı konamaz.\n\n### Araştırmalardan\n- Bishop ve Norbury, standart tanı araçlarıyla edimsel dil güçlüğü olan çocukları incelemiştir. Bu çocukların bir bölümünün otizm ölçütlerini karşılamadığını, kısıtlı-yineleyici davranışların ise ayırt edici olduğunu göstermiştir [1].\n- Gibson ve arkadaşları sınıflama analizleriyle edimsel dil bozukluğunu yüksek işlevli otizm ve özgül dil bozukluğundan ayrışan bir grup olarak tanımlamıştır [2].\n- Norbury'nin derlemesi, yeni tanı kategorisinin kanıt tabanını ve sınırlılıklarını, özellikle geçerlik tartışmalarını özetler [3].\n\n### Akılda kalsın\nSosyal (edimsel) iletişim bozukluğu OSB'nin yalnızca \"sosyal yarısı\" gibidir. Yineleyici yarı öyküde hiç yoksa yapboz OSB'yi tamamlamaz.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Bishop ve Norbury",
+      "yil": 2002,
+      "baslik": "Exploring the borderlands of autistic disorder and specific language impairment: a study using standardised diagnostic instruments",
+      "dergi": "Journal of Child Psychology and Psychiatry",
+      "doi": "10.1111/1469-7610.00114",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Gibson ve ark.",
+      "yil": 2013,
+      "baslik": "Social communication disorder outside autism? A diagnostic classification approach to delineating pragmatic language impairment, high functioning autism and specific language impairment",
+      "dergi": "Journal of Child Psychology and Psychiatry",
+      "doi": "10.1111/jcpp.12079",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Norbury",
+      "yil": 2013,
+      "baslik": "Practitioner Review: Social (pragmatic) communication disorder conceptualization, evidence and clinical implications",
+      "dergi": "Journal of Child Psychology and Psychiatry",
+      "doi": "10.1111/jcpp.12154",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1653,
+     2804
+    ]
+   }
+  },
+  {
+   "no": 9,
+   "id": "pB-023",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    361.7,
+    561.0,
+    539.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     384.2,
+     327.4,
+     396.0
+    ],
+    "B": [
+     316.2,
+     416.4,
+     327.4,
+     428.2
+    ],
+    "C": [
+     316.2,
+     447.9,
+     327.4,
+     459.7
+    ],
+    "D": [
+     316.2,
+     480.2,
+     327.4,
+     492.0
+    ],
+    "E": [
+     316.2,
+     511.7,
+     326.8,
+     523.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     382.2,
+     561.0,
+     415.4
+    ],
+    "B": [
+     314.2,
+     414.4,
+     561.0,
+     446.9
+    ],
+    "C": [
+     314.2,
+     445.9,
+     561.0,
+     479.2
+    ],
+    "D": [
+     314.2,
+     478.2,
+     561.0,
+     510.7
+    ],
+    "E": [
+     314.2,
+     509.7,
+     561.0,
+     539.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "ders_kod": "z2",
+   "konu": "Tedavi · Klozapin – endikasyon ve izlem",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Klozapin kullanımıyla ilgili hangisi <b><u>yanlıştır</u></b>?",
+   "siklar": [
+    "Tedaviye dirençli şizofrenide (en az iki yeterli antipsikotik denemesine yanıtsızlık) endikedir",
+    "Akut psikozun ilk basamak tedavisinde öncelikli antipsikotik olarak tercih edilir",
+    "Agranülositoz riski nedeniyle düzenli nötrofil sayımı izlemi gerektirir",
+    "Şizofrenide intihar davranışı riskini azalttığı gösterilmiştir",
+    "Kilo artışı ve metabolik sendrom riski yüksektir"
+   ],
+   "aciklama": {
+    "neden": "Klozapin, en az iki farklı antipsikotiğin yeterli doz ve sürede denenmesine karşın yanıt alınamayan dirençli şizofrenide ve intihar riski yüksek hastalarda endikedir; en etkili antipsikotik olmakla birlikte agranülositoz (düzenli nötrofil izlemi), miyokardit, nöbet eşiğinde düşme ve metabolik sendrom gibi riskleri nedeniyle ilk basamakta kullanılmaz.",
+    "siklar": [
+     "Dirençli şizofreni (iki yeterli deneme sonrası yanıtsızlık) klozapinin temel endikasyonudur; ifade doğrudur.",
+     "Doğru — klozapin yan etki yükü nedeniyle ilk basamak değildir, dirençli olgulara saklanır; bu ifade yanlıştır.",
+     "Agranülositoz riski nedeniyle düzenli nötrofil sayımı zorunludur; ifade doğrudur.",
+     "Klozapinin intihar davranışını azalttığı gösterilmiştir; bu özgün bir endikasyonudur.",
+     "Klozapin olanzapinle birlikte en yüksek metabolik yan etki riskine sahip antipsikotiklerdendir; ifade doğrudur."
+    ],
+    "tuzak": "'En etkili antipsikotik' bilgisi ilk basamak sanılmasına yol açar; etkinliği yüksek ama güvenlik izlemi gerektirdiği için dirençli olgulara ayrılmıştır.",
+    "sifre": "Klozapin: 2 başarısız deneme ya da intihar riski → başla; nötrofil izle; metabolik yan etkiye dikkat.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Stahl, Stahl's Essential Psychopharmacology, 5. bs. (2021), Antipsikotik ajanlar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nYanlış ifade **B** şıkkıdır. Klozapin en etkili antipsikotik olsa da agranülositoz, miyokardit, nöbet ve metabolik riskler nedeniyle ilk basamakta değil, tedaviye dirençli şizofrenide kullanılır.\n\n### Neden böyle?\nŞizofreni tanısı DSM-5-TR'ye göre konur. Bunun için sanrı, varsanı, dağınık konuşma, aşırı dağınık ya da katatonik davranış ve negatif belirtilerden en az ikisinin bir ay boyunca belirgin olması gerekir. Bu belirtilerden en az biri ilk üçünden olmalıdır. Ayrıca işlevsellikte düşme ve en az altı ay süren sürekli belirtiler aranır. Tedavi direnci ise DSM ölçütü değildir. Klinik bir tanımdır: farklı iki antipsikotiğin yeterli doz ve sürede (genellikle 6 hafta) denenmesine karşın anlamlı yanıt alınamaması. Hastalığın yaklaşık üçte biri bu tanıma uyar ve klozapinin asıl yeri burasıdır.\n\nKlozapinin üstünlüğünün kaynağı tam olarak bilinmemektedir. Dopamin D2 reseptörlerini düşük oranda ve gevşek bağlanarak işgal eder; hızlı ayrışma (*fast-off*) kuramı bu özelliği vurgular. Bunun yanında 5-HT2A, muskarinik, histaminik ve adrenerjik reseptörlerde geniş bir etki profili vardır. Ana metaboliti norklozapin de kendi etkileriyle tabloya katkıda bulunur. Bu geniş reseptör profili ekstrapiramidal yan etkileri azaltır, ancak bedeli ağırdır. H1 ve 5-HT2C blokajı kilo artışı ve insülin direncine yol açar. Antikolinerjik etki ciddi kabızlık ve ileus (bağırsak felci) riski doğurur. Nöbet riski doza bağlıdır. İlk haftalarda miyokardit (kalp kası iltihabı) görülebilir.\n\nEn bilinen risk agranülositozdur (nötrofil sayısının tehlikeli düzeyde düşmesi). Bu risk en yüksek ilk 18 haftadadır. Bu yüzden mutlak nötrofil sayısı başlangıçta haftalık, sonra seyrekleşen aralıklarla izlenir; protokol ülkeye göre değişir.\n\n### Çeldiriciler neden yanlış?\n- **Dirençli şizofrenide endikasyon:** Doğru bir ifadedir; klozapinin temel ruhsatlı endikasyonudur.\n- **Nötrofil izlemi:** Doğru bir ifadedir; agranülositoz nedeniyle zorunlu hematolojik izlem gerekir.\n- **İntihar riskini azaltma:** Doğru bir ifadedir; bu konuda özel endikasyonu olan tek antipsikotiktir.\n- **Kilo ve metabolik sendrom:** Doğru bir ifadedir; olanzapinle birlikte metabolik riski en yüksek ajanlardandır.\n\n### Araştırmalardan\nKane ve arkadaşları, dirençli olduğu doğrulanmış 268 hastada klozapini klorpromazinle çift kör olarak karşılaştırdı [1]. Altı haftada klozapin grubunda yanıt oranı yaklaşık %30 iken klorpromazin grubunda yaklaşık %4'tü. Bu çalışma klozapinin yeniden piyasaya dönüşünü sağladı.\n\nAlvir ve arkadaşları ABD'deki yaklaşık 11.000 hastanın verisini inceledi [2]. Agranülositoz insidansı ilk yılda yaklaşık %0,8 bulundu ve olguların çoğu ilk üç ayda ortaya çıktı.\n\nInterSePT çalışmasında Meltzer ve arkadaşları, intihar riski yüksek 980 hastada klozapini olanzapinle karşılaştırdı [3]. Klozapin, intihar girişimi ve girişimi önlemeye yönelik müdahale gereksinimini anlamlı biçimde azalttı.\n\n### Akılda kalsın\nKlozapin, kasada saklanan anahtar gibidir: en güçlüsüdür ama yalnız diğer iki anahtar kapıyı açamadığında çıkarılır. Kullanıldığı sürece kan sayımıyla nöbet tutulur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Kane ve ark.",
+      "yil": 1988,
+      "baslik": "Clozapine for the Treatment-Resistant Schizophrenic",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.1988.01800330013001",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Alvir ve ark.",
+      "yil": 1993,
+      "baslik": "Clozapine-Induced Agranulocytosis -- Incidence and Risk Factors in the United States",
+      "dergi": "New England Journal of Medicine",
+      "doi": "10.1056/nejm199307153290303",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Meltzer ve ark.",
+      "yil": 2003,
+      "baslik": "Clozapine Treatment for Suicidality in Schizophrenia&lt;subtitle&gt;International Suicide Prevention Trial (InterSePT)&lt;/subtitle&gt;",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.60.1.82",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1458,
+     2705
+    ]
+   }
+  },
+  {
+   "no": 10,
+   "id": "pC-018",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    540.2,
+    561.0,
+    749.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     591.9,
+     327.4,
+     603.7
+    ],
+    "B": [
+     316.2,
+     624.2,
+     327.4,
+     636.0
+    ],
+    "C": [
+     316.2,
+     655.7,
+     327.4,
+     667.5
+    ],
+    "D": [
+     316.2,
+     687.9,
+     327.4,
+     699.7
+    ],
+    "E": [
+     316.2,
+     719.4,
+     326.8,
+     731.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     589.9,
+     561.0,
+     623.2
+    ],
+    "B": [
+     314.2,
+     622.2,
+     561.0,
+     654.7
+    ],
+    "C": [
+     314.2,
+     653.7,
+     561.0,
+     686.9
+    ],
+    "D": [
+     314.2,
+     685.9,
+     561.0,
+     718.4
+    ],
+    "E": [
+     314.2,
+     717.4,
+     561.0,
+     749.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Bipolar ve İlişkili Bozukluklar",
+   "ders_kod": "z2",
+   "konu": "Nörobiyoloji · Manide amigdala – ventrolateral prefrontal örüntü",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Manik epizod sırasında işlevsel görüntüleme çalışmalarında en tutarlı bildirilen örüntü hangisidir?",
+   "siklar": [
+    "Lokus seruleus noradrenerjik etkinliğinde azalma",
+    "Oksipital korteks hipometabolizması ile birlikte singulat ada işareti",
+    "Striatal dopamin taşıyıcı tutulumunda belirgin azalma",
+    "Hipokampal hacim artışı ile lateral ventrikül daralması",
+    "Amigdala hiperaktivitesi ve ventrolateral prefrontal hipoaktivite"
+   ],
+   "aciklama": {
+    "neden": "Manide duygusal uyaranlara karşı amigdala yanıtı artmış, duyguyu yukarıdan aşağı düzenleyen ventrolateral prefrontal korteks (ve orbitofrontal bölgeler) etkinliği azalmış bulunur; bu 'denetim kaybı' örüntüsü dürtüsellik, duygusal tepkisellik ve riskli davranışla uyumludur. Oksipital hipometabolizma Lewy cisimcikli demansın, striatal dopamin taşıyıcı azalması Parkinson/Lewy hastalığının bulgusudur.",
+    "siklar": [
+     "Mani uyarılma artışıyla gider; noradrenerjik etkinlikte azalma değil, artış yönünde bulgular bildirilmiştir.",
+     "Oksipital hipometabolizma ve singulat ada işareti Lewy cisimcikli demansın FDG-PET bulgusudur, maniyle ilgisizdir.",
+     "Striatal dopamin taşıyıcı tutulumunun azalması Parkinson hastalığı ve Lewy cisimcikli demansın DaT-SPECT bulgusudur.",
+     "Bipolar bozuklukta hipokampal hacim artışı beklenmez; lateral ventrikül daralması da bilinen bir bulgu değildir.",
+     "Doğru — manide limbik (amigdala) aşırı etkinlik ile ventrolateral prefrontal ketlemenin yetersizliği birlikte bildirilir."
+    ],
+    "tuzak": "Depresyon ve maninin görüntüleme bulguları birbirine karıştırılır; her ikisinde de amigdala aşırı etkindir, ayrım prefrontal denetimin hangi bölümünün zayıfladığında ve klinik yöndedir.",
+    "sifre": "Mani: amigdala fazla, ventrolateral prefrontal fren az.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), İkiuçlu Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"Amigdala hiperaktivitesi ve ventrolateral prefrontal hipoaktivite\"dir; manide duygusal uyaranlara aşırı yanıt veren limbik sistem ile bu yanıtı frenlemesi gereken prefrontal denetim arasındaki dengesizlik, işlevsel görüntülemenin en sık yinelenen bulgusudur.\n\n### Neden böyle?\nDuygu düzenlemesi kabaca iki katmanlı bir devre olarak modellenir. Altta amigdala (duygusal önem atayan, özellikle tehdit ve ödül sinyallerine hızlı yanıt veren çekirdek kümesi), üstte ise ventrolateral prefrontal korteks (VLPFC; alt frontal girus çevresi, yanıt ketlemesi ve yukarıdan aşağı, yani bilişsel denetimle duygu düzenlemesinde görevli bölge) ile orbitofrontal korteks yer alır. Sağlıklı işleyişte prefrontal bölgeler amigdala yanıtını bağlama göre söndürür ya da ayarlar.\n\nManik epizodda fMRI (işlevsel manyetik rezonans görüntüleme; kan oksijenlenmesine bağlı sinyal değişimiyle bölgesel etkinliği ölçen yöntem) çalışmaları, duygusal yüz ifadeleri gibi uyaranlara karşı amigdala yanıtının arttığını, buna karşılık VLPFC etkinliğinin azaldığını göstermektedir. Bu \"fren zayıflığı\", DSM-5-TR'nin mani ölçütlerindeki görünümle örtüşür: en az bir hafta süren, olağandışı yükselmiş, taşkın ya da irritabl duygudurum ve artmış etkinlik/enerji; buna eşlik eden en az üç belirti (duygudurum yalnızca irritablsa dört), örneğin dikkat dağınıklığı, azalmış uyku gereksinimi ve olumsuz sonuçları olası etkinliklere aşırı katılım.\n\nÖnemli bir incelik: amigdala aşırı etkinliği depresyonda da görülür. Bu nedenle tek başına \"amigdala fazla\" bilgisi ayırt edici değildir; ayrım, prefrontal denetimin hangi alt bölgesinde ve hangi duygusal yönde (ödüle aşırı duyarlılık mı, olumsuz uyarana aşırı duyarlılık mı) bozulma olduğuna dayanır. Ayrıca VLPFC hipoaktivitesinin bir kısmı ötimide de sürdüğü için kısmen yatkınlık (trait) belirteci olarak tartışılmaktadır.\n\n### Çeldiriciler neden yanlış?\n- **Lokus seruleus noradrenerjik etkinliğinde azalma:** Klasik monoamin modelinde mani noradrenerjik etkinlikte azalma değil, artışla ilişkilendirilir.\n- **Oksipital korteks hipometabolizması ile birlikte singulat ada işareti:** FDG-PET'te Lewy cisimcikli demansın destekleyici bulgusudur; mani ile ilgisi yoktur.\n- **Striatal dopamin taşıyıcı tutulumunda belirgin azalma:** DaTscan'de Parkinson hastalığı ve Lewy cisimcikli demansı düşündürür; manide tutarlı bir bulgu değildir.\n- **Hipokampal hacim artışı ile lateral ventrikül daralması:** Bipolar bozuklukta yapısal çalışmalar daha çok lateral ventrikül genişlemesi bildirir; ayrıca bunlar işlevsel değil yapısal bulgulardır.\n\n### Araştırmalardan\nAltshuler ve arkadaşları, manik hastalarda duygusal yüz eşleştirme görevi sırasında sol amigdalada sağlıklı kontrollere göre artmış etkinlik saptadı [1]. Strakowski ve arkadaşlarının uzlaşı modeli, bipolar bozukluğu ventrolateral prefrontal–amigdala ağındaki bağlantı bozukluğu üzerinden tanımladı ve manide prefrontal denetimin azaldığını vurguladı [2]. Phillips ve Swartz'ın eleştirel derlemesi ise bu devrenin yanında ödül işleme devrelerindeki aşırı duyarlılığı da modele ekledi [3].\n\n### Akılda kalsın\nMani, gaz pedalı (amigdala) sonuna kadar basılıyken fren balatası (VLPFC) aşınmış bir araba gibidir: hız artar, durmak zorlaşır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Altshuler ve ark.",
+      "yil": 2005,
+      "baslik": "Increased Amygdala Activation During Mania: A Functional Magnetic Resonance Imaging Study",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.162.6.1211",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Strakowski ve ark.",
+      "yil": 2012,
+      "baslik": "The functional neuroanatomy of bipolar disorder: a consensus model",
+      "dergi": "Bipolar Disorders",
+      "doi": "10.1111/j.1399-5618.2012.01022.x",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Phillips ve Swartz",
+      "yil": 2014,
+      "baslik": "A Critical Appraisal of Neuroimaging Studies of Bipolar Disorder: Toward a New Conceptualization of Underlying Neural Circuitry and a Road Map for Future Research",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.2014.13081008",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1612,
+     2843
+    ]
+   }
+  },
+  {
+   "no": 11,
+   "id": "pD-014",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    244.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     89.4,
+     56.6,
+     101.2
+    ],
+    "B": [
+     45.4,
+     121.7,
+     56.6,
+     133.5
+    ],
+    "C": [
+     45.4,
+     153.2,
+     56.6,
+     165.0
+    ],
+    "D": [
+     45.4,
+     184.7,
+     56.6,
+     196.5
+    ],
+    "E": [
+     45.4,
+     201.9,
+     56.0,
+     213.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     87.4,
+     284.7,
+     120.7
+    ],
+    "B": [
+     43.4,
+     119.7,
+     284.7,
+     152.2
+    ],
+    "C": [
+     43.4,
+     151.2,
+     284.7,
+     183.7
+    ],
+    "D": [
+     43.4,
+     182.7,
+     284.7,
+     200.9
+    ],
+    "E": [
+     43.4,
+     199.9,
+     284.7,
+     244.4
+    ]
+   },
+   "dogru": "E",
+   "ders": "Depresif Bozukluklar",
+   "ders_kod": "z2",
+   "konu": "Ayırıcı tanı / ölçüt · Yas – majör depresyon ayırt edici özellikler",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Yakınını kaybeden bir kişide olağan yas tepkisinden çok majör depresif epizodu düşündüren özellik hangisidir?",
+   "siklar": [
+    "Acının dalgalar hâlinde gelip ölen kişiye ilişkin anılarla tetiklenmesi",
+    "Üzüntüye zaman zaman olumlu duygu ve mizahın eşlik etmesi",
+    "Ölüm düşüncelerinin ölen kişiye kavuşma isteğiyle sınırlı kalması",
+    "Öz saygının genel olarak korunması",
+    "Ölen kişiyle ilgisi olmayan yaygın değersizlik ve kendini kınama düşünceleri"
+   ],
+   "aciklama": {
+    "neden": "DSM-5-TR, yas ile majör depresif epizodu ayırırken yastaki baskın duygunun boşluk ve kayıp, depresyondaki baskın duygunun ise sürekli çökkünlük ve anhedoni olduğunu vurgular. Yasta acı dalgalar hâlinde gelir, olumlu duygular ve mizah korunabilir, öz saygı genellikle sağlamdır ve ölüm düşünceleri ölen kişiye kavuşma temalıdır; ölenle ilgisi olmayan yaygın değersizlik ve kendini kınama ise depresyonu düşündürür.",
+    "siklar": [
+     "Dalgalar hâlinde gelen ve anılarla tetiklenen acı yasın tipik özelliğidir; depresyonda çökkünlük süreklidir.",
+     "Olumlu duygu ve mizahın araya girmesi yasta görülür; depresyonda yaygın mutsuzluk ve anhedoni egemendir.",
+     "Ölene kavuşma isteğiyle sınırlı ölüm düşünceleri yasta görülebilir; depresyonda ise değersizlik ve acıya dayanamama nedeniyle yaşamı sonlandırma düşüncesi vardır.",
+     "Öz saygının korunması yasın özelliğidir; yastaki suçluluk ölene yapılamayanlarla sınırlıdır.",
+     "Doğru — ölen kişiyle ilgisi olmayan, yaygın değersizlik ve kendini kınama düşünceleri yası aşar ve majör depresyonu düşündürür."
+    ],
+    "tuzak": "Yas döneminde depresyon tanısı 'konamaz' sanılır; DSM-5'ten beri yas dışlaması yoktur, ölçütler karşılanıyorsa tanı klinik yargıyla konur.",
+    "sifre": "Yas: dalga dalga, öz saygı sağlam, ölene kavuşmak ister. Depresyon: sürekli, değersiz, acıdan kurtulmak ister.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Depresif Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap, ölen kişiyle ilgisi olmayan yaygın değersizlik ve kendini kınama düşünceleridir; çünkü öz saygıdaki genel çöküş olağan yasın değil, majör depresif epizodun (MDE) çekirdek bilişsel özelliğidir.\n\n### Neden böyle?\nDSM-5-TR'ye göre MDE tanısı için, en az biri çökkün duygudurum ya da anhedoni (zevk alamama) olmak üzere dokuz belirtiden en az beşinin iki hafta boyunca neredeyse her gün sürmesi gerekir. Değersizlik ya da aşırı/uygunsuz suçluluk bu belirtilerden biridir. El kitabı, yas ile MDE'yi ayırmak için bir not ekler: Yasta baskın duygu boşluk ve kayıp hissidir. Acı, ölen kişiye ilişkin anılarla tetiklenen dalgalar (\"pangs of grief\") hâlinde gelir. Depresyonda ise çökkünlük süreklidir ve belirli bir içerikle sınırlı kalmaz.\n\nAyrımın en keskin göstergesi benlik algısıdır. Yasta öz saygı genellikle korunur. Kendini suçlama varsa bu da çoğunlukla ölenle ilgili \"yeterince ziyaret etmedim\" türünden algılanan eksikliklere odaklanır. Depresyonda ise \"işe yaramaz biriyim\" biçiminde, kayıpla bağlantısı olmayan genel bir olumsuz benlik şeması (kişinin kendine dair temel inanç kalıbı) belirir. Ölüm düşünceleri de benzer biçimde ayrışır: Yasta tema ölene kavuşmaktır, depresyonda ise değersizlik ya da acıya dayanamama nedeniyle yaşama son verme isteği öne çıkar.\n\nDSM-5 (2013) ile yas dışlaması kaldırılmıştır. Ölçütler karşılanıyorsa, yas döneminde de klinik yargıyla MDE tanısı konabilir. DSM-5-TR ayrıca uzamış yas bozukluğunu (yetişkinde ölümden en az 12 ay sonra süren, işlevselliği bozan yoğun özlem ya da uğraş) ayrı bir tanı olarak eklemiştir.\n\n### Çeldiriciler neden yanlış?\n- **Acının dalgalar hâlinde gelip anılarla tetiklenmesi:** Olağan yasın tipik seyridir. Depresyondaki çökkünlük ise süreklidir.\n- **Olumlu duygu ve mizahın eşlik etmesi:** Yasta olumlu duygular korunabilir. Depresyonda bu kapasite anhedoniyle birlikte belirgin biçimde azalır.\n- **Ölüm düşüncelerinin ölene kavuşma isteğiyle sınırlı kalması:** DSM-5-TR bunu açıkça yasa özgü bir örüntü olarak tanımlar.\n- **Öz saygının genel olarak korunması:** Yasın ayırt edici özelliğidir. Depresyonun ise tam tersidir.\n\n### Araştırmalardan\nZisook ve Shear, psikiyatristlere yönelik kapsamlı derlemelerinde yasla ilişkili depresyonun klinik görünüm, seyir, aile öyküsü ve tedavi yanıtı bakımından diğer majör depresyonlara benzediğini özetlemiştir. Bu bulgu, yas dışlamasının kaldırılmasına zemin hazırlayan kanıtlar arasındadır [1]. Wakefield ve arkadaşları ise Ulusal Komorbidite Araştırması verilerinde yasla ilişkili depresif epizotların, başka kayıplarla tetiklenen epizotlardan farklı olmadığını göstermiştir. Ancak yazarlar bu bulgudan, dışlamanın kaldırılması yerine öteki kayıplara genişletilmesi gerektiği sonucunu çıkarmıştır . Shear, komplike yası ele aldığı makalesinde yas, depresyon ve uzamış yasın fenomenolojik farklarını ve hedefe yönelik tedaviyi tartışmıştır [3].\n\n### Akılda kalsın\nYas, kaybedilen kişinin etrafında dönen dalgalardır; depresyon ise benliğin tamamını kaplayan durgun bir sistir. Dalga gelip gider, sis ise her şeyi grileştirir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Zisook S, Shear K",
+      "yil": 2009,
+      "baslik": "Grief and bereavement: what psychiatrists need to know",
+      "dergi": "World Psychiatry",
+      "doi": "10.1002/j.2051-5545.2009.tb00217.x",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Shear MK",
+      "yil": 2015,
+      "baslik": "Complicated Grief",
+      "dergi": "New England Journal of Medicine",
+      "doi": "10.1056/nejmcp1315618",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1720,
+     2836
+    ]
+   }
+  },
+  {
+   "no": 12,
+   "id": "pG-018",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    245.4,
+    284.7,
+    452.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     282.9,
+     56.6,
+     294.7
+    ],
+    "B": [
+     45.4,
+     314.4,
+     56.6,
+     326.2
+    ],
+    "C": [
+     45.4,
+     346.7,
+     56.6,
+     358.5
+    ],
+    "D": [
+     45.4,
+     378.2,
+     56.6,
+     390.0
+    ],
+    "E": [
+     45.4,
+     409.7,
+     56.0,
+     421.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     280.9,
+     284.7,
+     313.4
+    ],
+    "B": [
+     43.4,
+     312.4,
+     284.7,
+     345.7
+    ],
+    "C": [
+     43.4,
+     344.7,
+     284.7,
+     377.2
+    ],
+    "D": [
+     43.4,
+     376.2,
+     284.7,
+     408.7
+    ],
+    "E": [
+     43.4,
+     407.7,
+     284.7,
+     452.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "ders_kod": "z2",
+   "konu": "Nörobiyoloji · TSSB'de HPA ekseni – düşük kortizol",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "TSSB'de hipotalamus-hipofiz-adrenal eksenine ilişkin hangi bulgu beklenir?",
+   "siklar": [
+    "Hiperkortizolemiye bağlı hipokampal hacim artışı",
+    "Bazal kortizolün yüksek ve deksametazon baskılanmasının yetersiz olması",
+    "Kortizol düzeyinin olağan, CRH'nin ise belirgin düşük bulunması",
+    "Düşük bazal kortizol düzeyi ve artmış glukokortikoid reseptör duyarlılığı",
+    "Adrenal yetmezlik düzeyinde kortizol eksikliği ve hiperpigmentasyon"
+   ],
+   "aciklama": {
+    "neden": "Depresyondaki hiperkortizolemi ve deksametazona dirençli HPA ekseninin tersine, TSSB'de birçok çalışmada bazal kortizol düzeyleri düşük ya da normalin alt sınırında bulunmuş, glukokortikoid reseptörlerinin duyarlılığının artması nedeniyle düşük doz deksametazona abartılı baskılanma yanıtı gösterilmiştir. Buna karşılık CRH düzeyi artmıştır; bu 'yüksek CRH, düşük kortizol' çelişkisi, stres sonrası negatif geri bildirimin aşırı güçlenmesiyle açıklanır. Adrenal yetmezlik düzeyinde bir eksiklik söz konusu değildir.",
+    "siklar": [
+     "Hiperkortizolemi TSSB'nin bulgusu değildir ve kortizol fazlalığı hipokampusu büyütmez, küçültür.",
+     "Yüksek kortizol ve deksametazon baskılanmaması majör depresyonun (özellikle melankolik tipin) HPA profilidir; TSSB'de tersi beklenir.",
+     "TSSB'de CRH düzeyi düşük değil, tersine yüksek bulunmuştur; düşük olan kortizoldür.",
+     "Doğru — TSSB'nin tipik profili düşük bazal kortizol ve glukokortikoid reseptör aşırı duyarlılığıdır; deksametazona abartılı baskılanma görülür.",
+     "TSSB'deki kortizol düşüklüğü göreli ve işlevseldir; Addison hastalığındaki gibi adrenal yetmezlik ve hiperpigmentasyon söz konusu değildir."
+    ],
+    "tuzak": "Stres = yüksek kortizol ezberiyle TSSB'de de kortizol yüksek sanılır; TSSB'de kortizol düşük, reseptör aşırı duyarlıdır, depresyonun tam tersi profil.",
+    "sifre": "HPA: depresyon → kortizol yüksek, deksametazona dirençli; TSSB → kortizol düşük, reseptör aşırı duyarlı, CRH yüksek.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Örselenme ve Tetikleyici Etkenle İlişkili Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Düşük bazal kortizol düzeyi ve artmış glukokortikoid reseptör duyarlılığı**dır; TSSB'de HPA ekseninin negatif geri bildirimi aşırı güçlenmiştir ve bu profil depresyondaki tablonun tersidir.\n\n### Neden böyle?\nHPA ekseninde (hipotalamus-hipofiz-adrenal) hipotalamus CRH (kortikotropin salgılatıcı hormon) salgılar. CRH hipofizden ACTH salınımını, ACTH de adrenal korteksten kortizol salınımını uyarır. Kortizol, glukokortikoid reseptörleri (GR) üzerinden hipofiz ve hipotalamusu baskılayarak döngüyü kapatır. Buna negatif geri bildirim denir.\n\nMajör depresyonda bu fren zayıflar: kortizol yüksektir ve deksametazon (sentetik glukokortikoid) kortizolü yeterince baskılayamaz. TSSB'de ise GR'ler aşırı duyarlı hâle gelmiştir. Fren o denli sıkı çalışır ki bazal kortizol düşük ya da normalin alt sınırında kalır. Düşük doz deksametazon da kortizolü beklenenden fazla baskılar. Merkezde CRH ise yüksek bulunur. Bu 'yüksek CRH, düşük kortizol' çelişkisi, eksenin tükenmesiyle değil, geri bildirimin aşırı duyarlılaşmasıyla açıklanır.\n\nBu bulgular tanısal değildir. DSM-5-TR'de TSSB tanısı yalnızca klinik ölçütlere dayanır: travmaya maruz kalma (A), yeniden yaşantılama (B), kaçınma (C), biliş ve duygudurumda olumsuz değişiklikler (D), uyarılmışlık ve tepkisellikte değişiklikler (E), bir aydan uzun süre (F), klinik açıdan belirgin sıkıntı ya da işlev kaybı (G) ve belirtilerin madde ya da tıbbi duruma bağlanamaması (H).\n\n### Çeldiriciler neden yanlış?\n- **Hiperkortizolemiye bağlı hipokampal hacim artışı:** TSSB'de hipokampus hacmi genellikle *azalmış* bulunur. Ayrıca kortizol yüksek değildir.\n- **Bazal kortizolün yüksek ve deksametazon baskılanmasının yetersiz olması:** Bu, melankolik depresyonun klasik profilidir.\n- **Kortizol düzeyinin olağan, CRH'nin ise belirgin düşük bulunması:** TSSB'de CRH düşük değil, yüksek bulunur.\n- **Adrenal yetmezlik düzeyinde kortizol eksikliği ve hiperpigmentasyon:** Bu, Addison hastalığının tablosudur. TSSB'deki düşüklük hafif ve düzenleyici kökenlidir; adrenal bez hasarı yoktur.\n\n### Araştırmalardan\nYehuda ve arkadaşları, savaş gazisi TSSB hastalarında düşük doz deksametazon sonrası kortizolün kontrollere göre belirgin biçimde *daha fazla* baskılandığını gösterdi. Bu, GR aşırı duyarlılığı hipotezinin temel kanıtı oldu [1]. Bremner ve arkadaşları, TSSB'li gazilerde beyin omurilik sıvısında CRF (CRH) düzeylerini yüksek buldu [2]. Meewisse ve arkadaşlarının meta-analizi tabloya önemli bir nüans ekledi. Genel kortizol farkı anlamlı değildi. Ancak öğleden sonra alınan örneklerde ve fiziksel ya da cinsel istismar yaşamış gruplarda kortizol daha düşüktü [3]. Dolayısıyla 'düşük kortizol', her hastada görülen bir kural değil, ölçüm koşullarına duyarlı bir eğilimdir.\n\n### Akılda kalsın\nDepresyonda HPA ekseninin freni tutmaz, TSSB'de ise fren fazla sıkıdır. Motor (CRH) bağırsa da tekerlek (kortizol) yavaş döner.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Yehuda ve ark.",
+      "yil": 1993,
+      "baslik": "Enhanced suppression of cortisol following dexamethasone administration in posttraumatic stress disorder",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/ajp.150.1.83",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Bremner ve ark.",
+      "yil": 1997,
+      "baslik": "Elevated CSF corticotropin-releasing factor concentrations in posttraumatic stress disorder",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/ajp.154.5.624",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Meewisse ve ark.",
+      "yil": 2007,
+      "baslik": "Cortisol and post-traumatic stress disorder in adults",
+      "dergi": "British Journal of Psychiatry",
+      "doi": "10.1192/bjp.bp.106.024877",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1597,
+     2736
+    ]
+   }
+  },
+  {
+   "no": 13,
+   "id": "pI-018",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    453.2,
+    284.7,
+    663.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     504.9,
+     56.6,
+     516.7
+    ],
+    "B": [
+     45.4,
+     537.2,
+     56.6,
+     549.0
+    ],
+    "C": [
+     45.4,
+     568.7,
+     56.6,
+     580.5
+    ],
+    "D": [
+     45.4,
+     602.4,
+     56.6,
+     614.2
+    ],
+    "E": [
+     45.4,
+     634.7,
+     56.0,
+     646.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     502.9,
+     284.7,
+     536.2
+    ],
+    "B": [
+     43.4,
+     535.2,
+     284.7,
+     567.7
+    ],
+    "C": [
+     43.4,
+     566.7,
+     284.7,
+     601.4
+    ],
+    "D": [
+     43.4,
+     600.4,
+     284.7,
+     633.7
+    ],
+    "E": [
+     43.4,
+     632.7,
+     284.7,
+     663.7
+    ]
+   },
+   "dogru": "C",
+   "ders": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "ders_kod": "z2",
+   "konu": "Nörobiyoloji · Alkol yoksunluğunun nörokimyası – GABA/NMDA dengesizliği",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Kronik alkol kullanımının ani kesilmesinde nöbet ve deliryum gelişmesini açıklayan temel nörokimyasal mekanizma hangisidir?",
+   "siklar": [
+    "Mezolimbik dopamin reseptörlerinin aşırı duyarlılaşması",
+    "Rafe çekirdeklerinde serotonin depolarının tükenmesi",
+    "NMDA artışı ve GABA<sub>A</sub> azalmasının alkol kesilince karşılıksız kalması",
+    "Asetilkolinesterazın ketlenmesiyle gelişen muskarinik kolinerjik aşırılık",
+    "Endojen opioid reseptörlerinin aşağı düzenlenmesi ve disfori"
+   ],
+   "aciklama": {
+    "neden": "Alkol akut olarak GABA<sub>A</sub> reseptörünü güçlendirir ve NMDA reseptörünü baskılar. Kronik kullanımda beyin bu etkiye uyum sağlar: GABA<sub>A</sub> işlevi azalır, NMDA reseptörleri yukarı düzenlenir. Alkol kesilince bu uyarlanmalar karşılıksız kalır ve ketleme-uyarılma dengesi uyarılma lehine bozulur; sonuç otonom hiperaktivite, tremor, nöbet ve deliryumdur. Benzodiazepinler GABA<sub>A</sub> işlevini yerine koyarak bu tabloyu tedavi eder.",
+    "siklar": [
+     "Dopaminerjik değişiklikler aşerme ve ödülle ilgilidir; yoksunluk nöbetlerinin temel mekanizması değildir.",
+     "Serotonin tükenmesi alkol yoksunluğunun hipereksitabilitesini açıklamaz.",
+     "Doğru — kronik alkolde GABA<sub>A</sub> aşağı, NMDA yukarı düzenlenir; alkol çekilince ketleme azalır, glutamaterjik uyarılma artar ve nöbet-deliryum gelişir.",
+     "Kolinerjik aşırılık organofosfat zehirlenmesinin mekanizmasıdır; alkol yoksunluğuyla ilgisi yoktur.",
+     "Opioid reseptör uyarlanmaları opioid yoksunluğunu açıklar; alkol yoksunluğunun nöbet mekanizması GABA-glutamat dengesindedir."
+    ],
+    "tuzak": "Alkol 'depresan' olduğu için yoksunluğunun da sessiz geçeceği düşünülür; tersine, ketleyici etkiye karşı gelişen uyarlanmalar kesilince beyin aşırı uyarılır ve yoksunluk ölümcül olabilir.",
+    "sifre": "Alkol GABA'yı artırır, NMDA'yı keser; kronikte beyin ters uyum yapar; kesilince uyarılma fırtınası → nöbet, DT.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Stahl, Stahl's Essential Psychopharmacology, 5. bs. (2021), Dürtüsellik, Kompulsivite ve Bağımlılık",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"NMDA artışı ve GABA<sub>A</sub> azalmasının alkol kesilince karşılıksız kalması\"dır: kronik alkole karşı gelişen ketlenme kaybı ve glutamat aşırılığı, alkol aniden çekildiğinde dengelenemez ve beyin aşırı uyarılır.\n\n### Neden böyle?\nEtanol akut olarak iki yönde etki eder. Bir yandan GABA<sub>A</sub> reseptörünün (klorür kanalı içeren ana ketleyici reseptör) işlevini güçlendirir. Öte yandan NMDA reseptörünü (glutamatın kalsiyum geçiren iyonotropik reseptörü) baskılar. Net sonuç sedasyon ve ketlenmedir.\n\nSürekli maruziyette beyin homeostatik uyum (nöroadaptasyon) geliştirir. GABA<sub>A</sub> reseptörlerinin alt birim bileşimi değişir ve duyarlılıkları azalır. NMDA reseptörleri ise yukarı düzenlenir (sayı ve işlev artışı). Alkol varken bu yeni denge \"normal\" gibi işler. Alkol aniden kesildiğinde ise zayıflamış ketlenme ile güçlenmiş uyarılma karşılıksız kalır. Ortaya çıkan aşırı uyarılabilirlik, noradrenerjik deşarjla birlikte tremor, taşikardi, terleme ve nöbetlere, ağır olgularda deliryum tremense yol açar. Glutamat aşırılığına bağlı eksitotoksisite de bu tabloya eklenir. Tekrarlayan yoksunlukların sonraki atakları ağırlaştırması \"kindling\" (tutuşma) modeliyle açıklanır.\n\nDSM-5-TR'de alkol yoksunluğu tanısı için birkaç ölçüt aranır. Uzun süreli ağır kullanımın kesilmesi ya da azaltılmasının ardından saatler ile günler içinde şu bulgulardan en az ikisi gelişmelidir: otonom hiperaktivite (terleme, nabız >100), el titremesinde artış, uykusuzluk, bulantı-kusma, geçici görsel/dokunsal/işitsel varsanı ya da illüzyonlar, psikomotor ajitasyon, anksiyete, jeneralize tonik-klonik nöbet. Bu belirtiler klinik açıdan belirgin sıkıntıya ya da işlev kaybına yol açmalı ve başka bir tıbbi durumla daha iyi açıklanamamalıdır. Deliryum eşlik ediyorsa tablo ayrıca \"alkol yoksunluğu deliryumu\" olarak kodlanır. Benzodiazepinlerin etkisi, GABA<sub>A</sub> ketlenmesini çapraz tolerans yoluyla yerine koymalarından kaynaklanır.\n\n### Çeldiriciler neden yanlış?\n- **Mezolimbik dopamin duyarlılaşması:** Ödül, aşerme (craving) ve nüksle ilişkilidir; nöbet ve deliryumun temel mekanizması değildir.\n- **Rafe serotonin tükenmesi:** Duygudurum ve dürtüsellikle ilişkilendirilir; yoksunluktaki aşırı uyarılmayı açıklamaz.\n- **Muskarinik kolinerjik aşırılık:** Organofosfat zehirlenmesinin tablosudur; deliryum daha çok antikolinerjik durumlarla bağlantılıdır.\n- **Opioid reseptör aşağı düzenlenmesi:** Disforiye katkıda bulunabilir; ancak opioid yoksunluğu bile tipik olarak nöbete yol açmaz.\n\n### Araştırmalardan\nLovinger ve arkadaşları, hipokampal nöronlarda etanolün sarhoş edici düzeylerde NMDA kaynaklı iyon akımını konsantrasyona bağlı olarak ketlediğini gösterdi [1]. Grant ve arkadaşları, kronik etanol verilen sıçanlarda NMDA reseptör kompleksindeki değişiklikleri yoksunluk nöbetleriyle ilişkilendirdi; NMDA antagonisti MK-801 bu nöbetleri azalttı . Schuckit ise deliryum tremensin klinik tanınmasını ve benzodiazepin temelli tedavisini kapsamlı bir derlemede özetledi [3].\n\n### Akılda kalsın\nAlkol, frene basıp gazı kesen bir sürücüye benzer. Beyin buna karşı freni gevşetir, gazı güçlendirir. Sürücü bir anda inince araç fren tutmadan son hızla fırlar: nöbet ve deliryum.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Lovinger ve ark.",
+      "yil": 1989,
+      "baslik": "Ethanol Inhibits NMDA-Activated Ion Current in Hippocampal Neurons",
+      "dergi": "Science",
+      "doi": "10.1126/science.2467382",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Schuckit",
+      "yil": 2014,
+      "baslik": "Recognition and Management of Withdrawal Delirium (Delirium Tremens)",
+      "dergi": "New England Journal of Medicine",
+      "doi": "10.1056/nejmra1407298",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1757,
+     2975
+    ]
+   }
+  },
+  {
+   "no": 14,
+   "id": "pJ-005",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    380.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     255.2,
+     327.4,
+     267.0
+    ],
+    "B": [
+     316.2,
+     286.7,
+     327.4,
+     298.5
+    ],
+    "C": [
+     316.2,
+     303.9,
+     327.4,
+     315.7
+    ],
+    "D": [
+     316.2,
+     321.2,
+     327.4,
+     333.0
+    ],
+    "E": [
+     316.2,
+     338.4,
+     326.8,
+     350.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     253.2,
+     561.0,
+     285.7
+    ],
+    "B": [
+     314.2,
+     284.7,
+     561.0,
+     302.9
+    ],
+    "C": [
+     314.2,
+     301.9,
+     561.0,
+     320.2
+    ],
+    "D": [
+     314.2,
+     319.2,
+     561.0,
+     337.4
+    ],
+    "E": [
+     314.2,
+     336.4,
+     561.0,
+     380.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "ders_kod": "z2",
+   "konu": "Vaka · Lewy cisimcikli demans – çekirdek ve düşündürücü özellikler",
+   "z": 2,
+   "resim": false,
+   "metin": "Yetmiş bir yaşında, eskiden terzilik yapmış bir kadın, bir yıldır dikkatinin ve uyanıklığının gün gün değiştiği, bazı günler saatlerce boş boş baktığı, bazı günler ise eskisi gibi sohbet edebildiği yakınmasıyla değerlendirilmektedir. Evde bulunmayan çocuklar ve küçük hayvanlar gördüğünü ayrıntılı biçimde anlatmakta, eşi yıllardır gece uykusunda bağırıp kollarını savurduğunu söylemektedir. Bilişsel yakınmalardan yaklaşık dört ay sonra yürüyüşü yavaşlamış ve yüz ifadesi azalmıştır. Bir başka merkezde varsanılar için verilen düşük doz haloperidolün ardından aşırı sertleşme ve ağır uyku hâli gelişmiştir.",
+   "oncul": [],
+   "kok": "En olası tanı hangisidir?",
+   "siklar": [
+    "Alzheimer hastalığına bağlı ağır nörobilişsel bozukluk",
+    "Lewy cisimcikli ağır nörobilişsel bozukluk",
+    "Vasküler ağır nörobilişsel bozukluk",
+    "Hipoaktif tip deliryum",
+    "Parkinson hastalığına bağlı ağır nörobilişsel bozukluk"
+   ],
+   "aciklama": {
+    "neden": "Dalgalanan biliş, yineleyen iyi biçimlenmiş görsel varsanılar ve bilişsel düşüşten sonra başlayan kendiliğinden parkinsonizm DSM-5-TR'de Lewy cisimcikli nörobilişsel bozukluğun üç çekirdek özelliğidir; REM uykusu davranış bozukluğu ve ağır nöroleptik duyarlılığı düşündürücü özelliklerdir (2017 uzlaşı ölçütlerinde REM uykusu davranış bozukluğu da çekirdek sayılır). Parkinsonizm demanstan 1 yıldan uzun süre önce başlamadığı için Parkinson hastalığı demansı düşünülmez.",
+    "siklar": [
+     "Alzheimer demansında bellek önde gider; erken dönemde iyi biçimlenmiş görsel varsanı, belirgin dalgalanma ve nöroleptik duyarlılığı beklenmez.",
+     "Doğru — üç çekirdek özellik (dalgalanma, görsel varsanı, bilişten sonra parkinsonizm) ile REM uykusu davranış bozukluğu ve nöroleptik duyarlılığı birlikte Lewy cisimcikli demansı gösterir.",
+     "Vasküler nörobilişsel bozukluk basamaklı seyir ve görüntülemede damarsal lezyon ister; dalgalanma günler arası değil olaylar arasıdır ve varsanı tipik değildir.",
+     "Deliryum saatler-günler içinde gelişir ve altta yatan akut tıbbi neden gerektirir; bir yıllık ilerleyici seyir ve yıllardır süren uyku davranışları deliryumla açıklanamaz.",
+     "Parkinson hastalığı demansı için parkinsonizmin bilişsel düşüşten en az bir yıl önce başlaması gerekir; burada parkinsonizm bilişten sonra gelmiştir."
+    ],
+    "tuzak": "Gün gün değişen uyanıklık deliryum sanılabilir; Lewy cisimcikli demansta dalgalanma kronik ilerleyici zeminde, akut tıbbi neden olmadan sürer. Parkinsonizm görülünce de 1 yıl kuralı atlanır.",
+    "sifre": "Lewy: dalgalanma + görsel varsanı + bilişten SONRA parkinsonizm; RBD ve haloperidol duyarlılığı destekler.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Nörobilişsel Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Lewy cisimcikli ağır nörobilişsel bozukluktur. DSM-5-TR'nin üç çekirdek özelliğinin üçü de vakada bulunur; iki düşündürücü özellik de tabloyu destekler.\n\n### Neden böyle?\nDSM-5-TR'de Lewy cisimcikli nörobilişsel bozukluk (NBB) için önce sinsi başlangıçlı ve giderek ilerleyen bir NBB gerekir. Ardından **çekirdek özelliklere** bakılır:\n- dikkat ve uyanıklıkta belirgin dalgalanmalarla seyreden biliş,\n- yineleyen, iyi biçimlenmiş ve ayrıntılı görsel varsanılar,\n- bilişsel düşüşten *sonra* başlayan kendiliğinden parkinsonizm.\n\n**Düşündürücü özellikler** iki tanedir: REM uykusu davranış bozukluğu (RBD; rüya içeriğinin, normalde var olan kas atonisi kalkınca bağırma ve kol savurma biçiminde eyleme dökülmesi) ve ağır nöroleptik duyarlılığı. İki çekirdek özellik ya da bir düşündürücü ile en az bir çekirdek özellik varsa tanı *olası (probable)* düzeyindedir. Yalnız bir çekirdek ya da yalnız düşündürücü özellikler varsa tanı *mümkün (possible)* düzeyinde kalır. Vakada beş özelliğin hepsi mevcuttur.\n\nAltta yatan patoloji, α-sinüklein kümelerinden oluşan Lewy cisimcikleridir. Bu kümeler beyin sapını, limbik sistemi ve neokorteksi tutar. Belirgin kolinerjik kayıp dalgalanmayı ve varsanıları açıklar. Nigrostriatal dopamin kaybı ise parkinsonizmi açıklar. Dopamin rezervi zaten azaldığı için D2 blokörü haloperidol ciddi sertleşmeye, sedasyona ve hatta nöroleptik malign sendroma benzer tablolara yol açabilir.\n\n### Çeldiriciler neden yanlış?\n- **Alzheimer hastalığına bağlı ağır NBB:** Belirgin epizodik bellek bozulmasıyla başlar. Erken dönemde gün gün dalgalanma, ayrıntılı görsel varsanılar ve RBD beklenmez.\n- **Vasküler ağır NBB:** Serebrovasküler olaylarla zamansal ilişki, basamaklı seyir ve görüntülemede damarsal hasar gerekir. Vakada bunların hiçbiri yoktur.\n- **Hipoaktif tip deliryum:** Akut başlangıç (saatler-günler) ve altta yatan tıbbi bir neden ister. Burada dalgalanma bir yıldır kronik ve ilerleyici bir zeminde sürmektedir.\n- **Parkinson hastalığına bağlı ağır NBB:** Belirgin Parkinson hastalığı zemininde gelişir. Geleneksel \"1 yıl kuralı\"na göre parkinsonizmin demanstan en az bir yıl önce başlamış olması gerekir. Bu vakada motor bulgular bilişsel yakınmalardan dört ay *sonra* ortaya çıkmıştır.\n\n### Araştırmalardan\nDLB Konsorsiyumu'nun üçüncü raporu ağır nöroleptik duyarlılığını ve RBD'yi düşündürücü özellikler arasına yerleştirdi. Bu yapı DSM-5'e ve DSM-5-TR'ye büyük ölçüde aktarıldı. Erken klinikopatolojik gözlemler de bu hastalarda antipsikotiklere ağır ve bazen ölümcül tepkiler görüldüğünü göstermişti. Dördüncü uzlaşı raporu [2] RBD'yi çekirdek özelliğe yükseltti. Aynı rapor tanıyı desteklemek için \"gösterge biyobelirteçler\" tanımladı: DaTscan'de azalmış dopamin taşıyıcı tutulumu, MIBG sintigrafisinde düşük tutulum ve polisomnografide atonisiz REM uykusu.\n\n### Akılda kalsın\nLewy'nin sırası şöyledir: önce zihin dalgalanır ve gözler olmayanı görür, sonra beden yavaşlar. Geceleri rüyalar sahneye taşar ve haloperidol bu hastaya zehir gibi gelir.",
+    "kaynaklar": [
+     {
+      "etiket": "[2]",
+      "yazar": "McKeith ve ark.",
+      "yil": 2017,
+      "baslik": "Diagnosis and management of dementia with Lewy bodies",
+      "dergi": "Neurology",
+      "doi": "10.1212/wnl.0000000000004058",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1951,
+     2871
+    ]
+   }
+  },
+  {
+   "no": 15,
+   "id": "pL-008",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    381.9,
+    561.0,
+    726.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     627.9,
+     327.4,
+     639.7
+    ],
+    "B": [
+     316.2,
+     645.2,
+     327.4,
+     657.0
+    ],
+    "C": [
+     316.2,
+     677.4,
+     327.4,
+     689.2
+    ],
+    "D": [
+     316.2,
+     694.7,
+     327.4,
+     706.5
+    ],
+    "E": [
+     316.2,
+     711.2,
+     326.8,
+     723.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     625.9,
+     561.0,
+     644.2
+    ],
+    "B": [
+     314.2,
+     643.2,
+     561.0,
+     676.4
+    ],
+    "C": [
+     314.2,
+     675.4,
+     561.0,
+     693.7
+    ],
+    "D": [
+     314.2,
+     692.7,
+     561.0,
+     710.2
+    ],
+    "E": [
+     314.2,
+     709.2,
+     561.0,
+     726.0
+    ]
+   },
+   "dogru": "A",
+   "ders": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "ders_kod": "z2",
+   "konu": "Vaka · Egzibisyonistik bozukluk – rızasız kişiye eylem",
+   "z": 2,
+   "resim": false,
+   "metin": "Yirmi dokuz yaşında bir erkek, bir parkta tanımadığı yetişkinlere cinsel organını göstermesi üzerine ikinci kez gözaltına alındıktan sonra mahkemenin istemiyle adli psikiyatrik değerlendirmeye alınmaktadır. Sekiz aydır tanımadığı kişilere kendini göstermeye yönelik yineleyen, yoğun cinsel fantezi ve dürtüler yaşadığını, bunu dört kez eyleme döktüğünü anlatmaktadır. Eylemler sırasında cinsel temas aramamıştır. Davranışının yanlış olduğunu bildiğini, ancak kendini rahatsız hissetmediğini ve yardım istemeyi düşünmediğini söylemektedir. Sanrı, mani dönemi, madde entoksikasyonu ya da zihinsel yetiyitimi yoktur.",
+   "oncul": [],
+   "kok": "Bu tablo DSM-5-TR'de en iyi hangi tanıyla karşılanır?",
+   "siklar": [
+    "Egzibisyonistik bozukluk",
+    "Egzibisyonistik parafili (bozukluk ölçütleri karşılanmaz)",
+    "Voyöristik bozukluk",
+    "Frotteristik bozukluk",
+    "Antisosyal kişilik bozukluğu"
+   ],
+   "aciklama": {
+    "neden": "Altı ayı aşan süreyle tanımadığı kişilere cinsel organını göstermeye yönelik yineleyen, yoğun cinsel uyarılma (fantezi, dürtü, davranış) parafilinin A ölçütünü karşılar. Parafilik bozukluk tanısı için B ölçütü iki yoldan biriyle sağlanır: kişinin sıkıntı ya da işlev kaybı yaşaması ya da dürtülerin rızası olmayan bir kişiye yönelik eyleme dönüşmesi. Rızasız kişilere yönelik yineleyen eylem, kişi sıkıntı duymasa bile tanıyı koydurur.",
+    "siklar": [
+     "Doğru — altı ayı aşan egzibisyonistik dürtülerin rızası olmayan kişilere yönelik yineleyen eyleme dönüşmesi, kişi sıkıntı duymasa bile egzibisyonistik bozukluk tanısı için yeterlidir.",
+     "Parafili düzeyinde kalma, ilginin eyleme dökülmediği ve sıkıntı yaratmadığı durumlar içindir; rızasız kişilere yönelik eylem gerçekleştiğinden bozukluk ölçütleri karşılanmıştır.",
+     "Voyöristik bozuklukta uyarılma, haberi olmayan kişileri çıplakken ya da cinsel etkinlik sırasında gizlice izlemekten kaynaklanır; burada kendini gösterme söz konusudur.",
+     "Frotteristik bozuklukta uyarılma rızası olmayan kişiye dokunma ya da sürtünmeden kaynaklanır; bu hasta temas aramamıştır.",
+     "Antisosyal kişilik bozukluğu için on beş yaştan önce davranım bozukluğu ve yaygın hak ihlali örüntüsü gerekir; yalnız cinsel ilgi odaklı eylem bu tanıyı karşılamaz."
+    ],
+    "tuzak": "'Hasta rahatsız değil, o hâlde bozukluk yok' denir; DSM-5-TR'de rızası olmayan kişiye yönelik eylem, kişisel sıkıntı aranmadan parafilik bozukluk tanısı için yeterlidir.",
+    "sifre": "Parafili + (sıkıntı/işlev kaybı YA DA rızasız kişiye eylem) = parafilik bozukluk; rızasız eylem varsa sıkıntı aranmaz.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "DSM-5-TR (APA, 2022), Parafilik Bozukluklar",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt Egzibisyonistik bozukluktur: Altı aydan uzun süren teşhir odaklı cinsel uyarılma rızası olmayan kişilere yönelik eyleme dönüşmüştür ve DSM-5-TR'de bu durum, kişisel sıkıntı olmasa da tanı için yeterlidir.\n\n### Neden böyle?\nDSM-5 ile birlikte *parafili* (olağan dışı, yoğun ve süreğen cinsel ilgi örüntüsü) ile *parafilik bozukluk* birbirinden ayrıldı. Parafili tek başına bir ruhsal bozukluk sayılmaz. Bozukluk düzeyine çıkması için ek bir koşul gerekir. Egzibisyonistik bozuklukta A ölçütü, en az altı ay boyunca, cinsel organı farkında olmayan (beklemeyen) bir kişiye göstermekten kaynaklanan yineleyen ve yoğun cinsel uyarılmadır. Bu uyarılma fanteziler, dürtüler ya da davranışlarla kendini gösterir. Vakadaki sekiz aylık süre ve dört eylem bu ölçütü açıkça karşılar.\n\nB ölçütü iki ayrı kapıdan geçilebilen bir eşiktir. Kişi bu dürtüleri rıza göstermeyen biriyle eyleme dökmüş olabilir ya da dürtüler ve fanteziler klinik açıdan belirgin sıkıntıya veya işlevsellikte bozulmaya yol açıyor olabilir. Bu iki koşul birbirinin alternatifidir. Başkasının özerkliğini ihlal eden eylem varsa öznel rahatsızlık aranmaz. Bu düzenlemenin gerekçesi, adli örneklemlerdeki bireylerin çoğunun egodistonik (benliğe yabancı, rahatsızlık veren) değil, egosintonik bir tablo sergilemesidir.\n\nDSM-5-TR ayrıca belirleyiciler tanımlar: ergenlik öncesi çocuklara, fiziksel olarak olgun bireylere ya da her ikisine teşhirle uyarılma; *denetimli ortamda*; *tam remisyonda* (denetimsiz ortamda en az beş yıl eylem ya da sıkıntı olmaması). Bu vaka için uygun belirleyici “fiziksel olarak olgun bireylere teşhir yoluyla cinsel uyarılma”dır.\n\n### Çeldiriciler neden yanlış?\n- **Egzibisyonistik parafili (bozukluk ölçütleri karşılanmaz):** Bu seçenek ancak hiç rızasız eylem bulunmasaydı ve sıkıntı ya da işlev kaybı da olmasaydı uygun olurdu. Dört rızasız eylem B ölçütünü karşılar.\n- **Voyöristik bozukluk:** Bu tanının odağı, farkında olmayan birini çıplakken, soyunurken ya da cinsel etkinlik sırasında *izlemektir*. Vakada izleme değil, göstermeye dayalı bir örüntü vardır.\n- **Frotteristik bozukluk:** Rızasız kişiye *dokunma ya da sürtünme* gerektirir. Hasta cinsel temas aramamıştır.\n- **Antisosyal kişilik bozukluğu:** Bu tanı, 15 yaşından beri süren yaygın bir hak ihlali örüntüsü ve 15 yaşından önce başlamış davranım bozukluğu kanıtı ister. Tek bir cinsel ilgi alanıyla sınırlı davranışlar bu ölçütleri karşılamaz.\n\n### Araştırmalardan\nLångström ve Seto, İsveç'te ulusal temsilî bir örneklemde yaşamboyu teşhircilik ve röntgencilik davranışlarını taradı [1]. Katılımcıların yaklaşık %3'ü en az bir teşhir eylemi bildirdi ve bu davranış, diğer olağan dışı cinsel ilgiler, ruhsal sorunlar ve madde kullanımıyla ilişkili bulundu. Långström, DSM-5 hazırlık sürecinde teşhircilik, röntgencilik ve frotterizm ölçütlerine ilişkin literatürü gözden geçirdi [2]. Bu derlemede, kişinin bildirdiği sıkıntıya dayanmanın adli bağlamda yetersiz kaldığı ve gözlenebilir rızasız davranışın tanısal önemi tartışıldı.\n\n### Akılda kalsın\nParafili bir “eğilim”dir; bozukluğa dönüşmesi için ya sahibinin canını yakması ya da sınırı aşıp başkasına dokunması gerekir. Rızasız eylem varsa, kişinin “rahatsız değilim” demesi tanıyı değiştirmez.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Långström ve Seto",
+      "yil": 2006,
+      "baslik": "Exhibitionistic and Voyeuristic Behavior in a Swedish National Population Survey",
+      "dergi": "Archives of Sexual Behavior",
+      "doi": "10.1007/s10508-006-9042-6",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Långström",
+      "yil": 2009,
+      "baslik": "The DSM Diagnostic Criteria for Exhibitionism, Voyeurism, and Frotteurism",
+      "dergi": "Archives of Sexual Behavior",
+      "doi": "10.1007/s10508-009-9577-4",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2026-12-31",
+    "token": [
+     1913,
+     3114
+    ]
+   }
+  }
+ ]
+}

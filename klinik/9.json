@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 9,
+ "tarih": "2026-12-31",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    1,
+    8
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    2,
+    9
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    3,
+    10
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    11
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    4
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    5
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    12
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    13
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    15
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "ayirici",
+   "konu": "DEHB – tanı ölçütlerinin çerçevesi",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pA-011"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "vaka",
+   "konu": "Şizofreni – altı ayı aşan tipik sunum",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pB-001"
+  },
+  {
+   "no": 3,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "Siklotimik bozukluk – eşik altı dalgalanmalar",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pC-003"
+  },
+  {
+   "no": 4,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "vaka",
+   "konu": "Sosyal kaygı bozukluğu – tipik vaka",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pE-003"
+  },
+  {
+   "no": 5,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "ayirici",
+   "konu": "OKB zaman ölçütü (günde 1 saat)",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pF-012"
+  },
+  {
+   "no": 6,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "ayirici",
+   "konu": "İnsomni bozukluğu sıklık ve süre eşiği",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pH-011"
+  },
+  {
+   "no": 7,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "vaka",
+   "konu": "Obsesif-kompulsif kişilik bozukluğu (OKKB)",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pK-004"
+  },
+  {
+   "no": 8,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "vaka",
+   "konu": "Sosyal (edimsel) iletişim bozukluğu – OSB ayrımı",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pA-005"
+  },
+  {
+   "no": 9,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "tedavi",
+   "konu": "Klozapin – endikasyon ve izlem",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pB-023"
+  },
+  {
+   "no": 10,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "noro",
+   "konu": "Manide amigdala – ventrolateral prefrontal örüntü",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pC-018"
+  },
+  {
+   "no": 11,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Yas – majör depresyon ayırt edici özellikler",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pD-014"
+  },
+  {
+   "no": 12,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "noro",
+   "konu": "TSSB'de HPA ekseni – düşük kortizol",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pG-018"
+  },
+  {
+   "no": 13,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "noro",
+   "konu": "Alkol yoksunluğunun nörokimyası – GABA/NMDA dengesizliği",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pI-018"
+  },
+  {
+   "no": 14,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "vaka",
+   "konu": "Lewy cisimcikli demans – çekirdek ve düşündürücü özellikler",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pJ-005"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "vaka",
+   "konu": "Egzibisyonistik bozukluk – rızasız kişiye eylem",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pL-008"
+  }
+ ]
+}
