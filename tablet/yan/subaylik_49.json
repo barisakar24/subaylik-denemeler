@@ -1,0 +1,5148 @@
+{
+ "surum": 1,
+ "tur": "subaylik",
+ "no": 49,
+ "tarih": "2027-01-01",
+ "baslik": "Deneme 49",
+ "sure_dk": 60,
+ "sayfa_sayisi": 40,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 10,
+ "kagit_sayfa": 10,
+ "anahtar_sayfa": 11,
+ "cozum_sayfa": 12,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "tr01-e-029",
+   "sayfa": 1,
+   "kutu": [
+    34.0,
+    77.4,
+    284.7,
+    302.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     206.4,
+     56.6,
+     218.2
+    ],
+    "B": [
+     45.4,
+     223.7,
+     56.6,
+     235.5
+    ],
+    "C": [
+     45.4,
+     240.9,
+     56.6,
+     252.7
+    ],
+    "D": [
+     45.4,
+     258.2,
+     56.6,
+     270.0
+    ],
+    "E": [
+     45.4,
+     275.4,
+     56.0,
+     287.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     204.4,
+     284.7,
+     222.7
+    ],
+    "B": [
+     43.4,
+     221.7,
+     284.7,
+     239.9
+    ],
+    "C": [
+     43.4,
+     238.9,
+     284.7,
+     257.2
+    ],
+    "D": [
+     43.4,
+     256.2,
+     284.7,
+     274.4
+    ],
+    "E": [
+     43.4,
+     273.4,
+     284.7,
+     302.9
+    ]
+   },
+   "dogru": "E",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Sözcükte ve Söz Öbeğinde Anlam",
+   "z": 1,
+   "resim": false,
+   "metin": "Dün kitapçıdan aldığım «kitap» (I) çok sürükleyici çıktı. Annem masadaki «kitabı» (II) görünce raftaki kırmızı kapaklı eski «kitabı» (III) hatırladı. Bana, okuduğum «kitabı» (IV) bitirince ona vermemi söyledi. Sonra her zamanki sözünü yineledi: İnsanın yalnız kaldığında en sadık dostu «kitaptır» (V).",
+   "oncul": [],
+   "kok": "Bu parçadaki numaralanmış sözcüklerden hangisi genel anlamda kullanılmıştır?",
+   "siklar": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Sözcüğün önüne «bütün» koymayı dene: «Bütün kitaplar insanın dostudur» anlam bozulmuyorsa GENEL.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 2,
+   "id": "tr02-e-013",
+   "sayfa": 1,
+   "kutu": [
+    34.0,
+    303.9,
+    284.7,
+    481.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     341.4,
+     56.6,
+     353.2
+    ],
+    "B": [
+     45.4,
+     372.9,
+     56.6,
+     384.7
+    ],
+    "C": [
+     45.4,
+     405.2,
+     56.6,
+     417.0
+    ],
+    "D": [
+     45.4,
+     422.4,
+     56.6,
+     434.2
+    ],
+    "E": [
+     45.4,
+     438.9,
+     56.0,
+     450.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     339.4,
+     284.7,
+     371.9
+    ],
+    "B": [
+     43.4,
+     370.9,
+     284.7,
+     404.2
+    ],
+    "C": [
+     43.4,
+     403.2,
+     284.7,
+     421.4
+    ],
+    "D": [
+     43.4,
+     420.4,
+     284.7,
+     437.9
+    ],
+    "E": [
+     43.4,
+     436.9,
+     284.7,
+     481.4
+    ]
+   },
+   "dogru": "A",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Cümlede Anlam",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi kanıtlanabilir nitelikte bir yargı **değildir**?",
+   "siklar": [
+    "Bu kentin en huzurlu semti, şüphesiz denize bakan eski mahalledir.",
+    "Hipokampus, beynin şakak lobunun iç kısmında yer alır.",
+    "Kitap üç yüz yirmi sayfadan oluşuyor.",
+    "Toplantı tam saat onda başladı.",
+    "Bu kentte geçen yıl biri çocuklar için olmak üzere iki yeni kütüphane açıldı."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "«Şüphesiz, kesinlikle» gibi sözler öznel bir yargıyı nesnel yapmaz; belirleyici olan yargının ölçülebilir olup olmamasıdır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 3,
+   "id": "trp-t-17",
+   "sayfa": 1,
+   "kutu": [
+    34.0,
+    482.4,
+    284.7,
+    798.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     699.9,
+     56.6,
+     711.7
+    ],
+    "B": [
+     45.4,
+     717.2,
+     56.6,
+     729.0
+    ],
+    "C": [
+     45.4,
+     734.4,
+     56.6,
+     746.2
+    ],
+    "D": [
+     45.4,
+     751.7,
+     56.6,
+     763.5
+    ],
+    "E": [
+     45.4,
+     768.9,
+     56.0,
+     780.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     697.9,
+     284.7,
+     716.2
+    ],
+    "B": [
+     43.4,
+     715.2,
+     284.7,
+     733.4
+    ],
+    "C": [
+     43.4,
+     732.4,
+     284.7,
+     750.7
+    ],
+    "D": [
+     43.4,
+     749.7,
+     284.7,
+     767.9
+    ],
+    "E": [
+     43.4,
+     766.9,
+     284.7,
+     798.0
+    ]
+   },
+   "dogru": "D",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Paragraf Taktikleri: Soru Tipleri ve Çözüm Yolları",
+   "z": 1,
+   "resim": false,
+   "metin": "Kimileri, sosyal medyanın insanları yalnızlaştırdığını söylüyor. Peki, kilometrelerce uzaktaki yakınlarıyla her gün görüntülü konuşan bir göçmen için bu söz ne kadar doğru? Kabul edelim ki ekrana gömülüp yanındakini unutanlar var. Ama bunun suçlusu araç mı, aracı nasıl kullandığımız mı? Üstelik yalnızlık sosyal medyadan çok önce de vardı; kalabalık şehirlerde yan yana yaşayıp birbirini tanımayan insanlar hep oldu. Asıl soru, ekranı bir köprü olarak mı yoksa bir duvar olarak mı kullandığımızdır. Bıçakla ekmek de kesilir, yara da açılır; kimse bıçağı yasaklamayı düşünmez.",
+   "oncul": [],
+   "kok": "Bu parçanın anlatımıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+   "siklar": [
+    "Sayısal verilerle bir görüş desteklenmiştir.",
+    "Nesnel bilgiler yalın bir dille sunulmuştur.",
+    "Olaylar oluş sırasına göre aktarılmıştır.",
+    "Karşıt bir görüş çürütülmeye çalışılmıştır.",
+    "Bir mekân, ayrıntılarıyla göz önünde canlandırılmıştır."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 4,
+   "id": "PG026-08",
+   "sayfa": 1,
+   "kutu": [
+    310.2,
+    77.4,
+    561.0,
+    301.4
+   ],
+   "secenekler": null,
+   "satirlar": null,
+   "dogru": "B",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Paragraf: Yazarın tutumu (1990 / ÖSS)",
+   "z": 1,
+   "resim": true,
+   "metin": "",
+   "oncul": [],
+   "kok": "",
+   "siklar": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Kişiyi nitelendirirken onun kendisi hakkındaki sonuç cümlesini (“gibi yetiştim”) esas al; neden-sonucu karıştırma.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 5,
+   "id": "PG017-11",
+   "sayfa": 1,
+   "kutu": [
+    310.2,
+    302.4,
+    561.0,
+    541.4
+   ],
+   "secenekler": null,
+   "satirlar": null,
+   "dogru": "C",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Paragraf: Boşluk tamamlama (2009 / ÖSS)",
+   "z": 1,
+   "resim": true,
+   "metin": "",
+   "oncul": [],
+   "kok": "",
+   "siklar": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Boşluk sorularında paragrafın ilk cümlesindeki karşıtlık (tek yaşam ↔ çok yaşam) cevabı gösterir.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 6,
+   "id": "tr06-e-015",
+   "sayfa": 1,
+   "kutu": [
+    310.2,
+    542.4,
+    561.0,
+    726.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     642.9,
+     327.4,
+     654.7
+    ],
+    "B": [
+     316.2,
+     660.2,
+     327.4,
+     672.0
+    ],
+    "C": [
+     316.2,
+     677.4,
+     327.4,
+     689.2
+    ],
+    "D": [
+     316.2,
+     694.7,
+     327.4,
+     706.5
+    ],
+    "E": [
+     316.2,
+     711.2,
+     326.8,
+     723.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     640.9,
+     561.0,
+     659.2
+    ],
+    "B": [
+     314.2,
+     658.2,
+     561.0,
+     676.4
+    ],
+    "C": [
+     314.2,
+     675.4,
+     561.0,
+     693.7
+    ],
+    "D": [
+     314.2,
+     692.7,
+     561.0,
+     710.2
+    ],
+    "E": [
+     314.2,
+     709.2,
+     561.0,
+     726.0
+    ]
+   },
+   "dogru": "B",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Sözcük Türleri",
+   "z": 1,
+   "resim": false,
+   "metin": "Bayramda (I) ikiz kardeşlerim de geldi. Annem herkese (II) ikişer lokum dağıttı. (III) Üçüncü tabağı dedem aldı. Sofrada (IV) yarım ekmek kalmıştı. Sonra (V) beş kişi bahçeye çıktık.",
+   "oncul": [],
+   "kok": "Bu parçada numaralanmış sözcüklerden hangisi, sayıyı paylaştırarak bildirmektedir?",
+   "siklar": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "-er / -şar eki «herkese o kadar» der: ikişer, üçer, beşer.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 7,
+   "id": "trab-e-141",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    205.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     108.9,
+     56.6,
+     120.7
+    ],
+    "B": [
+     45.4,
+     126.2,
+     56.6,
+     138.0
+    ],
+    "C": [
+     45.4,
+     143.4,
+     56.6,
+     155.2
+    ],
+    "D": [
+     45.4,
+     160.7,
+     56.6,
+     172.5
+    ],
+    "E": [
+     45.4,
+     177.2,
+     56.0,
+     189.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     106.9,
+     284.7,
+     125.2
+    ],
+    "B": [
+     43.4,
+     124.2,
+     284.7,
+     142.4
+    ],
+    "C": [
+     43.4,
+     141.4,
+     284.7,
+     159.7
+    ],
+    "D": [
+     43.4,
+     158.7,
+     284.7,
+     176.2
+    ],
+    "E": [
+     43.4,
+     175.2,
+     284.7,
+     205.4
+    ]
+   },
+   "dogru": "E",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Anlatım bozukluğu: gereksiz sözcük",
+   "z": 1,
+   "resim": false,
+   "metin": "Bu konuyu önümüzdeki günlerde ileride tekrar konuşuruz.",
+   "oncul": [],
+   "kok": "Bu cümleden aşağıdakilerden hangisi çıkarılırsa anlatım bozukluğu giderilir?",
+   "siklar": [
+    "konuyu",
+    "önümüzdeki",
+    "tekrar",
+    "konuşuruz",
+    "ileride"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Gelecek iki kez söylenmez.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 8,
+   "id": "tr01-d2-07",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    206.4,
+    284.7,
+    354.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     258.2,
+     56.6,
+     270.0
+    ],
+    "B": [
+     45.4,
+     275.4,
+     56.6,
+     287.2
+    ],
+    "C": [
+     45.4,
+     292.7,
+     56.6,
+     304.5
+    ],
+    "D": [
+     45.4,
+     309.9,
+     56.6,
+     321.7
+    ],
+    "E": [
+     45.4,
+     326.4,
+     56.0,
+     338.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     256.2,
+     284.7,
+     274.4
+    ],
+    "B": [
+     43.4,
+     273.4,
+     284.7,
+     291.7
+    ],
+    "C": [
+     43.4,
+     290.7,
+     284.7,
+     308.9
+    ],
+    "D": [
+     43.4,
+     307.9,
+     284.7,
+     325.4
+    ],
+    "E": [
+     43.4,
+     324.4,
+     284.7,
+     354.7
+    ]
+   },
+   "dogru": "A",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Anlam İlişkileri I: Eş, Yakın ve Karşıt Anlamlı Sözcükler",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdaki cümlelerin hangisinde altı çizili sözcüğün karşıt anlamlısı ayraç içinde **yanlış** verilmiştir?",
+   "siklar": [
+    "Duvarları «açık» bir maviye boyadık. (kapalı)",
+    "Bu bavulu tek elle kaldıramam, çok «ağır». (hafif)",
+    "«Uzun» bir yolculuktan yeni dönmüştü. (kısa)",
+    "Çıkarken kapıyı «açık» bırakmış. (kapalı)",
+    "Kahvesini her zaman «sıcak» içer. (soğuk)"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "Büyük tuzak: Bir sözcüğün **olumsuzu karşıt anlamlısı değildir** (gülmek-gülmemek). Ayrıca karşıt anlam **cümleye göre değişir**: «kapı **açık**» ↔ kapalı; «**açık** renk kazak» ↔ koyu. Gece-gündüz, yaz-kış, siyah-beyaz ise **çağrışım** yoluyla da karşıttır (karanlık-aydınlık, sıcak-soğuk, kötülük-iyilik).",
+    "sifre": "",
+    "ozet": "«Açık renk» kazağın karşıtı? → <b>Koyu. (Kapı açık ↔ kapalı) Karşıt cümleye göre değişir.</b> · Karşıt anlamlının tanımı? → <b>Aynı anlam kapsamında, anlamca birbirine en uzak sözcükler.</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 9,
+   "id": "PG084-05",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    355.7,
+    284.7,
+    663.8
+   ],
+   "secenekler": null,
+   "satirlar": null,
+   "dogru": "B",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Paragraf: Yardımcı düşünce (2009 / TODAİE)",
+   "z": 2,
+   "resim": true,
+   "metin": "",
+   "oncul": [],
+   "kok": "",
+   "siklar": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Süreci anlatan metinde SONUÇ (yankı, başarı) şıkkı genelde değinilmemiştir.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 10,
+   "id": "PG025-07",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    319.4
+   ],
+   "secenekler": null,
+   "satirlar": null,
+   "dogru": "C",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Paragraf: Yardımcı düşünce (2013 - ALS)",
+   "z": 2,
+   "resim": true,
+   "metin": "",
+   "oncul": [],
+   "kok": "",
+   "siklar": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "“Yeni yazılan” ile “yeniden basılan” farklıdır; tek sözcük farkı şıkkı yanlış yapar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 11,
+   "id": "PG067-16",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    320.4,
+    561.0,
+    543.8
+   ],
+   "secenekler": null,
+   "satirlar": null,
+   "dogru": "B",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Paragraf: Anlatım biçimi (1992 / ÖYS)",
+   "z": 2,
+   "resim": true,
+   "metin": "",
+   "oncul": [],
+   "kok": "",
+   "siklar": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Betimlemede her varlığı \"tanınır\" kılan ayırıcı ayrıntılar öne çıkar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 12,
+   "id": "PG036-10",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    361.4
+   ],
+   "secenekler": null,
+   "satirlar": null,
+   "dogru": "C",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Paragraf: Ana düşünce (2014-ALES)",
+   "z": 2,
+   "resim": true,
+   "metin": "",
+   "oncul": [],
+   "kok": "",
+   "siklar": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Örnekli paragraflarda ana düşünce, ilk ve son genel cümlelerde (\"farklı biçimlerde\", \"ortak noktada buluşması güç\") saklıdır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 13,
+   "id": "tr04-e-002",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    362.4,
+    284.7,
+    573.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     477.9,
+     56.6,
+     489.7
+    ],
+    "B": [
+     45.4,
+     494.4,
+     56.6,
+     506.2
+    ],
+    "C": [
+     45.4,
+     511.7,
+     56.6,
+     523.5
+    ],
+    "D": [
+     45.4,
+     528.9,
+     56.6,
+     540.7
+    ],
+    "E": [
+     45.4,
+     546.2,
+     56.0,
+     558.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     475.9,
+     284.7,
+     493.4
+    ],
+    "B": [
+     43.4,
+     492.4,
+     284.7,
+     510.7
+    ],
+    "C": [
+     43.4,
+     509.7,
+     284.7,
+     527.9
+    ],
+    "D": [
+     43.4,
+     526.9,
+     284.7,
+     545.2
+    ],
+    "E": [
+     43.4,
+     544.2,
+     284.7,
+     573.7
+    ]
+   },
+   "dogru": "E",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Ses Bilgisi",
+   "z": 2,
+   "resim": false,
+   "metin": "Dağ yolunda (I) kapı kadar büyük bir kaya, (II) kedi gibi kıvrılmış bir köpek ve bir (III) kuzu sürüsü gördük; (IV) masa başı işinden izin alan (V) şoför, aracı yavaşça durdurdu.",
+   "oncul": [],
+   "kok": "Bu cümlede numaralanmış sözcüklerin hangisinde, sözcükteki iki ünlü birbirinden yalnızca kalınlık-incelik bakımından ayrılır?",
+   "siklar": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "o↔ö, u↔ü, a↔e, ı↔i çiftleri yalnızca KALIN-İNCE farkıyla ayrılır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 14,
+   "id": "tr05-t-11",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    574.7,
+    284.7,
+    725.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     641.4,
+     56.6,
+     653.2
+    ],
+    "B": [
+     45.4,
+     658.7,
+     56.6,
+     670.5
+    ],
+    "C": [
+     45.4,
+     675.9,
+     56.6,
+     687.7
+    ],
+    "D": [
+     45.4,
+     693.2,
+     56.6,
+     705.0
+    ],
+    "E": [
+     45.4,
+     710.4,
+     56.0,
+     722.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     639.4,
+     284.7,
+     657.7
+    ],
+    "B": [
+     43.4,
+     656.7,
+     284.7,
+     674.9
+    ],
+    "C": [
+     43.4,
+     673.9,
+     284.7,
+     692.2
+    ],
+    "D": [
+     43.4,
+     691.2,
+     284.7,
+     709.4
+    ],
+    "E": [
+     43.4,
+     708.4,
+     284.7,
+     725.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Yapı Bilgisi",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "«Hocam, sonuçlarınızı hangi dergide yayımlayacaksınız?» cümlesindeki «sonuçlarınızı» sözcüğünde aşağıdaki eklerden hangisi **yoktur**?",
+   "siklar": [
+    "Çoğul eki",
+    "Bulunma hâl eki",
+    "2. çoğul kişi iyelik eki",
+    "Çekim eki",
+    "Belirtme hâl eki"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 15,
+   "id": "trcb-e-020",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    190.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     93.9,
+     327.4,
+     105.7
+    ],
+    "B": [
+     316.2,
+     111.2,
+     327.4,
+     123.0
+    ],
+    "C": [
+     316.2,
+     128.4,
+     327.4,
+     140.2
+    ],
+    "D": [
+     316.2,
+     145.7,
+     327.4,
+     157.5
+    ],
+    "E": [
+     316.2,
+     162.9,
+     326.8,
+     174.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     91.9,
+     561.0,
+     110.2
+    ],
+    "B": [
+     314.2,
+     109.2,
+     561.0,
+     127.4
+    ],
+    "C": [
+     314.2,
+     126.4,
+     561.0,
+     144.7
+    ],
+    "D": [
+     314.2,
+     143.7,
+     561.0,
+     161.9
+    ],
+    "E": [
+     314.2,
+     160.9,
+     561.0,
+     190.4
+    ]
+   },
+   "dogru": "A",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Cümlenin ögeleri: dolaylı tümleç",
+   "z": 2,
+   "resim": false,
+   "metin": "Bu mektubu <u>kimden</u> aldın?",
+   "oncul": [],
+   "kok": "Bu cümlede altı çizili söz aşağıdaki ögelerden hangisidir?",
+   "siklar": [
+    "Dolaylı tümleç",
+    "Zarf tümleci",
+    "Belirtili nesne",
+    "Özne",
+    "Belirtisiz nesne"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Soru sözcüğünün ögesi = cevabının ögesi.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 16,
+   "id": "tryn-e-056",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    191.4,
+    561.0,
+    368.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     228.9,
+     327.4,
+     240.7
+    ],
+    "B": [
+     316.2,
+     260.4,
+     327.4,
+     272.2
+    ],
+    "C": [
+     316.2,
+     292.7,
+     327.4,
+     304.5
+    ],
+    "D": [
+     316.2,
+     324.2,
+     327.4,
+     336.0
+    ],
+    "E": [
+     316.2,
+     341.4,
+     326.8,
+     353.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     226.9,
+     561.0,
+     259.4
+    ],
+    "B": [
+     314.2,
+     258.4,
+     561.0,
+     291.7
+    ],
+    "C": [
+     314.2,
+     290.7,
+     561.0,
+     323.2
+    ],
+    "D": [
+     314.2,
+     322.2,
+     561.0,
+     340.4
+    ],
+    "E": [
+     314.2,
+     339.4,
+     561.0,
+     368.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Noktalama: noktalı virgül",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdaki cümlelerin hangisinde noktalı virgül (;) doğru kullanılmıştır?",
+   "siklar": [
+    "Bahçede kırmızı, beyaz güller; mor, sarı menekşeler vardı.",
+    "Sayın Komutanım; tatbikat için bütün hazırlıklar tamamlandı.",
+    "Yola çıkmadan çantaya şunları koy; su, harita, pusula, fener.",
+    "Elma; armut ve kiraz aldık.",
+    "Yarın geleceğim; dedi."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "İçinde virgül olan gruplar arasına noktalı virgül.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 17,
+   "id": "tr01-d7-08",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    369.9,
+    561.0,
+    547.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     421.7,
+     327.4,
+     433.5
+    ],
+    "B": [
+     316.2,
+     438.9,
+     327.4,
+     450.7
+    ],
+    "C": [
+     316.2,
+     471.2,
+     327.4,
+     483.0
+    ],
+    "D": [
+     316.2,
+     502.7,
+     327.4,
+     514.5
+    ],
+    "E": [
+     316.2,
+     519.9,
+     326.8,
+     531.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     419.7,
+     561.0,
+     437.9
+    ],
+    "B": [
+     314.2,
+     436.9,
+     561.0,
+     470.2
+    ],
+    "C": [
+     314.2,
+     469.2,
+     561.0,
+     501.7
+    ],
+    "D": [
+     314.2,
+     500.7,
+     561.0,
+     518.9
+    ],
+    "E": [
+     314.2,
+     517.9,
+     561.0,
+     547.4
+    ]
+   },
+   "dogru": "C",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Sözde Anlam: İkilemeler, Deyimler, Atasözleri, Pekiştirmeler ve Kalıplaşmamış Sözler",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdaki cümlelerin hangisinde deyimi oluşturan sözcüklerden biri değiştirildiği için anlatım bozukluğu vardır?",
+   "siklar": [
+    "Bu sorunu çözmek için hepimiz kolları sıvadık.",
+    "Annesinin sözleri bir kulağından girip öbüründen çıkıyordu.",
+    "Kardeşim yine ipe ipliğe gelmez bahaneler uyduruyor.",
+    "Bu işin altından kalkmak hiç de kolay değil.",
+    "Sınav yaklaşınca etekleri tutuştu."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "Deyimler kalıplaşmıştır: **hiçbir sözcüğü değiştirilemez**, **yerleri değiştirilemez**, **anlamına uymayan cümlede kullanılamaz**; yoksa anlatım bozukluğu olur. «Her **sözün** altından kalkıyordu» (laf → söz yapılmış), «**iki lafı bir araya** getiremiyordu» yerine sözcüklerin yerini değiştirmek, «Çok sinirlendiği için **can başına sıçramış**» (deyimin anlamı «çok korkmak») hepsi bozuktur.",
+    "sifre": "",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 18,
+   "id": "tr02-e-052",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    548.4,
+    561.0,
+    787.5
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     704.4,
+     327.4,
+     716.2
+    ],
+    "B": [
+     316.2,
+     720.9,
+     327.4,
+     732.7
+    ],
+    "C": [
+     316.2,
+     738.2,
+     327.4,
+     750.0
+    ],
+    "D": [
+     316.2,
+     755.4,
+     327.4,
+     767.2
+    ],
+    "E": [
+     316.2,
+     772.7,
+     326.8,
+     784.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     702.4,
+     561.0,
+     719.9
+    ],
+    "B": [
+     314.2,
+     718.9,
+     561.0,
+     737.2
+    ],
+    "C": [
+     314.2,
+     736.2,
+     561.0,
+     754.4
+    ],
+    "D": [
+     314.2,
+     753.4,
+     561.0,
+     771.7
+    ],
+    "E": [
+     314.2,
+     770.7,
+     561.0,
+     787.5
+    ]
+   },
+   "dogru": "A",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Cümlede Anlam",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [
+    "I. beynin",
+    "II. ödül sistemini",
+    "III. sosyal medyadaki her beğeni",
+    "IV. kısa süreliğine de olsa",
+    "V. harekete geçirir"
+   ],
+   "kok": "Yukarıdaki sözlerle anlamlı ve kurallı bir cümle kurulduğunda hangi iki söz her durumda yan yana gelir?",
+   "siklar": [
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "III ve IV",
+    "IV ve V"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Cümle oluşturmada TAMLAMALAR yapışıktır (beynin + ödül sistemini); yerini değiştirebileceğin zarflara (kısa süreliğine de olsa) güvenme.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 19,
+   "id": "tr03-e-054",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    353.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     269.4,
+     56.6,
+     281.2
+    ],
+    "B": [
+     45.4,
+     286.7,
+     56.6,
+     298.5
+    ],
+    "C": [
+     45.4,
+     303.9,
+     56.6,
+     315.7
+    ],
+    "D": [
+     45.4,
+     321.2,
+     56.6,
+     333.0
+    ],
+    "E": [
+     45.4,
+     338.4,
+     56.0,
+     350.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     267.4,
+     284.7,
+     285.7
+    ],
+    "B": [
+     43.4,
+     284.7,
+     284.7,
+     302.9
+    ],
+    "C": [
+     43.4,
+     301.9,
+     284.7,
+     320.2
+    ],
+    "D": [
+     43.4,
+     319.2,
+     284.7,
+     337.4
+    ],
+    "E": [
+     43.4,
+     336.4,
+     284.7,
+     353.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Paragrafta Yapı, Anlam, Anlatım",
+   "z": 3,
+   "resim": false,
+   "metin": "Yazar, son denemesinin ilk bölümünde teknolojinin insanları birbirinden uzaklaştırdığını, ekranlar yüzünden aile sofralarının sessizleştiğini uzun uzun anlatıyor. Bu düşüncesini kendi ailesinden örneklerle de destekliyor. Ancak son bölümde, akıllı telefonların insanları hiç olmadığı kadar birbirine yakınlaştırdığını ve teknolojinin aile bağlarını güçlendirdiğini savunuyor. Bu iki düşünce arasında bir köprü kurmuyor, görüşünü neden değiştirdiğini de açıklamıyor. Okur, yazarın asıl hangi görüşte olduğunu anlayamadan denemeyi bitiriyor. Oysa iki bölümün de kendi içinde akıcı ve özenli bir dille yazıldığı açıkça görülüyor.",
+   "oncul": [],
+   "kok": "Bu parçada denemenin hangi anlatım niteliğinden yoksun olduğu vurgulanmaktadır?",
+   "siklar": [
+    "Özgünlük",
+    "Yalınlık",
+    "Akıcılık",
+    "Tutarlılık",
+    "Sürükleyicilik"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Aynı metinde «A» ve «A değil» birlikte varsa → TUTARLILIK yok.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 20,
+   "id": "trab-e-072",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    231.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     75.2,
+     327.4,
+     87.0
+    ],
+    "B": [
+     316.2,
+     106.7,
+     327.4,
+     118.5
+    ],
+    "C": [
+     316.2,
+     138.9,
+     327.4,
+     150.7
+    ],
+    "D": [
+     316.2,
+     170.4,
+     327.4,
+     182.2
+    ],
+    "E": [
+     316.2,
+     201.9,
+     326.8,
+     213.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     73.2,
+     561.0,
+     105.7
+    ],
+    "B": [
+     314.2,
+     104.7,
+     561.0,
+     137.9
+    ],
+    "C": [
+     314.2,
+     136.9,
+     561.0,
+     169.4
+    ],
+    "D": [
+     314.2,
+     168.4,
+     561.0,
+     200.9
+    ],
+    "E": [
+     314.2,
+     199.9,
+     561.0,
+     231.7
+    ]
+   },
+   "dogru": "C",
+   "ders": "TÜRKÇE",
+   "ders_kod": "turkce",
+   "konu": "Anlatım bozukluğu: yüklem eksikliği",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğu vardır?",
+   "siklar": [
+    "Kimi seyirciler filmi çok beğendi, kimileri ise yarıda bırakıp salondan çıktı.",
+    "Ressam, tablolarında renkleri cesurca, çizgileri ise ustalıkla kullanmış.",
+    "Öğrencilerin bir kısmı sınavı kolay, bir kısmı ise oldukça zorlandı.",
+    "Bu yıl buğdaydan bol, arpadan ise az ürün alındı.",
+    "Yeni stat, hem modern mimarisiyle hem de yüksek kapasitesiyle dikkat çekiyor."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Yüklemi kopyala-yapıştır yap: «kolay zorlandı» saçmaysa yüklem eksik.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 21,
+   "id": "ki06-d4-01",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    77.4,
+    284.7,
+    225.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     129.2,
+     56.6,
+     141.0
+    ],
+    "B": [
+     45.4,
+     146.4,
+     56.6,
+     158.2
+    ],
+    "C": [
+     45.4,
+     163.7,
+     56.6,
+     175.5
+    ],
+    "D": [
+     45.4,
+     180.2,
+     56.6,
+     192.0
+    ],
+    "E": [
+     45.4,
+     197.4,
+     56.0,
+     209.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     127.2,
+     284.7,
+     145.4
+    ],
+    "B": [
+     43.4,
+     144.4,
+     284.7,
+     162.7
+    ],
+    "C": [
+     43.4,
+     161.7,
+     284.7,
+     179.2
+    ],
+    "D": [
+     43.4,
+     178.2,
+     284.7,
+     196.4
+    ],
+    "E": [
+     43.4,
+     195.4,
+     284.7,
+     225.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Lozan'ın Önemi ve Misakımillî–Sevr–Lozan Karşılaştırması",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Hukuki açıdan I. Dünya Savaşı'nı kesin olarak sona erdiren antlaşma aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Sevr Antlaşması",
+    "Lozan Barış Antlaşması",
+    "Mondros Ateşkes Anlaşması",
+    "Mudanya Ateşkes Anlaşması",
+    "Ankara Antlaşması"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "I. Dünya Savaşı hukuken ne zaman bitti? → <b>24 Temmuz 1923, Lozan ile (Sevr hiç yürürlüğe girmedi).</b> · Lozan'ın en uzun ömürlü barış sayılmasının nedeni? → <b>Bugün de geçerliliğini sürdürmesi.</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 22,
+   "id": "ki07-e-034",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    226.7,
+    284.7,
+    359.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     263.4,
+     56.6,
+     275.2
+    ],
+    "B": [
+     45.4,
+     280.7,
+     56.6,
+     292.5
+    ],
+    "C": [
+     45.4,
+     297.9,
+     56.6,
+     309.7
+    ],
+    "D": [
+     45.4,
+     315.2,
+     56.6,
+     327.0
+    ],
+    "E": [
+     45.4,
+     332.4,
+     56.0,
+     344.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     261.4,
+     284.7,
+     279.7
+    ],
+    "B": [
+     43.4,
+     278.7,
+     284.7,
+     296.9
+    ],
+    "C": [
+     43.4,
+     295.9,
+     284.7,
+     314.2
+    ],
+    "D": [
+     43.4,
+     313.2,
+     284.7,
+     331.4
+    ],
+    "E": [
+     43.4,
+     330.4,
+     284.7,
+     359.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Cumhuriyet Dönemi İç Politika ve Siyasi İnkılaplar",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Terakkiperver Cumhuriyet Fırkası, aşağıdaki gelişmelerden hangisiyle aynı yıl kurulmuştur?",
+   "siklar": [
+    "Halk Fırkası'nın adının değiştirilmesi",
+    "Cumhuriyetin ilan edilmesi",
+    "Şeyh Sait İsyanı'nın çıkması",
+    "İzmir suikast girişiminin ortaya çıkması",
+    "Menemen Olayı'nın yaşanması"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "İlk muhalefet partisi 1924'te doğdu, 1925'te kapatıldı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 23,
+   "id": "ki07-d2-03",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    360.9,
+    284.7,
+    524.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     412.7,
+     56.6,
+     424.5
+    ],
+    "B": [
+     45.4,
+     429.9,
+     56.6,
+     441.7
+    ],
+    "C": [
+     45.4,
+     447.2,
+     56.6,
+     459.0
+    ],
+    "D": [
+     45.4,
+     464.4,
+     56.6,
+     476.2
+    ],
+    "E": [
+     45.4,
+     481.7,
+     56.0,
+     493.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     410.7,
+     284.7,
+     428.9
+    ],
+    "B": [
+     43.4,
+     427.9,
+     284.7,
+     446.2
+    ],
+    "C": [
+     43.4,
+     445.2,
+     284.7,
+     463.4
+    ],
+    "D": [
+     43.4,
+     462.4,
+     284.7,
+     480.7
+    ],
+    "E": [
+     43.4,
+     479.7,
+     284.7,
+     524.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Halifeliğin Kaldırılması (3 Mart 1924)",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Halifeliğin kaldırılmasına ilişkin kanunla birlikte aşağıdakilerden hangisine karar verilmiştir?",
+   "siklar": [
+    "Saltanatın kaldırılmasına",
+    "Tekke, zaviye ve türbelerin kapatılmasına",
+    "Türk Medeni Kanunu'nun kabulüne",
+    "Osmanlı hanedanının yurt dışına çıkarılmasına",
+    "Şapka giyilmesinin bütün yurttaşlara zorunlu tutulmasına"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "Sınav tuzağı: Saltanat **1922**'de, halifelik **1924**'te kaldırıldı; ikisi aynı gün değil! Saltanatın kaldırılması laikleşmenin **ilk** adımı, halifeliğin kaldırılması **en önemli** adımlarından biridir. Halifenin görevleri **Diyanet'e devredilmedi**; makam tümüyle kaldırıldı.",
+    "sifre": "",
+    "ozet": "Halifelikle birlikte kimler yurt dışına çıkarıldı? → <b>Osmanlı hanedanı üyeleri</b> · Halifeliğin ulus devletle çelişkisi? → <b>Ümmete dayalı makam; ulusal devlette yeri yok</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 24,
+   "id": "ki01-e-020",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    525.2,
+    284.7,
+    673.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     576.9,
+     56.6,
+     588.7
+    ],
+    "B": [
+     45.4,
+     594.2,
+     56.6,
+     606.0
+    ],
+    "C": [
+     45.4,
+     611.4,
+     56.6,
+     623.2
+    ],
+    "D": [
+     45.4,
+     628.7,
+     56.6,
+     640.5
+    ],
+    "E": [
+     45.4,
+     645.2,
+     56.0,
+     657.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     574.9,
+     284.7,
+     593.2
+    ],
+    "B": [
+     43.4,
+     592.2,
+     284.7,
+     610.4
+    ],
+    "C": [
+     43.4,
+     609.4,
+     284.7,
+     627.7
+    ],
+    "D": [
+     43.4,
+     626.7,
+     284.7,
+     644.2
+    ],
+    "E": [
+     43.4,
+     643.2,
+     284.7,
+     673.4
+    ]
+   },
+   "dogru": "E",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "XX. Yüzyıl Başında Osmanlı: Trablusgarp ve Balkan Savaşları",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi II. Balkan Savaşı'nda Bulgaristan'a karşı savaşan devletlerden biri **değildir**?",
+   "siklar": [
+    "Sırbistan",
+    "Yunanistan",
+    "Romanya",
+    "Osmanlı Devleti",
+    "Arnavutluk"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "II. Balkan'da herkes Bulgar'a karşı: Sırp, Yunan, Romen, Osmanlı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 25,
+   "id": "ki03-e-004",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    674.4,
+    284.7,
+    795.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     711.2,
+     56.6,
+     723.0
+    ],
+    "B": [
+     45.4,
+     728.4,
+     56.6,
+     740.2
+    ],
+    "C": [
+     45.4,
+     745.7,
+     56.6,
+     757.5
+    ],
+    "D": [
+     45.4,
+     762.9,
+     56.6,
+     774.7
+    ],
+    "E": [
+     45.4,
+     780.2,
+     56.0,
+     792.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     709.2,
+     284.7,
+     727.4
+    ],
+    "B": [
+     43.4,
+     726.4,
+     284.7,
+     744.7
+    ],
+    "C": [
+     43.4,
+     743.7,
+     284.7,
+     761.9
+    ],
+    "D": [
+     43.4,
+     760.9,
+     284.7,
+     779.2
+    ],
+    "E": [
+     43.4,
+     778.2,
+     284.7,
+     795.0
+    ]
+   },
+   "dogru": "D",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "İşgaller, Cemiyetler ve Kongreler Yolu",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi Kuvayımilliye'nin önde gelen adlarından biri **değildir**?",
+   "siklar": [
+    "Şahin Bey",
+    "Yörük Ali Efe",
+    "Demirci Mehmet Efe",
+    "Anzavur Ahmet",
+    "İpsiz Recep"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Anzavur = Kuvayımilliye'ye KARŞI isyan; listeye sızan çeldirici.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 26,
+   "id": "ki04-d2-08",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    77.4,
+    561.0,
+    281.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     185.4,
+     327.4,
+     197.2
+    ],
+    "B": [
+     316.2,
+     202.7,
+     327.4,
+     214.5
+    ],
+    "C": [
+     316.2,
+     219.9,
+     327.4,
+     231.7
+    ],
+    "D": [
+     316.2,
+     237.2,
+     327.4,
+     249.0
+    ],
+    "E": [
+     316.2,
+     253.7,
+     326.8,
+     265.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     183.4,
+     561.0,
+     201.7
+    ],
+    "B": [
+     314.2,
+     200.7,
+     561.0,
+     218.9
+    ],
+    "C": [
+     314.2,
+     217.9,
+     561.0,
+     236.2
+    ],
+    "D": [
+     314.2,
+     235.2,
+     561.0,
+     252.7
+    ],
+    "E": [
+     314.2,
+     251.7,
+     561.0,
+     281.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "TBMM'ye Karşı İsyanlar ve Alınan Önlemler",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [
+    "I. Hıyanet-i Vataniye Kanunu'nun çıkarılması",
+    "II. İstiklal Mahkemelerinin kurulması",
+    "III. Tekalif-i Milliye Emirlerinin yayımlanması"
+   ],
+   "kok": "**Yukarıdakilerden hangileri TBMM'nin 1920'deki ayaklanmalara karşı aldığı önlemlerdendir?**",
+   "siklar": [
+    "Yalnız II",
+    "Yalnız III",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "Tuzaklar: (1) **Anzavur Kuvayımilliyeci değildir**; Kuvayımilliyeci listesine çeldirici olarak konur. (2) **Hıyanet-i Vataniye** TBMM dönemine aittir, Heyet-i Temsiliye dönemine değil. (3) İstiklal Mahkemeleri **Sakarya'nın sonucu değildir**, 1920'de kuruldu; “Millî Mücadele ile sınırlı kaldı” ifadesi de yanlıştır.",
+    "sifre": "",
+    "ozet": "Hıyanet-i Vataniye Kanunu (29 Nisan 1920) neyi suç saydı? → <b>TBMM'nin meşruiyetini tartışmayı, İstanbul Hükümeti ile ilişki kurmayı</b> · Asker kaçaklarına karşı çıkarılan kanun? → <b>Firariler Kanunu</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 27,
+   "id": "ki04-t-25",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    282.9,
+    561.0,
+    527.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     402.2,
+     327.4,
+     414.0
+    ],
+    "B": [
+     316.2,
+     419.4,
+     327.4,
+     431.2
+    ],
+    "C": [
+     316.2,
+     450.9,
+     327.4,
+     462.7
+    ],
+    "D": [
+     316.2,
+     468.2,
+     327.4,
+     480.0
+    ],
+    "E": [
+     316.2,
+     500.4,
+     326.8,
+     512.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     400.2,
+     561.0,
+     418.4
+    ],
+    "B": [
+     314.2,
+     417.4,
+     561.0,
+     449.9
+    ],
+    "C": [
+     314.2,
+     448.9,
+     561.0,
+     467.2
+    ],
+    "D": [
+     314.2,
+     466.2,
+     561.0,
+     499.4
+    ],
+    "E": [
+     314.2,
+     498.4,
+     561.0,
+     527.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "TBMM'nin Açılması, İç İsyanlar ve Sevr",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [
+    "I. TBMM'de milletvekilleri zamanla Birinci ve İkinci Müdafaa-i Hukuk grupları gibi gruplara ayrılmış; bu gruplarda parti disiplini bulunmadığından üyeler birinden diğerine geçebilmiştir."
+   ],
+   "kok": "**Bu durum aşağıdakilerden hangisinin göstergesidir?**",
+   "siklar": [
+    "Siyasi partilerin kurulup Meclis'e girdiğinin",
+    "Meclis'te farklı görüşlerin serbestçe dile getirilebildiğinin",
+    "Meclis'in güçler ayrılığını benimsediğinin",
+    "Mustafa Kemal'in Meclis Başkanlığından ayrıldığının",
+    "Meclis'in olağanüstü yetkilerinden vazgeçtiğinin"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 28,
+   "id": "ki08-t-22",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    528.9,
+    561.0,
+    662.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     566.4,
+     327.4,
+     578.2
+    ],
+    "B": [
+     316.2,
+     582.9,
+     327.4,
+     594.7
+    ],
+    "C": [
+     316.2,
+     600.2,
+     327.4,
+     612.0
+    ],
+    "D": [
+     316.2,
+     617.4,
+     327.4,
+     629.2
+    ],
+    "E": [
+     316.2,
+     634.7,
+     326.8,
+     646.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     564.4,
+     561.0,
+     581.9
+    ],
+    "B": [
+     314.2,
+     580.9,
+     561.0,
+     599.2
+    ],
+    "C": [
+     314.2,
+     598.2,
+     561.0,
+     616.4
+    ],
+    "D": [
+     314.2,
+     615.4,
+     561.0,
+     633.7
+    ],
+    "E": [
+     314.2,
+     632.7,
+     561.0,
+     662.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Atatürk İnkılapları: Hukuk, Toplum, Eğitim-Kültür, Ekonomi",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdaki bankalardan hangisinin bir devlet kuruluşu olarak açıldığı **söylenemez**?",
+   "siklar": [
+    "Sümerbank",
+    "Etibank",
+    "Emlak ve Eytam Bankası",
+    "Merkez Bankası",
+    "Türkiye İş Bankası"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 29,
+   "id": "ki09-e-027",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    663.2,
+    561.0,
+    784.5
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     700.7,
+     327.4,
+     712.5
+    ],
+    "B": [
+     316.2,
+     717.9,
+     327.4,
+     729.7
+    ],
+    "C": [
+     316.2,
+     735.2,
+     327.4,
+     747.0
+    ],
+    "D": [
+     316.2,
+     752.4,
+     327.4,
+     764.2
+    ],
+    "E": [
+     316.2,
+     769.7,
+     326.8,
+     781.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     698.7,
+     561.0,
+     716.9
+    ],
+    "B": [
+     314.2,
+     715.9,
+     561.0,
+     734.2
+    ],
+    "C": [
+     314.2,
+     733.2,
+     561.0,
+     751.4
+    ],
+    "D": [
+     314.2,
+     750.4,
+     561.0,
+     768.7
+    ],
+    "E": [
+     314.2,
+     767.7,
+     561.0,
+     784.5
+    ]
+   },
+   "dogru": "B",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Atatürk Dönemi Dış Politika (1923-1938)",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi Balkan Antantı'nın hükümlerinden biri **değildir**?",
+   "siklar": [
+    "Üyelerin sınırlarının güvence altına alınması",
+    "Üyelerin ortak bir ordu kurması",
+    "Balkan girişimlerinde birbirine danışılması",
+    "Dışarıdan saldırıya askerî yardım yapılması",
+    "Taraflar arasında barışın korunması"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Antant = güvence + danışma + yardım; ortak ordu yok.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 30,
+   "id": "ki09-d4-08",
+   "sayfa": 6,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    185.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     89.4,
+     56.6,
+     101.2
+    ],
+    "B": [
+     45.4,
+     106.7,
+     56.6,
+     118.5
+    ],
+    "C": [
+     45.4,
+     123.9,
+     56.6,
+     135.7
+    ],
+    "D": [
+     45.4,
+     141.2,
+     56.6,
+     153.0
+    ],
+    "E": [
+     45.4,
+     158.4,
+     56.0,
+     170.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     87.4,
+     284.7,
+     105.7
+    ],
+    "B": [
+     43.4,
+     104.7,
+     284.7,
+     122.9
+    ],
+    "C": [
+     43.4,
+     121.9,
+     284.7,
+     140.2
+    ],
+    "D": [
+     43.4,
+     139.2,
+     284.7,
+     157.4
+    ],
+    "E": [
+     43.4,
+     156.4,
+     284.7,
+     185.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Sadabat, Hatay ve Dış Politikanın İlkeleri",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdaki eşleştirmelerin hangisinde gelişme ile dış politikada öne çıkan özellik **yanlış** verilmiştir?",
+   "siklar": [
+    "Montrö Sözleşmesi – Barışçı yolla hak arama",
+    "Sadabat Paktı – Yayılmacılık",
+    "Milletler Cemiyeti'ne giriş – Uluslararası işbirliği",
+    "Balkan Antantı – Bölgesel güvenlik",
+    "Musul'un antlaşmayla kapanması – Gerçekçilik"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "Sadabat Paktı'nın Türkiye'ye katkısı? → <b>Doğu sınırlarının güvenliği, bölgesel dayanışma.</b> · Hatay hangi yıl Türkiye'ye katıldı? → <b>1939 (Atatürk'ten sonra, İnönü dönemi).</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 31,
+   "id": "ki10-e-055",
+   "sayfa": 6,
+   "kutu": [
+    34.0,
+    186.9,
+    284.7,
+    350.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     253.7,
+     56.6,
+     265.5
+    ],
+    "B": [
+     45.4,
+     270.9,
+     56.6,
+     282.7
+    ],
+    "C": [
+     45.4,
+     288.2,
+     56.6,
+     300.0
+    ],
+    "D": [
+     45.4,
+     305.4,
+     56.6,
+     317.2
+    ],
+    "E": [
+     45.4,
+     321.9,
+     56.0,
+     333.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     251.7,
+     284.7,
+     269.9
+    ],
+    "B": [
+     43.4,
+     268.9,
+     284.7,
+     287.2
+    ],
+    "C": [
+     43.4,
+     286.2,
+     284.7,
+     304.4
+    ],
+    "D": [
+     43.4,
+     303.4,
+     284.7,
+     320.9
+    ],
+    "E": [
+     43.4,
+     319.9,
+     284.7,
+     350.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Atatürk İlkeleri",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Kapitülasyonların ortadan kaldırılması ve Osmanlı'dan kalan yarı bağımsızlık durumunun sona ermesi aşağıdakilerden hangisiyle doğrudan ilişkilidir?",
+   "siklar": [
+    "Millî egemenlik",
+    "Yurtta sulh cihanda sulh",
+    "Çağdaşlaşma",
+    "Bilimsellik ve akılcılık",
+    "Millî bağımsızlık"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Kapitülasyon yok = tam bağımsızlık.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 32,
+   "id": "ki10-t-11",
+   "sayfa": 6,
+   "kutu": [
+    34.0,
+    351.2,
+    284.7,
+    569.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     473.4,
+     56.6,
+     485.2
+    ],
+    "B": [
+     45.4,
+     490.7,
+     56.6,
+     502.5
+    ],
+    "C": [
+     45.4,
+     507.9,
+     56.6,
+     519.7
+    ],
+    "D": [
+     45.4,
+     525.2,
+     56.6,
+     537.0
+    ],
+    "E": [
+     45.4,
+     542.4,
+     56.0,
+     554.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     471.4,
+     284.7,
+     489.7
+    ],
+    "B": [
+     43.4,
+     488.7,
+     284.7,
+     506.9
+    ],
+    "C": [
+     43.4,
+     505.9,
+     284.7,
+     524.2
+    ],
+    "D": [
+     43.4,
+     523.2,
+     284.7,
+     541.4
+    ],
+    "E": [
+     43.4,
+     540.4,
+     284.7,
+     569.9
+    ]
+   },
+   "dogru": "B",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Atatürk İlkeleri",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [
+    "I. Medeni Kanun'un kabul edilmesi",
+    "II. Saltanatın kaldırılması",
+    "III. Devletin dinine ilişkin hükmün anayasadan çıkarılması"
+   ],
+   "kok": "Gelişmelerinin kronolojik sıralaması aşağıdakilerden hangisidir?",
+   "siklar": [
+    "I - III - II",
+    "II - I - III",
+    "II - III - I",
+    "III - I - II",
+    "III - II - I"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 33,
+   "id": "ki01-e-068",
+   "sayfa": 6,
+   "kutu": [
+    34.0,
+    570.9,
+    284.7,
+    765.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     623.4,
+     56.6,
+     635.2
+    ],
+    "B": [
+     45.4,
+     639.9,
+     56.6,
+     651.7
+    ],
+    "C": [
+     45.4,
+     672.2,
+     56.6,
+     684.0
+    ],
+    "D": [
+     45.4,
+     703.7,
+     56.6,
+     715.5
+    ],
+    "E": [
+     45.4,
+     735.9,
+     56.0,
+     747.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     621.4,
+     284.7,
+     638.9
+    ],
+    "B": [
+     43.4,
+     637.9,
+     284.7,
+     671.2
+    ],
+    "C": [
+     43.4,
+     670.2,
+     284.7,
+     702.7
+    ],
+    "D": [
+     43.4,
+     701.7,
+     284.7,
+     734.9
+    ],
+    "E": [
+     43.4,
+     733.9,
+     284.7,
+     765.0
+    ]
+   },
+   "dogru": "D",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "XX. Yüzyıl Başında Osmanlı: Trablusgarp ve Balkan Savaşları",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "XX. yüzyıl başında yaşanan aşağıdaki gelişmelerden hangisi Osmanlıcılık düşüncesinin zayıflamasıyla **ilişkilendirilemez**?",
+   "siklar": [
+    "Bulgaristan'ın tam bağımsızlığını ilan etmesi",
+    "Girit halkının Yunanistan'a bağlandığını bildirmesi",
+    "Arnavutların Balkan Savaşı'nda bağımsızlık ilan etmesi",
+    "İtalya'nın Trablusgarp'ı sömürge olarak işgal etmesi",
+    "Balkan uluslarının bağımsızlık için dış destek araması"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Osmanlıcılığı yıkan, içeriden kopan uluslardır; dışarıdan gelen sömürgeci değil.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 34,
+   "id": "ki02-t-15",
+   "sayfa": 6,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    332.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     162.9,
+     327.4,
+     174.7
+    ],
+    "B": [
+     316.2,
+     194.4,
+     327.4,
+     206.2
+    ],
+    "C": [
+     316.2,
+     226.7,
+     327.4,
+     238.5
+    ],
+    "D": [
+     316.2,
+     258.2,
+     327.4,
+     270.0
+    ],
+    "E": [
+     316.2,
+     289.7,
+     326.8,
+     301.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     160.9,
+     561.0,
+     193.4
+    ],
+    "B": [
+     314.2,
+     192.4,
+     561.0,
+     225.7
+    ],
+    "C": [
+     314.2,
+     224.7,
+     561.0,
+     257.2
+    ],
+    "D": [
+     314.2,
+     256.2,
+     561.0,
+     288.7
+    ],
+    "E": [
+     314.2,
+     287.7,
+     561.0,
+     332.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "I. Dünya Savaşı ve Mondros",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "II. Wilhelm'in 1898'de Şam'da 'dünyadaki Müslümanların tek dostunun Almanya olduğunu' söylemesi, Almanların Bağdat Demiryolu'nun yapımını üstlenmesi ve Balkan Savaşları'ndan sonra Alman subaylarına Osmanlı birliklerinde komuta yetkisi verilmesi birlikte değerlendirildiğinde aşağıdakilerden hangisine ulaşılabilir?",
+   "siklar": [
+    "Osmanlı Almanya'ya ilk kez kapitülasyon ayrıcalıkları tanımıştır.",
+    "Almanya Osmanlı topraklarını İngiltere ile paylaşmıştır.",
+    "Osmanlı ordusu bu dönemde İngiliz uzmanlarca eğitilmiştir.",
+    "Almanya Osmanlı'nın savaşta yansız kalmasını istemiştir.",
+    "Almanya Osmanlı'yı nüfuz alanına almak için çok yönlü bir politika izlemiştir."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 35,
+   "id": "ki02-e-068",
+   "sayfa": 6,
+   "kutu": [
+    310.2,
+    333.2,
+    561.0,
+    569.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     485.4,
+     327.4,
+     497.2
+    ],
+    "B": [
+     316.2,
+     502.7,
+     327.4,
+     514.5
+    ],
+    "C": [
+     316.2,
+     519.9,
+     327.4,
+     531.7
+    ],
+    "D": [
+     316.2,
+     537.2,
+     327.4,
+     549.0
+    ],
+    "E": [
+     316.2,
+     554.4,
+     326.8,
+     566.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     483.4,
+     561.0,
+     501.7
+    ],
+    "B": [
+     314.2,
+     500.7,
+     561.0,
+     518.9
+    ],
+    "C": [
+     314.2,
+     517.9,
+     561.0,
+     536.2
+    ],
+    "D": [
+     314.2,
+     535.2,
+     561.0,
+     553.4
+    ],
+    "E": [
+     314.2,
+     552.4,
+     561.0,
+     569.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "I. Dünya Savaşı ve Mondros",
+   "z": 3,
+   "resim": false,
+   "metin": "Mondros Ateşkes Antlaşması'nın askerî hükümlerine göre",
+   "oncul": [
+    "I. Anadolu dışında bulunan Osmanlı birlikleri, bölgelerindeki İtilaf komutanlarına teslim olacaktı.",
+    "II. Asayiş için gerekli birlikler de dâhil olmak üzere ordunun tamamı terhis edilecekti.",
+    "III. Brest-Litovsk'tan sonra Kafkasya ve İran'a giren Osmanlı birlikleri geri çekilip dağıtılacaktı."
+   ],
+   "kok": "**ifadelerinden hangileri doğrudur?**",
+   "siklar": [
+    "Yalnız I",
+    "Yalnız III",
+    "I ve II",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Mondros askerî hükümleri: İÇERİDE terhis (asayiş payı kalır), DIŞARIDA teslim, KAFKASYA'dan çekil.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 36,
+   "id": "ki03-e-013",
+   "sayfa": 7,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    293.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     152.4,
+     56.6,
+     164.2
+    ],
+    "B": [
+     45.4,
+     169.7,
+     56.6,
+     181.5
+    ],
+    "C": [
+     45.4,
+     201.9,
+     56.6,
+     213.7
+    ],
+    "D": [
+     45.4,
+     233.4,
+     56.6,
+     245.2
+    ],
+    "E": [
+     45.4,
+     264.9,
+     56.0,
+     276.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     150.4,
+     284.7,
+     168.7
+    ],
+    "B": [
+     43.4,
+     167.7,
+     284.7,
+     200.9
+    ],
+    "C": [
+     43.4,
+     199.9,
+     284.7,
+     232.4
+    ],
+    "D": [
+     43.4,
+     231.4,
+     284.7,
+     263.9
+    ],
+    "E": [
+     43.4,
+     262.9,
+     284.7,
+     293.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "İşgaller, Cemiyetler ve Kongreler Yolu",
+   "z": 3,
+   "resim": false,
+   "metin": "Mustafa Kemal Erzurum Kongresi'nin açılışında, gücünü millî iradeden alan bir hükümetin kurulmasından ve böyle bir hükümetin ancak Anadolu'da çalışabileceğinden söz etti. Ancak bu mesaj kongrede tam olarak anlaşılmadı.",
+   "oncul": [],
+   "kok": "**Bu bilgilere göre aşağıdakilerden hangisi söylenemez?**",
+   "siklar": [
+    "Anadolu'da yeni bir hükümetin kurulduğu",
+    "Mustafa Kemal'in yeni devlet düşüncesini örtülü dile getirdiği",
+    "Mustafa Kemal'in Anadolu'yu mücadelenin merkezi saydığı",
+    "Delegelerin bu düşünceye henüz hazır olmadığı",
+    "Mustafa Kemal'in millî iradeyi temel aldığı"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Erzurum'da fikir sezdirildi; yeni hükümet 23 Nisan 1920'de TBMM ile kuruldu.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 37,
+   "id": "ki05-d1-10",
+   "sayfa": 7,
+   "kutu": [
+    34.0,
+    294.2,
+    284.7,
+    501.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     418.7,
+     56.6,
+     430.5
+    ],
+    "B": [
+     45.4,
+     435.9,
+     56.6,
+     447.7
+    ],
+    "C": [
+     45.4,
+     453.2,
+     56.6,
+     465.0
+    ],
+    "D": [
+     45.4,
+     469.7,
+     56.6,
+     481.5
+    ],
+    "E": [
+     45.4,
+     486.9,
+     56.0,
+     498.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     416.7,
+     284.7,
+     434.9
+    ],
+    "B": [
+     43.4,
+     433.9,
+     284.7,
+     452.2
+    ],
+    "C": [
+     43.4,
+     451.2,
+     284.7,
+     468.7
+    ],
+    "D": [
+     43.4,
+     467.7,
+     284.7,
+     485.9
+    ],
+    "E": [
+     43.4,
+     484.9,
+     284.7,
+     501.7
+    ]
+   },
+   "dogru": "C",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Doğu ve Güney Cepheleri",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [
+    "I. Moskova Antlaşması'nın imzalanması",
+    "II. Doğu Cephesi'nin kurulması",
+    "III. Kars Antlaşması'nın imzalanması",
+    "IV. Gümrü Antlaşması'nın imzalanması"
+   ],
+   "kok": "gelişmelerinin kronolojik sıralaması aşağıdakilerden hangisidir?",
+   "siklar": [
+    "I - II - IV - III",
+    "II - I - IV - III",
+    "II - IV - I - III",
+    "IV - II - I - III",
+    "IV - II - III - I"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "TBMM'nin ilk uluslararası antlaşması? → <b>Gümrü (2/3 Aralık 1920, Ermenistan)</b> · Güney Cephesi'ni kapatan antlaşma? → <b>Ankara Antlaşması (20 Ekim 1921, Fransa)</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 38,
+   "id": "ki06-d1-10",
+   "sayfa": 7,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    344.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     248.4,
+     327.4,
+     260.2
+    ],
+    "B": [
+     316.2,
+     265.7,
+     327.4,
+     277.5
+    ],
+    "C": [
+     316.2,
+     282.9,
+     327.4,
+     294.7
+    ],
+    "D": [
+     316.2,
+     300.2,
+     327.4,
+     312.0
+    ],
+    "E": [
+     316.2,
+     316.7,
+     326.8,
+     328.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     246.4,
+     561.0,
+     264.7
+    ],
+    "B": [
+     314.2,
+     263.7,
+     561.0,
+     281.9
+    ],
+    "C": [
+     314.2,
+     280.9,
+     561.0,
+     299.2
+    ],
+    "D": [
+     314.2,
+     298.2,
+     561.0,
+     315.7
+    ],
+    "E": [
+     314.2,
+     314.7,
+     561.0,
+     344.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Mudanya Ateşkesi: Silah Susuyor, Masa Kuruluyor",
+   "z": 3,
+   "resim": false,
+   "metin": "Bir tarihçi Mudanya için şu değerlendirmeyi yapmıştır: “Mudanya çok önemli bir başarıdır. Ancak öngördüğü düzen barışa kadar geçerlidir; İstanbul ve Boğazlar hâlâ İtilaf askerlerinin denetimindedir. Barış sağlanamazsa bu başarının hiçbir değeri kalmaz.”\nBu değerlendirmeden",
+   "oncul": [
+    "I. Mudanya geçici nitelikte bir anlaşmadır.",
+    "II. Mudanya ile Boğazlar sorunu kesin olarak çözülmüştür.",
+    "III. Kalıcı bir sonuç için barış antlaşması gereklidir."
+   ],
+   "kok": "**yargılarından hangilerine ulaşılabilir?**",
+   "siklar": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "**Kaynak farkları (soru sorulmaz):** (1) Kamp notu “İstanbul ve Boğazlar TBMM'ye bırakılacak” der; Gencer–Özel'e göre İtilaf askerleri **barışa kadar** orada kaldı, TBMM yalnız Refet Paşa'yı temsilci olarak gönderdi. Doğru okuma: yönetimde TBMM söz sahibi oldu, yabancı asker ise barışa dek kaldı.",
+    "sifre": "",
+    "ozet": "İstanbul ve Boğazlar'da yabancı asker ne zamana kadar kalacaktı? → <b>Barış imzalanıncaya kadar.</b> · Mudanya ile savaşmadan kazanılan yerler? → <b>Doğu Trakya (Meriç'e kadar), İstanbul ve Boğazlar.</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 39,
+   "id": "ki08-e-060",
+   "sayfa": 7,
+   "kutu": [
+    310.2,
+    345.9,
+    561.0,
+    508.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     411.9,
+     327.4,
+     423.7
+    ],
+    "B": [
+     316.2,
+     429.2,
+     327.4,
+     441.0
+    ],
+    "C": [
+     316.2,
+     446.4,
+     327.4,
+     458.2
+    ],
+    "D": [
+     316.2,
+     463.7,
+     327.4,
+     475.5
+    ],
+    "E": [
+     316.2,
+     480.9,
+     326.8,
+     492.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     409.9,
+     561.0,
+     428.2
+    ],
+    "B": [
+     314.2,
+     427.2,
+     561.0,
+     445.4
+    ],
+    "C": [
+     314.2,
+     444.4,
+     561.0,
+     462.7
+    ],
+    "D": [
+     314.2,
+     461.7,
+     561.0,
+     479.9
+    ],
+    "E": [
+     314.2,
+     478.9,
+     561.0,
+     508.4
+    ]
+   },
+   "dogru": "C",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Atatürk İnkılapları: Hukuk, Toplum, Eğitim-Kültür, Ekonomi",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Teşvik-i Sanayi Kanunu'nun kabulü ile Birinci Beş Yıllık Sanayi Planı'nın uygulanmaya başlaması arasında aşağıdakilerden hangisi **gerçekleşmemiştir**?",
+   "siklar": [
+    "Merkez Bankası'nın kurulması",
+    "Sümerbank'ın kurulması",
+    "Etibank'ın kurulması",
+    "Türk harflerinin kabul edilmesi",
+    "Üniversite reformunun başlaması"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "'Sümer 33, Plan 34, Eti 35: üç yıl, üç basamak.'",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 40,
+   "id": "ki11-d2-10",
+   "sayfa": 7,
+   "kutu": [
+    310.2,
+    509.4,
+    561.0,
+    701.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     618.2,
+     327.4,
+     630.0
+    ],
+    "B": [
+     316.2,
+     635.4,
+     327.4,
+     647.2
+    ],
+    "C": [
+     316.2,
+     651.9,
+     327.4,
+     663.7
+    ],
+    "D": [
+     316.2,
+     669.2,
+     327.4,
+     681.0
+    ],
+    "E": [
+     316.2,
+     686.4,
+     326.8,
+     698.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     616.2,
+     561.0,
+     634.4
+    ],
+    "B": [
+     314.2,
+     633.4,
+     561.0,
+     650.9
+    ],
+    "C": [
+     314.2,
+     649.9,
+     561.0,
+     668.2
+    ],
+    "D": [
+     314.2,
+     667.2,
+     561.0,
+     685.4
+    ],
+    "E": [
+     314.2,
+     684.4,
+     561.0,
+     701.2
+    ]
+   },
+   "dogru": "D",
+   "ders": "TÜRK İNKILÂP TARİHİ",
+   "ders_kod": "inkilap",
+   "konu": "Çok Partili Hayata Geçiş ve Batı'ya Yöneliş (1945-1952)",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [
+    "I. Türkiye'nin NATO'ya katılması",
+    "II. Demokrat Parti'nin kurulması",
+    "III. Türkiye'nin Avrupa Konseyi'ne üye olması"
+   ],
+   "kok": "gelişmelerinin kronolojik sıralaması aşağıdakilerden hangisidir?",
+   "siklar": [
+    "I - II - III",
+    "I - III - II",
+    "II - I - III",
+    "II - III - I",
+    "III - I - II"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "NATO üyeliği? → <b>1952, Yunanistan ile birlikte, DP döneminde.</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 41,
+   "id": "va08-d3-03",
+   "sayfa": 8,
+   "kutu": [
+    34.0,
+    77.4,
+    284.7,
+    273.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     177.2,
+     56.6,
+     189.0
+    ],
+    "B": [
+     45.4,
+     194.4,
+     56.6,
+     206.2
+    ],
+    "C": [
+     45.4,
+     211.7,
+     56.6,
+     223.5
+    ],
+    "D": [
+     45.4,
+     228.9,
+     56.6,
+     240.7
+    ],
+    "E": [
+     45.4,
+     246.2,
+     56.0,
+     258.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     175.2,
+     284.7,
+     193.4
+    ],
+    "B": [
+     43.4,
+     192.4,
+     284.7,
+     210.7
+    ],
+    "C": [
+     43.4,
+     209.7,
+     284.7,
+     227.9
+    ],
+    "D": [
+     43.4,
+     226.9,
+     284.7,
+     245.2
+    ],
+    "E": [
+     43.4,
+     244.2,
+     284.7,
+     273.7
+    ]
+   },
+   "dogru": "A",
+   "ders": "T.C. ANAYASASI / VATANDAŞLIK",
+   "ders_kod": "anayasa",
+   "konu": "Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi",
+   "z": 1,
+   "resim": false,
+   "metin": "Belediyenin işyerini mühürlemesine karşı dava açan bir esnaf, ilk derece mahkemesinde davayı kaybetmiştir.",
+   "oncul": [],
+   "kok": "Esnafın dava açtığı yargı kolunda, kanunun başka bir mercie bırakmadığı kararların son inceleme mercii aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Danıştay",
+    "Yargıtay",
+    "Anayasa Mahkemesi",
+    "Uyuşmazlık Mahkemesi",
+    "Hâkimler ve Savcılar Kurulu"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "Sık tuzak: **Yargıtay Cumhuriyet Başsavcısını Cumhurbaşkanı** seçer (5 aday arasından); **Danıştay Başsavcısını Danıştay Genel Kurulu** seçer. **Yargıtay** üyelerinin **tamamını HSK**, **Danıştay** üyelerinin **3/4'ünü HSK, 1/4'ünü CB** seçer. ESKİ: Askerî Yargıtay (md. 156) ve Askerî Yüksek İdare Mahkemesi (md. 157) 2017'de kaldırıldı; bugün yüksek mahkeme değildir.",
+    "sifre": "",
+    "ozet": "Tayinine itiraz eden öğretmenin davasının son inceleme mercii? → <b>Danıştay: idari mahkeme kararlarının son inceleme mercii (md. 155).</b> · Kira davasını kaybeden Selin'in dosyasını en son hangi yüksek mahkeme inceler? → <b>Yargıtay: adliye mahkemelerinin kararlarının son inceleme mercii (md. 154).</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 42,
+   "id": "va02-e-013",
+   "sayfa": 8,
+   "kutu": [
+    34.0,
+    274.7,
+    284.7,
+    485.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     360.2,
+     56.6,
+     372.0
+    ],
+    "B": [
+     45.4,
+     392.4,
+     56.6,
+     404.2
+    ],
+    "C": [
+     45.4,
+     409.7,
+     56.6,
+     421.5
+    ],
+    "D": [
+     45.4,
+     426.9,
+     56.6,
+     438.7
+    ],
+    "E": [
+     45.4,
+     458.4,
+     56.0,
+     470.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     358.2,
+     284.7,
+     391.4
+    ],
+    "B": [
+     43.4,
+     390.4,
+     284.7,
+     408.7
+    ],
+    "C": [
+     43.4,
+     407.7,
+     284.7,
+     425.9
+    ],
+    "D": [
+     43.4,
+     424.9,
+     284.7,
+     457.4
+    ],
+    "E": [
+     43.4,
+     456.4,
+     284.7,
+     485.9
+    ]
+   },
+   "dogru": "E",
+   "ders": "T.C. ANAYASASI / VATANDAŞLIK",
+   "ders_kod": "anayasa",
+   "konu": "Anayasa Hukukuna Giriş ve Türk Anayasa Tarihi",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir grup milletvekili, Anayasanın \"Türkiye Devleti bir Cumhuriyettir\" hükmünün değiştirilmesini teklif etmek istemektedir.",
+   "oncul": [],
+   "kok": "1982 Anayasası'na göre bu konuda aşağıdakilerden hangisi doğrudur?",
+   "siklar": [
+    "Anayasa Mahkemesinin ön onayıyla teklif edilebilir.",
+    "Teklif edilebilir ancak halkoylaması zorunludur.",
+    "Yalnız Cumhurbaşkanı teklif edebilir.",
+    "Üye tamsayısının üçte ikisinin imzasıyla teklif edilebilir.",
+    "Bu hükmün değiştirilmesi teklif dahi edilemez."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Cumhuriyet maddesine kilit: 1924'te takıldı, bugün md. 4.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 43,
+   "id": "va04-d3-05",
+   "sayfa": 8,
+   "kutu": [
+    34.0,
+    486.9,
+    284.7,
+    696.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     538.7,
+     56.6,
+     550.5
+    ],
+    "B": [
+     45.4,
+     570.9,
+     56.6,
+     582.7
+    ],
+    "C": [
+     45.4,
+     602.4,
+     56.6,
+     614.2
+    ],
+    "D": [
+     45.4,
+     634.7,
+     56.6,
+     646.5
+    ],
+    "E": [
+     45.4,
+     666.2,
+     56.0,
+     678.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     536.7,
+     284.7,
+     569.9
+    ],
+    "B": [
+     43.4,
+     568.9,
+     284.7,
+     601.4
+    ],
+    "C": [
+     43.4,
+     600.4,
+     284.7,
+     633.7
+    ],
+    "D": [
+     43.4,
+     632.7,
+     284.7,
+     665.2
+    ],
+    "E": [
+     43.4,
+     664.2,
+     284.7,
+     696.0
+    ]
+   },
+   "dogru": "D",
+   "ders": "T.C. ANAYASASI / VATANDAŞLIK",
+   "ders_kod": "anayasa",
+   "konu": "Ev, Telefon, Yol ve Zihin: Konut, Haberleşme, Seyahat, Din, Düşünce, İfade (md. 21-26)",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "1982 Anayasası'na göre din ve vicdan hürriyeti ile ilgili aşağıdakilerden hangisi **yanlıştır**?",
+   "siklar": [
+    "Din ve ahlak eğitimi Devletin gözetim ve denetimi altında yapılır.",
+    "Kimse dini inanç ve kanaatlerinden dolayı kınanamaz.",
+    "İbadet, md. 14'e aykırı olmamak şartıyla serbesttir.",
+    "Küçüklerin isteğe bağlı din eğitimi kendi taleplerine bağlıdır.",
+    "Din kültürü ve ahlak öğretimi ilk ve ortaöğretimde zorunludur."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "10 yaşındaki çocuğun isteğe bağlı din eğitimi kimin talebine bağlı? → <b>Kanuni temsilcisinin (md. 24).</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 44,
+   "id": "va05-e-035",
+   "sayfa": 8,
+   "kutu": [
+    310.2,
+    77.4,
+    561.0,
+    284.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     114.2,
+     327.4,
+     126.0
+    ],
+    "B": [
+     316.2,
+     146.4,
+     327.4,
+     158.2
+    ],
+    "C": [
+     316.2,
+     177.9,
+     327.4,
+     189.7
+    ],
+    "D": [
+     316.2,
+     209.4,
+     327.4,
+     221.2
+    ],
+    "E": [
+     316.2,
+     241.7,
+     326.8,
+     253.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     112.2,
+     561.0,
+     145.4
+    ],
+    "B": [
+     314.2,
+     144.4,
+     561.0,
+     176.9
+    ],
+    "C": [
+     314.2,
+     175.9,
+     561.0,
+     208.4
+    ],
+    "D": [
+     314.2,
+     207.4,
+     561.0,
+     240.7
+    ],
+    "E": [
+     314.2,
+     239.7,
+     561.0,
+     284.2
+    ]
+   },
+   "dogru": "B",
+   "ders": "T.C. ANAYASASI / VATANDAŞLIK",
+   "ders_kod": "anayasa",
+   "konu": "Temel Haklar 2: Sosyal, Ekonomik ve Siyasi Haklar, Ödevler",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "1982 Anayasası'na göre siyasi partilerle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+   "siklar": [
+    "Siyasi partiler demokratik siyasi hayatın vazgeçilmez unsurlarıdır.",
+    "Siyasi partiler, kurulmadan önce izin almak zorundadır.",
+    "Yükseköğretim elemanlarının parti üyeliği ancak kanunla düzenlenebilir.",
+    "Parti üyesi olabilmek için on sekiz yaşını doldurmuş olmak gerekir.",
+    "Devlet, siyasi partilere yeterli düzeyde ve hakça mali yardım yapar."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "Parti, dernek, sendika, toplantı: önceden izin yok.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 45,
+   "id": "va07-e-044",
+   "sayfa": 8,
+   "kutu": [
+    310.2,
+    285.2,
+    561.0,
+    512.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     384.9,
+     327.4,
+     396.7
+    ],
+    "B": [
+     316.2,
+     417.2,
+     327.4,
+     429.0
+    ],
+    "C": [
+     316.2,
+     448.7,
+     327.4,
+     460.5
+    ],
+    "D": [
+     316.2,
+     465.9,
+     327.4,
+     477.7
+    ],
+    "E": [
+     316.2,
+     483.2,
+     326.8,
+     495.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     382.9,
+     561.0,
+     416.2
+    ],
+    "B": [
+     314.2,
+     415.2,
+     561.0,
+     447.7
+    ],
+    "C": [
+     314.2,
+     446.7,
+     561.0,
+     464.9
+    ],
+    "D": [
+     314.2,
+     463.9,
+     561.0,
+     482.2
+    ],
+    "E": [
+     314.2,
+     481.2,
+     561.0,
+     512.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "T.C. ANAYASASI / VATANDAŞLIK",
+   "ders_kod": "anayasa",
+   "konu": "Yürütme: Cumhurbaşkanlığı Hükümet Sistemi",
+   "z": 3,
+   "resim": false,
+   "metin": "Otuz beş yaşında, lise mezunu ve milletvekili seçilmesine engel bir durumu bulunmayan bir kişinin Cumhurbaşkanı yardımcısı olarak atanması düşünülmektedir.",
+   "oncul": [],
+   "kok": "1982 Anayasası'na göre bu atama ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "siklar": [
+    "Atanamaz; Cumhurbaşkanı adayındaki kırk yaş şartı aranır.",
+    "Atanamaz; yükseköğrenim yapmış olma şartı aranır.",
+    "Atanabilir; ancak TBMM'nin onayı gerekir.",
+    "Atanamaz; önce milletvekili seçilmesi gerekir.",
+    "Atanabilir; milletvekili seçilme yeterliliği yeterlidir."
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "CB'de 40 yaş + üniversite; yardımcı ve bakanda yalnız “milletvekili olabilir mi?” sorusu.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 46,
+   "id": "mp-092",
+   "sayfa": 9,
+   "kutu": [
+    34.0,
+    77.4,
+    284.7,
+    239.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     143.4,
+     56.6,
+     155.2
+    ],
+    "B": [
+     45.4,
+     160.7,
+     56.6,
+     172.5
+    ],
+    "C": [
+     45.4,
+     177.9,
+     56.6,
+     189.7
+    ],
+    "D": [
+     45.4,
+     195.2,
+     56.6,
+     207.0
+    ],
+    "E": [
+     45.4,
+     212.4,
+     56.0,
+     224.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     141.4,
+     284.7,
+     159.7
+    ],
+    "B": [
+     43.4,
+     158.7,
+     284.7,
+     176.9
+    ],
+    "C": [
+     43.4,
+     175.9,
+     284.7,
+     194.2
+    ],
+    "D": [
+     43.4,
+     193.2,
+     284.7,
+     211.4
+    ],
+    "E": [
+     43.4,
+     210.4,
+     284.7,
+     239.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "MATEMATİK",
+   "ders_kod": "matematik",
+   "konu": "Oran-orantı problemi",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "İki sayının oranı 2/3 ve bu sayıların toplamı 40'tır.<br>Buna göre, büyük sayı ile küçük sayının farkı kaçtır?",
+   "siklar": [
+    "6",
+    "7",
+    "8",
+    "16",
+    "24"
+   ],
+   "aciklama": {
+    "neden": "Cevap C) 8. Oran a/b ise sayılar a·k ve b·k'dır; toplam (a+b)k, fark (b−a)k.",
+    "siklar": [
+     "6: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün.",
+     "7: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün.",
+     "✓ 8 — Sayılar 16 ve 24; fark = 24 − 16 = 8.",
+     "16: Bu, küçük sayıdır.",
+     "24: Bu, büyük sayıdır; fark istenmişti."
+    ],
+    "tuzak": "k'yi bulup bırakmak ya da büyük sayıyı cevap sanmak.",
+    "sifre": "Oran gördüğün an ‘k’ koy: a·k, b·k.",
+    "ozet": "",
+    "adimlar": [
+     "Sayılar 2k ve 3k olsun.",
+     "2k + 3k = 5k = 40 → k = 8.",
+     "Sayılar 16 ve 24; fark = 24 − 16 = 8."
+    ],
+    "kisayol": "Fark 1 pay, toplam 5 pay: 40 ÷ 5 × 1 = 8."
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 47,
+   "id": "mt01-d5-09",
+   "sayfa": 9,
+   "kutu": [
+    34.0,
+    240.9,
+    284.7,
+    374.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     278.4,
+     56.6,
+     290.2
+    ],
+    "B": [
+     45.4,
+     295.7,
+     56.6,
+     307.5
+    ],
+    "C": [
+     45.4,
+     312.9,
+     56.6,
+     324.7
+    ],
+    "D": [
+     45.4,
+     330.2,
+     56.6,
+     342.0
+    ],
+    "E": [
+     45.4,
+     346.7,
+     56.0,
+     358.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     276.4,
+     284.7,
+     294.7
+    ],
+    "B": [
+     43.4,
+     293.7,
+     284.7,
+     311.9
+    ],
+    "C": [
+     43.4,
+     310.9,
+     284.7,
+     329.2
+    ],
+    "D": [
+     43.4,
+     328.2,
+     284.7,
+     345.7
+    ],
+    "E": [
+     43.4,
+     344.7,
+     284.7,
+     374.9
+    ]
+   },
+   "dogru": "E",
+   "ders": "MATEMATİK",
+   "ders_kod": "matematik",
+   "konu": "Ondalık Sayılar",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Bir er her gün 2,4 km koşu yapıyor. 15 günde toplam kaç km koşar?",
+   "siklar": [
+    "28",
+    "30",
+    "32",
+    "34",
+    "36"
+   ],
+   "aciklama": {
+    "neden": "",
+    "siklar": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "tuzak": "",
+    "sifre": "",
+    "ozet": "Onda bir, yüzde bir, binde bir → <b>Virgülden sonraki 1., 2., 3. basamak</b> · Ondalık çarpma → <b>Virgülsüz çarp; virgülden sonraki basamakları topla, o kadar sağdan virgül koy</b>",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 48,
+   "id": "mp-346",
+   "sayfa": 9,
+   "kutu": [
+    34.0,
+    375.9,
+    284.7,
+    525.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     441.9,
+     56.6,
+     453.7
+    ],
+    "B": [
+     45.4,
+     459.2,
+     56.6,
+     471.0
+    ],
+    "C": [
+     45.4,
+     476.4,
+     56.6,
+     488.2
+    ],
+    "D": [
+     45.4,
+     493.7,
+     56.6,
+     505.5
+    ],
+    "E": [
+     45.4,
+     510.9,
+     56.0,
+     522.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     439.9,
+     284.7,
+     458.2
+    ],
+    "B": [
+     43.4,
+     457.2,
+     284.7,
+     475.4
+    ],
+    "C": [
+     43.4,
+     474.4,
+     284.7,
+     492.7
+    ],
+    "D": [
+     43.4,
+     491.7,
+     284.7,
+     509.9
+    ],
+    "E": [
+     43.4,
+     508.9,
+     284.7,
+     525.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "MATEMATİK",
+   "ders_kod": "matematik",
+   "konu": "Sayı problemi",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Bir düğün salonunda 4 kişilik ve 8 kişilik toplam 21 masa vardır. Bütün masalar doluyken salonda 104 kişi oturmaktadır.<br>Buna göre, 8 kişilik masa sayısı kaçtır?",
+   "siklar": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "13"
+   ],
+   "aciklama": {
+    "neden": "Cevap D) 5. İki bilinmeyenli sayma sorularında ‘hepsi aynı olsaydı’ varsayımı en hızlı yoldur.",
+    "siklar": [
+     "2: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün.",
+     "3: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün.",
+     "4: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün.",
+     "✓ 5 — Her 8'li, 4 fazlalık getirir: 20 ÷ 4 = 5.",
+     "13: Toplamı doğrudan 8'e bölmek."
+    ],
+    "tuzak": "Bulunan sayının hangi türe ait olduğunu karıştırmak.",
+    "sifre": "Hepsini küçük kabul et → artan fark büyükleri verir.",
+    "ozet": "",
+    "adimlar": [
+     "Hepsi 4'lü olsaydı toplam 4 × 21 = 84 olurdu.",
+     "Fazlalık: 104 − 84 = 20.",
+     "Her 8'li, 4 fazlalık getirir: 20 ÷ 4 = 5."
+    ],
+    "kisayol": "‘Hepsini küçük say, fazlayı farka böl’: (104 − 4·21) ÷ (8 − 4) = 5."
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 49,
+   "id": "mp-029",
+   "sayfa": 9,
+   "kutu": [
+    310.2,
+    77.4,
+    561.0,
+    225.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     129.2,
+     327.4,
+     141.0
+    ],
+    "B": [
+     316.2,
+     146.4,
+     327.4,
+     158.2
+    ],
+    "C": [
+     316.2,
+     163.7,
+     327.4,
+     175.5
+    ],
+    "D": [
+     316.2,
+     180.2,
+     327.4,
+     192.0
+    ],
+    "E": [
+     316.2,
+     197.4,
+     326.8,
+     209.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     127.2,
+     561.0,
+     145.4
+    ],
+    "B": [
+     314.2,
+     144.4,
+     561.0,
+     162.7
+    ],
+    "C": [
+     314.2,
+     161.7,
+     561.0,
+     179.2
+    ],
+    "D": [
+     314.2,
+     178.2,
+     561.0,
+     196.4
+    ],
+    "E": [
+     314.2,
+     195.4,
+     561.0,
+     225.7
+    ]
+   },
+   "dogru": "C",
+   "ders": "MATEMATİK",
+   "ders_kod": "matematik",
+   "konu": "Sayı-kesir problemi",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Bir su deposunun 1/4'ü doludur. Depoya 60 litre su eklenince deponun 7/8'i dolu oluyor.<br>Buna göre, deponun tamamı kaç litre su alır?",
+   "siklar": [
+    "61",
+    "84",
+    "96",
+    "105",
+    "114"
+   ],
+   "aciklama": {
+    "neden": "Cevap C) 96. Depo/havuz kesir sorularında iki durum arasındaki kesir farkı, eklenen ya da çıkarılan miktara eşittir.",
+    "siklar": [
+     "61: Eklenen suyu yalnız 7/8 ile eşleştirmek (ilk dolu kısmı unutmak).",
+     "84: Bu, ekleme sonrası depodaki su miktarıdır.",
+     "✓ 96 — x · 5/8 = 60 → x = 60 ÷ 5 × 8 = 96 litre.",
+     "105: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün.",
+     "114: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün."
+    ],
+    "tuzak": "Eklenen suyu son kesirle eşleştirmek; ya da başlangıçtaki/son su miktarını cevap sanmak.",
+    "sifre": "Önceki ve sonraki kesrin FARKI = eklenen miktar.",
+    "ozet": "",
+    "adimlar": [
+     "Deponun tamamına x diyelim. Önce x · 1/4, sonra x · 7/8 litre su var.",
+     "Fark eklenen sudur: x · (7/8 − 1/4) = 60.",
+     "7/8 − 1/4 = 5/8.",
+     "x · 5/8 = 60 → x = 60 ÷ 5 × 8 = 96 litre."
+    ],
+    "kisayol": "Kesir farkı = eklenen miktar: 5/8 → 60 L. 1/8'i 12 L, tamamı 96 L."
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  },
+  {
+   "no": 50,
+   "id": "mp-238",
+   "sayfa": 9,
+   "kutu": [
+    310.2,
+    226.7,
+    561.0,
+    390.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     307.7,
+     327.4,
+     319.5
+    ],
+    "B": [
+     316.2,
+     324.9,
+     327.4,
+     336.7
+    ],
+    "C": [
+     316.2,
+     342.2,
+     327.4,
+     354.0
+    ],
+    "D": [
+     316.2,
+     359.4,
+     327.4,
+     371.2
+    ],
+    "E": [
+     316.2,
+     375.9,
+     326.8,
+     387.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     305.7,
+     561.0,
+     323.9
+    ],
+    "B": [
+     314.2,
+     322.9,
+     561.0,
+     341.2
+    ],
+    "C": [
+     314.2,
+     340.2,
+     561.0,
+     358.4
+    ],
+    "D": [
+     314.2,
+     357.4,
+     561.0,
+     374.9
+    ],
+    "E": [
+     314.2,
+     373.9,
+     561.0,
+     390.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "MATEMATİK",
+   "ders_kod": "matematik",
+   "konu": "Hız problemi",
+   "z": 3,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Bir araç A ile B arasındaki yolu sabit hızla gidiyor. Araç saatteki hızını 25 km artırsaydı B'ye 30 dakika erken varacaktı. Aracın saatteki hızı 80 km'dir.<br>Buna göre, A ile B arası kaç km'dir?",
+   "siklar": [
+    "120",
+    "136",
+    "152",
+    "168",
+    "228"
+   ],
+   "aciklama": {
+    "neden": "Cevap D) 168. Yol aynı, süreler farklı: x/v₁ − x/v₂ = süre farkı.",
+    "siklar": [
+     "120: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün.",
+     "136: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün.",
+     "152: Yakın bir değer: yerine koyup sağlama yaparsan soru koşulunu sağlamadığını görürsün.",
+     "✓ 168 — Sağlama: 168/80 = 2,1 saat, 168/105 = 1,6 saat; fark 0,5 saat ✓.",
+     "228: Normal süreyi yeni hızla çarpmak (yol değişmez, süre değişir)."
+    ],
+    "tuzak": "Dakika ile saati karıştırmak; zaman farkı denklemi kurulurken birimler aynı olmalı.",
+    "sifre": "Zaman = Yol ÷ Hız; dakikayı saate çevirmeyi unutma (÷60).",
+    "ozet": "",
+    "adimlar": [
+     "Yol x olsun. Normal süre x/80, hızlı süre x/105.",
+     "Fark 30 dk = 0,5 saat: x/80 − x/105 = 0,5.",
+     "Payda eşitle: x·(105 − 80)/(80·105) = 0,5 → x·25 = 0,5·8400 → x = 168 km.",
+     "Sağlama: 168/80 = 2,1 saat, 168/105 = 1,6 saat; fark 0,5 saat ✓."
+    ],
+    "kisayol": "Şıkları dene: şıkkı 80'e ve 105'e böl, fark 0,5 saat çıkmalı."
+   },
+   "kaynak": "",
+   "tekrar": null,
+   "derin": null
+  }
+ ]
+}
