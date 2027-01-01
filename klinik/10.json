@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 10,
+ "tarih": "2027-01-01",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    1
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    2,
+    10
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    3,
+    11
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    4,
+    12
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    13
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    5
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    15
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "vaka",
+   "konu": "Kısa psikotik bozukluk – belirgin stresörle",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pB-002"
+  },
+  {
+   "no": 2,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Premenstrüel disforik bozukluk",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pD-003"
+  },
+  {
+   "no": 3,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "vaka",
+   "konu": "Panik bozukluğu – beklenmedik ataklar",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pE-001"
+  },
+  {
+   "no": 4,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Obsesyon – kompulsiyon tanımı",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pF-011"
+  },
+  {
+   "no": 5,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "vaka",
+   "konu": "İnsomni bozukluğu – süreğen",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pH-004"
+  },
+  {
+   "no": 6,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "vaka",
+   "konu": "Opioid yoksunluğu – klasik tablo",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pI-002"
+  },
+  {
+   "no": 7,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "tedavi",
+   "konu": "Alzheimer – hafif-orta evrede ilk basamak ilaç",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pJ-022"
+  },
+  {
+   "no": 8,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "noro",
+   "konu": "OSB – nörobiyolojik bulgular",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pA-019"
+  },
+  {
+   "no": 9,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "Bipolar I, güncel epizod depresif – unipolar ayrımı",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pC-005"
+  },
+  {
+   "no": 10,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Peripartum başlangıç belirleyicisi zaman penceresi",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pD-015"
+  },
+  {
+   "no": 11,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Sosyal kaygı – çekingen kişilik ayrımı",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pE-014"
+  },
+  {
+   "no": 12,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "noro",
+   "konu": "OKB PET bulguları – orbitofrontal, singulat, kaudat",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pF-018"
+  },
+  {
+   "no": 13,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Uyum bozukluğu ölçütleri – olağan yas dışlaması",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pG-013"
+  },
+  {
+   "no": 14,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "vaka",
+   "konu": "Şizotipal kişilik bozukluğu",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pK-005"
+  },
+  {
+   "no": 15,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "noro",
+   "konu": "Dürtüsellik – orbitofrontal/ventromedial prefrontal korteks",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pL-018"
+  }
+ ]
+}
