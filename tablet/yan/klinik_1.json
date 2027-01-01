@@ -268,7 +268,44 @@
    },
    "kaynak": "Stahl, Stahl's Essential Psychopharmacology, 5. bs. (2021), Antipsikotik ajanlar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Antipsikotiklerdir. Sanrı ve varsanıların altında yatan dopaminerjik aşırı etkinliği doğrudan hedefleyen tek ilaç sınıfı bunlardır.\n\n### Neden böyle?\nDSM-5-TR'ye göre şizofreni tanısı için A ölçütündeki beş belirtiden (sanrılar, varsanılar, dağınık konuşma, ileri derecede dağınık ya da katatonik davranış, negatif belirtiler) en az ikisinin bir ay boyunca belirgin olması gerekir. Bunlardan en az biri ilk üçünden olmalıdır. Ayrıca bozukluğun sürekli belirtileri en az altı ay sürmelidir. Akut alevlenmede klinik tabloya bu pozitif belirtiler (normal deneyime eklenen psikotik yaşantılar) hâkimdir.\n\nPozitif belirtiler, dopamin hipotezine göre mezolimbik yolakta (orta beyinden limbik sisteme uzanan dopamin hattı) artmış dopamin iletimiyle ilişkilidir. Antipsikotikler D2 reseptörlerini antagonist (reseptörü bloke eden) ya da parsiyel agonist (reseptörü kısmen uyaran, dopamin fazlalığında net olarak baskılayan) olarak etkiler. Böylece aykırı belirginlik (salience; sıradan uyaranlara aşırı anlam yüklenmesi) sönümlenir. Birinci kuşak ajanlar (ör. haloperidol) ağırlıklı olarak D2 blokajı yapar. İkinci kuşak ajanlar buna 5-HT2A antagonizmasını ekler ve ekstrapiramidal yan etkileri (ilaca bağlı hareket bozuklukları) daha az görülür. Bu nedenle kılavuzlar ilk basamakta çoğunlukla ikinci kuşağı önerir.\n\nKlinik yanıt için terapötik bir pencere vardır. Striatal D2 reseptörlerinin yaklaşık %65–80'inin doluluğu antipsikotik etki sağlar. Bu eşiğin üzeri ise hareket yan etkileri ve hiperprolaktinemi riskini belirgin biçimde artırır.\n\n### Çeldiriciler neden yanlış?\n- **Seçici serotonin geri alım inhibitörleri:** Depresif ve anksiyete belirtilerinde etkilidir. Sanrı ve varsanılar üzerinde birincil etkileri yoktur.\n- **Benzodiazepinler:** GABA-A reseptörünü güçlendirerek ajitasyonu yatıştırır. Ancak psikozun kendisini tedavi etmez; yalnızca kısa süreli ek tedavi olarak kullanılır.\n- **Duygudurum düzenleyiciler (lityum):** Bipolar bozukluğun ve şizoafektif bozukluğun duygudurum bileşeninde yer alır. Şizofrenide tek başına antipsikotik etkisi gösterilmemiştir.\n- **Trisiklik antidepresanlar:** Antidepresan etkilidirler. Ancak antikolinerjik yükleri yüksektir ve psikotik belirtileri azaltmazlar.\n\n### Araştırmalardan\nSeeman ve Lee, antipsikotiklerin klinik dozları ile dopamin sistemine etki güçleri arasında güçlü bir doğrusal ilişki saptadı. Bu bulgu dopamin hipotezinin temel taşlarından biri oldu [1]. Kapur ve arkadaşları ilk epizot hastalarında PET ile haloperidolün D2 doluluğunu ölçtü. Klinik yanıtın yaklaşık %65 doluluğun üzerinde belirginleştiğini, %72'nin üzerinde prolaktin yükselmesinin, %78'in üzerinde ise ekstrapiramidal belirtilerin arttığını gösterdi [2]. Leucht ve arkadaşlarının 15 antipsikotiği karşılaştıran ağ meta-analizi, tüm ajanların plasebodan üstün olduğunu buldu. Ajanlar arasındaki asıl farkların etkinlikten çok yan etki profillerinde olduğunu ortaya koydu [3].\n\n### Akılda kalsın\nBenzodiazepin alarmın sesini kısar, antipsikotik ise yangını söndürür. Akut psikozda sönmesi gereken yangındır, yani dopamin fazlalığıdır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Seeman ve Lee",
+      "yil": 1975,
+      "baslik": "Antipsychotic Drugs: Direct Correlation Between Clinical Potency and Presynaptic Action on Dopamine Neurons",
+      "dergi": "Science",
+      "doi": "10.1126/science.1145194",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Kapur ve ark.",
+      "yil": 2000,
+      "baslik": "Relationship Between Dopamine D\n                    <sub>2</sub>\n                    Occupancy, Clinical Response, and Side Effects: A Double-Blind PET Study of First-Episode Schizophrenia",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.157.4.514",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Leucht ve ark.",
+      "yil": 2013,
+      "baslik": "Comparative efficacy and tolerability of 15 antipsychotic drugs in schizophrenia: a multiple-treatments meta-analysis",
+      "dergi": "The Lancet",
+      "doi": "10.1016/s0140-6736(13)60733-3",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-01",
+    "token": [
+     1366,
+     2548
+    ]
+   }
   },
   {
    "no": 3,
