@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 20,
+ "tarih": "2027-01-01",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    1,
+    13
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    2,
+    14
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    3,
+    15
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    4,
+    16
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    5,
+    17
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    6,
+    18
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    11,
+    19
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    12,
+    20
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Hipotalamusun işlevleri",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nA-508"
+  },
+  {
+   "no": 2,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Akson ucu",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nB-502"
+  },
+  {
+   "no": 3,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Ya hep ya hiç ilkesi",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nC-503"
+  },
+  {
+   "no": 4,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Tolerans",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nD-516"
+  },
+  {
+   "no": 5,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Bazal ganglionlar ve Parkinson",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nE-523"
+  },
+  {
+   "no": 6,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Seçici dikkat",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nF-513"
+  },
+  {
+   "no": 7,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Ödül sisteminin yapıları",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nG-505"
+  },
+  {
+   "no": 8,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Miyelinleşmenin süresi",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nH-510"
+  },
+  {
+   "no": 9,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Suprakiazmatik çekirdek",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nI-511"
+  },
+  {
+   "no": 10,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Otizmin temel özellikleri",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nJ-509"
+  },
+  {
+   "no": 11,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: üç düzlem sırası",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nV-170"
+  },
+  {
+   "no": 12,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Omurgasızlarda en büyük beyin",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nL-518"
+  },
+  {
+   "no": 13,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Okülomotor sinir felci",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nA-003"
+  },
+  {
+   "no": 14,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Kinezin ve dinein: akson taşınımının yönü",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nB-001"
+  },
+  {
+   "no": 15,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Miyelinin iletimi hızlandırma mekanizması",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nC-004"
+  },
+  {
+   "no": 16,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Veziküler monoamin taşıyıcısı ve rezerpin",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nD-015"
+  },
+  {
+   "no": 17,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Merkez-çevre alıcı alanı",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nE-001"
+  },
+  {
+   "no": 18,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Görsel: Angular girus",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nV-140"
+  },
+  {
+   "no": 19,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: PET izleyici yorumu",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nV-182"
+  },
+  {
+   "no": 20,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Zebra balığı larvası ve tüm beyin görüntüleme",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nL-017"
+  }
+ ]
+}
