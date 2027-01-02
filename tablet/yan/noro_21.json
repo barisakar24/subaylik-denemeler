@@ -1,0 +1,2903 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 21,
+ "tarih": "2027-01-02",
+ "baslik": "Nörobilim Deneme 21",
+ "sure_dk": 30,
+ "sayfa_sayisi": 24,
+ "sayfa_boyut": [
+  595.0,
+  841.9
+ ],
+ "cozum_ilk_sayfa": 6,
+ "kagit_sayfa": 6,
+ "anahtar_sayfa": 7,
+ "cozum_sayfa": 8,
+ "sorular": [
+  {
+   "no": 1,
+   "id": "nB-510",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    61.7,
+    284.7,
+    209.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     113.4,
+     56.6,
+     125.2
+    ],
+    "B": [
+     45.4,
+     130.7,
+     56.6,
+     142.5
+    ],
+    "C": [
+     45.4,
+     147.9,
+     56.6,
+     159.7
+    ],
+    "D": [
+     45.4,
+     165.2,
+     56.6,
+     177.0
+    ],
+    "E": [
+     45.4,
+     182.4,
+     56.0,
+     194.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     111.4,
+     284.7,
+     129.7
+    ],
+    "B": [
+     43.4,
+     128.7,
+     284.7,
+     146.9
+    ],
+    "C": [
+     43.4,
+     145.9,
+     284.7,
+     164.2
+    ],
+    "D": [
+     43.4,
+     163.2,
+     284.7,
+     181.4
+    ],
+    "E": [
+     43.4,
+     180.4,
+     284.7,
+     209.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Nörotransmitter kavramı",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Nöronların sinapsta başka hücrelere mesaj iletmek için salgıladığı kimyasallara ne ad verilir?",
+   "siklar": [
+    "Nörotransmitter",
+    "Antikor",
+    "Sindirim enzimi",
+    "Elektrolit",
+    "Kolesterol"
+   ],
+   "aciklama": {
+    "neden": "Nörotransmitterler akson ucundan sinaptik aralığa salınan kimyasal habercilerdir; alıcı hücredeki reseptörlere bağlanarak mesajı iletirler.",
+    "siklar": [
+     "Doğru — nörotransmitterler, nöronların sinapsta kullandığı kimyasal habercilerdir.",
+     "Antikor yanlış — bağışıklık sisteminin mikroplara karşı ürettiği proteindir.",
+     "Sindirim enzimi yanlış — besinleri parçalayan, sindirim sisteminde çalışan proteindir.",
+     "Elektrolit yanlış — vücut sıvılarındaki iyonların genel adıdır, haberci değildir.",
+     "Kolesterol yanlış — hücre zarının yapısına katılan bir yağ türüdür."
+    ],
+    "tuzak": "Nörotransmitteri hormonla karıştırmak; hormon kanla uzağa, nörotransmitter sinapsta yakına gider.",
+    "sifre": "Nöron konuşurken kelimeleri nörotransmitterdir.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), sinaptik iletim bölümü",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap Nörotransmitter'dir; çünkü nöronların akson ucundan sinaptik aralığa salıp karşı hücredeki reseptörlere bağlanarak mesaj ilettiği kimyasal habercilere bu ad verilir.\n\n### Neden böyle?\nAksiyon potansiyeli (aksonda ilerleyen kısa süreli elektriksel boşalım) akson ucuna ulaştığında voltaja duyarlı kalsiyum kanalları açılır. İçeri giren Ca²⁺, nörotransmitter dolu veziküllerin (zarla çevrili küçük keseler) presinaptik zarla kaynaşmasını tetikler. Bu süreç ekzositoz (hücre içeriğinin zar kaynaşmasıyla dışarı boşaltılması) olarak adlandırılır. Salınan molekül yaklaşık 20–40 nm'lik sinaptik aralığı difüzyonla geçer. Ardından postsinaptik reseptörlere bağlanır. Bu reseptörler ya iyonotropiktir (doğrudan iyon kanalı açan) ya da metabotropiktir (G-proteini üzerinden ikincil haberci zincirini başlatan). Sinyal, geri alım (reuptake), enzimatik yıkım ya da difüzyonla sonlanır.\n\nBir maddenin nörotransmitter sayılması için klasik ölçütler şöyle sıralanır: presinaptik nöronda sentezlenmesi, depolarizasyonla ve Ca²⁺'a bağımlı biçimde salınması, özgül reseptörlere etki etmesi, ortamdan uzaklaştırılmasını sağlayan bir mekanizmanın bulunması ve dışarıdan uygulandığında doğal etkiyi taklit etmesi. Glutamat, GABA, asetilkolin, dopamin ve serotonin bu ölçütleri karşılayan başlıca örneklerdir.\n\nSorudaki tuzak, nörotransmitteri hormonla karıştırmaktır. Hormon kan dolaşımıyla uzak hedeflere gider (endokrin iletim). Nörotransmitter ise nanometre ölçeğinde, milisaniyeler içinde ve nokta atışı etki gösterir. Aynı molekül iki rolü de üstlenebilir: noradrenalin sinapsta nörotransmitter, adrenal medulladan kana salındığında ise hormon işlevi görür.\n\n### Çeldiriciler neden yanlış?\n- **Antikor:** B lenfositlerin ürettiği, antijen tanıyan bağışıklık proteinleridir; sinaptik iletimde haberci değildir.\n- **Sindirim enzimi:** Besinleri sindirim kanalında parçalayan proteinlerdir. Sinapstaki asetilkolinesteraz gibi yıkıcı enzimler iletimi sonlandırır, mesajın kendisi değildir.\n- **Elektrolit:** Na⁺, K⁺, Cl⁻ ve Ca²⁺ gibi iyonlar zar potansiyelini ve Ca²⁺ tetiklemesini sağlar; ancak veziküllerde paketlenip reseptöre bağlanan haberciler değildir.\n- **Kolesterol:** Zar yapısının ve steroid hormonlarının öncülüdür; sinaptik haberci olarak salınmaz.\n\n### Araştırmalardan\nKimyasal iletimin ilk kanıtı, Otto Loewi'nin 1921'deki kurbağa kalbi deneyinden gelir: uyarılan vagus sinirinin salgıladığı \"Vagusstoff\" (sonradan asetilkolin olduğu anlaşıldı) ikinci bir kalbi yavaşlatmıştır. Del Castillo ve Katz, nöromüsküler kavşakta uç-plak potansiyelinin sabit büyüklükte \"kuantum\" birimlerinden oluştuğunu göstermiştir. Bu bulgu, nörotransmitterin paketler hâlinde, yani veziküllerle salındığı fikrinin temelini atmıştır [1]. Südhof'un kapsamlı derlemesi ise Ca²⁺ algılayıcısı sinaptotagmin ile SNARE proteinlerinin vezikül kaynaşmasını milisaniyeler içinde nasıl gerçekleştirdiğini özetler [2].\n\n### Akılda kalsın\nNöron konuşurken kelimeleri nörotransmitterdir; hormon ise şehre duyurulan anonsa benzer. Biri kulağa fısıldanır, öteki kan yoluyla herkese yayılır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Del Castillo ve Katz",
+      "yil": 1954,
+      "baslik": "Quantal components of the end‐plate potential",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1954.sp005129",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Südhof",
+      "yil": 2013,
+      "baslik": "Neurotransmitter Release: The Last Millisecond in the Life of a Synaptic Vesicle",
+      "dergi": "Neuron",
+      "doi": "10.1016/j.neuron.2013.10.022",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1261,
+     2443
+    ]
+   }
+  },
+  {
+   "no": 2,
+   "id": "nC-517",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    210.9,
+    284.7,
+    344.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     248.4,
+     56.6,
+     260.2
+    ],
+    "B": [
+     45.4,
+     265.7,
+     56.6,
+     277.5
+    ],
+    "C": [
+     45.4,
+     282.9,
+     56.6,
+     294.7
+    ],
+    "D": [
+     45.4,
+     300.2,
+     56.6,
+     312.0
+    ],
+    "E": [
+     45.4,
+     316.7,
+     56.0,
+     328.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     246.4,
+     284.7,
+     264.7
+    ],
+    "B": [
+     43.4,
+     263.7,
+     284.7,
+     281.9
+    ],
+    "C": [
+     43.4,
+     280.9,
+     284.7,
+     299.2
+    ],
+    "D": [
+     43.4,
+     298.2,
+     284.7,
+     315.7
+    ],
+    "E": [
+     43.4,
+     314.7,
+     284.7,
+     344.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z0",
+   "konu": "Aksiyon potansiyelinin evreleri",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Aşağıdakilerden hangisi aksiyon potansiyelinin evrelerinden biri <b><u>değildir</u></b>?",
+   "siklar": [
+    "Depolarizasyon",
+    "Repolarizasyon",
+    "Miyelinleşme",
+    "Hiperpolarizasyon",
+    "Eşiğe ulaşma"
+   ],
+   "aciklama": {
+    "neden": "Aksiyon potansiyeli sırasıyla eşiğe ulaşma, depolarizasyon, repolarizasyon ve kısa bir hiperpolarizasyondan oluşur; miyelinleşme ise gelişim boyunca süren yapısal bir süreçtir.",
+    "siklar": [
+     "Depolarizasyon bir evredir — Na<sup>+</sup> girişiyle zarın içinin pozitifleşmesidir.",
+     "Repolarizasyon bir evredir — K<sup>+</sup> çıkışıyla zarın yeniden negatifleşmesidir.",
+     "Doğru — miyelinleşme, aksonun miyelinle sarılmasıdır; aksiyon potansiyelinin bir evresi değildir.",
+     "Hiperpolarizasyon bir evredir — zarın kısa süre dinlenimden de negatif olmasıdır.",
+     "Eşiğe ulaşma bir evredir — ateşlemeyi başlatan kritik noktadır."
+    ],
+    "tuzak": "Miyelinle ilgili bir terimi aksiyon potansiyelinin parçası sanmak; miyelin iletimi hızlandırır ama bir evre değildir.",
+    "sifre": "Eşik → yükseliş → iniş → kısa dip.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), aksiyon potansiyeli bölümü",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap **Miyelinleşme**'dir. Miyelinleşme, aksonun yalıtılmasını sağlayan ve gelişim boyunca süren yapısal bir süreçtir; milisaniyeler içinde gerçekleşen aksiyon potansiyelinin bir evresi değildir.\n\n### Neden böyle?\nDinlenim halindeki bir nöronun zar potansiyeli yaklaşık −65/−70 mV'tur. Uyaranlar zarı yaklaşık −55 mV'a kadar götürdüğünde **eşiğe ulaşılır**. Eşik, voltaja duyarlı Na⁺ kanallarının yeterince açılarak Na⁺ girişinin K⁺ çıkışını aştığı noktadır. Ardından **depolarizasyon** (zar içinin pozitifleşmesi) başlar. Açılan kanallar daha fazla Na⁺ girişine, bu da daha fazla kanalın açılmasına yol açar. Bu pozitif geri bildirim döngüsü, potansiyeli yaklaşık +40 mV'a kadar taşır. Bu aşmaya *overshoot* denir.\n\nTepe noktasında Na⁺ kanalları inaktive olur (kapı kapanır, kanal bir süre yeniden açılamaz). Bu sırada gecikmeli doğrultucu K⁺ kanalları açılır ve K⁺ çıkışı zarı negatife döndürür. Bu evreye **repolarizasyon** denir. K⁺ kanalları yavaş kapandığı için zar bir süre dinlenim değerinin altına iner. Bu **hiperpolarizasyon** (ard-hiperpolarizasyon, *undershoot*) evresi, göreli refrakter dönemle (daha güçlü uyaranla yeni bir ateşlemenin mümkün olduğu süre) örtüşür.\n\nMiyelin ise bu olayların nerede ve ne hızla gerçekleştiğini belirler. Merkezi sinir sisteminde oligodendrositler, çevresel sinir sisteminde Schwann hücreleri aksonu sarar. Bu sarım zar kapasitansını düşürür, zar direncini artırır. Aksiyon potansiyeli yalnızca Ranvier düğümlerinde (miyelinsiz aralıklar) yeniden üretilir. Bu atlamalı (saltatorik) iletimdir. Miyelinleşme prefrontal bölgelerde yirmili yaşlara kadar sürer.\n\n### Çeldiriciler neden yanlış?\n- **Depolarizasyon:** Na⁺ girişiyle oluşan yükseliş evresidir; aksiyon potansiyelinin çekirdeğini oluşturur.\n- **Repolarizasyon:** Na⁺ inaktivasyonu ve K⁺ çıkışıyla gerçekleşen iniş evresidir.\n- **Hiperpolarizasyon:** Sinaptik inhibisyonda da geçen bir terimdir. Burada ise K⁺ kanallarının geç kapanmasından doğan kısa dip evresini anlatır.\n- **Eşiğe ulaşma:** Ya hep ya hiç ilkesinin başlangıç noktasıdır; eşik aşılmazsa aksiyon potansiyeli oluşmaz.\n\n### Araştırmalardan\nHodgkin ve Huxley, mürekkep balığı dev aksonunda voltaj kenetleme yöntemini kullandı. Bu yöntemle Na⁺ ve K⁺ akımlarını birbirinden ayırdılar ve aksiyon potansiyelinin evrelerini kanal kinetiğiyle açıklayan matematiksel modeli kurdular [1]. Bu çalışma 1963 Nobel Ödülü'nü getirdi. Huxley ve Stämpfli ise kurbağanın miyelinli liflerinde akımın yalnızca Ranvier düğümlerinde üretildiğini gösterdi. Böylece atlamalı iletim deneysel olarak kanıtlandı [2]. Bu bulgu, miyelinin bir evre değil, bir iletim düzeneği olduğunu açıkça ortaya koyar.\n\n### Akılda kalsın\nAksiyon potansiyeli bir dalganın kendisidir: eşik, yükseliş, iniş ve kısa dip. Miyelin ise o dalganın üzerinde koştuğu otoyolun asfaltıdır; dalgayı hızlandırır ama dalganın bir parçası değildir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hodgkin ve Huxley",
+      "yil": 1952,
+      "baslik": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1952.sp004764",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Huxley ve Stämpfli",
+      "yil": 1949,
+      "baslik": "Evidence for saltatory conduction in peripheral myelinated nerve fibres",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1949.sp004335",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1198,
+     2527
+    ]
+   }
+  },
+  {
+   "no": 3,
+   "id": "nD-506",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    345.9,
+    284.7,
+    479.2
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     382.7,
+     56.6,
+     394.5
+    ],
+    "B": [
+     45.4,
+     399.9,
+     56.6,
+     411.7
+    ],
+    "C": [
+     45.4,
+     417.2,
+     56.6,
+     429.0
+    ],
+    "D": [
+     45.4,
+     434.4,
+     56.6,
+     446.2
+    ],
+    "E": [
+     45.4,
+     451.7,
+     56.0,
+     463.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     380.7,
+     284.7,
+     398.9
+    ],
+    "B": [
+     43.4,
+     397.9,
+     284.7,
+     416.2
+    ],
+    "C": [
+     43.4,
+     415.2,
+     284.7,
+     433.4
+    ],
+    "D": [
+     43.4,
+     432.4,
+     284.7,
+     450.7
+    ],
+    "E": [
+     43.4,
+     449.7,
+     284.7,
+     479.2
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörokimya ve Nörofarmakoloji",
+   "ders_kod": "z0",
+   "konu": "Noradrenalin ve uyanıklık",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Savaş ya da kaç tepkisinde uyanıklığı ve dikkati artıran nörotransmitter hangisidir?",
+   "siklar": [
+    "Melatonin",
+    "GABA",
+    "Vazopresin",
+    "Endorfin",
+    "Noradrenalin"
+   ],
+   "aciklama": {
+    "neden": "Noradrenalin (norepinefrin), tehdit karşısında beyni ve bedeni harekete hazırlar; uyanıklığı, dikkati ve kalp hızını artırarak savaş ya da kaç tepkisine katkı verir.",
+    "siklar": [
+     "Melatonin yanlış — o karanlıkta salgılanan ve uykuya hazırlayan bir hormondur.",
+     "GABA yanlış — o ketleyici bir habercidir; sakinleştirici etkilidir.",
+     "Vazopresin yanlış — o vücudun su dengesini düzenleyen ve sosyal davranışla ilişkili bir hormondur.",
+     "Endorfin yanlış — o ağrıyı hafifleten doğal bir opioiddir.",
+     "Doğru — noradrenalin tehlike anında uyanıklığı, dikkati ve kalp hızını artırır."
+    ],
+    "tuzak": "Melatonin de uyku-uyanıklıkla ilgilidir ama uykuya hazırlar; uyandıran noradrenalindir.",
+    "sifre": "Noradrenalin = alarm zili; melatonin = uyku daveti.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), duygu ve stres bölümü",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Noradrenalin'dir; tehdit anında hem beyinde uyanıklığı ve dikkati keskinleştirir hem de sempatik sinir sistemi aracılığıyla bedeni harekete hazırlar.\n\n### Neden böyle?\nBeyindeki noradrenalinin büyük bölümü, ponsta yer alan küçük bir çekirdekten, locus coeruleus'tan (LC, \"mavi nokta\") gelir. Sayıca az olan bu nöronlar neredeyse tüm korteksi, talamusu, hipokampusu ve beyinciği yaygın biçimde innerve eder. Bu yapı, tek bir merkezden bütün beynin \"ses ayarını\" değiştirmeye olanak tanır. LC nöronları uykuda, özellikle REM evresinde, neredeyse susar; uyanıklıkta ise belirgin biçimde ateşlenir. Yeni ya da tehdit edici bir uyaran karşısında ateşleme hızı birden artar.\n\nNoradrenalin, α1 ve β adrenerjik reseptörler (noradrenalinin bağlandığı G-proteinine bağlı reseptör aileleri) üzerinden hedef nöronların duyarlılığını artırır. Böylece sinyal-gürültü oranı yükselir ve önemli uyaranlar öne çıkar. LC'nin iki çalışma kipi vardır. Tonik kip, sürekli ve düşük düzeyli ateşlemeyi ifade eder; araştırıcı ve dağınık dikkatle ilişkilidir. Fazik kip ise olaya bağlı kısa patlamalardır ve odaklanmış dikkatle bağlantılıdır. Performans ile uyarılmışlık arasındaki ilişki ters U biçimindedir (Yerkes-Dodson ilkesi): orta düzey en verimli düzeydir, aşırı düzey ise kaygı ve dağınıklık üretir.\n\nÇevrede de aynı molekül iş başındadır. Sempatik postganglionik lifler noradrenalin salgılar; adrenal medulla ise ağırlıklı olarak adrenalin salar. Sonuçta kalp hızı, kan basıncı ve kan şekeri yükselir, göz bebekleri büyür. Beyin ve beden böylece aynı alarmı eşzamanlı olarak çalar.\n\n### Çeldiriciler neden yanlış?\n- **Melatonin:** Karanlıkta epifiz bezinden salgılanır; suprakiazmatik çekirdeğin denetiminde uykuya geçişi kolaylaştırır. Uyandırmaz, uykuya hazırlar.\n- **GABA:** Merkezî sinir sisteminin başlıca inhibitör nörotransmitteridir. Uyarılmışlığı azaltır; benzodiazepinlerin sakinleştirici etkisi de bu sisteme dayanır.\n- **Vazopresin:** Hipotalamusta üretilen bir peptittir. Su tutulumunu sağlar, CRH ile birlikte ACTH salınımını güçlendirir ve sosyal davranışı etkiler; dikkatin doğrudan uyarıcısı değildir.\n- **Endorfin:** Endojen bir opioiddir. Stres kaynaklı analjeziye (ağrı kesilmesi) katkı verir, ancak uyanıklığı artırmaz.\n\n### Araştırmalardan\nAston-Jones ve Bloom, uyanık sıçanlarda LC nöronlarını kaydetmiştir. Bu nöronların ateşleme hızı uyku-uyanıklık geçişlerini izlemekle kalmaz, onlardan önce değişir; REM uykusunda ise neredeyse durur [1]. Berridge ve Waterhouse, derleme çalışmalarında LC-noradrenalin sisteminin davranışsal durumu ve duruma bağlı bilişsel süreçleri nasıl düzenlediğini sistematik olarak ortaya koymuştur [2]. Aston-Jones ve Cohen ise \"uyarlanabilir kazanç\" kuramını önermiştir. Bu kurama göre fazik LC etkinliği göreve odaklanmayı, tonik etkinlik ise yeni seçenekleri keşfetmeyi destekler [3].\n\n### Akılda kalsın\nNoradrenalin beynin yangın alarmıdır: locus coeruleus zili çalar, herkes uyanır ve kapıya bakar. Melatonin ise ışıkları kısan gece lambasıdır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Aston-Jones ve Bloom",
+      "yil": 1981,
+      "baslik": "Activity of norepinephrine-containing locus coeruleus neurons in behaving rats anticipates fluctuations in the sleep-waking cycle",
+      "dergi": "The Journal of Neuroscience",
+      "doi": "10.1523/jneurosci.01-08-00876.1981",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Berridge ve Waterhouse",
+      "yil": 2003,
+      "baslik": "The locus coeruleus–noradrenergic system: modulation of behavioral state and state-dependent cognitive processes",
+      "dergi": "Brain Research Reviews",
+      "doi": "10.1016/s0165-0173(03)00143-7",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Aston-Jones ve Cohen",
+      "yil": 2005,
+      "baslik": "AN INTEGRATIVE THEORY OF LOCUS COERULEUS-NOREPINEPHRINE FUNCTION: Adaptive Gain and Optimal Performance",
+      "dergi": "Annual Review of Neuroscience",
+      "doi": "10.1146/annurev.neuro.28.061604.135709",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1142,
+     2617
+    ]
+   }
+  },
+  {
+   "no": 4,
+   "id": "nE-521",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    480.2,
+    284.7,
+    628.4
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     531.9,
+     56.6,
+     543.7
+    ],
+    "B": [
+     45.4,
+     549.2,
+     56.6,
+     561.0
+    ],
+    "C": [
+     45.4,
+     566.4,
+     56.6,
+     578.2
+    ],
+    "D": [
+     45.4,
+     583.7,
+     56.6,
+     595.5
+    ],
+    "E": [
+     45.4,
+     600.9,
+     56.0,
+     612.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     529.9,
+     284.7,
+     548.2
+    ],
+    "B": [
+     43.4,
+     547.2,
+     284.7,
+     565.4
+    ],
+    "C": [
+     43.4,
+     564.4,
+     284.7,
+     582.7
+    ],
+    "D": [
+     43.4,
+     581.7,
+     284.7,
+     599.9
+    ],
+    "E": [
+     43.4,
+     598.9,
+     284.7,
+     628.4
+    ]
+   },
+   "dogru": "B",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z0",
+   "konu": "Beyincik ve koordinasyon",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Hareketlerin koordinasyonu ve dengenin korunmasında en önemli beyin yapısı hangisidir?",
+   "siklar": [
+    "Hipokampus",
+    "Beyincik",
+    "Talamus",
+    "Medulla",
+    "Hipotalamus"
+   ],
+   "aciklama": {
+    "neden": "Beyincik (serebellum) hareketin planıyla gerçekleşeni karşılaştırır ve hataları düzeltir; böylece hareketler akıcı, denge sağlam olur.",
+    "siklar": [
+     "Hipokampus yanlış — yeni anıların oluşmasıyla ilgilidir.",
+     "Doğru — beyincik hareketleri zamanlar, inceltir ve dengeyi korur.",
+     "Talamus yanlış — duyu bilgilerini kortekse aktaran istasyondur.",
+     "Medulla yanlış — solunum ve kalp atışı gibi yaşamsal işlevleri düzenler.",
+     "Hipotalamus yanlış — açlık, vücut ısısı ve hormonları düzenler."
+    ],
+    "tuzak": "Hareketi başlatan motor korteksle karıştırılır; beyincik hareketi başlatmaktan çok düzeltir ve inceltir.",
+    "sifre": "Beyincik = hareketin ince ayarcısı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Bear, Connors ve Paradiso, Neuroscience: Exploring the Brain, 4. bs. (2016), beyinde hareketin kontrolü bölümü",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt beyincik (serebellum): Amaçlanan hareketle gerçekleşen hareketi sürekli karşılaştırıp hataları düzelterek koordinasyonu ve dengeyi sağlayan temel yapıdır.\n\n### Neden böyle?\nBeyincik hareketi başlatmaz; başlatma görevi büyük ölçüde motor kortekse ve bazal gangliyonlara aittir. Beyinciğin işi, motor korteksten gelen komutun bir kopyasını (efferens kopyası, yani gönderilen motor emrin iç kaydı) omurilik ve vestibüler sistemden gelen geri bildirimle karşılaştırmaktır. Bu bilgi yosunsu liflerle (mossy fibers) granül hücrelerine, oradan paralel liflerle Purkinje hücrelerine ulaşır. Alt olivden gelen tırmanıcı lifler (climbing fibers) ise bir tür \"hata sinyali\" taşır ve paralel lif–Purkinje sinapslarında uzun süreli baskılanmaya (LTD) yol açarak motor öğrenmeyi mümkün kılar.\n\nİşlevsel olarak üç bölge öne çıkar. Vestibüloserebellum (flokkülonodüler lob) denge ve göz hareketlerini, spinoserebellum (vermis ve ara bölge) gövde ve proksimal kasların ayarını, serebroserebellum (lateral hemisferler) ise karmaşık hareketlerin planlanması ile zamanlamasını üstlenir. Çıktı yalnızca derin çekirdekler üzerinden verilir; Purkinje hücreleri bu çekirdekleri GABAerjik olarak baskılar.\n\nHasar durumunda tablo tipiktir: ataksi (koordinasyon bozukluğu), dismetri (hedefi tutturamama), niyet tremoru ve disdiyadokokinezi (hızlı, karşıt hareketleri art arda yapamama). Beyincik yolları iki kez çaprazlaştığı için belirtiler lezyonla aynı taraftadır.\n\n### Çeldiriciler neden yanlış?\n- **Hipokampus:** Epizodik belleğin pekiştirilmesi ve uzamsal haritalamada merkezidir; motor koordinasyonla doğrudan ilgili değildir.\n- **Talamus:** Beyincik çıktısını (ventrolateral çekirdek aracılığıyla) motor kortekse iletir; yani bir aktarma istasyonudur, hesaplamayı yapan yapı değildir.\n- **Medulla:** Solunum ve dolaşım gibi yaşamsal işlevleri düzenler; vestibüler çekirdekleri ve alt olivi barındırsa da koordinasyonun merkezi değildir.\n- **Hipotalamus:** Isı, açlık, susuzluk ve endokrin düzen gibi homeostatik işlevlerden sorumludur.\n\n### Araştırmalardan\nMarr, beyincik korteksinin paralel lif sinapslarında tırmanıcı lif sinyaliyle öğrenen bir yapı olduğunu öne süren kuramıyla motor öğrenme araştırmalarının temelini attı [1]. Wolpert, Miall ve Kawato, beyinciğin ileri ve ters iç modeller (hareketin sonucunu önceden tahmin eden hesaplamalar) taşıdığını savunan kanıtları bir araya getirdi [2]. Schmahmann ve Sherman ise beyincik lezyonlu hastalarda yürütücü işlev, uzamsal biliş, dil ve duygulanım bozukluklarını tanımlayarak \"serebellar bilişsel-duygusal sendrom\" kavramını ortaya koydu [3].\n\n### Akılda kalsın\nMotor korteks orkestranın bestecisiyse, beyincik her çalgının tonunu anlık olarak düzelten akortçudur: Notayı o yazmaz, ama falsoyu o yakalar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Marr",
+      "yil": 1969,
+      "baslik": "A theory of cerebellar cortex",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1969.sp008820",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Wolpert ve ark.",
+      "yil": 1998,
+      "baslik": "Internal models in the cerebellum",
+      "dergi": "Trends in Cognitive Sciences",
+      "doi": "10.1016/s1364-6613(98)01221-2",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Schmahmann ve Sherman",
+      "yil": 1998,
+      "baslik": "The cerebellar cognitive affective syndrome",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/121.4.561",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1134,
+     2315
+    ]
+   }
+  },
+  {
+   "no": 5,
+   "id": "nF-515",
+   "sayfa": 2,
+   "kutu": [
+    34.0,
+    629.4,
+    284.7,
+    750.7
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     666.9,
+     56.6,
+     678.7
+    ],
+    "B": [
+     45.4,
+     684.2,
+     56.6,
+     696.0
+    ],
+    "C": [
+     45.4,
+     701.4,
+     56.6,
+     713.2
+    ],
+    "D": [
+     45.4,
+     718.7,
+     56.6,
+     730.5
+    ],
+    "E": [
+     45.4,
+     735.9,
+     56.0,
+     747.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     664.9,
+     284.7,
+     683.2
+    ],
+    "B": [
+     43.4,
+     682.2,
+     284.7,
+     700.4
+    ],
+    "C": [
+     43.4,
+     699.4,
+     284.7,
+     717.7
+    ],
+    "D": [
+     43.4,
+     716.7,
+     284.7,
+     734.9
+    ],
+    "E": [
+     43.4,
+     733.9,
+     284.7,
+     750.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z0",
+   "konu": "Yarı alan ihmali",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Sağ parietal lob hasarından sonra sol taraftaki uyaranları görmezden gelmeye ne ad verilir?",
+   "siklar": [
+    "Prosopagnozi",
+    "Anterograd amnezi",
+    "Afazi",
+    "Yarı alan ihmali",
+    "Apraksi"
+   ],
+   "aciklama": {
+    "neden": "İhmal sendromunda gözler sağlam olduğu hâlde kişi sol taraftaki nesneleri, hatta tabağının sol yarısındaki yemeği fark etmez; sorun görmede değil dikkattedir.",
+    "siklar": [
+     "Prosopagnozi yanlış — yüzlerin tanınamamasıdır.",
+     "Anterograd amnezi yanlış — yeni anı oluşturamama biçimindeki bellek kaybıdır.",
+     "Afazi yanlış — dil üretme ya da anlama bozukluğudur.",
+     "Doğru — sağ parietal hasar sonrası sol uzayın görmezden gelinmesidir (ihmal sendromu).",
+     "Apraksi yanlış — kas gücü olduğu hâlde öğrenilmiş hareketleri yapamamaktır."
+    ],
+    "tuzak": "İhmal görme kaybı sanılır; oysa göz ve görme yolları sağlamdır, sorun uzamsal dikkattedir.",
+    "sifre": "Sağ parietal hasar → sol dünya kaybolur.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), dikkat bölümü",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık yarı alan ihmalidir: sağ parietal hasardan sonra gözler ve görme yolları sağlam kaldığı hâlde sol uzaydaki uyaranlar fark edilmez, çünkü bozulan şey görme değil uzamsal dikkattir.\n\n### Neden böyle?\nYarı alan ihmali (hemispatial neglect), lezyonun karşı tarafındaki (kontralezyonel) uzaya yönelme, bu uzayı tarama ve oradaki uyaranları bildirme güçlüğüdür. Hastalar tabağın sol yarısını yemeden bırakabilir, yüzlerinin yalnız sağını tıraş edebilir, çizgi ikiye bölme (line bisection) testinde orta noktayı sağa kaydırabilir. Tipik lezyon bölgeleri sağ alt parietal lobül ve temporoparietal bileşkedir (temporal ile parietal lobun birleştiği alan). Bunlara ek olarak superior temporal girus ve parieto-frontal bağlantıları taşıyan üst longitudinal fasikül (beyaz cevher demeti) hasarı da tabloya katkıda bulunur.\n\nSorunun neden daha çok sağ hasarda ağır görüldüğü, hemisferik asimetriyle açıklanır. Heilman ve Mesulam’ın öne sürdüğü modele göre sağ hemisfer her iki yarı uzayı izler, sol hemisfer ise ağırlıklı olarak sağ uzayı izler. Sol hasarda sağ hemisfer açığı büyük ölçüde telafi eder; sağ hasarda ise sol uzayı izleyecek yedek sistem kalmaz.\n\nİhmal bir görme alanı kaybı (hemianopi) değildir. Sol tarafa dikkat ipucuyla yönlendirildiğinde performans düzelebilir. İhmal edilen bilgi örtük düzeyde işlenmeye de devam edebilir. İlişkili bir bulgu olan sönme (extinction), tek başına sunulan sol uyaranın algılanması, ancak eş zamanlı sağ uyaranla sunulduğunda kaçırılmasıdır. Bu tablo, yarı alanlar arasında dikkat için bir rekabet olduğunu düşündürür. Belirtmek gerekir ki ihmal bir DSM-5-TR tanısı değil, nörolojik bir bulgudur. Klinik kayıtta çoğunlukla inmeye bağlı nörobilişsel bozukluk bağlamında ele alınır.\n\n### Çeldiriciler neden yanlış?\n- **Prosopagnozi:** Yüz tanıma bozukluğudur. Genellikle fuziform girus (özellikle sağ) hasarıyla ilişkilidir ve uzamsal bir yarı alan kaybı içermez.\n- **Anterograd amnezi:** Hasardan sonra yeni bilgi kaydedememektir. Medial temporal lob ve hipokampus ile ilişkilidir; dikkat yönelimiyle ilgisi yoktur.\n- **Afazi:** Dil üretimi ya da anlama bozukluğudur. Çoğunlukla sol perisilviyen hasarla ortaya çıkar.\n- **Apraksi:** Güç veya duyu kaybı olmadan öğrenilmiş amaçlı hareketlerin yapılamamasıdır. Daha çok sol parietal hasarla ilişkilidir.\n\n### Araştırmalardan\nBisiach ve Luzzatti, hastalardan Milano’daki Duomo meydanını iki karşıt bakış açısından hayalde betimlemelerini istedi. Hastalar her iki durumda da o anki bakış açısına göre solda kalan binaları atladı. Bu bulgu, ihmalin zihinsel temsil uzayını da etkilediğini gösterdi [1]. Marshall ve Halligan, alev çıkan ve çıkmayan iki evi “aynı” bulan bir hastanın, yaşamak için yine de yanmayan evi seçtiğini bildirdi. Sonuç, ihmal edilen bilginin örtük olarak işlendiğine işaret ediyordu [2]. Corbetta ve Shulman ise dikkat için iki ağ tanımladı: dorsal (amaca yönelik) ve sağda baskın ventral (uyaranla tetiklenen) ağ. İhmali bu ağların dengesizliğiyle ilişkilendirdiler [3].\n\n### Akılda kalsın\nSağ parietal lob, sahnenin iki yanını da aydınlatan bir projektöre benzer. O söndüğünde sahnenin sol yarısı yerinde durur, ancak seyirci için artık orası yok gibidir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Bisiach ve Luzzatti",
+      "yil": 1978,
+      "baslik": "Unilateral Neglect of Representational Space",
+      "dergi": "Cortex",
+      "doi": "10.1016/s0010-9452(78)80016-1",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Marshall ve Halligan",
+      "yil": 1988,
+      "baslik": "Blindsight and insight in visuo-spatial neglect",
+      "dergi": "Nature",
+      "doi": "10.1038/336766a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Corbetta ve Shulman",
+      "yil": 2002,
+      "baslik": "Control of goal-directed and stimulus-driven attention in the brain",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn755",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1147,
+     2516
+    ]
+   }
+  },
+  {
+   "no": 6,
+   "id": "nG-518",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    171.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     75.2,
+     327.4,
+     87.0
+    ],
+    "B": [
+     316.2,
+     92.4,
+     327.4,
+     104.2
+    ],
+    "C": [
+     316.2,
+     109.7,
+     327.4,
+     121.5
+    ],
+    "D": [
+     316.2,
+     126.2,
+     327.4,
+     138.0
+    ],
+    "E": [
+     316.2,
+     143.4,
+     326.8,
+     155.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     73.2,
+     561.0,
+     91.4
+    ],
+    "B": [
+     314.2,
+     90.4,
+     561.0,
+     108.7
+    ],
+    "C": [
+     314.2,
+     107.7,
+     561.0,
+     125.2
+    ],
+    "D": [
+     314.2,
+     124.2,
+     561.0,
+     142.4
+    ],
+    "E": [
+     314.2,
+     141.4,
+     561.0,
+     171.7
+    ]
+   },
+   "dogru": "D",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z0",
+   "konu": "Bağımlılık yapan maddelerin ortak etkisi",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Bağımlılık yapan maddelerin çoğunun beyindeki ortak etkisi hangisidir?",
+   "siklar": [
+    "Melatonin salgısını artırma",
+    "Beyincik etkinliğini artırma",
+    "Leptin düzeyini yükseltme",
+    "Ödül yolunda dopamini artırma",
+    "Görme korteksini uyarma"
+   ],
+   "aciklama": {
+    "neden": "Farklı kimyasal yapılara sahip olsalar da bağımlılık yapan maddelerin çoğu, ödül sistemindeki dopamin salınımını artırarak davranışın tekrarlanmasını güçlendirir.",
+    "siklar": [
+     "Melatonin salgısını artırma yanlış — bu bağımlılığın ortak mekanizması değildir.",
+     "Beyincik etkinliğini artırma yanlış — beyincik hareket koordinasyonuyla ilgilidir.",
+     "Leptin düzeyini yükseltme yanlış — leptin tokluk sinyalidir, bağımlılıkla ilgisi zayıftır.",
+     "Doğru — bu maddeler farklı yollarla nucleus accumbens'te dopamini artırır.",
+     "Görme korteksini uyarma yanlış — bağımlılığın temel devresi ödül sistemidir."
+    ],
+    "tuzak": "Her maddenin bambaşka çalıştığı düşünülür; etki yolları farklı olsa da ortak son nokta ödül yolundaki dopamindir.",
+    "sifre": "Farklı kapılar, aynı oda: ödül yolunda dopamin.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kalat, Biological Psychology, 13. bs. (2019), bağımlılık bölümü",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Ödül yolunda dopamini artırma**: kimyasal yapıları ve ilk hedefleri çok farklı olsa da kötüye kullanılan maddelerin çoğu, mezolimbik yolda (ventral tegmental alandan nükleus akumbense uzanan dopamin hattı) hücre dışı dopamini yükseltir.\n\n### Neden böyle?\nMaddeler bu ortak noktaya farklı kapılardan ulaşır. Kokain dopamin taşıyıcısını (DAT; sinapstaki dopamini geri toplayan protein) bloke eder. Amfetamin ise bu taşıyıcıyı tersine çalıştırıp dopamini sinapsa pompalar. Opioidler, ventral tegmental alandaki (VTA) GABA ara nöronlarını μ-reseptörleri üzerinden susturur. Böylece dopamin nöronları üzerindeki fren kalkar; buna *disinhibisyon* denir. Nikotin, dopamin nöronlarındaki nikotinik asetilkolin reseptörlerini doğrudan uyarır. Kannabinoidler (CB1 reseptörleri aracılığıyla) ve alkol de büyük ölçüde benzer bir disinhibisyonla aynı sonuca varır.\n\nBurada önemli bir incelik vardır: Dopamin salt \"haz molekülü\" değildir. Nükleus akumbensteki dopamin artışı daha çok *güdüsel belirginlik* (uyarana \"istenir\" damgası vurma) ve *ödül tahmin hatası* (beklenenden iyi sonuç sinyali) ile ilişkilidir. Maddeler bu öğrenme sinyalini doğal ödüllerden daha güçlü ve daha uzun süreli biçimde tetikler. Sonuçta maddeyle ilişkili ipuçları aşırı öğrenilir ve davranış tekrarlanır. Klinik tabloda DSM-5-TR'nin madde kullanım bozukluğu tanısı bu süreçle örtüşür. Tanı, 12 ay içinde 11 ölçütten en az ikisinin karşılanmasını gerektirir. Ölçütler arasında aşerme, kontrol kaybı, tolerans ve yoksunluk yer alır.\n\n### Çeldiriciler neden yanlış?\n- **Melatonin salgısını artırma:** Melatonin epifizden salınan ve sirkadiyen ritmi düzenleyen bir hormondur. Maddelerin ortak pekiştirici etkisiyle ilgisi yoktur.\n- **Beyincik etkinliğini artırma:** Alkol gibi maddeler beyincik işlevini artırmak bir yana bozar (ataksi bunun sonucudur). Bu etki pekiştirmeyi açıklamaz.\n- **Leptin düzeyini yükseltme:** Leptin yağ dokusundan salınan bir tokluk hormonudur. Besin ödülünü dolaylı etkileyebilir, ancak maddelerin ortak etkisi değildir.\n- **Görme korteksini uyarma:** Bu etki LSD gibi halüsinojenlere özgüdür (5-HT2A reseptörü). Bu maddelerin bağımlılık potansiyeli de görece düşüktür.\n\n### Araştırmalardan\nDi Chiara ve Imperato, serbestçe hareket eden sıçanlarda mikrodiyaliz yöntemini kullandı. Amfetamin, kokain, morfin, etanol ve nikotinin nükleus akumbenste dopamini dorsal striatuma göre daha belirgin artırdığını gösterdiler [1]. Robinson ve Berridge'in güdüsel duyarlılaşma kuramı, tekrarlanan kullanımın dopamin sistemini \"istemeye\" karşı duyarlılaştırdığını öne sürdü. Kurama göre \"hoşlanma\" bu süreçten ayrışır [2]. Lüscher ve Ungless ise bağımlılık yapan maddeleri VTA dopamin nöronlarını nasıl etkilediklerine göre üç mekanistik sınıfa ayırdı. Bu sınıflar doğrudan reseptör etkisi, disinhibisyon ve taşıyıcı etkisidir [3].\n\n### Akılda kalsın\nFarklı kapılar, aynı oda: Kokain, opioid ya da nikotin hangi kapıdan girerse girsin, varılan oda nükleus akumbenste yükselen dopamindir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Di Chiara ve Imperato",
+      "yil": 1988,
+      "baslik": "Drugs abused by humans preferentially increase synaptic dopamine concentrations in the mesolimbic system of freely moving rats.",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.85.14.5274",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Robinson ve Berridge",
+      "yil": 1993,
+      "baslik": "The neural basis of drug craving: An incentive-sensitization theory of addiction",
+      "dergi": "Brain Research Reviews",
+      "doi": "10.1016/0165-0173(93)90013-p",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Lüscher ve Ungless",
+      "yil": 2006,
+      "baslik": "The Mechanistic Classification of Addictive Drugs",
+      "dergi": "PLoS Medicine",
+      "doi": "10.1371/journal.pmed.0030437",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1184,
+     2699
+    ]
+   }
+  },
+  {
+   "no": 7,
+   "id": "nI-515",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    172.7,
+    561.0,
+    305.9
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     209.4,
+     327.4,
+     221.2
+    ],
+    "B": [
+     316.2,
+     226.7,
+     327.4,
+     238.5
+    ],
+    "C": [
+     316.2,
+     243.9,
+     327.4,
+     255.7
+    ],
+    "D": [
+     316.2,
+     261.2,
+     327.4,
+     273.0
+    ],
+    "E": [
+     316.2,
+     278.4,
+     326.8,
+     290.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     207.4,
+     561.0,
+     225.7
+    ],
+    "B": [
+     314.2,
+     224.7,
+     561.0,
+     242.9
+    ],
+    "C": [
+     314.2,
+     241.9,
+     561.0,
+     260.2
+    ],
+    "D": [
+     314.2,
+     259.2,
+     561.0,
+     277.4
+    ],
+    "E": [
+     314.2,
+     276.4,
+     561.0,
+     305.9
+    ]
+   },
+   "dogru": "A",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z0",
+   "konu": "Tiroid bezi ve metabolizma",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Vücudun metabolizma hızını ayarlayan hormonları salgılayan bez hangisidir?",
+   "siklar": [
+    "Tiroid bezi",
+    "Timus",
+    "Paratiroid bezi",
+    "Pankreas",
+    "Pineal bez"
+   ],
+   "aciklama": {
+    "neden": "Boyundaki tiroid bezi, tiroksin gibi hormonlarla hücrelerin enerji kullanım hızını belirler; beyin gelişimi için de önemlidir.",
+    "siklar": [
+     "Doğru — tiroid hormonları vücudun enerji kullanım hızını ayarlar.",
+     "Timus yanlış — bağışıklık hücrelerinin olgunlaşmasıyla ilgilidir.",
+     "Paratiroid bezi yanlış — kandaki kalsiyum düzeyini ayarlar.",
+     "Pankreas yanlış — insülin ve glukagonla kan şekerini ayarlar.",
+     "Pineal bez yanlış — melatonin salgılar, uyku zamanlamasıyla ilgilidir."
+    ],
+    "tuzak": "Paratiroid adı tiroide benzer ama görevi kalsiyum dengesidir.",
+    "sifre": "Tiroid = vücudun termostatı ve gaz ayarı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Carlson ve Birkett, Physiology of Behavior, 12. bs. (2017), hormonlar konusu",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap tiroid bezidir; bu bezin salgıladığı tiroksin (T4) ve triiyodotironin (T3), vücuttaki hemen her hücrenin enerji harcama hızını, yani bazal metabolizma hızını belirler.\n\n### Neden böyle?\nTiroid, gırtlağın hemen altında yer alan kelebek biçimli bir bezdir ve hipotalamus–hipofiz–tiroid (HPT) ekseninin son halkasıdır. Hipotalamus TRH (tirotropin salgılatıcı hormon) salgılar. TRH, ön hipofizden TSH (tiroid uyarıcı hormon) salınımını tetikler. TSH de tiroidi iyotlu hormonlar üretmeye yönlendirir. Kandaki T3 ve T4 düzeyi yükseldiğinde negatif geri bildirim (ürünün kendi üretimini baskılaması) devreye girer ve TRH ile TSH salınımı azalır.\n\nTiroid ağırlıklı olarak T4 salgılar. Biyolojik olarak daha güçlü olan T3 ise büyük ölçüde dokularda, deiyodinaz enzimleri (iyot atomu koparan enzimler) aracılığıyla T4'ten üretilir. T3, hücre çekirdeğindeki tiroid hormonu reseptörlerine bağlanır ve gen transkripsiyonunu değiştirir. Bunun sonucunda Na⁺/K⁺-ATPaz pompalarının sayısı artar, mitokondri biyogenezi (yeni mitokondri oluşumu) hızlanır ve ısı üretimi yükselir. Sonuç olarak oksijen tüketimi ve enerji harcaması artar.\n\nKlinik açıdan bu durum önemlidir. Hipotiroidi halsizlik, psikomotor yavaşlama ve depresif duygudurumla, hipertiroidi ise anksiyete, huzursuzluk ve uykusuzlukla seyredebilir. DSM-5-TR, majör depresif bozukluk tanısı için belirtilerin bir maddenin ya da başka bir tıbbi durumun fizyolojik etkilerine bağlanamamasını şart koşar. Tiroid kaynaklı tablolarda ise tanı \"başka bir tıbbi duruma bağlı depresif bozukluk\" ya da \"anksiyete bozukluğu\" olarak konur. Bu nedenle tiroid fonksiyon testleri ayırıcı tanının temel adımlarındandır.\n\n### Çeldiriciler neden yanlış?\n- **Timus:** Göğüs boşluğunda yer alır ve T lenfositlerin olgunlaşmasını sağlar. İşlevi bağışıklıkla ilgilidir, metabolizma hızıyla değil.\n- **Paratiroid bezi:** Adı ve konumu tiroide yakındır. Ancak salgıladığı parathormon kemik, böbrek ve bağırsak üzerinden kan kalsiyumunu düzenler.\n- **Pankreas:** İnsülin ve glukagon ile kan glukozunu ve yakıtların depolanıp kullanılmasını yönetir. Bazal enerji harcama hızını ise belirlemez.\n- **Pineal bez:** Melatonin salgılayarak sirkadiyen ritme (yaklaşık 24 saatlik biyolojik döngü) ve uyku–uyanıklık düzenine katkıda bulunur.\n\n### Araştırmalardan\nMullur, Liu ve Brent, tiroid hormonlarının bazal metabolizma, termogenez, lipit ve glukoz metabolizması üzerindeki etkilerini moleküler düzeyde kapsamlı biçimde derlemiştir [1]. Haddow ve arkadaşları, gebelikte tedavi edilmemiş hafif annelik hipotiroidisi saptanan kadınların 7–9 yaşındaki çocuklarında IQ puanlarının kontrollere göre daha düşük olduğunu göstermiştir [2]. Bu bulgu, tiroid hormonlarının beyin gelişimindeki rolünü çarpıcı biçimde ortaya koyar. Bauer ve arkadaşları ise tiroid–beyin etkileşimini ve tiroid işlev bozukluklarının duygudurum bozukluklarıyla ilişkisini derlemiştir [3].\n\n### Akılda kalsın\nTiroid vücudun gaz pedalı ve termostatıdır; hipofiz ise ayarı denetleyen sürücüdür. \"Para\"tiroid ise pedala değil, kalsiyum kumbarasına bakar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Mullur ve ark.",
+      "yil": 2014,
+      "baslik": "Thyroid Hormone Regulation of Metabolism",
+      "dergi": "Physiological Reviews",
+      "doi": "10.1152/physrev.00030.2013",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Haddow ve ark.",
+      "yil": 1999,
+      "baslik": "Maternal Thyroid Deficiency during Pregnancy and Subsequent Neuropsychological Development of the Child",
+      "dergi": "New England Journal of Medicine",
+      "doi": "10.1056/nejm199908193410801",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Bauer ve ark.",
+      "yil": 2008,
+      "baslik": "The Thyroid‐Brain Interaction in Thyroid Disorders and Mood Disorders",
+      "dergi": "Journal of Neuroendocrinology",
+      "doi": "10.1111/j.1365-2826.2008.01774.x",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1101,
+     2705
+    ]
+   }
+  },
+  {
+   "no": 8,
+   "id": "nV-171",
+   "sayfa": 2,
+   "kutu": [
+    310.2,
+    306.9,
+    561.0,
+    537.7
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     453.9,
+     327.4,
+     465.7
+    ],
+    "B": [
+     316.2,
+     471.2,
+     327.4,
+     483.0
+    ],
+    "C": [
+     316.2,
+     488.4,
+     327.4,
+     500.2
+    ],
+    "D": [
+     316.2,
+     505.7,
+     327.4,
+     517.5
+    ],
+    "E": [
+     316.2,
+     522.9,
+     326.8,
+     534.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     451.9,
+     561.0,
+     470.2
+    ],
+    "B": [
+     314.2,
+     469.2,
+     561.0,
+     487.4
+    ],
+    "C": [
+     314.2,
+     486.4,
+     561.0,
+     504.7
+    ],
+    "D": [
+     314.2,
+     503.7,
+     561.0,
+     521.9
+    ],
+    "E": [
+     314.2,
+     520.9,
+     561.0,
+     537.7
+    ]
+   },
+   "dogru": "B",
+   "ders": "Nörogörüntüleme ve Yöntemler",
+   "ders_kod": "z0",
+   "konu": "Görsel: yapısal MR yöntemi",
+   "z": 0,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görüntüdeki üç kesit (gri-beyaz madde kontrastı belirgin, vurgu yok) hangi yöntemle elde edilmiştir?",
+   "siklar": [
+    "Bilgisayarlı tomografi (BT) kesitleri",
+    "Yapısal (T1 ağırlıklı) MR görüntüleme",
+    "Pozitron emisyon tomografisi (PET)",
+    "Difüzyon tensör traktografisi (DTI)",
+    "Elektroensefalografi (EEG) kaydı"
+   ],
+   "aciklama": {
+    "neden": "Gri ve beyaz maddenin yüksek kontrastla, milimetre altı ayrıntıyla ayrıldığı anatomik kesitler yapısal MR'ın (T1 ağırlıklı) tipik görünümüdür; renkli istatistik ya da tutulum haritası yoktur.",
+    "siklar": [
+     "BT yanlış — BT'de kemik beyaz ve çok parlaktır, gri-beyaz madde ayrımı MR'a göre çok zayıftır.",
+     "Doğru — T1 ağırlıklı MR'da beyaz madde açık, gri madde koyu gri, BOS siyah görünür; anatomik ayrıntı yüksektir.",
+     "PET yanlış — PET renk kodlu tutulum haritası verir ve uzamsal çözünürlüğü bu kadar ince anatomik ayrıntı göstermez.",
+     "DTI traktografisi yanlış — traktografi renkli lif demetleri çizer; burada lif yok, yalnız anatomi var.",
+     "EEG yanlış — EEG kafa derisi elektrot kayıtlarıdır; kesit görüntüsü üretmez."
+    ],
+    "tuzak": "MR ve BT karıştırılır: BT'de kafatası parlak beyaz ve yumuşak doku kontrastı düşüktür; MR'da kemik sinyalsizdir, gri-beyaz madde net ayrılır.",
+    "sifre": "Gri-beyaz madde ayrımı net + renk yok = yapısal MR.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Gazzaniga, Ivry ve Mangun, Cognitive Neuroscience, 5. bs. (2019), Böl. 3 (Yöntemler); Kandel ve ark., 6. bs. (2021), Böl. 6",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt Yapısal (T1 ağırlıklı) MR görüntülemedir, çünkü renkli bir fonksiyonel ya da istatistiksel katman içermeyen ve gri-beyaz maddeyi yüksek kontrastla ayıran anatomik kesitler bu yöntemin tipik görünümüdür.\n\n### Neden böyle?\nManyetik rezonans (MR), güçlü bir manyetik alanda hizalanan hidrojen çekirdeklerinin (protonların) radyofrekans atımıyla uyarılmasına ve ardından dengeye dönüşlerinin ölçülmesine dayanır. T1 gevşemesi (boylamsal gevşeme; protonların manyetizasyonunu ana alan doğrultusunda yeniden kazanma süresi) dokunun kimyasal ortamına bağlıdır. Beyaz maddedeki miyelin, lipitten zengin yapısıyla T1 süresini kısaltır. Bu nedenle T1 ağırlıklı görüntüde beyaz madde parlak, gri madde daha koyu, beyin omurilik sıvısı ise neredeyse siyah görünür.\n\nKortikal kemik az sayıda hareketli proton içerdiği için sinyal vermez ve karanlık bir bant olarak izlenir. Saçlı deri ve kemik iliğindeki yağ ise T1'de parlaktır. Tipik bir araştırma taramasında uzamsal çözünürlük yaklaşık 1 mm izotropik vokseldir (üç boyutlu piksel); yüksek alan gücündeki sistemlerde milimetre altına inilebilir.\n\nYapısal MR durağan anatomiyi gösterir, yani bir işlev ya da etkinlik ölçmez. Bu yüzden görüntüde tutulum veya istatistik haritası bulunmaz. Fonksiyonel MR (fMRI) sonuçları çoğunlukla tam da böyle bir T1 görüntüsünün üzerine renkli katman olarak yerleştirilir.\n\n### Çeldiriciler neden yanlış?\n- **Bilgisayarlı tomografi (BT):** X ışınının dokularca zayıflatılmasını ölçer. Kafatası parlak beyaz (hiperdens) görünür, yumuşak dokular arasındaki kontrast ise düşüktür. Gri-beyaz madde ayrımı MR'daki kadar net değildir.\n- **Pozitron emisyon tomografisi (PET):** Radyoaktif işaretli bir izleyicinin (örneğin FDG) dağılımını gösterir. Çözünürlüğü birkaç milimetredir ve sonuç genellikle renkli metabolizma ya da bağlanma haritası biçiminde sunulur.\n- **Difüzyon tensör traktografisi (DTI):** Su moleküllerinin yöne bağımlı yayılımından (anizotropi) aksonal demetleri yeniden oluşturur. Tipik çıktısı, yöne göre renk kodlanmış lif haritaları ya da traktlardır.\n- **Elektroensefalografi (EEG):** Saçlı deriden alınan zamana bağlı voltaj dalgalanmalarını kaydeder. Kesit görüntüsü üretmez; milisaniye düzeyinde zamansal çözünürlüğü vardır, ancak uzamsal çözünürlüğü zayıftır.\n\n### Araştırmalardan\nAshburner ve Friston, T1 görüntülerinde gri madde yoğunluğunu vokseller düzeyinde karşılaştıran vokseltemelli morfometri (VBM) yöntemini tanımladı [1]. Bu yöntemle Maguire ve arkadaşları, Londra taksi şoförlerinde arka hipokampusun kontrollere göre daha büyük olduğunu gösterdi; hacim, meslekte geçirilen süreyle ilişkiliydi [2]. Fischl ve Dale ise gri-beyaz ve gri-pial sınırlarını otomatik belirleyerek kortikal kalınlığı milimetre altı doğrulukla ölçen bir yöntem geliştirdi [3]. Bu çalışmaların tümü, T1 kontrastının nicel bir veri kaynağı olarak ne kadar güçlü olduğunu gösterir.\n\n### Akılda kalsın\nT1 bir kara kalem çizimine benzer: renk yoktur, yalnızca keskin gri tonları vardır ve miyelin parlar. Gri-beyaz ayrımı net ve renk yoksa, görüntü yapısal MR'dır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Ashburner ve Friston",
+      "yil": 2000,
+      "baslik": "Voxel-Based Morphometry—The Methods",
+      "dergi": "NeuroImage",
+      "doi": "10.1006/nimg.2000.0582",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Maguire ve ark.",
+      "yil": 2000,
+      "baslik": "Navigation-related structural change in the hippocampi of taxi drivers",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.070039597",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Fischl ve Dale",
+      "yil": 2000,
+      "baslik": "Measuring the thickness of the human cerebral cortex from magnetic resonance images",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.200033797",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1332,
+     2514
+    ]
+   }
+  },
+  {
+   "no": 9,
+   "id": "nB-004",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    64.4,
+    284.7,
+    377.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     208.7,
+     56.6,
+     220.5
+    ],
+    "B": [
+     45.4,
+     240.9,
+     56.6,
+     252.7
+    ],
+    "C": [
+     45.4,
+     272.4,
+     56.6,
+     284.2
+    ],
+    "D": [
+     45.4,
+     303.9,
+     56.6,
+     315.7
+    ],
+    "E": [
+     45.4,
+     336.2,
+     56.0,
+     348.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     206.7,
+     284.7,
+     239.9
+    ],
+    "B": [
+     43.4,
+     238.9,
+     284.7,
+     271.4
+    ],
+    "C": [
+     43.4,
+     270.4,
+     284.7,
+     302.9
+    ],
+    "D": [
+     43.4,
+     301.9,
+     284.7,
+     335.2
+    ],
+    "E": [
+     43.4,
+     334.2,
+     284.7,
+     377.9
+    ]
+   },
+   "dogru": "C",
+   "ders": "Hücresel ve Moleküler Nörobilim",
+   "ders_kod": "z1",
+   "konu": "S4 segmenti: voltaj sensörü",
+   "z": 1,
+   "resim": false,
+   "metin": "Voltaj kapılı bir K<sup>+</sup> kanalında, dördüncü transmembran segmentinde (S4) her üç amino asitte bir yer alan pozitif yüklü arjininler yönlendirilmiş mutagenezle nötr glutaminle değiştiriliyor. Mutant kanallarda kapı akımları (gating current) küçülüyor ve açılma eğrisi depolarizasyona daha az duyarlı hâle geliyor.",
+   "oncul": [],
+   "kok": "Bu bulgu S4 segmentinin hangi işlevini destekler?",
+   "siklar": [
+    "Gözenek içinde iyonları dehidrate ederek seçici geçişlerini sağlamak",
+    "Hücre içi yüzde gözeneği tıkayarak kanalın inaktivasyonunu başlatmak",
+    "Zar potansiyelindeki değişimi algılayıp yük hareketiyle kapıyı açmak",
+    "Kanal alt birimlerinin endoplazmik retikulumda birleşmesini sağlamak",
+    "Kanalı hücre iskeletine bağlayıp zarın belirli bölgelerinde kümelemek"
+   ],
+   "aciklama": {
+    "neden": "S4 segmenti düzenli aralıklarla pozitif yüklü amino asitler (arjinin, lizin) taşır. Depolarizasyonda bu yükler elektrik alanı içinde dışa doğru hareket eder; ölçülen kapı akımı bu yük hareketidir ve hareket S5-S6 gözenek bölgesindeki kapıyı açar. Yüklerin nötralize edilmesinin kapı akımını ve voltaj duyarlılığını azaltması S4'ün voltaj sensörü olduğunu gösterir.",
+    "siklar": [
+     "İyonların dehidrasyonu ve seçiciliği S5-S6 arasındaki P halkasının seçicilik filtresinde gerçekleşir; S4'ün işi değildir.",
+     "Hücre içinden gözeneği tıkayan inaktivasyon kapısı K<sup>+</sup> kanalında N ucundaki top-zincir bölgesidir, S4 değildir.",
+     "Doğru — S4'teki pozitif yükler depolarizasyonda dışa kayar; bu yük hareketi kapı akımıdır ve kanalı açar.",
+     "Alt birim birleşmesi tetramerizasyon alanları gibi başka bölgelere bağlıdır; kapı akımındaki küçülmeyi açıklamaz.",
+     "Zarda kümelenme ankirin gibi iskelet bağlayıcılarıyla olur; kapı akımı ve voltaj duyarlılığındaki değişimi açıklamaz."
+    ],
+    "tuzak": "Seçicilik filtresiyle voltaj sensörünü karıştırmak: P halkası hangi iyonun geçeceğini, S4 kapının ne zaman açılacağını belirler.",
+    "sifre": "S4 = Sensör; artı yüklü arjinin merdiveni depolarizasyonda dışa tırmanır.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 8 (iyon kanalları); Hille, Ion Channels of Excitable Membranes, 3. bs. (2001)",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap **C**. S4'teki pozitif yüklerin nötralize edilmesi hem kapı akımını hem voltaj duyarlılığını azaltıyor; bu da S4'ün zar potansiyelini algılayan ve yük hareketiyle kapıyı açan voltaj sensörü olduğunu gösterir.\n\n### Neden böyle?\nVoltaj kapılı K⁺ kanalları dört alt birimden oluşur. Her alt birimde altı transmembran segment (S1–S6) bulunur. S1–S4 voltaj algılayıcı bölgeyi (VSD, *voltage-sensing domain*), S5–S6 ve aralarındaki P halkası ise gözeneği oluşturur. S4'te her üç amino asitte bir arjinin ya da lizin yer alır. Bu pozitif yükler zarın güçlü elektrik alanı içinde durur; depolarizasyonda alan tersine döner ve S4 hücre dışına doğru kayar.\n\nBu yük yer değiştirmesi, iyon akımından ayrı ve ondan önce gelen küçük, geçici bir akım olarak ölçülebilir: **kapı akımı** (*gating current*). Shaker kanalında açılma başına yaklaşık 12–13 temel yük elektrik alanı boyunca taşınır. S4'ün hareketi S4–S5 bağlayıcısı aracılığıyla S6 sarmallarının hücre içi ucundaki demete (*bundle crossing*) aktarılır ve kapıyı mekanik olarak açar.\n\nArjininler glutamine dönüştürüldüğünde taşınan yük azalır. Sonuç olarak kapı akımı küçülür, açılma eğrisi (Boltzmann eğrisi) yatıklaşır ve eğim faktörü düşer. Bu tablo, sensörün yük içeriğinin kaybıyla birebir örtüşür.\n\n### Çeldiriciler neden yanlış?\n- **İyonları dehidrate ederek seçicilik sağlamak:** Bu işlev P halkasındaki TVGYG imza dizisine, yani seçicilik filtresine aittir. S4 hangi iyonun geçeceğini değil, kanalın ne zaman açılacağını belirler.\n- **Gözeneği tıkayarak inaktivasyon başlatmak:** N-tipi (\"top ve zincir\") inaktivasyonu alt birimin N-ucundaki topla gerçekleşir, S4 ile değil.\n- **ER'de alt birim birleşmesi:** Tetramerleşmeyi sitoplazmik N-uçtaki T1 bölgesi yönetir. Ayrıca kapı akımı bulgusu birleşmeyle ilgili bir şey söylemez.\n- **Hücre iskeletine bağlanma ve kümelenme:** Bunu C-uçtaki motifler ile PSD-95 gibi iskele proteinleri sağlar.\n\n### Araştırmalardan\nPapazian ve arkadaşları, Shaker kanalında S4 yüklerini mutasyona uğratınca açılmanın voltaj bağımlılığının kaydığını ve eğiminin değiştiğini gösterdi [1]. Aggarwal ve MacKinnon ile Seoh ve arkadaşları, kapı yükünü doğrudan ölçtü. Bu çalışmalar, toplam ~13 e₀'lık yükün büyük kısmının S4'ün dış yarısındaki ilk dört arjininden geldiğini ortaya koydu [2, 3].\n\n### Akılda kalsın\nS4, artı yüklerden yapılmış bir merdivendir: depolarizasyon geldiğinde basamak basamak dışarı tırmanır ve bu tırmanışın sesi kapı akımıdır. Basamaklar sökülürse merdiven de kapı da tembelleşir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Papazian ve ark.",
+      "yil": 1991,
+      "baslik": "Alteration of voltage-dependence of Shaker potassium channel by mutations in the S4 sequence",
+      "dergi": "Nature",
+      "doi": "10.1038/349305a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Aggarwal ve MacKinnon",
+      "yil": 1996,
+      "baslik": "Contribution of the S4 Segment to Gating Charge in the Shaker K+ Channel",
+      "dergi": "Neuron",
+      "doi": "10.1016/s0896-6273(00)80143-9",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Seoh ve ark.",
+      "yil": 1996,
+      "baslik": "Voltage-Sensing Residues in the S2 and S4 Segments of the Shaker K+ Channel",
+      "dergi": "Neuron",
+      "doi": "10.1016/s0896-6273(00)80142-7",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1624,
+     2285
+    ]
+   }
+  },
+  {
+   "no": 10,
+   "id": "nC-003",
+   "sayfa": 3,
+   "kutu": [
+    34.0,
+    378.9,
+    284.7,
+    688.5
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     508.7,
+     56.6,
+     520.5
+    ],
+    "B": [
+     45.4,
+     543.2,
+     56.6,
+     555.0
+    ],
+    "C": [
+     45.4,
+     592.7,
+     56.6,
+     604.5
+    ],
+    "D": [
+     45.4,
+     624.2,
+     56.6,
+     636.0
+    ],
+    "E": [
+     45.4,
+     658.7,
+     56.0,
+     670.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     506.7,
+     284.7,
+     542.2
+    ],
+    "B": [
+     43.4,
+     541.2,
+     284.7,
+     591.7
+    ],
+    "C": [
+     43.4,
+     590.7,
+     284.7,
+     623.2
+    ],
+    "D": [
+     43.4,
+     622.2,
+     284.7,
+     657.7
+    ],
+    "E": [
+     43.4,
+     656.7,
+     284.7,
+     688.5
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörofizyoloji",
+   "ders_kod": "z1",
+   "konu": "Mutlak ve göreli refrakter dönem",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir aksona ardışık iki kısa akım atımı veriliyor. İki atım arası yaklaşık 1 ms'den kısa olduğunda, ikinci atımın şiddeti çok artırılsa da ikinci aksiyon potansiyeli oluşmuyor; aralık uzadıkça önce daha güçlü bir uyaranla, birkaç milisaniye sonra ise normal eşikteki uyaranla yanıt elde ediliyor.",
+   "oncul": [],
+   "kok": "Bu bulgularla ilgili aşağıdakilerden hangisi <b><u>söylenemez</u></b>?",
+   "siklar": [
+    "Refrakter dönemin uzunluğu, nöronun ulaşabileceği en yüksek ateşleme sıklığını sınırlar",
+    "Mutlak refrakter dönemde Na<sup>+</sup> kanallarının çoğu inaktive durumdadır ve uyaranla yeniden açılamaz",
+    "Göreli refrakter dönemde hâlâ artmış olan K<sup>+</sup> iletkenliği eşiğe ulaşmayı zorlaştırır",
+    "Refrakter dönem, aksiyon potansiyelinin aksonda geldiği yöne geri yayılmasını engeller",
+    "İkinci yanıtın yokluğu, K<sup>+</sup> kanallarının kapalı kalıp repolarizasyonu geciktirmesine bağlıdır"
+   ],
+   "aciklama": {
+    "neden": "Mutlak refrakter dönemde Na<sup>+</sup> kanallarının büyük bölümü inaktivasyon kapısı kapalı durumdadır; zar repolarize olup kanallar inaktivasyondan kurtulmadan hiçbir uyaran yeni bir aksiyon potansiyeli başlatamaz. Göreli refrakter dönemde kanalların bir kısmı kurtulmuştur ama K<sup>+</sup> iletkenliği hâlâ yüksektir; bu yüzden daha güçlü uyaran gerekir.",
+    "siklar": [
+     "Ateşleme sıklığı ifadesi doğrudur — iki aksiyon potansiyeli arasında en az refrakter dönem kadar süre geçmelidir.",
+     "Na<sup>+</sup> kanalı inaktivasyonu ifadesi doğrudur — mutlak refrakterliğin temel mekanizması budur; bu yüzden söylenebilir.",
+     "Göreli refrakterlikte K<sup>+</sup> iletkenliği ifadesi doğrudur — açık K<sup>+</sup> kanalları depolarizan akımı dengeler ve eşiği yükseltir.",
+     "Tek yönlü yayılım ifadesi doğrudur — geride kalan zar refrakter olduğundan dalga geri dönemez ve ileri yönde ilerler.",
+     "Doğru — bu ifade yanlıştır: refrakterlik sırasında gecikmeli K<sup>+</sup> kanalları kapalı değil açıktır; repolarizasyonu hızlandırır, yanıtsızlığın asıl nedeni Na<sup>+</sup> kanalı inaktivasyonudur."
+    ],
+    "tuzak": "Refrakterliği K<sup>+</sup> kanallarının 'geç açılmasına' bağlamak; mutlak refrakterlik Na<sup>+</sup> kanalı inaktivasyonu, göreli refrakterlik ise artık K<sup>+</sup> iletkenliğidir.",
+    "sifre": "Mutlak: Na⁺ kapısı kilitli. Göreli: kilit açılıyor ama K⁺ hâlâ fren yapıyor.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 10; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 3",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nSöylenemeyecek ifade, ikinci yanıtın yokluğunu K⁺ kanallarının kapalı kalmasına bağlayan şıktır. Mutlak refrakterliğin nedeni Na⁺ kanallarının inaktivasyonudur; K⁺ kanalları bu sırada kapalı değil, tam tersine açıktır.\n\n### Neden böyle?\nVoltaja bağımlı Na⁺ kanallarında iki kapı bulunur: depolarizasyonla hızla açılan aktivasyon kapısı (Hodgkin-Huxley modelindeki *m* kapısı) ve biraz gecikmeyle kapanan inaktivasyon kapısı (*h* kapısı). Aksiyon potansiyelinin tepesinde *h* kapıları kapanır ve kanal inaktive olur. İnaktive kanal, dinlenimdeki kapalı kanaldan farklıdır: uyarıldığında açılamaz. Yeniden açılabilir hâle gelmesi için zarın repolarize olması ve inaktivasyondan kurtulma (*recovery from inactivation*) için zaman geçmesi gerekir. Kanalların çoğu inaktifken uyaran ne kadar güçlü olursa olsun, yeni bir ateşlemeyi başlatacak kadar içe doğru Na⁺ akımı üretilemez. Yaklaşık 1 ms süren bu aralık, mutlak refrakter dönemdir.\n\nArdından Na⁺ kanalları giderek toparlanır, ancak gecikmeli doğrultucu K⁺ kanalları (yavaş açılıp yavaş kapanan kanallar) hâlâ açıktır. Artmış K⁺ iletkenliği zarı K⁺ denge potansiyeline doğru çeker ve ard-hiperpolarizasyona yol açar. Ayrıca uyaranın yarattığı depolarizasyonu kısmen şöntler, yani akımın bir bölümünü dışarı sızdırarak etkisini zayıflatır. Kullanılabilir Na⁺ kanalı sayısının azlığı ile yüksek K⁺ iletkenliği birleşince eşik yükselir. Bu, göreli refrakter dönemdir. Her iki değişken dinlenim değerine döndüğünde normal eşikteki uyaran yeniden yeterli olur.\n\n### Çeldiriciler neden yanlış?\n- **Ateşleme sıklığının sınırı:** Mutlak refrakter dönem yaklaşık 1 ms ise kuramsal üst sınır yaklaşık 1000 Hz'dir. Göreli dönem bu sınırı pratikte daha da düşürür. İfade doğrudur.\n- **Na⁺ kanallarının inaktivasyonu:** Mutlak refrakterliğin klasik mekanizmasıdır. İfade doğrudur.\n- **Artmış K⁺ iletkenliği:** Göreli refrakter dönemin ikinci bileşenidir. İfade doğrudur.\n- **Geri yayılmanın engellenmesi:** Az önce ateşlemiş zar bölümü refrakter olduğundan, akımın geriye doğru yayılan kısmı yeni bir ateşleme başlatamaz. Bu nedenle sinyal tek yönde ilerler. İfade doğrudur.\n\n### Araştırmalardan\nHodgkin ve Huxley, kalamar dev aksonunda voltaj kenetleme (zar potansiyelini sabit tutup akımı ölçme) yöntemiyle Na⁺ iletkenliğinin depolarizasyonla önce hızla arttığını, sonra potansiyel sabit kalsa bile kendiliğinden azaldığını gösterdi [1]. Bu azalmanın, yani inaktivasyonun, ancak repolarizasyonla geri döndüğünü de saptadılar. Aynı yıl yayımlanan kantitatif modelleri, *m*, *h* ve *n* değişkenleriyle aksiyon potansiyelini matematiksel olarak yeniden üretti [2]. Modelde *h*'nin yavaş toparlanması ve K⁺ aktivasyonunu temsil eden *n*'nin bir süre yüksek kalması, refrakter dönemi kendiliğinden ortaya çıkardı. Bu çalışmalar 1963 Nobel Fizyoloji veya Tıp Ödülü'nü getirdi.\n\n### Akılda kalsın\nMutlak refrakter dönemde Na⁺ kapısı kilitlidir. Göreli refrakter dönemde kilit açılmaya başlar, ama K⁺ hâlâ fren yapmaktadır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Hodgkin ve Huxley",
+      "yil": 1952,
+      "baslik": "The dual effect of membrane potential on sodium conductance in the giant axon of\n                    <i>Loligo</i>",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1952.sp004719",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Hodgkin ve Huxley",
+      "yil": 1952,
+      "baslik": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1952.sp004764",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1762,
+     3592
+    ]
+   }
+  },
+  {
+   "no": 11,
+   "id": "nV-102",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    320.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     165.2,
+     327.4,
+     177.0
+    ],
+    "B": [
+     316.2,
+     196.7,
+     327.4,
+     208.5
+    ],
+    "C": [
+     316.2,
+     228.9,
+     327.4,
+     240.7
+    ],
+    "D": [
+     316.2,
+     260.4,
+     327.4,
+     272.2
+    ],
+    "E": [
+     316.2,
+     277.7,
+     326.8,
+     289.5
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     163.2,
+     561.0,
+     195.7
+    ],
+    "B": [
+     314.2,
+     194.7,
+     561.0,
+     227.9
+    ],
+    "C": [
+     314.2,
+     226.9,
+     561.0,
+     259.4
+    ],
+    "D": [
+     314.2,
+     258.4,
+     561.0,
+     276.7
+    ],
+    "E": [
+     314.2,
+     275.7,
+     561.0,
+     320.2
+    ]
+   },
+   "dogru": "C",
+   "ders": "Duyusal ve Motor Sistemler",
+   "ders_kod": "z1",
+   "konu": "Görsel: Birincil motor korteks",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görselde vurgulanan yapının temel işlevi aşağıdakilerden hangisidir?",
+   "siklar": [
+    "İçten başlatılan hareket dizilerinin planlanması; hazırlık potansiyeli",
+    "Dış ipucuyla yönlendirilen hareketin planlanması; ayna nöronlar",
+    "İstemli hareket komutlarının kaynağı (kortikospinal yol), karşı taraf",
+    "Konuşma üretiminin planlanması ve sözdizimi",
+    "Karşı taraf dokunma ve propriyosepsiyon işleme (duyusal homunkulus)"
+   ],
+   "aciklama": {
+    "neden": "Birincil motor korteks (presantral girus (Brodmann 4), santral sulkusun hemen önünde; somatotopik motor homunkulus): Kortikospinal yolun ana kaynağı: istemli hareketlerin kuvvet ve yönünü kodlayan komutları karşı taraf vücut yarısına gönderir.",
+    "siklar": [
+     "İçten başlatılan hareket dizilerinin planlanması; hazırlık potansiyeli — bu, suplementer motor alan için geçerlidir; görselde vurgulanan yapı suplementer motor alan değil, birincil motor korteks.",
+     "Dış ipucuyla yönlendirilen hareketin planlanması; ayna nöronlar — bu, premotor korteks için geçerlidir; görselde vurgulanan yapı premotor korteks değil, birincil motor korteks.",
+     "Doğru — Kortikospinal yolun ana kaynağı: istemli hareketlerin kuvvet ve yönünü kodlayan komutları karşı taraf vücut yarısına gönderir.",
+     "Konuşma üretiminin planlanması ve sözdizimi — bu, Broca alanı için geçerlidir; görselde vurgulanan yapı Broca alanı değil, birincil motor korteks.",
+     "Karşı taraf dokunma ve propriyosepsiyon işleme (duyusal homunkulus) — bu, birincil somatosensoriyel korteks için geçerlidir; görselde vurgulanan yapı birincil somatosensoriyel korteks değil, birincil motor korteks."
+    ],
+    "tuzak": "Presantral girus motor, postsantral girus duyusaldır; santral sulkusun önü mü arkası mı diye bak.",
+    "sifre": "Presantral = motor, postsantral = duyu; santral sulkus ikisinin sınırı.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 34; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 17",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"İstemli hareket komutlarının kaynağı (kortikospinal yol), karşı taraf\" seçeneğidir; çünkü birincil motor korteks (M1), istemli hareket komutlarını kortikospinal yol aracılığıyla ağırlıklı olarak karşı vücut yarısına ileten başlıca kortikal bölgedir.\n\n### Neden böyle?\nBirincil motor korteks, santral sulkusun hemen önündeki presantral girusta (Brodmann 4. alan) yer alır. Burada vücut, somatotopik (vücut bölgelerinin kortekste düzenli bir harita hâlinde temsil edilmesi) bir düzenle haritalanmıştır. Bu haritaya motor homunkulus denir. Temsil orantısızdır: ince beceri gerektiren el, parmaklar, dudaklar ve dil, gövdeye göre çok daha geniş bir alan kaplar.\n\nM1'in V. katmanındaki piramidal nöronlar (aralarında dev Betz hücreleri de bulunur), aksonlarını kortikospinal yola (korteksten omuriliğe inen motor yol) gönderir. Bu liflerin yaklaşık %85–90'ı medulladaki piramidal çaprazlaşmada karşı tarafa geçer ve lateral kortikospinal yolu oluşturur. Bu nedenle sol M1 sağ vücut yarısını yönetir. Kortikospinal yolun tek kaynağı M1 değildir; premotor alanlar ve somatosensoriyel korteks de lif katar. Yine de doğrudan hareket yürütmenin ana çıkışı M1'dir.\n\nM1 nöronları tek tek kaslardan çok hareketin parametrelerini kodlar; kuvvet ve yön bunların başında gelir. Yön bilgisi, tek bir hücrenin değil, nöron topluluğunun birleşik etkinliğiyle temsil edilir. Bu düzeneğe popülasyon vektörü (her nöronun tercih ettiği yönün, ateşleme hızıyla ağırlıklandırılarak toplanması) adı verilir.\n\n### Çeldiriciler neden yanlış?\n- **İçten başlatılan hareket dizilerinin planlanması; hazırlık potansiyeli:** Bu tanım, medial yüzeydeki ek motor alanı (SMA) anlatır. Hazırlık potansiyeli (Bereitschaftspotential), istemli hareketten önce bu bölge üzerinde kaydedilen yavaş negatif dalgadır.\n- **Dış ipucuyla yönlendirilen hareketin planlanması; ayna nöronlar:** Bu işlev lateral premotor kortekse aittir. Ayna nöronlar maymunda ilk kez F5 bölgesinde tanımlanmıştır.\n- **Konuşma üretiminin planlanması ve sözdizimi:** Bu, baskın hemisferde inferior frontal girustaki Broca alanının (Brodmann 44/45) işlevidir.\n- **Karşı taraf dokunma ve propriyosepsiyon işleme (duyusal homunkulus):** Bu, santral sulkusun arkasındaki postsantral girusta bulunan birincil somatosensoriyel korteksi (Brodmann 3, 1, 2) tanımlar.\n\n### Araştırmalardan\nPenfield ve Boldrey, epilepsi cerrahisi sırasında uyanık hastaların korteksini elektrikle uyardı. Presantral girus uyarıldığında karşı tarafta kas kasılmaları, postsantral girus uyarıldığında ise duyumlar ortaya çıktı. Bu çalışma motor ve duyusal homunkulusun temelini attı [1]. Evarts, maymunlarda piramidal yol nöronlarının deşarjının, hareketin konumundan çok uygulanan kuvvetle ilişkili olduğunu gösterdi [2]. Georgopoulos ve arkadaşları ise M1 hücrelerinin geniş bir \"tercih edilen yön\" ayarlanması taşıdığını buldu; bu bulgu popülasyon kodlaması fikrinin çıkış noktası oldu [3].\n\n### Akılda kalsın\nSantral sulkus bir sınır çizgisi gibi düşünülebilir: önünde \"gönderen\" motor ofis, arkasında \"alan\" duyu ofisi çalışır. Presantral komut verir, postsantral haber alır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Penfield ve Boldrey",
+      "yil": 1937,
+      "baslik": "SOMATIC MOTOR AND SENSORY REPRESENTATION IN THE CEREBRAL CORTEX OF MAN AS STUDIED BY ELECTRICAL STIMULATION",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/60.4.389",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Evarts",
+      "yil": 1968,
+      "baslik": "Relation of pyramidal tract activity to force exerted during voluntary movement.",
+      "dergi": "Journal of Neurophysiology",
+      "doi": "10.1152/jn.1968.31.1.14",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Georgopoulos ve ark.",
+      "yil": 1982,
+      "baslik": "On the relations between the direction of two-dimensional arm movements and cell discharge in primate motor cortex",
+      "dergi": "The Journal of Neuroscience",
+      "doi": "10.1523/jneurosci.02-11-01527.1982",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1322,
+     2475
+    ]
+   }
+  },
+  {
+   "no": 12,
+   "id": "nV-116",
+   "sayfa": 3,
+   "kutu": [
+    310.2,
+    321.2,
+    561.0,
+    605.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     448.7,
+     327.4,
+     460.5
+    ],
+    "B": [
+     316.2,
+     480.2,
+     327.4,
+     492.0
+    ],
+    "C": [
+     316.2,
+     512.4,
+     327.4,
+     524.2
+    ],
+    "D": [
+     316.2,
+     543.9,
+     327.4,
+     555.7
+    ],
+    "E": [
+     316.2,
+     575.4,
+     326.8,
+     587.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     446.7,
+     561.0,
+     479.2
+    ],
+    "B": [
+     314.2,
+     478.2,
+     561.0,
+     511.4
+    ],
+    "C": [
+     314.2,
+     510.4,
+     561.0,
+     542.9
+    ],
+    "D": [
+     314.2,
+     541.9,
+     561.0,
+     574.4
+    ],
+    "E": [
+     314.2,
+     573.4,
+     561.0,
+     605.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Duygu, Motivasyon ve Ödül",
+   "ders_kod": "z1",
+   "konu": "Görsel: Orbitofrontal korteks",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görselde vurgulanan yapı aşağıdaki işlevlerden hangisiyle en çok ilişkilidir?",
+   "siklar": [
+    "Pekiştireç değerinin temsili ve tersine (reversal) öğrenme",
+    "Ödül beklentisi ve motivasyonun eyleme çevrilmesi (ventral striatum)",
+    "Değer temelli karar verme ve duygusal düzenleme (somatik belirteç)",
+    "Çalışma belleği ve yürütücü işlevler (planlama, kural değiştirme)",
+    "Tehdit değerlendirme, korku koşullanması ve duygusal bellek"
+   ],
+   "aciklama": {
+    "neden": "Orbitofrontal korteks (frontal lobun göz çukurlarına oturan alt (orbital) yüzü (Brodmann 11/13/47)): Ödül ve cezanın güncel değerini temsil etme, tersine öğrenme (reversal) ve pekiştireç değeri değişince davranışı güncelleme; tat-koku birleşimi (lezzet).",
+    "siklar": [
+     "Doğru — Ödül ve cezanın güncel değerini temsil etme, tersine öğrenme (reversal) ve pekiştireç değeri değişince davranışı güncelleme; tat-koku birleşimi (lezzet).",
+     "Ödül beklentisi ve motivasyonun eyleme çevrilmesi (ventral striatum) — bu, nükleus akkumbens için geçerlidir; görselde vurgulanan yapı nükleus akkumbens değil, orbitofrontal korteks.",
+     "Değer temelli karar verme ve duygusal düzenleme (somatik belirteç) — bu, ventromedial prefrontal korteks için geçerlidir; görselde vurgulanan yapı ventromedial prefrontal korteks değil, orbitofrontal korteks.",
+     "Çalışma belleği ve yürütücü işlevler (planlama, kural değiştirme) — bu, dorsolateral prefrontal korteks için geçerlidir; görselde vurgulanan yapı dorsolateral prefrontal korteks değil, orbitofrontal korteks.",
+     "Tehdit değerlendirme, korku koşullanması ve duygusal bellek — bu, amigdala için geçerlidir; görselde vurgulanan yapı amigdala değil, orbitofrontal korteks."
+    ],
+    "tuzak": "OFC hasarlı hasta kuralı bilir ama ödül değiştiğinde eski seçimde ısrar eder; bu, DLPFC tipi perseverasyondan farklı olarak değer güncelleme sorunudur.",
+    "sifre": "Orbitofrontal = değer borsası: ödülün kuru düşünce seçimi günceller; bozulunca eski hisseye ısrar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 42; Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 32",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **Pekiştireç değerinin temsili ve tersine (reversal) öğrenme**dir, çünkü orbitofrontal korteks (OFC) bir uyaranın o anki ödül ya da ceza değerini kodlar ve bu değer değiştiğinde davranışın güncellenmesini sağlar.\n\n### Neden böyle?\nOFC, frontal lobun göz çukurlarının üzerine oturan alt yüzüdür (Brodmann 11, 13 ve 47). Tat, koku, görme ve iç organ duyumlarına ait bilgiyi amigdala ve striatumdan gelen duygusal-motivasyonel sinyallerle buluşturur. Bu sayede uyarana sabit bir etiket vermek yerine onun *güncel* değerini hesaplar. Bu değer, bağlama ve bedensel duruma göre değişir. Duyusal özgül doyum (belirli bir yiyecekle doyunca yalnız o yiyeceğin çekiciliğinin azalması) bunun klasik örneğidir: OFC nöronlarının o yiyeceğe verdiği yanıt da azalır.\n\nTersine öğrenmede (reversal learning) önce A uyaranı ödüllendirilir, B ödüllendirilmez; ardından koşullar sessizce yer değiştirir. Sağlıklı bir organizma eski ilişkinin artık geçerli olmadığını beklenti hatalarından çıkarır ve seçimini değiştirir. OFC hasarında kişi yeni kuralı sözel olarak ifade edebilir, yine de eski seçimde ısrar eder. Bu tablo, dorsolateral prefrontal korteks (DLPFC) hasarındaki kural düzeyindeki perseverasyondan (kalıcı tekrar) farklıdır. Sorun bilişsel bir kuralın kaydırılmasında değildir. Sorun, değer bilgisinin güncellenmesindedir.\n\n### Çeldiriciler neden yanlış?\n- **Ödül beklentisi ve motivasyonun eyleme çevrilmesi:** Bu işlev, dopaminerjik girdinin yoğun olduğu ventral striatuma (nükleus akumbens) aittir. Bu yapı değeri eylem enerjisine dönüştürür.\n- **Değer temelli karar verme ve duygusal düzenleme (somatik belirteç):** Bu şık OFC ile en çok örtüşen çeldiricidir. Ancak somatik belirteç hipotezi ağırlıkla ventromedial prefrontal kortekse (vmPFC) bağlanır ve Iowa Kumar Görevi bulgularına dayanır.\n- **Çalışma belleği ve yürütücü işlevler:** Bunlar DLPFC'nin alanıdır. Wisconsin Kart Eşleme Testi'ndeki kural değiştirme güçlüğü bu bölgenin hasarıyla ilişkilidir.\n- **Tehdit değerlendirme, korku koşullanması ve duygusal bellek:** Bu işlevler amigdalaya özgüdür. Amigdala OFC'ye girdi sağlar, ama kendisi değer güncellemenin merkezi değildir.\n\n### Araştırmalardan\nRolls ve arkadaşları, ventral frontal hasarı olan hastaların ödül koşulları tersine döndüğünde eski yanıtı sürdürdüğünü gösterdi. Hastalar kuralın değiştiğini fark edebiliyordu. Bu tersine öğrenme bozukluğu, hastaların sosyal-duygusal değişimleriyle de ilişkiliydi [1]. Izquierdo ve arkadaşları, rhesus maymunlarında iki taraflı orbital lezyonların hem ödül değersizleştirmesine (devaluation) hem de tersine öğrenmeye dayalı seçimleri bozduğunu bildirdi [2]. Sonraki lifleri koruyan lezyon çalışmaları, tersine öğrenmedeki payın bir kısmının komşu yapılara ait olabileceğini düşündürdü. Değer güncelleme bulgusu ise sağlam kaldı. Padoa-Schioppa ve Assad, OFC nöronlarının farklı meyve suyu seçeneklerinin ekonomik değerini, duyusal ya da motor özelliklerinden bağımsız biçimde kodladığını gösterdi [3].\n\n### Akılda kalsın\nOFC bir değer borsasıdır: ödülün kuru değiştikçe seçimi günceller. Borsa bozulunca kişi değeri düşmüş eski hisseyi elinde tutmakta ısrar eder.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Rolls ve ark.",
+      "yil": 1994,
+      "baslik": "Emotion-related learning in patients with social and emotional changes associated with frontal lobe damage.",
+      "dergi": "Journal of Neurology, Neurosurgery &amp; Psychiatry",
+      "doi": "10.1136/jnnp.57.12.1518",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Izquierdo ve ark.",
+      "yil": 2004,
+      "baslik": "Bilateral Orbital Prefrontal Cortex Lesions in Rhesus Monkeys Disrupt Choices Guided by Both Reward Value and Reward Contingency",
+      "dergi": "The Journal of Neuroscience",
+      "doi": "10.1523/jneurosci.1921-04.2004",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Padoa-Schioppa ve Assad",
+      "yil": 2006,
+      "baslik": "Neurons in the orbitofrontal cortex encode economic value",
+      "dergi": "Nature",
+      "doi": "10.1038/nature04676",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1401,
+     2983
+    ]
+   }
+  },
+  {
+   "no": 13,
+   "id": "nH-003",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    365.9
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     196.7,
+     56.6,
+     208.5
+    ],
+    "B": [
+     45.4,
+     228.2,
+     56.6,
+     240.0
+    ],
+    "C": [
+     45.4,
+     260.4,
+     56.6,
+     272.2
+    ],
+    "D": [
+     45.4,
+     291.9,
+     56.6,
+     303.7
+    ],
+    "E": [
+     45.4,
+     323.4,
+     56.0,
+     335.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     194.7,
+     284.7,
+     227.2
+    ],
+    "B": [
+     43.4,
+     226.2,
+     284.7,
+     259.4
+    ],
+    "C": [
+     43.4,
+     258.4,
+     284.7,
+     290.9
+    ],
+    "D": [
+     43.4,
+     289.9,
+     284.7,
+     322.4
+    ],
+    "E": [
+     43.4,
+     321.4,
+     284.7,
+     365.9
+    ]
+   },
+   "dogru": "D",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z1",
+   "konu": "Monoküler yoksunluk ve kritik dönem",
+   "z": 1,
+   "resim": false,
+   "metin": "Yavru kedilerde yaşamın ilk aylarında bir göz kapağı birkaç hafta dikili tutuluyor. Göz açıldıktan sonra yapılan kayıtlarda primer görme korteksi nöronlarının büyük çoğunluğu açık kalan göze yanıt veriyor; kapatılan gözün retina yanıtları ve LGN'deki tek gözlü yanıtları ise normale yakın. Yetişkin bir kedinin gözü aynı süre kapatıldığında kortikal yanıtlarda önemli bir değişiklik görülmüyor.",
+   "oncul": [],
+   "kok": "Bu bulgulardan aşağıdaki sonuçlardan hangisi <b><u>çıkarılamaz</u></b>?",
+   "siklar": [
+    "Kortikal göz baskınlığı kritik dönemde deneyimle biçimlenir",
+    "Bozukluk retinada değil, kortikal bağlantılar düzeyindedir",
+    "Yetişkin korteksi bu yoksunluğa yavru korteksinden daha dirençlidir",
+    "Kapatılan gözün kortikal etkisi, yetişkinlikte göz açılınca kendiliğinden düzelir",
+    "İki gözden gelen girdiler kortikal hedefler için rekabet ediyor olabilir"
+   ],
+   "aciklama": {
+    "neden": "Hubel ve Wiesel, kritik dönemde tek gözün kapatılmasının kortikal göz baskınlığını açık göz lehine kaydırdığını, retina ve LGN yanıtlarının ise büyük ölçüde korunduğunu gösterdi; aynı yoksunluk yetişkinde etkisizdir. Bu, deneyime bağlı ve rekabete dayalı kortikal bir plastisite penceresine işaret eder. Kritik dönem kapandıktan sonra kendiliğinden düzelme ise bu verilerden çıkarılamaz; tersine, ambliyopi kalıcı olabilir ve erken tedavi gerektirir.",
+    "siklar": [
+     "Deneyimle biçimlenme çıkarılabilir — yavrularda kapatma göz baskınlığını belirgin biçimde kaydırıyor.",
+     "Kortikal düzey çıkarılabilir — retina ve LGN yanıtları normale yakın, değişim kortekste.",
+     "Yetişkinin direnci çıkarılabilir — yetişkinde aynı kapatma kortikal yanıtları önemli ölçüde değiştirmiyor.",
+     "Doğru — çıkarılamayan sonuç budur; veriler düzelme hakkında bilgi vermez, klinikte kritik dönem sonrası düzelme sınırlıdır.",
+     "Rekabet çıkarılabilir — bir gözün kaybı diğer gözün kortikal temsilini genişletiyor; bu rekabet düşüncesine uyar."
+    ],
+    "tuzak": "Gözün kendisinin hasar gördüğünü düşünmek; retina sağlamdır, kaybolan gözün kortekse etkisidir.",
+    "sifre": "Kritik dönemde göz kapanırsa korteks onu 'unutur'; yetişkinde aynı kapatma iz bırakmaz.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Wiesel ve Hubel (1963), Journal of Neurophysiology 26:1003-1017; Kandel ve ark., Principles of Neural Science, 6. bs. (2021), deneyim ve kritik dönemler bölümü",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap \"Kapatılan gözün kortikal etkisi, yetişkinlikte göz açılınca kendiliğinden düzelir\" şıkkıdır; verilerde göz açıldıktan sonraki uzun dönemli izlem yoktur, yani iyileşme hakkında hiçbir bilgi bulunmaz.\n\n### Neden böyle?\nPrimer görme korteksinde (V1) nöronların çoğu iki gözden de girdi alır. Her nöronun iki göze verdiği yanıtın oranına **göz baskınlığı** (ocular dominance) denir. Yavru kedide bir gözün kapatılması (**monoküler yoksunluk**) bu dengeyi açık göz lehine kaydırır. Kapatılan gözün retinası ve lateral genikulat çekirdekteki (LGN, talamusun görme aktarım istasyonu) yanıtları büyük ölçüde korunur. Dolayısıyla kayıp, gözün kendisinde değil, talamustan kortekse uzanan bağlantıların deneyime göre yeniden düzenlenmesinde ortaya çıkar.\n\nBu düzenlenme **rekabete dayalı plastisite** ile açıklanır. Etkin olan gözün aksonları sinapslarını güçlendirip genişletir, sessiz kalan gözünkiler geri çekilir. Bu süreç, Hebbian (birlikte ateşlenen birlikte bağlanır) ilkelere uyar. Plastisitenin yalnızca belirli bir zaman aralığında güçlü olmasına **kritik dönem** denir. Aynı kapatma yetişkinde kortikal yanıtları değiştirmez, çünkü bu pencere kapanmıştır.\n\nSorudaki kilit nokta mantıksaldır. Veriler yavru-yetişkin karşılaştırmasını ve kaybın yerini gösterir. Ancak yavruda oluşan hasarın sonradan düzelip düzelmediğine dair bir gözlem içermez. Üstelik izleyen çalışmalar, düzelmenin sınırlı kaldığını göstermiştir.\n\n### Çeldiriciler neden yanlış?\n- **Kortikal göz baskınlığı kritik dönemde deneyimle biçimlenir:** Yavruda kayma görülüp yetişkinde görülmemesi bunu doğrudan destekler.\n- **Bozukluk retinada değil, kortikal bağlantılar düzeyindedir:** Retina ve LGN yanıtlarının normale yakın olması kaybı kortekse yerleştirir.\n- **Yetişkin korteksi bu yoksunluğa yavru korteksinden daha dirençlidir:** Bu, yetişkinde değişiklik görülmemesinin doğal sonucudur.\n- **İki gözden gelen girdiler kortikal hedefler için rekabet ediyor olabilir:** Bir gözün kaybının ötekinin kazancına dönüşmesi rekabet hipotezini akla yatkın kılar. \"Olabilir\" ifadesi de temkinli bir çıkarımdır.\n\n### Araştırmalardan\nWiesel ve Hubel, tek gözü dikilen yavru kedilerde V1 nöronlarının neredeyse tamamının açık göz tarafından yönlendirildiğini, yetişkinde ise benzer kapatmanın etkisiz kaldığını bildirdi [1]. Aynı araştırmacılar, kapatılan göz aylarca yeniden açık tutulduğunda bile kortikal yanıtlarda ancak sınırlı bir düzelme olduğunu gösterdi [2]. Hubel ve Wiesel daha sonra duyarlılığın yaklaşık dördüncü haftada başlayıp 6-8. haftalarda zirve yaptığını ve üçüncü ay civarında büyük ölçüde sönümlendiğini saptadı [3]. Bu bulgular, insanda ambliyopinin (\"tembel göz\") neden erken tedavi gerektirdiğinin deneysel temelidir.\n\n### Akılda kalsın\nKritik dönem, ıslak çimentoya benzer: o sırada basılan ayak izi kalıcı olur, çimento kuruduktan sonra ne yeni iz bırakılabilir ne de eskisi kendiliğinden silinir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Wiesel ve Hubel",
+      "yil": 1963,
+      "baslik": "SINGLE-CELL RESPONSES IN STRIATE CORTEX OF KITTENS DEPRIVED OF VISION IN ONE EYE",
+      "dergi": "Journal of Neurophysiology",
+      "doi": "10.1152/jn.1963.26.6.1003",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Wiesel ve Hubel",
+      "yil": 1965,
+      "baslik": "EXTENT OF RECOVERY FROM THE EFFECTS OF VISUAL DEPRIVATION IN KITTENS",
+      "dergi": "Journal of Neurophysiology",
+      "doi": "10.1152/jn.1965.28.6.1060",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Hubel ve Wiesel",
+      "yil": 1970,
+      "baslik": "The period of susceptibility to the physiological effects of unilateral eye closure in kittens",
+      "dergi": "The Journal of Physiology",
+      "doi": "10.1113/jphysiol.1970.sp009022",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1731,
+     2438
+    ]
+   }
+  },
+  {
+   "no": 14,
+   "id": "nI-003",
+   "sayfa": 4,
+   "kutu": [
+    34.0,
+    366.9,
+    284.7,
+    604.5
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     418.7,
+     56.6,
+     430.5
+    ],
+    "B": [
+     45.4,
+     450.9,
+     56.6,
+     462.7
+    ],
+    "C": [
+     45.4,
+     482.4,
+     56.6,
+     494.2
+    ],
+    "D": [
+     45.4,
+     514.7,
+     56.6,
+     526.5
+    ],
+    "E": [
+     45.4,
+     560.4,
+     56.0,
+     572.2
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     416.7,
+     284.7,
+     449.9
+    ],
+    "B": [
+     43.4,
+     448.9,
+     284.7,
+     481.4
+    ],
+    "C": [
+     43.4,
+     480.4,
+     284.7,
+     513.7
+    ],
+    "D": [
+     43.4,
+     512.7,
+     284.7,
+     559.4
+    ],
+    "E": [
+     43.4,
+     558.4,
+     284.7,
+     604.5
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nöroendokrinoloji ve Stres",
+   "ders_kod": "z1",
+   "konu": "Negatif geri bildirim düzeneği",
+   "z": 1,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Tehlike geçtikten sonra HPA ekseninin kendini kapatmasını sağlayan düzenek hangisidir?",
+   "siklar": [
+    "CRH'nin kendi salgı nöronlarına bağlanıp salınımını artırması",
+    "ACTH'nin adrenal bezde kortizol sentezini doğrudan durdurması",
+    "Kortizolün karaciğerde yıkılmasıyla CRH nöronlarının uyarılması",
+    "Adrenal medulladan salınan adrenalinin ön hipofizde ACTH salgısını doğrudan uyarıp salınımı sürdürmesi",
+    "Kortizolün hipofiz, hipotalamus ve hipokampustaki alıcılara bağlanıp CRH-ACTH salgısını kısması"
+   ],
+   "aciklama": {
+    "neden": "Kortizol kan-beyin bariyerini geçer ve hipofiz, paraventriküler çekirdek ile hipokampustaki glukokortikoid alıcılarına bağlanarak CRH ve ACTH salgısını baskılar. Bu negatif geri bildirim termostat gibi çalışır; hipokampus hasarı ya da alıcı duyarsızlığı eksenin kapanmasını geciktirir.",
+    "siklar": [
+     "CRH'nin kendi salınımını artırması pozitif geri bildirim olur ve ekseni kapatmaz.",
+     "ACTH kortizol sentezini uyarır, durdurmaz; frenleyen molekül kortizolün kendisidir.",
+     "Kortizolün yıkımı kan düzeyini düşürür ama CRH nöronlarını uyarmak frenleme sayılmaz.",
+     "Adrenalin ACTH'yi uyaran yönde etki eder; bu kapatma değil hızlandırma olur.",
+     "Doğru — kortizolün üst basamaklardaki alıcılara bağlanıp salgıyı kısması klasik negatif geri bildirimdir."
+    ],
+    "tuzak": "Geri bildirimin yalnız hipofizde olduğu düşünülür; hipokampus ve paraventriküler çekirdek de frenin parçasıdır.",
+    "sifre": "Kortizol kendi alarmını kapatır: hipofiz, hipotalamus, hipokampus.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021); Sapolsky, Why Zebras Don't Get Ulcers, 3. bs.",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık E'dir: kortizol hipofiz, hipotalamus ve hipokampustaki glukokortikoid alıcılarına bağlanır ve CRH ile ACTH salgısını baskılayarak HPA eksenini kendi ürünüyle kapatır.\n\n### Neden böyle?\nStres anında hipotalamusun paraventriküler çekirdeği (PVN) CRH (kortikotropin salgılatıcı hormon) salgılar. CRH ön hipofizden ACTH (adrenokortikotropik hormon) salınımını tetikler, ACTH de adrenal korteksten kortizol salınmasını sağlar. Yağda çözünen kortizol kan-beyin bariyerini kolayca geçer ve eksenin yukarı basamaklarına geri döner. Bu, klasik bir negatif geri bildirim (çıktının kendi üretimini baskılaması) örneğidir.\n\nBeyinde iki alıcı tipi vardır: yüksek afiniteli mineralokortikoid alıcısı (MR) ve daha düşük afiniteli glukokortikoid alıcısı (GR). MR'ler bazal kortizol düzeylerinde bile büyük ölçüde doludur ve temel tonusu belirler. GR'ler ise ancak stres ya da sirkadiyen tepe sırasında kortizol yükseldiğinde dolar ve freni asıl bunlar devreye sokar. Hipokampus her iki alıcı tipinden de zengindir. Hipokampusun PVN ile doğrudan bağlantısı yoktur; baskılayıcı etkisini yatak çekirdeği (BNST) gibi GABAerjik ara istasyonlar üzerinden dolaylı yoldan iletir.\n\nGeri bildirimin zaman ölçeği de birden fazladır. Hızlı kolda, saniyeler ile dakikalar içinde ortaya çıkan ve gen ifadesine dayanmayan (nongenomik) etkiler rol oynar; bunlardan biri PVN'de endokannabinoid aracılı sinaptik baskılamadır. Yavaş kolda ise saatler içinde, proopiomelanokortin (ACTH'nin öncülü) ve CRH genlerinin transkripsiyonu bastırılır.\n\n### Çeldiriciler neden yanlış?\n- **CRH'nin kendi nöronlarını uyarması:** Bu bir pozitif geri bildirim tarifidir ve sistemi kapatmaz, tersine tırmandırır.\n- **ACTH'nin kortizol sentezini durdurması:** ACTH kortizol sentezini durdurmaz, uyarır. Gaz pedalının görevini fren gibi tanımlar.\n- **Kortizol yıkımıyla CRH uyarımı:** Karaciğerdeki yıkım kortizolü dolaşımdan temizler, ancak CRH nöronlarını uyaran bir sinyal üretmez. Üstelik CRH'nin uyarılması ekseni kapatmak yerine yeniden açar.\n- **Adrenalinin ACTH salgısını sürdürmesi:** Medüller adrenalin sempatik kolun hızlı yanıtıdır, kapanma düzeneğinin parçası değildir. Salınımı sürdüren bir süreç tanım gereği kapanmayı açıklayamaz.\n\n### Araştırmalardan\nReul ve de Kloet, sıçan beyninde kortikosteron için iki ayrı alıcı sistemi tanımladı. MR'lerin bazal düzeylerde dolu olduğunu, GR'lerin ise yüksek düzeylerde dolduğunu göstererek ikili alıcı modelinin temelini attılar [1]. Sapolsky ve arkadaşları \"glukokortikoid kaskadı\" hipotezini önerdi. Bu hipoteze göre uzun süreli kortizol maruziyeti hipokampal alıcı ve nöron kaybına yol açar, bu kayıp geri bildirimi zayıflatır ve böylece daha fazla kortizole zemin hazırlayan bir kısır döngü oluşur [2]. De Kloet, Joëls ve Holsboer ise MR/GR dengesinin bozulmasını depresyon gibi stresle ilişkili bozuklukların ortak bir düzeneği olarak ele alan etkili bir derleme yayımladı [3].\n\n### Akılda kalsın\nKortizol, kendi çaldırdığı alarmı susturan bekçidir. Bunu üç kapıdan yapar: hipofiz, hipotalamus ve hipokampus. Bu kapılardan biri, özellikle hipokampus, bozulursa alarm uzun süre çalmaya devam eder.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Reul ve de Kloet",
+      "yil": 1985,
+      "baslik": "Two Receptor Systems for Corticosterone in Rat Brain: Microdistribution and Differential Occupation",
+      "dergi": "Endocrinology",
+      "doi": "10.1210/endo-117-6-2505",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Sapolsky ve ark.",
+      "yil": 1986,
+      "baslik": "The Neuroendocrinology of Stress and Aging: The Glucocorticoid Cascade Hypothesis*",
+      "dergi": "Endocrine Reviews",
+      "doi": "10.1210/edrv-7-3-284",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "de Kloet ve ark.",
+      "yil": 2005,
+      "baslik": "Stress and the brain: from adaptation to disease",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn1683",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1572,
+     2646
+    ]
+   }
+  },
+  {
+   "no": 15,
+   "id": "nJ-004",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    307.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     138.2,
+     327.4,
+     150.0
+    ],
+    "B": [
+     316.2,
+     169.7,
+     327.4,
+     181.5
+    ],
+    "C": [
+     316.2,
+     201.9,
+     327.4,
+     213.7
+    ],
+    "D": [
+     316.2,
+     233.4,
+     327.4,
+     245.2
+    ],
+    "E": [
+     316.2,
+     264.9,
+     326.8,
+     276.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     136.2,
+     561.0,
+     168.7
+    ],
+    "B": [
+     314.2,
+     167.7,
+     561.0,
+     200.9
+    ],
+    "C": [
+     314.2,
+     199.9,
+     561.0,
+     232.4
+    ],
+    "D": [
+     314.2,
+     231.4,
+     561.0,
+     263.9
+    ],
+    "E": [
+     314.2,
+     262.9,
+     561.0,
+     307.4
+    ]
+   },
+   "dogru": "B",
+   "ders": "Klinik Nöroloji ve Nöropsikiyatri",
+   "ders_kod": "z1",
+   "konu": "Huntington hastalığının kalıtımı ve patolojisi",
+   "z": 1,
+   "resim": false,
+   "metin": "Otuzlu yaşlarında istemsiz, akıcı hareketler, davranış değişikliği ve ilerleyen bilişsel yıkım gelişen bir hastanın babasında da benzer bir tablo bulunduğu öğreniliyor. Görüntülemede kaudat çekirdeklerin belirgin biçimde küçüldüğü görülüyor.",
+   "oncul": [],
+   "kok": "Bu tablonun moleküler temeli hangisidir?",
+   "siklar": [
+    "Amiloid öncü proteini geninde ikileşme ve mitokondriyal kalıtım",
+    "Huntingtin geninde CAG üçlü yineleme sayısının artması ve otozomal baskın kalıtım",
+    "Parkin geninde nokta mutasyonu ve otozomal çekinik kalıtım",
+    "Huntingtin geninde CGG üçlü yineleme sayısının artması ve X kromozomuna bağlı kalıtım",
+    "Süperoksit dismutaz geninde mutasyon ve otozomal baskın kalıtım"
+   ],
+   "aciklama": {
+    "neden": "Huntington hastalığı, huntingtin genindeki CAG yinelemesinin genişlemesiyle oluşan otozomal baskın bir hastalıktır; uzun poliglutamin kuyruğu taşıyan protein başta striatumun dikenli nöronlarını yitirir. Kaudat atrofisi ve kore bu hücre kaybının klinik ve görüntüleme yansımasıdır.",
+    "siklar": [
+     "Amiloid öncü proteini ikileşmesi Alzheimer tipi patolojiyle ilgilidir, mitokondriyal kalıtım da uygun değildir.",
+     "Doğru — CAG yineleme genişlemesi ve otozomal baskın kalıtım hastalığın moleküler temelidir.",
+     "Parkin mutasyonları erken başlangıçlı Parkinson tablolarıyla ilişkilidir.",
+     "CGG genişlemesi ve X'e bağlı kalıtım başka bir yineleme hastalığının özelliğidir.",
+     "Süperoksit dismutaz mutasyonu motor nöron hastalığı ile ilişkilidir."
+    ],
+    "tuzak": "Her ailesel dejeneratif hastalık çekinik sanılır; burada kalıtım baskındır ve her kuşakta görülebilir.",
+    "sifre": "CAG uzar, kaudat erir: baskın kalıtım.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021); Ropper ve Samuels, 11. bs. (2019)",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt, huntingtin genindeki CAG üçlü yinelemesinin genişlemesi ve otozomal baskın kalıtımdır. Otuzlu yaşlarda başlayan kore, davranış değişikliği, bilişsel yıkım, babadan geçiş ve kaudat atrofisi bu tabloyu tanımlar.\n\n### Neden böyle?\nHuntington hastalığı 4p16.3'teki *HTT* geninin birinci ekzonunda CAG yinelemesinin uzamasıyla ortaya çıkar. CAG glutamini kodladığı için protein, uzun bir poliglutamin kuyruğu taşır. 40 ve üzeri yineleme tam penetranslıdır (taşıyan herkeste hastalık gelişir). 36–39 arası azalmış penetransa karşılık gelir, 27–35 arası ise \"ara alel\" sayılır. Tek bir mutant kopya yeterli olduğundan hastalık her kuşakta görülür ve hasta ebeveynin çocuklarına geçme riski %50'dir. Yineleme sayısı arttıkça başlangıç yaşı öne çekilir. Yineleme, özellikle babadan geçişte kararsızdır ve uzama eğilimi gösterir. Bu durum antisipasyon (sonraki kuşakta hastalığın daha erken ve ağır başlaması) olarak bilinir. Juvenil olguların çoğunun hastalığı babadan alması da bununla açıklanır.\n\nMutant huntingtin yanlış katlanır, nükleer kümeler oluşturur, transkripsiyonu bozar ve BDNF taşınmasını aksatır. En savunmasız hücreler striatumun GABAerjik orta dikenli nöronlarıdır (medium spiny neurons). Hastalığın başında özellikle dolaylı yolağa ait enkefalin/D2 taşıyan nöronlar kaybolur. Bu kayıp, talamokortikal hareket çıkışını dizginleyen freni zayıflatır ve sonuç istemsiz, akıcı kore hareketleridir. Kaudatın erimesi MR'da lateral ventrikül ön boynuzlarının kutu biçiminde genişlemesi olarak izlenir.\n\nDSM-5-TR'de bilişsel tablo, \"Huntington hastalığına bağlı majör ya da hafif nörobilişsel bozukluk\" olarak kodlanır. Bunun için nörobilişsel bozukluk ölçütlerinin karşılanması, sinsi başlangıç ve yavaş ilerleme gerekir. Ayrıca hastalığın aile öyküsü ya da genetik testle doğrulanmış veya risk altında olması ve tablonun başka bir nedenle daha iyi açıklanamaması aranır. Yürütücü işlev ve işlemleme hızı, bellekten önce bozulur.\n\n### Çeldiriciler neden yanlış?\n- **Amiloid öncü proteini ikileşmesi ve mitokondriyal kalıtım:** *APP* ikileşmesi erken başlangıçlı ailesel Alzheimer'a yol açar ve kalıtımı otozomal baskındır, mitokondriyal değildir. Kore ve kaudat atrofisi de beklenmez.\n- **Parkin nokta mutasyonu ve otozomal çekinik kalıtım:** Erken başlangıçlı parkinsonizme, yani hipokineziye yol açar, koreye değil. Çekinik kalıtım da babadan oğula geçişle uyuşmaz.\n- **Huntingtin'de CGG yinelemesi ve X'e bağlı kalıtım:** CGG yinelemesi *FMR1* genine aittir ve frajil X ile FXTAS tablolarını oluşturur. *HTT*'deki yineleme CAG'dir, geni de otozomdadır.\n- **Süperoksit dismutaz mutasyonu ve otozomal baskın kalıtım:** *SOD1*, ailesel ALS'ye yol açar. Kalıtım biçimi doğru olsa da tablo motor nöron kaybıdır, striatal dejenerasyon değildir.\n\n### Araştırmalardan\nHuntington's Disease Collaborative Research Group, *IT15* (bugünkü *HTT*) genini tanımladı. Hasta kromozomlarında CAG yinelemesinin genişlemiş ve kararsız olduğunu gösterdi [1]. Duyao ve arkadaşları, yineleme uzunluğunun başlangıç yaşıyla ters ilişkili olduğunu ve baba kaynaklı geçişte uzamanın daha sık görüldüğünü buldu [2]. Vonsattel ve arkadaşları, otopsi serilerinde striatal dejenerasyonun kaudattan başlayıp ilerlediğini göstererek 0–4 derecelik nöropatolojik evrelemeyi geliştirdi [3].\n\n### Akılda kalsın\nCAG kekeledikçe glutamin zinciri uzar, kaudat erir ve fren boşalınca beden dans etmeye başlar. Babadan geçen kekemelik ise her kuşakta biraz daha uzar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "The Huntington's Disease Collaborative Research Group",
+      "yil": 1993,
+      "baslik": "A novel gene containing a trinucleotide repeat that is expanded and unstable on Huntington's disease chromosomes",
+      "dergi": "Cell",
+      "doi": "10.1016/0092-8674(93)90585-e",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Duyao ve ark.",
+      "yil": 1993,
+      "baslik": "Trinucleotide repeat length instability and age of onset in Huntington's disease",
+      "dergi": "Nature Genetics",
+      "doi": "10.1038/ng0893-387",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Vonsattel ve ark.",
+      "yil": 1985,
+      "baslik": "Neuropathological Classification of Huntingtonʼs Disease",
+      "dergi": "Journal of Neuropathology and Experimental Neurology",
+      "doi": "10.1097/00005072-198511000-00003",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1487,
+     2856
+    ]
+   }
+  },
+  {
+   "no": 16,
+   "id": "nL-016",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    308.4,
+    561.0,
+    514.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     393.9,
+     327.4,
+     405.7
+    ],
+    "B": [
+     316.2,
+     411.2,
+     327.4,
+     423.0
+    ],
+    "C": [
+     316.2,
+     428.4,
+     327.4,
+     440.2
+    ],
+    "D": [
+     316.2,
+     445.7,
+     327.4,
+     457.5
+    ],
+    "E": [
+     316.2,
+     462.9,
+     326.8,
+     474.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     391.9,
+     561.0,
+     410.2
+    ],
+    "B": [
+     314.2,
+     409.2,
+     561.0,
+     427.4
+    ],
+    "C": [
+     314.2,
+     426.4,
+     561.0,
+     444.7
+    ],
+    "D": [
+     314.2,
+     443.7,
+     561.0,
+     461.9
+    ],
+    "E": [
+     314.2,
+     460.9,
+     561.0,
+     514.4
+    ]
+   },
+   "dogru": "D",
+   "ders": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "ders_kod": "z1",
+   "konu": "Sesli öğrenme modeli: ötücü kuşlar",
+   "z": 1,
+   "resim": false,
+   "metin": "Bir araştırmacı, konuşmanın öğrenilmesine benzer biçimde bir yetişkin 'öğretmeni' dinleyerek sesini taklitle öğrenen, öğrenmesi işitsel geri bildirime ve kritik döneme bağlı bir model arıyor.",
+   "oncul": [],
+   "kok": "Bu amaca en uygun model hangisidir?",
+   "siklar": [
+    "Laboratuvar faresi (ultrasonik ses)",
+    "Şempanze (büyük maymun)",
+    "Vervet maymunu (alarm çağrısı)",
+    "Zebra ispinozu (ötücü kuş)",
+    "Makak maymunu (sosyal primat)"
+   ],
+   "aciklama": {
+    "neden": "Sesli öğrenme, yani duyduğu sesleri taklit ederek yeni ses örüntüleri edinme, primatlar arasında yalnız insanda belirgindir; şempanzeler ve diğer maymunlar sesli öğrenme açısından çok sınırlıdır. Ötücü kuşlarda genç erkek öğretmeninin şarkısını dinleyip anısını oluşturur, sonra kendi sesini işitsel geri bildirimle bu şablona uydurur; öğrenme kritik döneme bağlıdır ve sağırlık şarkıyı bozar. Bu özellikler konuşma edinimiyle yakınsak benzerlik gösterir.",
+    "siklar": [
+     "Farelerin ultrasonik sesleri büyük ölçüde doğuştandır; taklitle öğrenme kanıtı zayıftır.",
+     "Şempanzeler yakın akrabamız olsa da yeni sesleri taklitle öğrenme yetenekleri çok sınırlıdır.",
+     "Vervet alarm çağrıları anlamlıdır, ama büyük ölçüde doğuştan gelen seslerdir; sesli öğrenme örneği değildir.",
+     "Doğru — ötücü kuşlar taklitle, işitsel geri bildirimle ve kritik dönemde ses öğrenir; konuşma ediniminin en iyi hayvan modelidir.",
+     "Makaklar seslerinin kullanımını öğrenebilir ama yeni ses örüntülerini taklitle edinemez."
+    ],
+    "tuzak": "Akrabalık yakınlığını model uygunluğuyla karıştırmak; sesli öğrenme uzak soylarda yakınsak olarak evrimleşmiştir.",
+    "sifre": "Sesli öğrenme: insan, ötücü kuş, papağan, sinekkuşu, yarasa, balina; şempanze yok.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Doupe ve Kuhl, 1999, Annual Review of Neuroscience; Striedter, Principles of Brain Evolution, 1. bs. (2005), Böl. 10",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık zebra ispinozudur; çünkü erkek yavru, yetişkin bir öğretmenin şarkısını dinleyip taklit ederek öğrenir ve bu öğrenme hem işitsel geri bildirime hem de kritik döneme bağlıdır. Bu tablo, konuşma edinimiyle yakınsak bir benzerliktir.\n\n### Neden böyle?\nAranan yetenek **sesli öğrenme**dir (vocal learning: duyulan sesleri taklit ederek yeni ses örüntüleri üretebilme). Bu yetenek hayvanlar âleminde nadirdir ve birbirine uzak soylarda bağımsız olarak evrimleşmiştir. Bu soylar arasında insan, ötücü kuşlar, papağanlar, sinekkuşları, bazı yarasalar ve deniz memelileri sayılabilir. Böyle birbirinden bağımsız ortaya çıkışa **yakınsak evrim** (convergent evolution: ortak atadan değil, benzer seçilim baskılarından doğan benzerlik) denir.\n\nZebra ispinozunda öğrenme iki evrede ilerler. **Duyusal evrede** (yaklaşık 20.–65. günler) yavru öğretmenin şarkısını dinler ve bir **şablon** (template: hedef şarkının bellek izi) oluşturur. **Duyusal-motor evrede** (yaklaşık 35.–90. günler) ise önce \"mırıldanma\"ya benzeyen değişken sesler (subsong) çıkarır, ardından kendi sesini duyarak şablona yaklaştırır. Yaklaşık 90. günde şarkı **kristalleşir**, yani sabitlenir. Kritik dönemde öğretmen dinlemeyen kuş anormal bir şarkı geliştirir. Şarkıyı öğrenmeden önce sağırlaştırılan kuşta şarkı ağır biçimde bozulur.\n\nNöral düzeyde HVC ve RA çekirdekleri motor yolu oluşturur. Area X ve LMAN ise bazal ganglion–talamus–korteks döngüsüne benzeyen **ön beyin yolunu** kurar. Bu yapı, insanda konuşma öğrenimindeki kortiko-bazal ganglion devrelerine işlevsel olarak paraleldir.\n\n### Çeldiriciler neden yanlış?\n- **Laboratuvar faresi:** Ultrasonik sesleri büyük ölçüde doğuştandır. Sağır ya da izole büyütülen farelerde bile bu sesler belirgin biçimde korunur. Öğretmenden taklit ve kritik dönem bağımlılığı gösterilmemiştir.\n- **Şempanze:** İnsana filogenetik olarak en yakın türdür, ancak yeni ses örüntülerini taklitle öğrenme kapasitesi çok sınırlıdır. Akrabalık, model uygunluğu anlamına gelmez.\n- **Vervet maymunu:** Yavrular alarm çağrılarını hangi bağlamda kullanacaklarını öğrenir. Çağrıların akustik yapısı ise doğuştandır. Kısacası öğrenilen şey üretim değil, kullanımdır.\n- **Makak maymunu:** Sosyal bilişi zengin bir primattır, ancak ses repertuvarı büyük ölçüde sabittir. Sesli öğrenme modeli olarak kullanılamaz.\n\n### Araştırmalardan\nMarler, beyaz taçlı serçelerde şarkı öğreniminin hassas bir döneme bağlı olduğunu gösterdi. Bu dönemde öğretmen şarkısı duymayan kuşların normal şarkı geliştiremediğini buldu [1]. Konishi, aynı türde yavruları öğretmen dinledikten sonra sağırlaştırdı. Bu kuşlar şablonu duymuş olmalarına rağmen normal şarkı üretemedi. Bu bulgu, kendi sesini duymanın şablona uyum için zorunlu olduğunu ortaya koydu [2]. Doupe ve Kuhl ise kuş şarkısı ile insan konuşması arasındaki ortak temaları kapsamlı bir derlemede topladı. Bu temalar arasında kritik dönemler, işitsel geri bildirim, doğuştan algısal yatkınlıklar ve mırıldanma evresi yer alır [3].\n\n### Akılda kalsın\nZebra ispinozu, önce plağı ezberleyip sonra kendi kaydını plakla karşılaştırarak çalışan bir çırak gibidir. Sesli öğrenmede soru \"kime yakın?\" değil, \"kim taklit edebiliyor?\" sorusudur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Marler",
+      "yil": 1970,
+      "baslik": "A comparative approach to vocal learning: Song development in white-crowned sparrows.",
+      "dergi": "Journal of Comparative and Physiological Psychology",
+      "doi": "10.1037/h0029144",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Konishi",
+      "yil": 1965,
+      "baslik": "The Role of Auditory Feedback in the Control of Vocalization in the White-Crowned Sparrow\n                    <sup>1</sup>",
+      "dergi": "Zeitschrift für Tierpsychologie",
+      "doi": "10.1111/j.1439-0310.1965.tb01688.x",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Doupe ve Kuhl",
+      "yil": 1999,
+      "baslik": "BIRDSONG AND HUMAN SPEECH: Common Themes and Mechanisms",
+      "dergi": "Annual Review of Neuroscience",
+      "doi": "10.1146/annurev.neuro.22.1.567",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1507,
+     2665
+    ]
+   }
+  },
+  {
+   "no": 17,
+   "id": "nA-020",
+   "sayfa": 4,
+   "kutu": [
+    310.2,
+    515.4,
+    561.0,
+    729.0
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     645.2,
+     327.4,
+     657.0
+    ],
+    "B": [
+     316.2,
+     662.4,
+     327.4,
+     674.2
+    ],
+    "C": [
+     316.2,
+     679.7,
+     327.4,
+     691.5
+    ],
+    "D": [
+     316.2,
+     696.9,
+     327.4,
+     708.7
+    ],
+    "E": [
+     316.2,
+     714.2,
+     326.8,
+     726.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     643.2,
+     561.0,
+     661.4
+    ],
+    "B": [
+     314.2,
+     660.4,
+     561.0,
+     678.7
+    ],
+    "C": [
+     314.2,
+     677.7,
+     561.0,
+     695.9
+    ],
+    "D": [
+     314.2,
+     694.9,
+     561.0,
+     713.2
+    ],
+    "E": [
+     314.2,
+     712.2,
+     561.0,
+     729.0
+    ]
+   },
+   "dogru": "C",
+   "ders": "Nöroanatomi",
+   "ders_kod": "z2",
+   "konu": "Dorsal kolon hasarı ve Romberg bulgusu",
+   "z": 2,
+   "resim": false,
+   "metin": "Bir hasta gözleri açıkken dengede durabiliyor, gözlerini kapatınca belirgin sallanıp düşme eğilimi gösteriyor (Romberg pozitif). Ayaklarda titreşim ve eklem pozisyon duyusu azalmış; ağrı-ısı duyusu ve kas gücü normal, gözler açıkken parmak-burun testi düzgün.",
+   "oncul": [],
+   "kok": "Bu tablo en çok hangi yapının tutulumunu düşündürür?",
+   "siklar": [
+    "Serebellar vermis ve ön lob",
+    "Vestibüler sinir çekirdekleri",
+    "Omuriliğin dorsal kolonları",
+    "Lateral spinotalamik yollar",
+    "Lateral kortikospinal yollar"
+   ],
+   "aciklama": {
+    "neden": "Dengede durmak görme, vestibüler ve proprioseptif bilgiyle sağlanır. Proprioseptif bilgi (eklem pozisyonu, titreşim) dorsal kolonlarla taşınır. Bu bilgi kaybolduğunda hasta görmeyle telafi eder; gözler kapanınca denge bozulur. Duyusal ataksinin ayırt edici özelliği budur. Serebellar ataksi ise gözler açıkken de vardır ve proprioseptif duyu kaybı yapmaz.",
+    "siklar": [
+     "Serebellar ataksi gözler açıkken de belirgindir ve parmak-burun testi bozulur; titreşim ve pozisyon duyusu normaldir.",
+     "Vestibüler hasar baş dönmesi, nistagmus ve gözler açıkken de dengesizlik yapar; titreşim ve pozisyon duyusunu bozmaz.",
+     "Doğru — titreşim ve pozisyon kaybıyla birlikte gözler kapanınca bozulan denge, dorsal kolon kaynaklı duyusal ataksidir.",
+     "Spinotalamik yollar ağrı-ısı taşır; bu hastada ağrı-ısı normaldir ve bu yolların hasarı ataksi yapmaz.",
+     "Kortikospinal yol hasarı güçsüzlük ve spastisite yapar; bu hastada kas gücü normaldir."
+    ],
+    "tuzak": "Romberg pozitifliğini serebellum hasarı sanmak; Romberg duyusal (proprioseptif) ataksinin testidir.",
+    "sifre": "Göz kapanınca düşüyor = Romberg = dorsal kolon (tabes, B12); serebellar ataksi gözle düzelmez.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Purves ve ark., Neuroscience, 6. bs. (2018), Böl. 9; Blumenfeld, Neuroanatomy through Clinical Cases, 2. bs. (2010), Böl. 7 ve 15",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt Omuriliğin dorsal kolonlarıdır; çünkü titreşim ve eklem pozisyon duyusunun kaybıyla birlikte yalnızca gözler kapanınca bozulan denge, proprioseptif (vücudun kendi konumunu algılama) girdinin kaybını gösterir.\n\n### Neden böyle?\nAyakta dik durmak üç duyusal kaynağın birleştirilmesine dayanır: görme, vestibüler sistem ve somatosensoriyel/proprioseptif girdi. Merkezi sinir sistemi bu kaynaklardan biri eksildiğinde kalan ikisine daha fazla ağırlık verir. Dorsal kolon hasarında proprioseptif bilgi kaybolur, görme bu açığı kapatır. Gözler kapandığında ise yalnızca vestibüler sistem kalır ve bu, sallanmayı önlemeye yetmez. Romberg testinin mantığı tam olarak budur: gözler açıkken ve kapalıyken duruş karşılaştırılır.\n\nTitreşim ve eklem pozisyonu bilgisi, kalın miyelinli liflerle taşınır (kas iğciklerinden gelen Ia lifleri ve Aβ lifleri). Bu lifler dorsal kök gangliyonundan omuriliğe girer ve aynı tarafta yükselir. Bacaklardan gelenler medialdeki fasciculus gracilis, kollardan gelenler lateraldeki fasciculus cuneatus içinde ilerler. Medulladaki nucleus gracilis ve nucleus cuneatus'ta sinaps yaparlar. Ardından iç arkuat liflerle karşı tarafa geçer, medial lemniskus yoluyla talamusun VPL çekirdeğine (ventral posterolateral çekirdek), oradan da primer somatosensoriyel kortekse ulaşırlar. Ağrı ve ısıyı taşıyan spinotalamik yol ise omurilikte hemen çaprazlaşan ayrı bir sistemdir. Vakadaki ayrışmanın nedeni budur: ağrı ve ısı duyusu korunmuş, proprioseptif duyu kaybolmuştur.\n\nKlinikte bu tablonun klasik nedenleri B12 eksikliğine bağlı subakut kombine dejenerasyon ve nörosifilizin geç dönem bulgusu olan tabes dorsalistir. Kalın lifleri tutan periferik nöropatiler de aynı \"duyusal ataksi\" tablosunu oluşturabilir.\n\n### Çeldiriciler neden yanlış?\n- **Serebellar vermis ve ön lob:** Gövde ataksisine ve geniş tabanlı yürüyüşe yol açar. Bu ataksi gözler açıkken de belirgindir ve görme onu düzeltmez. Proprioseptif duyu kaybı yapmaz.\n- **Vestibüler sinir çekirdekleri:** Gözler kapanınca lezyon tarafına düşme eğilimi görülebilir. Ancak buna vertigo ve nistagmus eşlik eder, titreşim ve pozisyon duyusu ise korunur.\n- **Lateral spinotalamik yollar:** Karşı tarafta ağrı ve ısı kaybına yol açar. Vakada bu duyular normaldir.\n- **Lateral kortikospinal yollar:** Güçsüzlük, spastisite, hiperrefleksi ve Babinski bulgusu oluşturur. Vakada kas gücü normaldir.\n\n### Araştırmalardan\nLanska ve Goetz [1], Moritz Romberg'in bu bulguyu 19. yüzyılda tabes dorsalis hastalarında tanımladığını gösterir. Tarihsel incelemeleri, testin baştan beri proprioseptif (dorsal kolon) kaybın göstergesi olarak kullanıldığını ortaya koyar. Peterka [2], sağlıklı bireylerde ve bilateral vestibüler kaybı olan hastalarda postür kontrolünü modelledi. Sert zeminde ve aydınlık ortamda dengenin yaklaşık %70 oranında somatosensoriyel girdiye dayandığını buldu. Bu girdi bozulduğunda sinir sisteminin ağırlığı görme ve vestibüler kaynaklara kaydırdığını gösterdi. Bu bulgu, duyusal yeniden ağırlıklandırma kavramının deneysel temelini oluşturur.\n\n### Akılda kalsın\nDorsal kolon hastası, haritası kaybolmuş ama pencereden bakarak yolunu bulan bir sürücü gibidir; perde inince yolunu kaybeder. Serebellar hasta ise direksiyonu bozuk bir arabadadır ve pencere açık olsa da yalpalar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Lanska ve Goetz",
+      "yil": 2000,
+      "baslik": "Romberg’s sign",
+      "dergi": "Neurology",
+      "doi": "10.1212/wnl.55.8.1201",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Peterka",
+      "yil": 2002,
+      "baslik": "Sensorimotor Integration in Human Postural Control",
+      "dergi": "Journal of Neurophysiology",
+      "doi": "10.1152/jn.2002.88.3.1097",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1482,
+     2918
+    ]
+   }
+  },
+  {
+   "no": 18,
+   "id": "nD-009",
+   "sayfa": 5,
+   "kutu": [
+    34.0,
+    37.7,
+    284.7,
+    417.0
+   ],
+   "secenekler": {
+    "A": [
+     45.4,
+     184.7,
+     56.6,
+     196.5
+    ],
+    "B": [
+     45.4,
+     231.2,
+     56.6,
+     243.0
+    ],
+    "C": [
+     45.4,
+     280.7,
+     56.6,
+     292.5
+    ],
+    "D": [
+     45.4,
+     326.4,
+     56.6,
+     338.2
+    ],
+    "E": [
+     45.4,
+     372.9,
+     56.0,
+     384.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     43.4,
+     182.7,
+     284.7,
+     230.2
+    ],
+    "B": [
+     43.4,
+     229.2,
+     284.7,
+     279.7
+    ],
+    "C": [
+     43.4,
+     278.7,
+     284.7,
+     325.4
+    ],
+    "D": [
+     43.4,
+     324.4,
+     284.7,
+     371.9
+    ],
+    "E": [
+     43.4,
+     370.9,
+     284.7,
+     417.0
+    ]
+   },
+   "dogru": "E",
+   "ders": "Nörokimya ve Nörofarmakoloji",
+   "ders_kod": "z2",
+   "konu": "NMDA reseptöründe ko-agonist bölgesi ve magnezyum blokajı",
+   "z": 2,
+   "resim": false,
+   "metin": "Kesit kaydında NMDA akımları inceleniyor. Ortamda glutamat bulunsa da dış çözeltiden glisin ve D-serin uzaklaştırıldığında akım çok küçük kalıyor. Dinlenim potansiyelinde küçük olan akım hücre depolarize edilince büyüyor; dış ortamdaki Mg<sup>2+</sup> kaldırıldığında ise dinlenim potansiyelinde de büyük akım ölçülüyor.",
+   "oncul": [],
+   "kok": "Bu bulgulara dayanarak NMDA reseptörüyle ilgili hangisi <b><u>söylenemez</u></b>?",
+   "siklar": [
+    "Kanalın açılması için glutamatın yanı sıra glisin ya da D-serinin de ayrı bir bölgeye bağlanması gerekir",
+    "Dinlenim potansiyelinde akımın küçük kalması gözenekteki voltaja bağımlı Mg<sup>2+</sup> blokajıyla açıklanır",
+    "Astrositlerden salınan D-serin, ko-agonist bölgesinin doluluk düzeyini belirleyen etmenler arasındadır",
+    "Ligand ile voltaj bağımlılığının birlikte aranması reseptöre eşzamanlılık algılayıcısı niteliği kazandırır",
+    "Memantin gibi gözenek blokerleri ko-agonist bölgesine bağlanıp glisin etkisini ortadan kaldırarak iş görür"
+   ],
+   "aciklama": {
+    "neden": "NMDA reseptörünün açılması iki koşulun birlikte sağlanmasına bağlıdır: glutamat ile birlikte ayrı bir bölgeye glisin ya da D-serin bağlanmalı ve zar depolarize olup gözenekteki Mg<sup>2+</sup> blokajı kalkmalıdır. Memantin, ketamin ve fensiklidin ko-agonist bölgesine değil gözeneğe bağlanan kullanıma bağlı blokerlerdir; bu yüzden glisin etkisini ortadan kaldırmazlar.",
+    "siklar": [
+     "Ko-agonist gerekliliği doğru bir ifade — glisin ve D-serin uzaklaştırılınca akımın sönmesi bunu gösterir.",
+     "Magnezyum blokajı doğru bir ifade — iyon kaldırılınca dinlenimde de akım görülmesi voltaj bağımlılığını ortaya koyar.",
+     "Astrosit kaynaklı D-serin doğru bir ifade — ko-agonist bölgesinin doluluğu glia katkısıyla düzenlenir.",
+     "Eşzamanlılık algılayıcısı doğru bir ifade — ligand ve depolarizasyonun birlikte gerekmesi bu işlevi doğurur.",
+     "Doğru seçim — gözenek blokerleri kanal içine yerleşir, ko-agonist bölgesini işgal etmezler."
+    ],
+    "tuzak": "Kanal gözeneğine bağlanan blokerleri ko-agonist bölgesinde etkiyen maddelerle karıştırmak; iki hedef ayrı yerlerdir.",
+    "sifre": "NMDA iki anahtarlı kasa: glutamat artı glisin bağlanacak, bir de depolarizasyon magnezyumu çıkaracak.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), glutamat reseptörleri bölümü",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık E'dir: memantin ko-agonist bölgesine değil, açık kanalın gözeneğine bağlanan kullanıma bağlı bir blokerdir; glisin bağlanmasını engellemez.\n\n### Neden böyle?\nNMDA reseptörü, glutamatın GluN2 alt birimine bağlanmasını tek başına yeterli saymaz. GluN1 alt birimindeki ayrı bir bölgeye glisin ya da D-serin (ko-agonist, yani açılma için zorunlu ikinci ligand) de bağlanmalıdır. Dış çözeltiden glisin ve D-serin uzaklaştırıldığında akımın çok küçülmesi bu zorunluluğu doğrudan gösterir.\n\nİkinci kilit elektrikseldir. Dinlenim potansiyelinde hücre dışındaki Mg²⁺ iyonları, elektrokimyasal çekimle gözeneğin derinine girip kanalı tıkar (voltaja bağımlı blokaj). Zar depolarize oldukça bu çekim zayıflar, Mg²⁺ dışarı itilir ve Na⁺ ile Ca²⁺ akmaya başlar. Mg²⁺ ortamdan kaldırıldığında dinlenim potansiyelinde de büyük akım görülmesi, küçüklüğün kanalın kapalı olmasından değil, tıkalı olmasından kaynaklandığını kanıtlar.\n\nBu iki koşulun birleşimi reseptörü bir eşzamanlılık algılayıcısına (presinaptik salınım ile postsinaptik depolarizasyonun aynı anda gerçekleştiğini \"fark eden\" yapı) dönüştürür. Ardından giren Ca²⁺, uzun süreli potansiyasyonun (LTP) ve Hebbçi öğrenmenin tetikleyicisidir.\n\n### Çeldiriciler neden yanlış?\n- **Glisin/D-serinin ayrı bölgeye bağlanma zorunluluğu:** Ko-agonistlerin uzaklaştırılmasıyla akımın sönmesi bunu doğrudan destekler.\n- **Voltaja bağımlı Mg²⁺ blokajı:** Depolarizasyonla ve Mg²⁺'nin kaldırılmasıyla akımın büyümesi bu mekanizmanın imzasıdır.\n- **Astrositlerden salınan D-serin:** Deney astrositleri doğrudan test etmez; ancak ifade literatürle uyumludur. Glia kaynaklı D-serinin ko-agonist bölgesinin doluluğunu belirlediği gösterilmiştir, bu nedenle \"söylenemez\" kapsamına girmez.\n- **Eşzamanlılık algılayıcısı:** Ligand ve voltaj koşullarının birlikte aranması bu işlevin tanımıdır.\n\n### Araştırmalardan\nNowak ve arkadaşları, fare nöronlarında glutamatla açılan kanalların Mg²⁺ tarafından voltaja bağımlı biçimde tıkandığını tek kanal kayıtlarıyla göstermiştir [1]. Johnson ve Ascher, çok düşük glisin derişimlerinin NMDA yanıtını güçlendirdiğini ve bu etkinin strikninle engellenmediğini bulmuştur. Böylece glisin bağlanma bölgesinin inhibitör glisin reseptöründen farklı olduğu ortaya konmuştur [2]. Panatier ve arkadaşları, hipotalamusta astrositlerin sinapsları sarma derecesinin D-serin düzeyini, dolayısıyla NMDA aktivitesini ve LTP eşiğini belirlediğini göstermiştir [3].\n\n### Akılda kalsın\nNMDA iki anahtarlı bir kasadır: glutamat ve glisin anahtarları takılır, depolarizasyon da kilidi tıkayan magnezyumu çıkarır. Memantin ise anahtar deliğine değil, açılan kapının aralığına sıkışan bir takozdur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Nowak ve ark.",
+      "yil": 1984,
+      "baslik": "Magnesium gates glutamate-activated channels in mouse central neurones",
+      "dergi": "Nature",
+      "doi": "10.1038/307462a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Johnson ve Ascher",
+      "yil": 1987,
+      "baslik": "Glycine potentiates the NMDA response in cultured mouse brain neurons",
+      "dergi": "Nature",
+      "doi": "10.1038/325529a0",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Panatier ve ark.",
+      "yil": 2006,
+      "baslik": "Glia-Derived d-Serine Controls NMDA Receptor Activity and Synaptic Memory",
+      "dergi": "Cell",
+      "doi": "10.1016/j.cell.2006.02.051",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1752,
+     2383
+    ]
+   }
+  },
+  {
+   "no": 19,
+   "id": "nV-152",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    37.7,
+    561.0,
+    349.4
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     180.2,
+     327.4,
+     192.0
+    ],
+    "B": [
+     316.2,
+     211.7,
+     327.4,
+     223.5
+    ],
+    "C": [
+     316.2,
+     243.2,
+     327.4,
+     255.0
+    ],
+    "D": [
+     316.2,
+     275.4,
+     327.4,
+     287.2
+    ],
+    "E": [
+     316.2,
+     306.9,
+     326.8,
+     318.7
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     178.2,
+     561.0,
+     210.7
+    ],
+    "B": [
+     314.2,
+     209.7,
+     561.0,
+     242.2
+    ],
+    "C": [
+     314.2,
+     241.2,
+     561.0,
+     274.4
+    ],
+    "D": [
+     314.2,
+     273.4,
+     561.0,
+     305.9
+    ],
+    "E": [
+     314.2,
+     304.9,
+     561.0,
+     349.4
+    ]
+   },
+   "dogru": "B",
+   "ders": "Bilişsel Nörobilim",
+   "ders_kod": "z2",
+   "konu": "Görsel: Wernicke alanı",
+   "z": 2,
+   "resim": false,
+   "metin": "",
+   "oncul": [],
+   "kok": "Görselde vurgulanan yapının sol yarıküredeki hasarında beklenen klasik bulgu aşağıdakilerden hangisidir?",
+   "siklar": [
+    "Anomi ve anlamsal parafaziler; cümle anlama bozukluğu",
+    "Akıcı afazi: anlamsız akıcı konuşma, anlama ve tekrar bozuk",
+    "Gerstmann sendromu: agrafi, akalkuli, parmak agnozisi, sağ-sol karışıklığı",
+    "İki yanlıda kortikal sağırlık/işitsel agnozi; tek yanlıda hafif",
+    "Anlamsal demans: sözcük ve nesne anlamı kaybı, akıcı konuşma"
+   ],
+   "aciklama": {
+    "neden": "Wernicke alanı, sol yarıküredeki hasarında: Sol hasarda Wernicke (akıcı) afazisi: akıcı ama anlamsız konuşma, parafaziler ve neolojizmler, ağır anlama ve tekrar bozukluğu, içgörü yokluğu. İlişkili tablo/vaka: Wernicke afazisi (alt orta serebral arter dalı); Wernicke-Geschwind modeli.",
+    "siklar": [
+     "Anomi ve anlamsal parafaziler; cümle anlama bozukluğu — bu, orta temporal girus hasarının bulgusudur; görselde vurgulanan Wernicke alanı hasarında beklenmez.",
+     "Doğru — Sol hasarda Wernicke (akıcı) afazisi: akıcı ama anlamsız konuşma, parafaziler ve neolojizmler, ağır anlama ve tekrar bozukluğu, içgörü yokluğu.",
+     "Gerstmann sendromu: agrafi, akalkuli, parmak agnozisi, sağ-sol karışıklığı — bu, angular girus hasarının bulgusudur; görselde vurgulanan Wernicke alanı hasarında beklenmez.",
+     "İki yanlıda kortikal sağırlık/işitsel agnozi; tek yanlıda hafif — bu, birincil işitme korteksi hasarının bulgusudur; görselde vurgulanan Wernicke alanı hasarında beklenmez.",
+     "Anlamsal demans: sözcük ve nesne anlamı kaybı, akıcı konuşma — bu, temporal kutup hasarının bulgusudur; görselde vurgulanan Wernicke alanı hasarında beklenmez."
+    ],
+    "tuzak": "Wernicke afazisinde hasta akıcı konuşur ve çoğu kez hatasının farkında değildir; 'konuşamıyor' şikâyeti Broca'yı, 'saçmalıyor' şikâyeti Wernicke'yi düşündürür.",
+    "sifre": "Wernicke = anlamın kapısı: akıcı ama boş konuşma, anlama kapalı, farkındalık yok.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Kandel ve ark., Principles of Neural Science, 6. bs. (2021), Böl. 55; Gazzaniga, Ivry ve Mangun, 5. bs. (2019), Böl. 11",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık **akıcı afazi**dir: sol posterior üst temporal girus (Wernicke alanı) hasarı, akıcı ama anlamca boş konuşma ile anlama ve tekrarın belirgin bozulduğu Wernicke afazisine yol açar.\n\n### Neden böyle?\nWernicke alanı klasik olarak sol üst temporal girusun arka üçte biri olarak tanımlanır; birincil işitsel korteksin (Heschl girusu) hemen arkasında yer alır. Carl Wernicke 1874'te bu bölgeyi duyulan sözcük seslerinin anlamla eşleştirildiği merkez olarak tarif etti. Bu bölge hasar görünce konuşmanın motor programı (Broca alanı ve motor korteks) sağlam kalır. Sonuç olarak prozodi, hız ve sözdizimsel akış korunur, ancak sözcük seçimi bozulur. Hasta fonemik parafaziler (sözcükte ses değişimi: \"kalem\" yerine \"kalen\"), semantik parafaziler (anlamca yakın sözcük: \"kalem\" yerine \"silgi\") ve neolojizmler (var olmayan sözcükler) üretir. Ağır olgularda bu tablo jargon afazisine varır.\n\nAnlamanın bozulması, konuşmayı \"içeriden\" denetleyen geri bildirim döngüsünü de kırar. Bu nedenle hasta çoğu zaman hatasının farkında değildir (anozognozi). Tekrarın bozulması ise işitsel girdinin fonolojik temsile dönüştürülememesiyle açıklanır. Wernicke-Geschwind modelinde bu bilgi arkuat fasikül aracılığıyla Broca alanına taşınır. Tipik neden, sol orta serebral arterin alt (inferior) dalının tıkanmasıdır; eşlik eden bulgu olarak sıklıkla sağ üst kadran görme alanı kaybı görülür.\n\n### Çeldiriciler neden yanlış?\n- **Anomi ve anlamsal parafaziler; cümle anlama bozukluğu:** Tek başına bu örüntü, daha çok orta/alt temporal girusu içeren sözcüksel-anlamsal ağ hasarını ya da transkortikal duyusal afaziyi düşündürür. Bu tabloda tekrar korunur ve klasik Wernicke tablosunun tekrar bozukluğu ile neolojistik jargonu bulunmaz.\n- **Gerstmann sendromu:** Bu dörtlü, dominant yarıkürede alt parietal lobun, özellikle açısal girusun hasarına bağlanır; temporal lob bulgusu değildir.\n- **Kortikal sağırlık/işitsel agnozi:** Bu tablo iki yanlı birincil ve ilişkili işitsel korteks (Heschl girusu) hasarında görülür; tek yanlı Wernicke lezyonunun klasik bulgusu değildir.\n- **Anlamsal demans:** Nörodejeneratif bir tablodur. Ön temporal lobların (çoğu kez sol ağırlıklı) atrofisiyle ortaya çıkar; akut fokal posterior lezyonla karışmamalıdır.\n\n### Araştırmalardan\nGeschwind, Wernicke ve Lichtheim'ın bağlantıcı görüşlerini canlandırdı. Broca, Wernicke ve arkuat fasikülden oluşan modeli afazi sınıflamasının temeli yaptı [1]. Dronkers ve arkadaşları 64 sol yarıküre inmeli hastada voksel tabanlı lezyon analizi uyguladı. Cümle anlamanın tek bir \"Wernicke noktasına\" değil, orta temporal girus dahil daha geniş bir temporal-frontal ağa dayandığını gösterdiler [2]. Hickok ve Poeppel'in ikili akış modeli ise bu bulguları sentezledi. Modele göre ventral akış sesi anlama bağlar, dorsal akış ise sesi artikülasyona bağlar; posterior üst temporal bölge iki akışın ortak kavşağıdır [3].\n\n### Akılda kalsın\nWernicke alanı bir çevirmen gibidir: çevirmen gidince konuşmacı kelimeleri akıcı biçimde sıralamayı sürdürür, ama ne dediğini ne kendisi ne de karşısındaki anlar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Geschwind",
+      "yil": 1970,
+      "baslik": "The Organization of Language and the Brain",
+      "dergi": "Science",
+      "doi": "10.1126/science.170.3961.940",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Dronkers ve ark.",
+      "yil": 2004,
+      "baslik": "Lesion analysis of the brain areas involved in language comprehension",
+      "dergi": "Cognition",
+      "doi": "10.1016/j.cognition.2003.11.002",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Hickok ve Poeppel",
+      "yil": 2007,
+      "baslik": "The cortical organization of speech processing",
+      "dergi": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn2113",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1464,
+     2495
+    ]
+   }
+  },
+  {
+   "no": 20,
+   "id": "nH-006",
+   "sayfa": 5,
+   "kutu": [
+    310.2,
+    350.4,
+    561.0,
+    680.2
+   ],
+   "secenekler": {
+    "A": [
+     316.2,
+     523.7,
+     327.4,
+     535.5
+    ],
+    "B": [
+     316.2,
+     555.9,
+     327.4,
+     567.7
+    ],
+    "C": [
+     316.2,
+     587.4,
+     327.4,
+     599.2
+    ],
+    "D": [
+     316.2,
+     618.9,
+     327.4,
+     630.7
+    ],
+    "E": [
+     316.2,
+     651.2,
+     326.8,
+     663.0
+    ]
+   },
+   "satirlar": {
+    "A": [
+     314.2,
+     521.7,
+     561.0,
+     554.9
+    ],
+    "B": [
+     314.2,
+     553.9,
+     561.0,
+     586.4
+    ],
+    "C": [
+     314.2,
+     585.4,
+     561.0,
+     617.9
+    ],
+    "D": [
+     314.2,
+     616.9,
+     561.0,
+     650.2
+    ],
+    "E": [
+     314.2,
+     649.2,
+     561.0,
+     680.2
+    ]
+   },
+   "dogru": "A",
+   "ders": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "ders_kod": "z2",
+   "konu": "Kemoafinite ve efrin-Eph gradyanları",
+   "z": 2,
+   "resim": false,
+   "metin": "Sperry, kurbağada optik siniri kesip gözü 180° döndürdü; rejenere olan aksonlar tektumdaki eski hedeflerine bağlandı ve hayvan ömür boyu yiyeceğin ters yönüne saldırdı. Sonraki çalışmalarda temporal retinada yüksek, nazal retinada düşük EphA reseptörü düzeyi ile tektumun önünde düşük, arkasında yüksek efrin-A düzeyi tanımlandı; temporal aksonlar efrin-A tarafından itilerek ön tektumda sonlanıyor.",
+   "oncul": [],
+   "kok": "Bu bulgulardan aşağıdaki sonuçlardan hangisi <b><u>çıkarılamaz</u></b>?",
+   "siklar": [
+    "Haritanın ince ayarı da görsel etkinlikten bağımsız olarak tamamlanır",
+    "Rejenere aksonlar, işlevsel uyumsuzluğa karşın kimyasal olarak uygun hedefe döner",
+    "EphA düzeyi yüksek aksonlar, efrin-A düzeyi yüksek bölgeden uzak durur",
+    "Retinotektal haritanın kaba topografisi moleküler etiketlerle kurulur",
+    "Sperry'nin kemoafinite varsayımı moleküler gradyanlarla karşılığını bulmuştur"
+   ],
+   "aciklama": {
+    "neden": "Sperry'nin deneyi aksonların davranışsal sonuçtan bağımsız olarak kimyasal 'adres' etiketlerine göre hedef bulduğunu gösterdi (kemoafinite); EphA/efrin-A gradyanları bu etiketlerin moleküler karşılığıdır. Ancak bu veriler haritanın kaba topografisini açıklar; ince ayarın etkinlikten bağımsız olduğu sonucu çıkarılamaz. Tersine, retina dalgaları ve görsel deneyim gibi korele etkinlik Hebbçi mekanizmalarla haritayı inceltir.",
+    "siklar": [
+     "Doğru — çıkarılamayan sonuç budur; veriler ince ayar hakkında bilgi vermez ve korele etkinlik haritayı inceltir.",
+     "Kimyasal hedefe dönüş çıkarılabilir — döndürülmüş gözün aksonları davranışı bozan eski hedeflerine dönüyor.",
+     "İtilme ilişkisi çıkarılabilir — temporal (yüksek EphA) aksonlar yüksek efrin-A'lı arka tektumdan kaçınıp önde sonlanıyor.",
+     "Kaba topografi çıkarılabilir — eksenler boyunca karşıt gradyanlar aksonları uygun bölgelere yönlendiriyor.",
+     "Kemoafinitenin moleküler karşılığı çıkarılabilir — tanımlanan gradyanlar Sperry'nin öngördüğü kimyasal etiketlere uyuyor."
+    ],
+    "tuzak": "Moleküler etiketleri haritanın tek açıklaması saymak; kaba harita molekülle, ince ayar etkinlikle yapılır.",
+    "sifre": "Sperry: aksonlar adresi kimyasal okur (EphA-efrin-A); ince ayarı etkinlik yapar.",
+    "ozet": "",
+    "adimlar": [],
+    "kisayol": ""
+   },
+   "kaynak": "Sperry (1963), PNAS 50:703-710; Kandel ve ark., Principles of Neural Science, 6. bs. (2021), akson rehberliği bölümü",
+   "tekrar": null,
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"Haritanın ince ayarı da görsel etkinlikten bağımsız olarak tamamlanır\" seçeneğidir; çünkü Sperry deneyi ve EphA/efrin-A gradyanları yalnızca haritanın kaba topografisini açıklar, ince ayar ise korele nöral etkinliğe dayanır.\n\n### Neden böyle?\nSperry'nin göz döndürme deneyleri, rejenere olan retina aksonlarının davranışsal sonuç ne olursa olsun tektumdaki (orta beyin çatısı; memelilerde süperior kollikulusun karşılığı) özgün hedeflerine döndüğünü gösterdi. Buradan kemoafinite varsayımı doğdu: her retina hücresi ve her tektum noktası, eşleşmeyi belirleyen kimyasal bir 'adres' taşır. Hayvanın ömür boyu yanlış yöne saldırması, bağlantının işlevsel geri bildirimle düzeltilmediğini gösterir. Bu düzeltmesizlik, kaba eşleşmenin deneyimden bağımsız kurulduğunun kanıtıdır.\n\nOtuz yıl sonra bu adresin moleküler karşılığı bulundu. EphA reseptörleri (tirozin kinaz ailesinden zar reseptörleri) temporal retinada yüksek, nazal retinada düşük düzeyde ifade edilir. Ligandları efrin-A'lar ise tektumun arka kısmında yoğundur. EphA-efrin-A teması itici sinyal (büyüme konisinin çökmesi) üretir. Bu nedenle EphA'sı yüksek temporal aksonlar ön tektumda kalırken, EphA'sı düşük nazal aksonlar arkaya kadar ilerleyebilir. Böylece iki ters yönlü gradyan, ön-arka ekseni kabaca haritalar.\n\nAncak gradyanlar yalnızca 'yaklaşık adres' verir. Komşu retina hücrelerinin birlikte ateşlemesi (retina dalgaları, yani göz açılmadan önceki kendiliğinden, yayılan etkinlik) ve sonrasında görsel deneyim, Hebbçi kuralla (birlikte ateşleyen sinapslar güçlenir) fazla akson dallarını budar ve terminal alanları daraltır. Sunulan bulgularda bu aşamaya dair hiçbir veri yoktur. Dolayısıyla ince ayarın etkinlikten bağımsız olduğu sonucu çıkarılamaz.\n\n### Çeldiriciler neden yanlış?\n- **Rejenere aksonlar, işlevsel uyumsuzluğa karşın kimyasal olarak uygun hedefe döner:** Sperry deneyinin doğrudan sonucudur; ters yöne saldırı davranışı bunu kanıtlar.\n- **EphA düzeyi yüksek aksonlar, efrin-A düzeyi yüksek bölgeden uzak durur:** Temporal aksonların itilip ön tektumda sonlanması tam olarak bunu anlatır.\n- **Retinotektal haritanın kaba topografisi moleküler etiketlerle kurulur:** Tamamlayıcı gradyanlar kaba haritayı açıklar; çıkarım geçerlidir.\n- **Sperry'nin kemoafinite varsayımı moleküler gradyanlarla karşılığını bulmuştur:** Efrin-Eph sistemi, varsayımın öngördüğü kimyasal etiketlerin ta kendisidir.\n\n### Araştırmalardan\nSperry, rejenerasyon deneylerini özetleyerek kemoafinite kuramını sistematik biçimde ortaya koydu [1]. Drescher ve ark., ön tektum yerine arka tektum zarlarında bulunan ve temporal aksonları iten bir proteini (RAGS, sonradan efrin-A5) tanımladı [2]. McLaughlin ve ark., retina dalgaları bozulan farelerde kaba retinotopinin korunduğunu, ancak terminal alanların inceltilemediğini gösterdi [3].\n\n### Akılda kalsın\nEfrin gradyanları akson için 'semt ve sokak' bilgisidir; 'kapı numarasını' ise birlikte ateşleyen komşular belirler.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Sperry",
+      "yil": 1963,
+      "baslik": "CHEMOAFFINITY IN THE ORDERLY GROWTH OF NERVE FIBER PATTERNS AND CONNECTIONS",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.50.4.703",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Drescher ve ark.",
+      "yil": 1995,
+      "baslik": "In vitro guidance of retinal ganglion cell axons by RAGS, a 25 kDa tectal protein related to ligands for Eph receptor tyrosine kinases",
+      "dergi": "Cell",
+      "doi": "10.1016/0092-8674(95)90425-5",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "McLaughlin ve ark.",
+      "yil": 2003,
+      "baslik": "Retinotopic Map Refinement Requires Spontaneous Retinal Waves during a Brief Critical Period of Development",
+      "dergi": "Neuron",
+      "doi": "10.1016/s0896-6273(03)00790-6",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1718,
+     2573
+    ]
+   }
+  }
+ ]
+}

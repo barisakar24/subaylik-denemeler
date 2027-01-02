@@ -1,0 +1,284 @@
+{
+ "surum": 1,
+ "tur": "noro",
+ "no": 21,
+ "tarih": "2027-01-02",
+ "soru_sayisi": 20,
+ "sure_dk": 30,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nöroanatomi",
+   "sorular": [
+    17
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Hücresel ve Moleküler Nörobilim",
+   "sorular": [
+    1,
+    9
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Nörofizyoloji",
+   "sorular": [
+    2,
+    10
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Nörokimya ve Nörofarmakoloji",
+   "sorular": [
+    3,
+    18
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Duyusal ve Motor Sistemler",
+   "sorular": [
+    4,
+    11
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "Bilişsel Nörobilim",
+   "sorular": [
+    5,
+    19
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Duygu, Motivasyon ve Ödül",
+   "sorular": [
+    6,
+    12
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "sorular": [
+    13,
+    20
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Nöroendokrinoloji ve Stres",
+   "sorular": [
+    7,
+    14
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "sorular": [
+    15
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Nörogörüntüleme ve Yöntemler",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "sorular": [
+    16
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "Nörotransmitter kavramı",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nB-510"
+  },
+  {
+   "no": 2,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Aksiyon potansiyelinin evreleri",
+   "zorluk": 0,
+   "dogru": "C",
+   "soru_id": "nC-517"
+  },
+  {
+   "no": 3,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "Noradrenalin ve uyanıklık",
+   "zorluk": 0,
+   "dogru": "E",
+   "soru_id": "nD-506"
+  },
+  {
+   "no": 4,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Beyincik ve koordinasyon",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nE-521"
+  },
+  {
+   "no": 5,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Yarı alan ihmali",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nF-515"
+  },
+  {
+   "no": 6,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Bağımlılık yapan maddelerin ortak etkisi",
+   "zorluk": 0,
+   "dogru": "D",
+   "soru_id": "nG-518"
+  },
+  {
+   "no": 7,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Tiroid bezi ve metabolizma",
+   "zorluk": 0,
+   "dogru": "A",
+   "soru_id": "nI-515"
+  },
+  {
+   "no": 8,
+   "dal": "K",
+   "dal_ad": "Nörogörüntüleme ve Yöntemler",
+   "konu": "Görsel: yapısal MR yöntemi",
+   "zorluk": 0,
+   "dogru": "B",
+   "soru_id": "nV-171"
+  },
+  {
+   "no": 9,
+   "dal": "B",
+   "dal_ad": "Hücresel ve Moleküler Nörobilim",
+   "konu": "S4 segmenti: voltaj sensörü",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nB-004"
+  },
+  {
+   "no": 10,
+   "dal": "C",
+   "dal_ad": "Nörofizyoloji",
+   "konu": "Mutlak ve göreli refrakter dönem",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nC-003"
+  },
+  {
+   "no": 11,
+   "dal": "E",
+   "dal_ad": "Duyusal ve Motor Sistemler",
+   "konu": "Görsel: Birincil motor korteks",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "nV-102"
+  },
+  {
+   "no": 12,
+   "dal": "G",
+   "dal_ad": "Duygu, Motivasyon ve Ödül",
+   "konu": "Görsel: Orbitofrontal korteks",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "nV-116"
+  },
+  {
+   "no": 13,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Monoküler yoksunluk ve kritik dönem",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nH-003"
+  },
+  {
+   "no": 14,
+   "dal": "I",
+   "dal_ad": "Nöroendokrinoloji ve Stres",
+   "konu": "Negatif geri bildirim düzeneği",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "nI-003"
+  },
+  {
+   "no": 15,
+   "dal": "J",
+   "dal_ad": "Klinik Nöroloji ve Nöropsikiyatri",
+   "konu": "Huntington hastalığının kalıtımı ve patolojisi",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "nJ-004"
+  },
+  {
+   "no": 16,
+   "dal": "L",
+   "dal_ad": "Evrimsel ve Karşılaştırmalı Nörobilim",
+   "konu": "Sesli öğrenme modeli: ötücü kuşlar",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "nL-016"
+  },
+  {
+   "no": 17,
+   "dal": "A",
+   "dal_ad": "Nöroanatomi",
+   "konu": "Dorsal kolon hasarı ve Romberg bulgusu",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "nA-020"
+  },
+  {
+   "no": 18,
+   "dal": "D",
+   "dal_ad": "Nörokimya ve Nörofarmakoloji",
+   "konu": "NMDA reseptöründe ko-agonist bölgesi ve magnezyum blokajı",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "nD-009"
+  },
+  {
+   "no": 19,
+   "dal": "F",
+   "dal_ad": "Bilişsel Nörobilim",
+   "konu": "Görsel: Wernicke alanı",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "nV-152"
+  },
+  {
+   "no": 20,
+   "dal": "H",
+   "dal_ad": "Gelişimsel Nörobilim ve Nöroplastisite",
+   "konu": "Kemoafinite ve efrin-Eph gradyanları",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "nH-006"
+  }
+ ]
+}
