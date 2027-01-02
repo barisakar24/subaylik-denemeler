@@ -1,0 +1,249 @@
+{
+ "surum": 1,
+ "tur": "klinik",
+ "no": 11,
+ "tarih": "2027-01-02",
+ "soru_sayisi": 15,
+ "sure_dk": 25,
+ "dallar": [
+  {
+   "dal": "A",
+   "ad": "Nörogelişimsel Bozukluklar",
+   "sorular": [
+    6
+   ]
+  },
+  {
+   "dal": "B",
+   "ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "sorular": [
+    7
+   ]
+  },
+  {
+   "dal": "C",
+   "ad": "Bipolar ve İlişkili Bozukluklar",
+   "sorular": [
+    8
+   ]
+  },
+  {
+   "dal": "D",
+   "ad": "Depresif Bozukluklar",
+   "sorular": [
+    9
+   ]
+  },
+  {
+   "dal": "E",
+   "ad": "Kaygı Bozuklukları",
+   "sorular": [
+    14
+   ]
+  },
+  {
+   "dal": "F",
+   "ad": "OKB ve İlişkili Bozukluklar",
+   "sorular": [
+    10
+   ]
+  },
+  {
+   "dal": "G",
+   "ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "sorular": [
+    1,
+    11
+   ]
+  },
+  {
+   "dal": "H",
+   "ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "sorular": [
+    2,
+    12
+   ]
+  },
+  {
+   "dal": "I",
+   "ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "sorular": [
+    3,
+    15
+   ]
+  },
+  {
+   "dal": "J",
+   "ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "sorular": [
+    4
+   ]
+  },
+  {
+   "dal": "K",
+   "ad": "Kişilik Bozuklukları",
+   "sorular": [
+    5
+   ]
+  },
+  {
+   "dal": "L",
+   "ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "sorular": [
+    13
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "no": 1,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "ayirici",
+   "konu": "TSSB travma ölçütü – medya maruziyeti",
+   "zorluk": 1,
+   "dogru": "D",
+   "soru_id": "pG-012"
+  },
+  {
+   "no": 2,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "noro",
+   "konu": "Anoreksiya nervoza endokrin bulguları",
+   "zorluk": 1,
+   "dogru": "A",
+   "soru_id": "pH-017"
+  },
+  {
+   "no": 3,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "vaka",
+   "konu": "Alkol kullanım bozukluğu – ağırlık düzeyi (ölçüt sayımı)",
+   "zorluk": 1,
+   "dogru": "C",
+   "soru_id": "pI-001"
+  },
+  {
+   "no": 4,
+   "dal": "J",
+   "dal_ad": "Nörobilişsel Bozukluklar ve Nöropsikolojik Sendromlar",
+   "tip": "vaka",
+   "konu": "Broca afazisi – klasik tablo",
+   "zorluk": 1,
+   "dogru": "E",
+   "soru_id": "pJ-003"
+  },
+  {
+   "no": 5,
+   "dal": "K",
+   "dal_ad": "Kişilik Bozuklukları",
+   "tip": "vaka",
+   "konu": "Sınırda kişilik bozukluğu – klasik tablo",
+   "zorluk": 1,
+   "dogru": "B",
+   "soru_id": "pK-003"
+  },
+  {
+   "no": 6,
+   "dal": "A",
+   "dal_ad": "Nörogelişimsel Bozukluklar",
+   "tip": "tedavi",
+   "konu": "Tourette – ilk basamak davranışçı tedavi",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pA-023"
+  },
+  {
+   "no": 7,
+   "dal": "B",
+   "dal_ad": "Şizofreni Spektrumu ve Psikotik Bozukluklar",
+   "tip": "vaka",
+   "konu": "Şizotipal kişilik bozukluğu – spektrum içinde ayrım",
+   "zorluk": 2,
+   "dogru": "D",
+   "soru_id": "pB-008"
+  },
+  {
+   "no": 8,
+   "dal": "C",
+   "dal_ad": "Bipolar ve İlişkili Bozukluklar",
+   "tip": "ayirici",
+   "konu": "Hipomani – mani ayrımında işlevsellik ölçütü",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pC-013"
+  },
+  {
+   "no": 9,
+   "dal": "D",
+   "dal_ad": "Depresif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Majör depresyon – peripartum başlangıç",
+   "zorluk": 2,
+   "dogru": "C",
+   "soru_id": "pD-005"
+  },
+  {
+   "no": 10,
+   "dal": "F",
+   "dal_ad": "OKB ve İlişkili Bozukluklar",
+   "tip": "vaka",
+   "konu": "Deri yolma bozukluğu",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pF-006"
+  },
+  {
+   "no": 11,
+   "dal": "G",
+   "dal_ad": "Travma/Stresörle İlişkili ve Dissosiyatif Bozukluklar",
+   "tip": "vaka",
+   "konu": "Sınırsız toplumsal katılım bozukluğu",
+   "zorluk": 2,
+   "dogru": "B",
+   "soru_id": "pG-008"
+  },
+  {
+   "no": 12,
+   "dal": "H",
+   "dal_ad": "Bedensel Belirti, Yeme ve Uyku-Uyanıklık Bozuklukları",
+   "tip": "ayirici",
+   "konu": "Uyku terörü – kâbus bozukluğu ayrımı",
+   "zorluk": 2,
+   "dogru": "A",
+   "soru_id": "pH-013"
+  },
+  {
+   "no": 13,
+   "dal": "L",
+   "dal_ad": "Diğer: Yıkıcı/Dürtü, Cinsel, Parafilik, Eliminasyon",
+   "tip": "ayirici",
+   "konu": "Cinsel işlev bozuklukları – ortak tanı ölçütleri",
+   "zorluk": 2,
+   "dogru": "E",
+   "soru_id": "pL-015"
+  },
+  {
+   "no": 14,
+   "dal": "E",
+   "dal_ad": "Kaygı Bozuklukları",
+   "tip": "noro",
+   "konu": "GABA-A reseptörü ve benzodiazepin mekanizması",
+   "zorluk": 3,
+   "dogru": "C",
+   "soru_id": "pE-021"
+  },
+  {
+   "no": 15,
+   "dal": "I",
+   "dal_ad": "Madde ile İlişkili ve Bağımlılık Bozuklukları",
+   "tip": "noro",
+   "konu": "Kronik madde kullanımında nöroadaptasyon – striatal D2 azalması",
+   "zorluk": 3,
+   "dogru": "D",
+   "soru_id": "pI-021"
+  }
+ ]
+}
