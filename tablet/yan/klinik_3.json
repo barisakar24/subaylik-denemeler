@@ -268,7 +268,44 @@
    },
    "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Takıntı-Zorlantı ve İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık kortiko-striato-talamo-kortikal (CSTC) döngüdür, çünkü OKB'deki görüntüleme, nöropsikoloji ve tedavi bulgularının tümü orbitofrontal korteks–kaudat–talamus hattındaki aşırı etkinliğe işaret eder.\n\n### Neden böyle?\nBazal ganglionlar, korteksten gelen bilgiyi paralel ve birbirinden görece ayrı döngüler hâlinde işler. OKB için kritik olan, orbitofrontal korteks (OFK; değer ve hata değerlendirmesi) ile anterior singulat korteksten (ASK; çatışma ve hata izleme) çıkıp kaudat çekirdeğe (striatumun dorsomedial kısmı) ulaşan, oradan globus pallidus ve talamus üzerinden yeniden kortekse dönen döngüdür. Striatumdan iki yol çıkar: talamusu serbest bırakıp eylemi kolaylaştıran doğrudan yol (\"git\") ve talamusu frenleyen dolaylı yol (\"dur\"). Modele göre OKB'de denge doğrudan yol lehine bozulur. Bunun sonucunda talamokortikal bir pozitif geri bildirim halkası oluşur; \"bir şeyler yolunda değil\" sinyali susturulamaz, güvenlik davranışı tekrar tekrar devreye girer.\n\nStriatum bu döngüde bir tür kapı bekçisi ya da filtre işlevi görür. Filtre yetersiz kaldığında obsesyonlar (istenmeyen, yineleyici, sıkıntı veren düşünce, dürtü veya imgeler) ve kompulsiyonlar (sıkıntıyı azaltmaya yönelik yineleyici davranışlar veya zihinsel eylemler) ortaya çıkar. DSM-5-TR, bu belirtilerin zaman alıcı olmasını (örneğin günde bir saatten uzun sürmesini) ya da klinik açıdan belirgin sıkıntı veya işlev bozukluğuna yol açmasını ölçüt olarak arar. OKB'yi kaygı bozukluklarından ayırıp ayrı bir bölüme yerleştirir; içgörü düzeyi ve tikle ilişkili olma da belirleyici olarak kaydedilir. Tikle ilişkili belirleyici, striatal kökenli motor döngülerle örtüşmeyi doğrudan yansıtır.\n\n### Çeldiriciler neden yanlış?\n- **Papez devresi:** Hipokampus, mamiller cisim, anterior talamus ve singulat arasında uzanır; bellek pekiştirme ve duygu ile ilişkilidir, OKB'nin temel modeli değildir.\n- **Lokus seruleus noradrenerjik yolağı:** Uyarılmışlık ve alarm tepkisiyle bağlantılıdır; daha çok panik bozukluğu ve TSSB tartışmalarında öne çıkar.\n- **Mezolimbik dopamin yolağı:** Ödül ve pekiştirme sisteminin parçasıdır; bağımlılık ve psikozun pozitif belirtileriyle özdeşleşir. Ventral striatum CSTC ile kesişse de OKB'nin ana eksenini oluşturmaz.\n- **HPA ekseni:** Stres hormonu yanıtını düzenler; depresyon ve stres bozukluklarında önemlidir, ancak OKB'ye özgü değildir.\n\n### Araştırmalardan\nAlexander, DeLong ve Strick, bazal ganglion-talamokortikal sistemin paralel ve ayrık döngüler hâlinde örgütlendiğini göstererek CSTC modelinin anatomik temelini kurdu [1]. Baxter ve arkadaşları PET ile OKB hastalarında sağ kaudat glukoz metabolizmasının hem fluoksetin hem de davranış terapisiyle yanıt verenlerde azaldığını buldu [2]. Menzies ve arkadaşları ise görüntüleme ve nöropsikoloji bulgularını bütünleştirerek orbitofronto-striatal modeli genişletti; bu çalışma lateral prefrontal ve parietal bölgelerin de işin içinde olduğunu gösterdi [3].\n\n### Akılda kalsın\nOKB'yi, \"hata\" alarmının kapatma düğmesi striatumda takılı kalmış bir ev alarmına benzetmek mümkündür: Alarm OFK'dan çalar, talamus onu yeniden kortekse taşır ve döngü kendini besler.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Alexander ve ark.",
+      "yil": 1986,
+      "baslik": "Parallel Organization of Functionally Segregated Circuits Linking Basal Ganglia and Cortex",
+      "dergi": "Annual Review of Neuroscience",
+      "doi": "10.1146/annurev.ne.09.030186.002041",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Baxter ve ark.",
+      "yil": 1992,
+      "baslik": "Caudate Glucose Metabolic Rate Changes With Both Drug and Behavior Therapy for Obsessive-Compulsive Disorder",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.1992.01820090009002",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Menzies ve ark.",
+      "yil": 2008,
+      "baslik": "Integrating evidence from neuroimaging and neuropsychological studies of obsessive-compulsive disorder: The orbitofronto-striatal model revisited",
+      "dergi": "Neuroscience &amp; Biobehavioral Reviews",
+      "doi": "10.1016/j.neubiorev.2007.09.005",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1494,
+     2878
+    ]
+   }
   },
   {
    "no": 3,
@@ -815,7 +852,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Nörobilişsel Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **çoklu etiyolojiye bağlı deliryumdur**; çünkü ameliyat sonrası saatler-günler içinde başlayan, gün içinde dalgalanan dikkat ve farkındalık bozukluğu, birden fazla tıbbi nedenle (cerrahi, idrar yolu enfeksiyonu, opioid) birlikte görülmektedir.\n\n### Neden böyle?\nDSM-5-TR'ye göre deliryum beş ölçüte dayanır. A: dikkat (yöneltme, odaklama, sürdürme, kaydırma) ve farkındalıkta (çevreye yönelim) bozulma. B: kısa sürede (saatler-günler) gelişme, bazal düzeyden belirgin değişiklik ve gün içinde dalgalanma. C: bellek, yönelim, dil ya da algı gibi ek bir bilişsel alanda bozulma. D: bu tablonun önceden var olan bir nörobilişsel bozuklukla daha iyi açıklanamaması ve koma gibi ağır uyanıklık azalması bağlamında ortaya çıkmaması. E: öykü, muayene ya da laboratuvar bulgularıyla tıbbi bir durumun, madde/ilacın ya da bunların birleşiminin doğrudan fizyolojik sonucu olduğunun gösterilmesi. Vakada ayları tersten sayamama dikkat bozukluğunu, gece kötüleşme (*sundowning*, akşam-gece alevlenmesi) dalgalanmayı, varsanılar ve yer karıştırma da ek bilişsel bozulmayı karşılar.\n\nBelirleyici ipucu kızın verdiği bilgidir: Hastanın ameliyattan önce faturalarını kendi başına yönetmesi, bazal işlevselliğin sağlam olduğunu gösterir. Demans (DSM-5-TR'de major nörobilişsel bozukluk) sinsi başlar ve aylar-yıllar içinde ilerler; iki günde ortaya çıkmaz. Enfeksiyon, opioid, cerrahi stres, anestezi ve yabancı ortam aynı anda bulunduğu için \"çoklu etiyolojiye bağlı\" belirteci uygundur.\n\nYaşlı beyinde kolinerjik azalma, nöroinflamasyon (sistemik enfeksiyonun beyinde sitokin yanıtı başlatması) ve ilaç duyarlılığı, deliryum eşiğini düşüren başlıca mekanizmalar arasında sayılır.\n\n### Çeldiriciler neden yanlış?\n- **Alzheimer hastalığına bağlı ağır nörobilişsel bozukluk:** Sinsi başlangıç ve yavaş ilerleme gerektirir. Burada bazal düzey normaldir ve tablo akut başlamıştır.\n- **Lewy cisimcikli ağır nörobilişsel bozukluk:** Dalgalanma ve görsel varsanı en güçlü çeldiricidir. Ancak bu tablo da önceden var olan, giderek ilerleyen bir bilişsel yıkım üzerine kurulur.\n- **Kısa psikotik bozukluk, belirgin stresörle giden:** Bu tanı, tablo tıbbi bir duruma ya da maddeye bağlanabiliyorsa konamaz. Ayrıca belirgin dikkat ve yönelim bozukluğu psikozdan çok deliryumu düşündürür.\n- **Psikotik özellikli majör depresif bozukluk:** Vakada çökkün duygudurum ya da anhedoni yoktur. Bilişsel tablo akut ve dalgalı seyretmektedir.\n\n### Araştırmalardan\nInouye ve arkadaşları, Confusion Assessment Method'u (CAM) geliştirdi [1]. Algoritma, akut başlangıç/dalgalanma ve dikkatsizlik özelliklerine ek olarak düzensiz düşünme ya da bilinç düzeyi değişikliğinden birinin bulunmasını arar; yüksek duyarlılık ve özgüllük bildirmiştir. Marcantonio ve arkadaşları, kalça kırığı cerrahisi geçiren yaşlılarda proaktif geriatri konsültasyonunun deliryum sıklığını yaklaşık üçte bir oranında azalttığını randomize bir çalışmada gösterdi [2]. Inouye, Westendorp ve Saczynski'nin derlemesi ise deliryumun yaşlı hastanede yatan hastalarda sık görüldüğünü, artmış mortalite ve bilişsel gerilemeyle ilişkili olduğunu özetler [3].\n\n### Akılda kalsın\nDemans yavaş yavaş kararan bir ampule benzer, deliryum ise gece gündüz titreyen bir floresana. Kısa formülle: akut, dalgalı ve dikkati bozuk tablo deliryumu, sinsi ve sabit seyir demansı düşündürür.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Inouye ve ark.",
+      "yil": 1990,
+      "baslik": "Clarifying Confusion: The Confusion Assessment Method",
+      "dergi": "Annals of Internal Medicine",
+      "doi": "10.7326/0003-4819-113-12-941",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Marcantonio ve ark.",
+      "yil": 2001,
+      "baslik": "Reducing Delirium After Hip Fracture: A Randomized Trial",
+      "dergi": "Journal of the American Geriatrics Society",
+      "doi": "10.1046/j.1532-5415.2001.49108.x",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Inouye ve ark.",
+      "yil": 2014,
+      "baslik": "Delirium in elderly people",
+      "dergi": "The Lancet",
+      "doi": "10.1016/s0140-6736(13)60688-1",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1692,
+     2950
+    ]
+   }
   },
   {
    "no": 7,
@@ -924,7 +998,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar – Tik Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru cevap 'motor ve vokal tiklerin aynı dönemde eş zamanlı olarak bulunması'dır, çünkü DSM-5-TR bu iki tik türünün hastalık seyrinin herhangi bir döneminde görülmüş olmasını yeterli sayar, aynı anda bulunmalarını şart koşmaz.\n\n### Neden böyle?\nDSM-5-TR'de Tourette bozukluğu nörogelişimsel bozukluklar altındaki tik bozuklukları grubunda yer alır ve dört ölçüte dayanır. A ölçütü, hastalık sırasında bir dönem çoklu motor tik ve en az bir vokal tikin bulunmuş olmasını ister; metinde bunların \"eş zamanlı olmak zorunda olmadığı\" açıkça belirtilir. B ölçütüne göre tiklerin sıklığı artıp azalabilir (waxing and waning), ancak ilk tik başlangıcından bu yana bir yıldan uzun süre geçmiş olmalıdır. C ölçütü başlangıcın 18 yaşından önce olmasını, D ölçütü ise tablonun bir maddeye (ör. kokain) ya da başka bir tıbbi duruma (ör. Huntington hastalığı, postviral ensefalit) bağlanamamasını gerektirir.\n\nEş zamanlılığın aranmamasının gerekçesi tiklerin doğasında yatar. Tikler (ani, hızlı, yineleyen, ritmik olmayan hareket ya da sesler) saatler, haftalar ve aylar ölçeğinde dalgalanır; bir tik kaybolurken yerini başka bir tik alabilir. Tanıyı kesitsel bir anlık görüntüye değil boylamsal (zaman içindeki) seyre dayandırmak, bu doğal dalgalanmanın tanıyı keyfi biçimde değiştirmesini önler. DSM-IV-TR'deki \"üç aydan uzun tiksiz dönem olmaması\" koşulu da DSM-5 ile kaldırılmıştır.\n\nTik bozuklukları hiyerarşik olarak sıralanır: Tourette > kalıcı (kronik) motor ya da vokal tik bozukluğu > geçici tik bozukluğu. Tourette ölçütleri bir kez karşılandığında, vokal tikler sonradan sönse bile tanı korunur.\n\n### Çeldiriciler neden yanlış?\n- **Başlangıcın on sekiz yaşından önce olması:** C ölçütüdür, gereklidir. Tipik başlangıç 4–6 yaş civarındadır.\n- **Çoklu motor tik ve en az bir vokal tik:** A ölçütünün özüdür. Yalnızca tek bir tik türü bir yılı aşarsa kalıcı tik bozukluğu tanısı konur.\n- **İlk tikten bu yana bir yıldan uzun süre:** B ölçütüdür. Süre bir yılın altında kalırsa geçici tik bozukluğu tanısı konur.\n- **Madde ya da tıbbi duruma bağlanamama:** D ölçütüdür. Koreik hareketler ve ensefalit sonrası tablolar bu ölçütle dışlanır.\n\n### Araştırmalardan\nLeckman ve arkadaşları, Tourette tanılı 42 çocuğu ilk iki on yıl boyunca izlemiştir. Tik şiddeti ortalama 10 yaş civarında zirve yapmış ve ergenlik boyunca çoğu olguda belirgin biçimde azalmıştır; 18 yaşına gelindiğinde katılımcıların yaklaşık yarısı neredeyse tiksiz hâle gelmiştir [1]. Freeman ve arkadaşlarının 22 ülkeden yaklaşık 3.500 kişiyi kapsayan uluslararası veri tabanı çalışmasında ortalama başlangıç yaşı 6,4 olarak bulunmuştur. Aynı çalışmada erkek/kadın oranı yaklaşık 4,3:1'dir ve olguların büyük çoğunluğunda DEHB başta olmak üzere eşlik eden bir tanı saptanmıştır [2]. Bu bulgular, tanının neden seyir boyunca ve dalgalanmaya duyarlı biçimde tanımlandığını destekler.\n\n### Akılda kalsın\nTourette bir film gibidir, tek bir kare değil: motor ve vokal sahneler aynı karede olmasa da aynı filmde yer alıyorsa tanı tamdır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Leckman ve ark.",
+      "yil": 1998,
+      "baslik": "Course of Tic Severity in Tourette Syndrome: The First Two Decades",
+      "dergi": "Pediatrics",
+      "doi": "10.1542/peds.102.1.14",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Freeman ve ark.",
+      "yil": 2000,
+      "baslik": "An international perspective on Tourette syndrome: selected findings from 3500 individuals in 22 countries",
+      "dergi": "Developmental Medicine &amp; Child Neurology",
+      "doi": "10.1017/s0012162200000839",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1659,
+     2526
+    ]
+   }
   },
   {
    "no": 8,
@@ -1033,7 +1135,16 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık \"zekâ puanı ile başarı puanı arasında belirgin fark\"tır, çünkü DSM-5 bu uyuşmazlık koşulunu kaldırmıştır ve DSM-5-TR de tanı için böyle bir fark aramaz.\n\n### Neden böyle?\nDSM-5-TR'de özgül öğrenme bozukluğu dört ölçüte dayanır. **A ölçütüne** göre okuma, yazma ya da matematikte güçlük, hedefe yönelik müdahaleye karşın en az altı ay sürmelidir. Bu, müdahaleye yanıt (response to intervention, RTI) mantığının tanıya yansımasıdır. **B ölçütüne** göre etkilenen beceri, bireysel standart testlerle ve klinik değerlendirmeyle yaşa göre belirgin ölçüde düşük bulunmalı ve akademik, mesleki ya da günlük işlevselliği bozmalıdır. Genellikle yaş ortalamasının en az 1,5 standart sapma altı ölçüt alınır, ancak klinik yargıyla daha esnek bir eşik de kullanılabilir. **C ölçütüne** göre güçlük okul çağında başlar; ne var ki akademik talepler bireyin kapasitesini aşana dek tam belirginleşmeyebilir. **D ölçütü** dışlama ölçütüdür: güçlük zihinsel yetiyitimi, görme ya da işitme sorunları, başka ruhsal ya da nörolojik bozukluklar, psikososyal olumsuzluklar, öğretim dilinde yetersizlik ya da yetersiz eğitimle açıklanamamalıdır.\n\nDSM-IV'te ise başarının, zekâ bölümüne (IQ) göre beklenenden belirgin düşük olması aranıyordu. Bu yaklaşıma **uyuşmazlık modeli** (discrepancy model) denir. Model terk edildi, çünkü uyuşmazlık gösteren ve göstermeyen zayıf okuyucuların temel bilişsel süreçler bakımından ayrışmadığı görüldü. Bu süreçlerin başında fonolojik işlemleme (sözcükleri ses birimlerine ayırıp işleyebilme) gelir. Üstelik uyuşmazlık koşulu, yeterince büyük fark ortaya çıkana dek müdahaleyi geciktiren bir \"başarısızlığı bekleme\" düzeni yaratıyordu.\n\n### Çeldiriciler neden yanlış?\n- **Müdahaleye karşın en az altı ay süren güçlük:** A ölçütüdür; geçici ya da öğretimle kolayca düzelen güçlükleri ayıklar.\n- **Yaşa göre belirgin düşük beceri:** B ölçütüdür; karşılaştırma zekâya değil, yaş normlarına göre yapılır.\n- **Zihinsel yetiyitimi ya da duyusal bozuklukla açıklanamama:** D ölçütünün çekirdeğidir.\n- **Okul çağında başlangıç:** C ölçütüdür; geç belirginleşme olasılığı da ölçütün içinde tanımlanmıştır.\n\n### Araştırmalardan\nShaywitz ve arkadaşları, boylamsal Connecticut örnekleminde disleksinin ayrı bir kategori olmadığını gösterdi. Bulgulara göre disleksi, okuma becerisinin normal dağılımının alt ucunu temsil ediyordu ve uyuşmazlık tanımı zaman içinde tutarsız sınıflamalar üretiyordu . Stuebing ve arkadaşlarının meta-analizi, IQ-uyuşmazlığı olan ve olmayan zayıf okuyucuların okumayla ilişkili bilişsel ölçümlerde büyük ölçüde örtüştüğünü ortaya koydu . Vellutino, Scanlon ve Lyon ise yoğun müdahaleye verilen yanıtın IQ ya da uyuşmazlık tarafından anlamlı biçimde yordanmadığını buldu .\n\n### Akılda kalsın\nÖzgül öğrenme bozukluğunda ölçü çubuğu çocuğun IQ'su değil, yaşıtlarıdır. Kural \"fark değil, direnç\" diye özetlenebilir: altı ay müdahaleye direnç, yaşa göre düşük beceri ve dışlama.",
+    "kaynaklar": [],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1661,
+     2803
+    ]
+   }
   },
   {
    "no": 9,
@@ -1142,7 +1253,16 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), İkiuçlu ve İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık C'dir: DSM-5-TR'de hızlı döngülü belirleyicisi, son 12 ay içinde manik, hipomanik ya da majör depresif epizod ölçütlerini tam karşılayan en az dört duygudurum epizodunun bulunmasıyla tanımlanır.\n\n### Neden böyle?\nBelirleyici (specifier, tanıyı alt tipe ayıran ek etiket) Bipolar I ve Bipolar II bozukluk için kullanılır. Sayılan her epizod, kendi ölçütlerini süre ve belirti sayısı bakımından eksiksiz karşılamalıdır. Örneğin hipomani için en az 4 gün, mani için en az 1 hafta (ya da hastaneye yatış), majör depresyon için en az 2 hafta gerekir. Epizodların ayrı sayılabilmesi için aralarında en az 2 aylık tam ya da kısmi remisyon (belirtilerin kaybolması ya da eşik altına inmesi) bulunmalı ya da karşı kutba geçiş (switch, örneğin depresyondan doğrudan maniye dönüş) yaşanmalıdır. Madde ya da ilaç etkisine bağlı epizodlar bu sayıma katılmaz.\n\nBuradaki \"hızlı\" sözcüğü gün içi dalgalanmayı değil, epizod sıklığını anlatır. Hızlı döngü çoğu hastada kalıcı bir özellik değil, hastalık seyrinde geçici bir evredir. Kadınlarda, Bipolar II tanısında ve depresif kutbun baskın olduğu seyirlerde daha sık görülür. Hipotiroidi (tiroid hormonunun yetersizliği) ve antidepresan kullanımı kolaylaştırıcı etkenler olarak tartışılır. Klinik önemi, tedavi yanıtının daha zayıf ve seyrin daha ağır olmasıdır.\n\n### Çeldiriciler neden yanlış?\n- **Tek bir epizod içinde saatler içinde kutup değiştirme:** Bu tablo bazen \"ultradian\" döngü olarak anılsa da DSM-5-TR'de resmî bir belirleyici değildir. Karma özellikler belirleyicisi ya da kişilik patolojisi (örneğin duygusal dengesizlik) açısından değerlendirilir.\n- **Son iki yılda en az dört epizod:** Zaman penceresi yanlıştır. İki yıl, siklotimik bozukluğun süre ölçütüyle karışır.\n- **Yılda en az iki manik epizodun hastaneye yatış gerektirmesi:** Hastaneye yatış yalnızca mani tanısında şiddet ve süre ölçütünü etkiler; döngü sıklığının tanımında yer almaz.\n- **Bir hafta içinde maniden depresyona en az iki geçiş:** Bir hafta, tam ölçütlü epizodların süre koşullarıyla bağdaşmaz. Böyle hızlı geçişler epizod olarak sayılamaz.\n\n### Araştırmalardan\nTerim, 1970'lerde lityumla koruyucu tedavi üzerine yapılan klinik gözlemlerden doğmuştur. Yılda dört ya da daha fazla epizod geçiren hastalarda lityumla korumanın belirgin biçimde daha sık başarısız olduğu görülmüş, dört epizod eşiği de bu gözlemlerden yerleşmiştir. Sonraki meta-analizler, hızlı döngünün bipolar hastaların yaklaşık beşte birinde görüldüğünü ve kadın cinsiyet ile Bipolar II tanısıyla ılımlı bir ilişki taşıdığını göstermiştir. Büyük ölçekli ABD kohortlarında da hızlı döngülü hastalarda daha erken başlangıç yaşı, daha ağır depresif yük ve daha fazla intihar girişimi bildirilmiştir.\n\n### Akılda kalsın\nHızlı döngü bir takvim meselesidir, saat meselesi değil: 12 ayın içine dört \"tam\" epizod sığıyorsa belirleyici konur. Gün içi iniş çıkışlar bu takvime yazılmaz.",
+    "kaynaklar": [],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1711,
+     2792
+    ]
+   }
   },
   {
    "no": 10,
@@ -1251,7 +1371,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Depresif Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **majör depresif bozukluk, atipik özellikli** seçeneğidir; çünkü tam bir majör depresif epizotta duygudurum tepkiselliği korunmuştur ve buna hipersomni, iştah ve kilo artışı, kurşun gibi ağırlık ve reddedilme duyarlılığı eşlik etmektedir.\n\n### Neden böyle?\nÖnce epizodun kendisi değerlendirilir. DSM-5-TR'ye göre majör depresif epizot için en az iki hafta boyunca dokuz belirtiden en az beşi bulunmalıdır ve bunlardan biri çökkün duygudurum ya da anhedoni (zevk alamama) olmalıdır. Vakada iki aylık çökkünlük, hipersomni (aşırı uyuma), iştah ve kilo artışı, bitkinlik ve belirgin işlev kaybı vardır. Böylece tanı başlığı kurulmuş olur.\n\nAtipik özellikler belirleyicisi ise iki katmanlıdır. A ölçütü olarak **duygudurum tepkiselliği** gerekir: Kişi gerçek ya da olası olumlu olaylara duygudurumunun aydınlanmasıyla yanıt verir. B ölçütü için şu dört belirtiden en az ikisi bulunmalıdır: belirgin kilo ya da iştah artışı, hipersomni, **kurşun felci** (kol ve bacaklarda ağır, kurşun gibi bir his) ve epizotlarla sınırlı kalmayan, uzun süreli, işlevi bozan **kişilerarası reddedilme duyarlılığı**. C ölçütüne göre aynı epizotta melankolik ya da katatonik özellik ölçütleri karşılanmamalıdır. Vakadaki öğrencide dört B belirtisinin tamamı bulunmaktadır.\n\n\"Atipik\" adı tarihseldir. 1950'lerde bu tablonun trisiklik ilaçlardan çok monoamin oksidaz inhibitörlerine (MAOİ) yanıt verdiği gözlenmiştir. Bugün ise bu görünüm hiç de nadir sayılmaz. Vejetatif belirtilerin ters yönde olması, yani çok uyuma ve çok yeme, klinik pratikte kolayca gözden kaçabilir.\n\n### Çeldiriciler neden yanlış?\n- **Melankolik özellikli MDB:** Bu belirleyicinin özü, zevk alma yetisinin yitimi ya da olumlu olaylara tepkisizliktir. Sabah erken uyanma, belirtilerin sabah kötüleşmesi, iştah ve kilo kaybı ile aşırı suçluluk eşlik eder. Vakadaki tablo bunun neredeyse tam tersidir.\n- **Bipolar II bozukluğu:** Tanı için en az bir hipomanik epizot öyküsü zorunludur; bu öykü vakada yoktur. Yine de genç başlangıçlı atipik depresyonun ileride bipolariteye dönüşme riski nedeniyle izlem önemlidir.\n- **Süregiden depresif bozukluk:** Erişkinlerde en az iki yıl süren çökkünlük gerekir. İki aylık bir öykü bu ölçütü karşılamaz.\n- **Mevsimsel örüntülü MDB:** Bu belirleyici, en az iki yıl boyunca belirli bir mevsimde başlayıp düzelen, düzenli bir zamansal ilişki ister. Kış depresyonunda da hipersomni ve karbonhidrat isteği görülebilir, ancak vakada mevsimsellik öyküsü bulunmamaktadır.\n\n### Araştırmalardan\nLiebowitz ve arkadaşları, atipik depresyonlu hastalarda yaptıkları randomize, çift kör çalışmada fenelzinin (bir MAOİ) imipramine ve plaseboya üstün olduğunu göstermiştir. Bu bulgu, alt tipin ayrı bir klinik varlık olarak kabul görmesinde belirleyici olmuştur [1]. Angst ve arkadaşları, Zürih kohortunda atipik depresyonun toplumda da ayırt edilebildiğini bildirmiştir. Aynı çalışmada bu tablonun kadınlarda daha sık görüldüğü ve bipolar II ile örtüştüğü saptanmıştır [2]. Milaneschi ve arkadaşları ise yüksek beden kitle indeksi ve inflamasyonla ilişkili poligenik yükün melankolik depresyonla değil, atipik depresyonla ilişkili olduğunu göstermiştir. Bu bulgu, atipik tablonun metabolik ve inflamatuvar bir biyolojiyle bağlantılı olduğunu düşündürmektedir [3].\n\n### Akılda kalsın\nAtipik depresyon, fişi tamamen çekilmemiş bir lamba gibidir: İyi bir haber geldiğinde bir süre yanar, sonra yeniden kararır. Bu sırada kişi uyuyarak, yiyerek ve reddedilmekten kaçarak kendini korumaya çalışır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Liebowitz ve ark.",
+      "yil": 1988,
+      "baslik": "Antidepressant Specificity in Atypical Depression",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.1988.01800260037004",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Angst ve ark.",
+      "yil": 2002,
+      "baslik": "Toward validation of atypical depression in the community: results of the Zurich cohort study",
+      "dergi": "Journal of Affective Disorders",
+      "doi": "10.1016/s0165-0327(02)00169-6",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Milaneschi ve ark.",
+      "yil": 2015,
+      "baslik": "Polygenic dissection of major depression clinical heterogeneity",
+      "dergi": "Molecular Psychiatry",
+      "doi": "10.1038/mp.2015.86",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1821,
+     3348
+    ]
+   }
   },
   {
    "no": 11,
@@ -1360,7 +1517,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Kaygı Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt ayrılma kaygısı bozukluğudur: Korkunun odağı bağlanılan kişiden (eş) ayrılmak ve ona zarar gelmesidir. Tablo, DSM-5-TR'nin erişkin ölçütlerini ve altı aylık süre eşiğini karşılamaktadır.\n\n### Neden böyle?\nDSM-5-TR'de ayrılma kaygısı bozukluğu, kaygı bozuklukları arasında yer alır. A ölçütü, sekiz belirtiden en az üçünü ister. Bu belirtiler şunlardır: ayrılıkta ya da ayrılık beklentisinde aşırı sıkıntı; bağlanma figürüne zarar geleceğine ilişkin sürekli kuruntu; ayrılığa yol açacak bir olay korkusu; ayrılık korkusuyla işe ya da dışarı çıkmayı reddetme; yalnız kalma korkusu; evden uzakta uyumada isteksizlik; ayrılık temalı kâbuslar ve ayrılıkta bedensel yakınmalar. Vakada en az beş belirti bulunmaktadır: eşin başına kaza gelme kuruntusu, şehir dışı teslimatları reddetme, kâbuslar, bulantı ve baş ağrısı, eş geç kaldığında yoğun sıkıntı.\n\nB ölçütü süreyle ilgilidir. Çocuk ve ergenlerde en az dört hafta, erişkinlerde tipik olarak altı ay ya da daha uzun süre gerekir. Dokuz ay bu eşiği aşmaktadır. C ölçütü klinik düzeyde sıkıntı veya işlevsellikte bozulma ister. Reddedilen teslimatlar, mesleki kaybın açık bir göstergesidir. D ölçütü ise tablonun başka bir bozuklukla daha iyi açıklanmamasını şart koşar.\n\nDSM-IV, başlangıcın 18 yaşından önce olmasını şart koşuyordu. DSM-5 bu yaş sınırını kaldırdı. Böylece erişkinlikte ilk kez başlayan olgular da tanınabilir hâle geldi.\n\n### Çeldiriciler neden yanlış?\n- **Agorafobi:** Korkunun odağı, kaçmanın zor ya da yardımın ulaşılmaz olabileceği yerler (toplu taşıma, kalabalık) ve oralarda panik benzeri belirtiler yaşamaktır. Burada ise korkunun odağı eşten ayrı kalmaktır.\n- **Bağımlı kişilik bozukluğu:** Karar almada başkalarına yaslanma, bakılma gereksinimi ve kendini yetersiz görme gibi yaygın bir kişilik örüntüsü gerektirir. Vakada bu örüntü açıkça dışlanmıştır.\n- **Yaygın kaygı bozukluğu:** Kaygı, birçok alana yayılmış ve kontrolü güç bir endişedir. Bu vakada ise endişe tek bir temaya, yani ayrılığa kilitlenmiştir.\n- **Panik bozukluğu:** Beklenmedik, dakikalar içinde doruğa çıkan yineleyici ataklar gerektirir. Vakada ayrılıktan bağımsız böyle ataklar yoktur.\n\n### Araştırmalardan\nShear ve arkadaşları, ABD'deki Ulusal Komorbidite Araştırması Yinelemesi (NCS-R) verileriyle yaşam boyu ayrılma kaygısı sıklığını incelemiştir. Erişkin ayrılma kaygısı (%6,6), çocukluk ayrılma kaygısından (%4,1) daha sık bulunmuştur. Erişkin olguların çoğunun ilk kez erişkinlikte başladığı görülmüştür [1]. Silove ve arkadaşları ise bir kaygı kliniğine başvuran hastalarda erişkin ayrılma kaygısının oldukça yaygın olduğunu göstermiştir. Bu hastalarda ayrılma kaygısının sıklıkla başka kaygı bozukluklarıyla birlikte bulunduğunu ve daha ağır işlev kaybıyla ilişkili olduğunu bildirmişlerdir [2]. Bu bulgular, DSM-5'te yaş sınırının kaldırılmasına zemin hazırlamıştır.\n\n### Akılda kalsın\nAyrılma kaygısı, görünmez bir göbek bağı gibidir: Yaş ne olursa olsun, bağ gerilince alarm çalar. Süre eşiği için formül basittir: çocukta 4 hafta, erişkinde 6 ay.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Shear K ve ark.",
+      "yil": 2006,
+      "baslik": "Prevalence and Correlates of Estimated DSM-IV Child and Adult Separation Anxiety Disorder in the National Comorbidity Survey Replication",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/ajp.2006.163.6.1074",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Silove D ve ark.",
+      "yil": 2010,
+      "baslik": "The prevalence and correlates of adult separation anxiety disorder in an anxiety clinic",
+      "dergi": "BMC Psychiatry",
+      "doi": "10.1186/1471-244x-10-21",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1677,
+     2792
+    ]
+   }
   },
   {
    "no": 12,
@@ -1469,7 +1654,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Çözülme Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık A'dır: dissosiyatif amnezide unutma, travmatik ya da stresli otobiyografik bilgiyle sınırlı (lokalize ya da seçici) kalır; yeni öğrenme, genel bilgi ve beceriler korunur.\n\n### Neden böyle?\nDSM-5-TR'ye göre dissosiyatif amnezinin çekirdeği, olağan unutkanlıkla açıklanamayan ve genellikle travmatik ya da stresli nitelikteki önemli otobiyografik bilgiyi anımsayamamaktır (A ölçütü). Bu durum belirgin sıkıntı ya da işlevsellikte bozulmaya yol açar (B). Tablo bir maddeye ya da nörolojik veya tıbbi bir duruma (karmaşık parsiyel nöbet, geçici global amnezi, kafa travması sekeli gibi) bağlanamaz (C). Dissosiyatif kimlik bozukluğu, TSSB, akut stres bozukluğu, somatik belirti bozukluğu ya da majör veya hafif nörobilişsel bozuklukla da daha iyi açıklanamaz (D). Tanıya dissosiyatif füg (amaçlı görünen yolculuk ya da şaşkın dolaşma) belirleyicisi eklenebilir.\n\nNörolojik amnezik sendromlarda ise hasar, belleği kaydeden ve pekiştiren donanımdadır: hipokampus, medial temporal lob, diensefalon (ör. Wernicke-Korsakoff sendromunda talamus ve mamiller cisimler). Bu nedenle tablonun merkezinde anterograd amnezi (yeni bilgiyi kalıcı olarak öğrenememe) bulunur. Retrograd kayıp ise çoğunlukla Ribot gradyanı (yakın geçmişin uzak geçmişten daha çok silinmesi) izler. Dissosiyatif amnezide kayıt işlevi sağlamdır; sorun, duygusal yükü olan anıların geri çağrılmasının işlevsel olarak ketlenmesidir. Bu yüzden kişi, kimliğini bile anımsayamadığı ağır olgularda dahi yeni bilgiyi öğrenebilir, dili ve becerileri yerinde kalır.\n\n### Çeldiriciler neden yanlış?\n- **Genel bilgi, dil ve becerilerin kaybı:** Semantik ve prosedürel bellek dissosiyatif amnezide korunur. Bunların da silinmesi yaygın kortikal hasarı ya da demansı düşündürür.\n- **Konfabulasyon:** Boşlukları uydurma anılarla doldurmak, özellikle Korsakoff sendromu ve frontal ya da bazal ön beyin hasarının tipik bulgusudur.\n- **Yavaş, sinsi ve ilerleyici seyir:** Bu seyir nörodejeneratif süreçlere özgüdür. Dissosiyatif amnezi çoğunlukla bir stresörle zamansal ilişki içinde ani başlar ve geri dönüşlüdür.\n- **Kalıcı anterograd bozulma:** Organik amnezinin ayırt edici işaretidir. Dissosiyatif tabloda yeni öğrenme genellikle sağlamdır.\n\n### Araştırmalardan\nKopelman, kapsamlı derlemesinde organik ve psikojenik amnezileri karşılaştırdı [1]. Psikojenik olgularda otobiyografik ve kişisel kimlik bilgisinin orantısız biçimde kaybolduğunu, anterograd öğrenmenin ise büyük ölçüde korunduğunu vurguladı. Anderson ve Green, düşün/düşünme paradigmasıyla istenmeyen anıların yürütücü denetimle bilinçli olarak bastırılabildiğini gösterdi [2]. Kikuchi ve arkadaşları, dissosiyatif amnezili hastalarda fMRI kullandı [3]. Tanınamayan tanıdık yüzlere yanıt olarak prefrontal etkinliğin arttığını ve hipokampal etkinliğin azaldığını buldular; bu örüntü, anı bastırmadaki ketleyici mekanizmaya benzer.\n\n### Akılda kalsın\nOrganik amnezide kayıt cihazı bozuktur, yeni kayıt alınamaz. Dissosiyatif amnezide cihaz çalışır ama belirli kasetlerin üzerine kilit vurulmuştur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Kopelman",
+      "yil": 2002,
+      "baslik": "Disorders of memory",
+      "dergi": "Brain",
+      "doi": "10.1093/brain/awf229",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Anderson ve Green",
+      "yil": 2001,
+      "baslik": "Suppressing unwanted memories by executive control",
+      "dergi": "Nature",
+      "doi": "10.1038/35066572",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Kikuchi ve ark.",
+      "yil": 2010,
+      "baslik": "Memory Repression: Brain Mechanisms underlying Dissociative Amnesia",
+      "dergi": "Journal of Cognitive Neuroscience",
+      "doi": "10.1162/jocn.2009.21212",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1583,
+     2707
+    ]
+   }
   },
   {
    "no": 13,

@@ -551,7 +551,26 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Depresif Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt Yıkıcı duygudurum düzenleyememe bozukluğudur (DMDD). On yaştan önce başlayan, haftada en az üç kez görülen orantısız öfke patlamaları, aralarda süreğen irritabilite, 12 aydan uzun süre, iki ortamda görülme ve hiç mani/hipomani dönemi olmaması tabloyu tam olarak karşılar.\n\n### Neden böyle?\nDSM-5-TR, DMDD'yi bipolar bozukluk yerine Depresif Bozukluklar başlığına yerleştirir. Ölçütler şunlardır: sözel ya da davranışsal, gelişim düzeyine göre belirgin biçimde orantısız öfke patlamaları (A–B); ortalama haftada üç ya da daha fazla sıklık (C); patlamalar arasında günün çoğunda, hemen her gün irritabl ya da öfkeli duygudurum (D); en az 12 ay süre ve bu sürede belirtisiz üç ardışık ay olmaması (E); üç ortamın (ev, okul, akranlar) en az ikisinde görülme (F); tanının 6 yaştan önce ya da 18 yaştan sonra ilk kez konmaması (G); başlangıcın 10 yaştan önce olması (H); süre ölçütü dışında mani/hipomani ölçütlerini karşılayan, bir günden uzun belirgin bir dönemin hiç yaşanmamış olması (I).\n\nKategorinin doğuşu klinik bir soruna dayanır. 1990'lar ve 2000'lerde ABD'de çocuklarda bipolar tanısı hızla arttı. Bu artışın önemli bir bölümü, epizodik olmayan süreğen irritabilitenin (kronik, dalgalanmayan huzursuzluk ve kolay öfkelenme) mani gibi okunmasından kaynaklanıyordu. Leibenluft ekibinin \"ağır duygudurum düzensizliği\" (SMD) araştırma tanımı bu çocukları ayrı bir grup olarak inceledi ve DMDD'nin öncülü oldu.\n\nAyırıcı tanıdaki temel ilke süreğen ve epizodik irritabilite arasındaki farktır. Mani, çocuğun olağan işlevselliğinden belirgin bir kopuşla gelen bir dönemdir. DMDD ise çocuğun \"her zamanki hâli\"dir.\n\n### Çeldiriciler neden yanlış?\n- **Bipolar I bozukluğu, güncel epizod manik:** Günlerce süren neşe artışı, azalmış uyku ihtiyacı ya da enerji yükselmesi tanımlanmıyor. Epizodik mani olmadan bu tanı konamaz.\n- **Aralıklı patlayıcı bozukluk:** Patlamalar vardır, ancak aralarda süreğen irritabl duygudurum beklenmez. DSM-5-TR'ye göre DMDD ile birlikte tanı konmaz.\n- **Karşıt olma karşı gelme bozukluğu:** İrritabilite bu tanıda da görülür, fakat hiyerarşi kuralı gereği her iki tablonun ölçütleri karşılandığında yalnızca DMDD tanısı konur.\n- **DEHB, birleşik görünüm:** Vakada dikkatsizlik ya da hiperaktivite-dürtüsellik belirtisi aktarılmıyor. DEHB, DMDD ile eş tanı olarak bulunabilir ama tabloyu tek başına açıklamaz.\n\n### Araştırmalardan\nBrotman ve arkadaşları, toplum örnekleminde SMD'nin çocuklarda yaygın olduğunu gösterdi. Bu grup ilerleyen yıllarda bipolar bozukluktan çok depresyon geliştirme eğilimindeydi . Stringaris ve arkadaşlarının 20 yıllık izlem çalışması, ergenlikteki süreğen irritabilitenin erişkinlikte majör depresyon ve yaygın anksiyeteyi yordadığını, bipolar bozukluğu ise yordamadığını buldu [2]. Leibenluft, bu bulguları derleyerek süreğen irritabilitenin bipolar spektrumdan ayrı tutulması gerektiğini savundu .\n\n### Akılda kalsın\nMani bir fırtınadır: gelir, geçer ve gökyüzünün normalde nasıl olduğunu gösterir. DMDD ise hiç dağılmayan kara bulut altında sık sık çakan şimşektir.",
+    "kaynaklar": [
+     {
+      "etiket": "[2]",
+      "yazar": "Stringaris ve ark.",
+      "yil": 2009,
+      "baslik": "Adult Outcomes of Youth Irritability: A 20-Year Prospective Community-Based Study",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.2009.08121849",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1854,
+     2975
+    ]
+   }
   },
   {
    "no": 5,
@@ -660,7 +679,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Kaygı Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt yaygın kaygı bozukluğudur (YAB). Çok sayıda gündelik konuya yayılan ve denetlenemeyen kuruntu altı aydan uzun süredir günlerin çoğunda sürmekte, erişkin için gereken en az üç bedensel-bilişsel belirti eşlik etmekte ve başka bir bozukluk ya da tıbbi neden tabloyu açıklamamaktadır.\n\n### Neden böyle?\nDSM-5-TR'ye göre YAB tanısı altı ölçüte dayanır. A ölçütü, birçok olay ya da etkinlik hakkında en az altı ay boyunca günlerin çoğunda yaşanan aşırı kaygı ve kuruntudur. B ölçütü, kişinin kuruntuyu denetlemekte zorlanmasıdır. C ölçütü, altı belirtiden en az üçünün bulunmasıdır (çocuklarda biri yeterlidir): huzursuzluk, kolay yorulma, odaklanma güçlüğü, irritabilite (kolay sinirlenme), kas gerginliği ve uyku bozukluğu. D ölçütü klinik açıdan anlamlı sıkıntı ya da işlev kaybıdır. E ölçütü madde ya da tıbbi durum dışlamasıdır; vakadaki normal tiroid testleri ve düşük kafein alımı bu ölçütü karşılar. F ölçütü ise tablonun başka bir ruhsal bozuklukla daha iyi açıklanmamasıdır.\n\nKuruntunun içeriği (çocuklar, kredi, iş) gerçekçidir. Tanıyı belirleyen içerik değil, süreçtir. Borkovec'in bilişsel kaçınma kuramına göre kuruntu ağırlıkla sözel-dilsel bir düşünme biçimidir. Canlı zihinsel imgeleri ve onlara eşlik eden bedensel uyarılmayı bastırır; bu kısa vadeli rahatlama davranışı olumsuz pekiştirmeyle (hoş olmayan bir durumun ortadan kalkmasıyla) sürdürür. Dugas ve arkadaşlarının modelinde ise merkezde belirsizliğe tahammülsüzlük (belirsiz durumları katlanılmaz ve tehdit edici bulma eğilimi) yer alır.\n\n### Çeldiriciler neden yanlış?\n- **Uyum bozukluğu, kaygıyla giden:** Belirgin bir stresörün ardından üç ay içinde başlaması gerekir. Ayrıca başka bir ruhsal bozukluğun ölçütleri karşılanıyorsa bu tanı konmaz. Vakada tetikleyici bir olay yoktur ve YAB ölçütleri tam olarak karşılanmaktadır.\n- **Panik bozukluğu:** Yineleyen, beklenmedik ve dakikalar içinde doruğa çıkan ataklar ile en az bir ay süren beklenti kaygısı ya da davranış değişikliği gerekir. Hasta böyle ataklar tanımlamamaktadır.\n- **Majör depresif bozukluk, kaygılı sıkıntıyla giden:** Bu belirleyici ancak bir majör depresif epizotla birlikte kullanılabilir. Epizot için çökkün duygudurum ya da anhedoni dahil en az beş belirtinin iki hafta sürmesi gerekir. Vakada her ikisi de yoktur.\n- **Obsesif kompulsif bozukluk (OKB):** Obsesyonlar istenmeyen, içe giren ve çoğu zaman benliğe yabancı (ego-distonik) düşüncelerdir ve genellikle kompulsiyonlarla etkisizleştirilmeye çalışılır. YAB'deki kuruntu ise gündelik yaşam sorunlarına yöneliktir ve kompulsiyon eşlik etmez.\n\n### Araştırmalardan\nDugas ve arkadaşları, belirsizliğe tahammülsüzlük, kuruntuya ilişkin olumlu inançlar, zayıf sorun yönelimi ve bilişsel kaçınmadan oluşan modeli sınamıştır. Bu değişkenler YAB tanılı bireyleri kontrol grubundan yüksek doğrulukla ayırmış, en güçlü ayırt edici belirsizliğe tahammülsüzlük olmuştur [1]. Spitzer ve arkadaşları, birinci basamakta yaklaşık 2700 hastayla yedi maddelik GAD-7 ölçeğini geliştirmiştir. Ölçek 10 puan kesme değerinde iyi duyarlılık ve özgüllük göstermiştir; bu bulgu, vakadaki gibi aile hekimine başvuran hastalarda taramanın önemini destekler [2].\n\n### Akılda kalsın\nYAB'deki kuruntu hiç susmayan bir radyoya benzer: Kanallar (çocuklar, kredi, iş) değişir, ama yayın altı aydan uzun süredir kesilmez ve bedende en az üç parazit (gerginlik, yorgunluk, uykusuzluk) duyulur.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Dugas ve ark.",
+      "yil": 1998,
+      "baslik": "Generalized anxiety disorder: a preliminary test of a conceptual model",
+      "dergi": "Behaviour Research and Therapy",
+      "doi": "10.1016/s0005-7967(97)00070-3",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Spitzer ve ark.",
+      "yil": 2006,
+      "baslik": "A Brief Measure for Assessing Generalized Anxiety Disorder",
+      "dergi": "Archives of Internal Medicine",
+      "doi": "10.1001/archinte.166.10.1092",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1685,
+     2859
+    ]
+   }
   },
   {
    "no": 6,
@@ -769,7 +816,44 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Takıntı-Zorlantı Bozukluğu ve İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **Biriktiricilik bozukluğu, aşırı edinmeyle** şıkkıdır. Eşyaları atmada süreğen güçlük, atmaya bağlı sıkıntı ve yaşam alanlarının işlevini yitirmesi tanıyı koydurur. Ücretsiz eşyaları eve taşıma ise belirleyiciyi ekler.\n\n### Neden böyle?\nDSM-5-TR'de biriktiricilik bozukluğu, OKB'nin alt tipi olarak değil, Takıntı-Zorlantı ve İlişkili Bozukluklar bölümünde bağımsız bir tanı olarak yer alır. Ölçütler şöyledir:\n- **A:** Gerçek değerden bağımsız olarak eşyaları elden çıkarmada süreğen güçlük vardır.\n- **B:** Bu güçlük, eşyaları saklama gereksinimi algısından ve atmaya eşlik eden sıkıntıdan kaynaklanır.\n- **C:** Biriken eşyalar yaşam alanlarını tıkar ve bu alanların amacına uygun kullanımını engeller.\n- **D:** Klinik açıdan belirgin sıkıntı ya da işlevsellik kaybı (güvenli bir ortamın sürdürülememesi dâhil) ortaya çıkar.\n- **E:** Tablo tıbbi bir duruma (beyin hasarı, serebrovasküler hastalık, Prader-Willi sendromu) bağlanamaz.\n- **F:** Tablo başka bir ruhsal bozuklukla daha iyi açıklanamaz.\n\nVakadaki kullanılamayan mutfak ve koltukta uyuma, C ölçütünün ders kitabı örneğidir.\n\n**Aşırı edinmeyle** belirleyicisi (specifier: tanıya eklenen alt nitelik), gereksiz ya da yer olmayan eşyaların satın alınması, ücretsiz toplanması veya çalınmasıyla tanımlanır. Hastaların büyük çoğunluğunda bu özellik bulunur. İçgörü düzeyi de ayrıca belirtilir: iyi/orta, zayıf ya da yok/sanrısal.\n\nMekanizma düzeyinde sorun, yıkama ya da kontrol gibi istenmeyen düşünceleri nötralize etme değildir. Temelde karar verme güçlüğü, eşyaya yüklenen duygusal anlam, kayıptan kaçınma ve ego-sintonik (kişinin kendi değerleriyle uyumlu yaşadığı) bir saklama motivasyonu yatar.\n\n### Çeldiriciler neden yanlış?\n- **Obsesif kompulsif bozukluk (OKB):** OKB'de biriktirme, bulaşma ya da felaket gibi bir obsesyona ikincil olarak ortaya çıkar. Bu hastada obsesyon ve ritüel yoktur.\n- **Obsesif kompulsif kişilik bozukluğu (OKKB):** Değersiz eşyaları atamama bu bozukluğun ölçütleri arasındadır. Ancak mükemmeliyetçilik, katılık ve kontrol gibi yaygın bir kişilik örüntüsü gerektirir. Yaşam alanını felç eden bir birikim ise ayrı tanıyı zorunlu kılar.\n- **Ağır nörobilişsel bozukluk:** Bilişsel muayene normaldir. F ölçütü, birikimin bilişsel yıkıma bağlı olmamasını şart koşar.\n- **Majör depresif bozukluk:** Depresyonda dağınıklık enerji kaybından doğabilir. Ancak bu hastada çökkün duygudurum yoktur ve etken bir saklama güdüsü görülür.\n\n### Araştırmalardan\nFrost ve Hartl, biriktirmeyi bilgi işleme eksiklikleri, eşyaya duygusal bağlanma ve kaçınma davranışları üzerinden açıklayan bilişsel-davranışçı modeli önerdi [1]. Mataix-Cols ve arkadaşları, fenomenoloji, nörobiyoloji ve tedavi yanıtı verilerini gözden geçirerek biriktiriciliğin OKB'den ayrı bir tanı olması gerektiğini savundu. Bu çalışma DSM-5 değişikliğinin temel gerekçelerinden biri oldu [2]. Tolin ve arkadaşları fMRI ile hastaların kendi eşyalarını atma kararı verirken anterior singulat ve insulada anormal aktivite gösterdiğini buldu. Bu bulgu sorunun karar verme süreçlerinde yattığını düşündürür [3].\n\n### Akılda kalsın\nOKB'de eşya bir kaygının aracıdır; biriktiricilikte eşyanın kendisi değerlidir. 'Bir gün lazım olur' cümlesi duyulduğunda ilk düşünülmesi gereken tanı biriktiriciliktir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Frost ve Hartl",
+      "yil": 1996,
+      "baslik": "A cognitive-behavioral model of compulsive hoarding",
+      "dergi": "Behaviour Research and Therapy",
+      "doi": "10.1016/0005-7967(95)00071-2",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Mataix-Cols ve ark.",
+      "yil": 2010,
+      "baslik": "Hoarding disorder: a new diagnosis for DSM-V?",
+      "dergi": "Depression and Anxiety",
+      "doi": "10.1002/da.20693",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Tolin ve ark.",
+      "yil": 2012,
+      "baslik": "Neural Mechanisms of Decision Making in Hoarding Disorder",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archgenpsychiatry.2011.1980",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1777,
+     2867
+    ]
+   }
   },
   {
    "no": 7,
@@ -878,7 +962,44 @@
    },
    "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Nörogelişimsel Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık, kortiko-striato-talamo-kortikal devre ve striatal dopamin fazlalığıdır. Tikler, hareket programlarını seçen ve ketleyen bazal gangliyon döngüsünde striatal dopaminerjik iletimin aşırı etkin olmasından kaynaklanır.\n\n### Neden böyle?\nDSM-5-TR'ye göre Tourette bozukluğu tanısı için bazı ölçütler gerekir. Birden çok motor tik ile en az bir ses tiki bulunmalıdır; bunların aynı anda görülmesi şart değildir. İlk tikin başlangıcından bu yana bir yıldan uzun süre geçmiş olmalı ve başlangıç 18 yaşından önce gerçekleşmiş olmalıdır. Ayrıca tablo bir madde ya da başka bir tıbbi durumla açıklanamamalıdır. Tiklerin ardındaki mekanizma, kortiko-striato-talamo-kortikal (CSTC; korteksten striatuma, oradan talamus üzerinden yeniden kortekse dönen) döngülerdedir. Bu döngülerde striatum bir \"kapı bekçisi\" gibi çalışır. Doğrudan yol (istenen hareketi serbest bırakan hat) seçilen programı kolaylaştırırken dolaylı yol (rakip hareketleri baskılayan hat) geri kalan programları frenler.\n\nStriatumda dopamin D1 reseptörleri doğrudan yolu güçlendirir, D2 reseptörleri ise dolaylı yolu zayıflatır. Dopamin iletimi aşırı etkin olduğunda denge \"serbest bırakma\" yönüne kayar. Buna ketleyici ara nöronların (striatum içinde yerel frenleme yapan GABAerjik ve kolinerjik hücreler) azlığı eklenince, küçük striatal hücre kümeleri uygunsuz biçimde ateşlenir. Sonuçta istenmeyen motor ya da ses programları eşiği aşarak dışarı \"sızar\". D2 antagonistlerinin (haloperidol, aripiprazol) tikleri azaltması, uyarıcıların ise kimi olguda tikleri artırması bu modeli destekler.\n\nOKB ve DEHB'nin sık eşlik etmesi de aynı mantıkla açıklanır. Duyu-motor, orbitofrontal-limbik ve dorsolateral prefrontal döngüler paralel ilerler. Hangi döngünün daha çok etkilendiğine göre tik, kompulsiyon ya da dikkat sorunları öne çıkar.\n\n### Çeldiriciler neden yanlış?\n- **Hipokampo-entorinal devre ve bazal ön beyinde kolinerjik kayıp:** Bu tablo bellek sistemine ve Alzheimer hastalığına özgüdür; motor seçimle ilgisi yoktur.\n- **Mezokortikal yol ve dorsolateral prefrontal dopamin azlığı:** Bu örüntü şizofrenideki negatif ve bilişsel belirtilerle, kısmen de DEHB'deki yürütücü işlev sorunlarıyla ilişkilendirilir. Tiklerde sorun kortikal dopamin azlığı değil, striatal dopamin fazlalığıdır.\n- **Serebello-talamo-kortikal devre ve Purkinje hücrelerinde GABA eksikliği:** Beyincik bazı görüntüleme çalışmalarında ikincil olarak öne çıkar. Ancak ataksi ve tremor ile ilişkili bu devre, tiklerin birincil kaynağı sayılmaz.\n- **Amigdala-hipotalamus devresi ve lokus seruleus kaynaklı noradrenerjik aşırılık:** Alfa-2 agonistleri (klonidin, guanfasin) tikleri hafifletebilir. Yine de bu etki modülatördür; tiklerin kaynağı noradrenerjik aşırılık değildir.\n\n### Araştırmalardan\nKalanithi ve arkadaşları, Tourette'li bireylerin ölüm sonrası beyin dokusunda parvalbümin içeren GABAerjik ara nöronların striatumda azaldığını ve dağılımının bozulduğunu gösterdi [1]. Kataoka ve arkadaşları bu bulguyu genişletti; hem parvalbümin pozitif hem de kolinerjik ara nöronların striatumda belirgin biçimde eksik olduğunu saptadı [2]. Wong ve arkadaşları PET ile amfetamin uyarısı sonrasında Tourette'li bireylerde ventral striatumda dopamin salınımının arttığını buldu. Bu sonuç, fazik dopamin aşırılığı hipotezini destekledi [3].\n\n### Akılda kalsın\nStriatum, hareket sahnesinin kapı bekçisidir. Dopamin fazla olup fren veren ara nöronlar eksik kalınca, davetsiz hareketler kapıdan sızar ve tik olarak ortaya çıkar.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Kalanithi ve ark.",
+      "yil": 2005,
+      "baslik": "Altered parvalbumin-positive neuron distribution in basal ganglia of individuals with Tourette syndrome",
+      "dergi": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.0502624102",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Kataoka ve ark.",
+      "yil": 2009,
+      "baslik": "Decreased number of parvalbumin and cholinergic interneurons in the striatum of individuals with Tourette syndrome",
+      "dergi": "Journal of Comparative Neurology",
+      "doi": "10.1002/cne.22206",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Wong ve ark.",
+      "yil": 2007,
+      "baslik": "Mechanisms of Dopaminergic and Serotonergic Neurotransmission in Tourette Syndrome: Clues from an In Vivo Neurochemistry Study with PET",
+      "dergi": "Neuropsychopharmacology",
+      "doi": "10.1038/sj.npp.1301528",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1586,
+     3124
+    ]
+   }
   },
   {
    "no": 8,
@@ -987,7 +1108,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Nörogelişimsel Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt Zihinsel yetiyitimi, orta düzeydir. DSM-5-TR'de ağırlık düzeyi IQ puanına göre değil, kavramsal, sosyal ve pratik alanlardaki uyum işlevine göre belirlenir. Vakadaki tablo bu üç alanda da orta düzeyin tanımına uyar.\n\n### Neden böyle?\nDSM-5-TR'ye göre zihinsel yetiyitimi tanısı üç ölçüte dayanır. A ölçütü, klinik değerlendirme ve bireysel standart testlerle doğrulanan zihinsel işlev yetersizliğidir (akıl yürütme, problem çözme, soyut düşünme gibi). B ölçütü, bağımsızlık ve sosyal sorumluluk standartlarını karşılamayı engelleyen ve süregiden destek gerektiren uyum işlevi yetersizliğidir. C ölçütü, bu yetersizliklerin gelişim döneminde başlamasıdır. Testte tipik eşik, ortalamanın yaklaşık iki standart sapma altıdır; ölçüm hatası payıyla bu, 65–75 civarına denk gelir.\n\nDSM-IV'ten farklı olarak DSM-5 ve DSM-5-TR, ağırlık düzeyini IQ aralıklarından ayırmıştır. Bunun nedeni, günlük yaşamda gereken destek miktarını uyum işlevinin (kişinin yaşına ve kültürüne uygun gündelik becerileri uygulama kapasitesi) belirlemesidir. Ayrıca düşük IQ aralıklarında testlerin ayırt ediciliği azalır.\n\nVakada üç alanın tablosu şöyledir:\n\n- **Kavramsal alan:** Akademik beceriler ilkokul düzeyinde kalmış, para ve zaman kavramları kullanılamıyor.\n- **Sosyal alan:** Arkadaşlıklar aile denetimiyle sürüyor.\n- **Pratik alan:** Kişisel bakım ancak uzun süreli öğretim ve hatırlatmayla, kısmen yapılabiliyor.\n\nBunlar, DSM-5-TR tablosundaki orta düzey tanımlarının neredeyse birebir karşılığıdır.\n\n### Çeldiriciler neden yanlış?\n- **Zihinsel yetiyitimi, hafif:** Hafif düzeyde okuma ve aritmetik gibi beceriler gecikmeli de olsa edinilir. Kişisel bakım yaşa uygun düzeydedir ve destek daha çok karmaşık görevlerde gerekir. Bu vakada ise temel işlevlerde bile destek gerekmektedir.\n- **Zihinsel yetiyitimi, ağır:** Ağır düzeyde yazılı dil, sayı ve zaman kavramları çok sınırlıdır. Yemek, giyinme ve banyo dahil tüm günlük etkinliklerde sürekli destek gerekir. Bu vakada ise okuma-yazma kısmen edinilmiştir.\n- **Genel gelişimsel gecikme:** Bu tanı, 5 yaşın altında ve ağırlık düzeyi güvenilir biçimde değerlendirilemediğinde kullanılır. Vaka 14 yaşındadır ve standart test uygulanabilmiştir.\n- **Özgül öğrenme bozukluğu, çoklu alan:** Bu tanıda güçlükler zihinsel yetiyitimiyle daha iyi açıklanamamalıdır. Vakada genel zihinsel işlev düşüklüğü ve yaygın uyum sorunları bulunmaktadır.\n\n### Araştırmalardan\nTassé ve arkadaşları, uyum davranışını kavramsal, sosyal ve pratik olmak üzere üç boyutlu bir yapı olarak tanımlamıştır [1]. Çalışma, bu yapının IQ'dan ayrışan ve ancak kısmen örtüşen bir kavram olduğunu gösteren kanıtları derlemiştir. Bu çerçeve, DSM-5'teki düzey tanımlarının temelini oluşturur. Maulik ve arkadaşlarının nüfus temelli çalışmaları kapsayan meta-analizi, zihinsel yetiyitiminin yaygınlığını yaklaşık %1 olarak hesaplamıştır [2]. Aynı çalışma, yaygınlığın ülkenin gelir düzeyine ve yaş grubuna göre değiştiğini de bildirmiştir.\n\n### Akılda kalsın\nIQ puanı kapıdan girişi sağlayan biletse, düzeyi belirleyen şey içeride ne kadar yardım gerektiğidir. Kısacası: tanıyı test koyar, düzeyi gündelik yaşam belirler.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Tassé ve ark.",
+      "yil": 2012,
+      "baslik": "The Construct of Adaptive Behavior: Its Conceptualization, Measurement, and Use in the Field of Intellectual Disability",
+      "dergi": "American Journal on Intellectual and Developmental Disabilities",
+      "doi": "10.1352/1944-7558-117.4.291",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Maulik ve ark.",
+      "yil": 2011,
+      "baslik": "Prevalence of intellectual disability: A meta-analysis of population-based studies",
+      "dergi": "Research in Developmental Disabilities",
+      "doi": "10.1016/j.ridd.2010.12.018",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1702,
+     2675
+    ]
+   }
   },
   {
    "no": 9,
@@ -1233,7 +1382,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), İkiuçlu ve İlişkili Bozukluklar",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık Bipolar I bozukluğu, güncel epizod depresif, hızlı döngülü'dür: yatış gerektiren tek bir manik epizod tanıyı bipolar I yapar, on iki ayda dört tam epizod ise hızlı döngü belirleyicisini karşılar.\n\n### Neden böyle?\nDSM-5-TR'ye göre manik epizod, en az bir hafta süren (yatış gerekiyorsa süre şartı aranmaz) taşkın ya da irritabl duygudurum ve artmış enerjiyle birlikte en az üç ek belirtiyi gerektirir; duygudurum yalnızca irritabl ise dört belirti aranır. Ayrıca belirgin işlev bozulması, yatış ya da psikotik özellik bulunmalıdır. Şubattaki uykusuz, saldırgan ve yatışla sonuçlanan dönem bu tanıma tam oturur. Yaşam boyu bir manik epizod, bipolar I tanısı için yeterlidir.\n\nEylüldeki beş günlük, işlevi bozmayan dönem hipomanidir (en az dört gün süren, işlevi belirgin bozmayan mani benzeri dönem). Mayıs-haziran ve güncel dönem ise majör depresif epizod ölçütlerini karşılar: en az iki hafta süren, çökkün duygudurum ya da anhedoni (zevk alamama) dahil dokuz belirtiden en az beşi bulunmalıdır.\n\nHızlı döngü belirleyicisi, son on iki ayda manik, hipomanik ya da majör depresif ölçütleri karşılayan en az dört epizodu gerektirir. Bu epizodlar en az iki aylık kısmi ya da tam remisyonla ya da karşıt kutba geçişle birbirinden ayrılmalıdır. Belirleyici hem bipolar I hem bipolar II için kullanılabilir. Klinik literatürde hızlı döngünün kadınlarda daha sık görüldüğü ve antidepresan kullanımı ile hipotiroidiyle ilişkilendirildiği bildirilir; bu vakada tiroid işlevlerinin normal olması bu yüzden özellikle belirtilmiştir.\n\n### Çeldiriciler neden yanlış?\n- **Sınırda kişilik bozukluğu:** Duygudurum dalgalanmaları saatler ile günler arasında sürer ve kişilerarası tetikleyicilere tepki olarak ortaya çıkar. Burada ise haftalarca süren, ayrı epizodlar ve aralarda tam düzelme vardır.\n- **Bipolar II bozukluğu, güncel epizod depresif, hızlı döngülü:** Bipolar II tanısı, hiç manik epizod yaşanmamış olmasını şart koşar. Şubattaki epizod bu tanıyı dışlar.\n- **Siklotimik bozukluk:** En az iki yıl süren, eşik altı hipomanik ve depresif belirtiler gerektirir. Tam epizod ölçütlerinin hiç karşılanmamış olması şarttır.\n- **Şizoaffektif bozukluk, bipolar tip:** Duygudurum epizodu yokken en az iki hafta süren sanrı ya da varsanı gerektirir. Vakada psikotik belirti tanımlanmamıştır.\n\n### Araştırmalardan\nJudd ve arkadaşları, bipolar I tanılı 146 hastayı ortalama on iki yılı aşkın süre haftalık olarak izlemiştir. Hastaların izlem haftalarının yaklaşık yarısında belirti gösterdiği, depresif belirtilerin ise manik ya da hipomanik belirtilerden yaklaşık üç kat daha fazla zaman kapladığı bulunmuştur [1]. Bu bulgu, bu vakada olduğu gibi hastaların sıklıkla depresif dönemde başvurmasını açıklar. Merikangas ve arkadaşları, ABD'deki Ulusal Komorbidite Araştırması Replikasyonu (NCS-R) verileriyle bipolar I için yaşam boyu yaygınlığı yaklaşık %1,0, bipolar II için %1,1, eşik altı bipolar spektrum için %2,4 olarak bildirmiştir [2]. Hızlı döngü terimi ilk kez 1970'lerde lityum profilaksisine yanıt vermeyen hasta alt grubunu tanımlamak için kullanılmıştır. Sonraki çalışmalar da bu alt grubun tedaviye daha dirençli olduğunu göstermiştir.\n\n### Akılda kalsın\nTek bir mani, tanıyı bir kez ve kalıcı olarak \"I\"e taşır. \"Hızlı döngü\" ise bir takvim hesabıdır: on iki ay, dört tam epizod, aralarda iki ay nefes.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Judd ve ark.",
+      "yil": 2002,
+      "baslik": "The Long-term Natural History of the Weekly Symptomatic Status of Bipolar I Disorder",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.59.6.530",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Merikangas ve ark.",
+      "yil": 2007,
+      "baslik": "Lifetime and 12-Month Prevalence of Bipolar Spectrum Disorder in the National Comorbidity Survey Replication",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.64.5.543",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1922,
+     3352
+    ]
+   }
   },
   {
    "no": 11,
@@ -1342,7 +1519,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Çözülme Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt Dissosiyatif kimlik bozukluğudur: başkalarınca gözlenen ayrı kişilik durumları, günlük olaylara ilişkin yineleyen bellek boşlukları ve ağır çocukluk travması zemini, psikoz bulguları olmadan bir arada bulunmaktadır.\n\n### Neden böyle?\nDSM-5-TR'ye göre dissosiyatif kimlik bozukluğu (DKB) için beş ölçüt gerekir. A: iki ya da daha fazla ayrı kişilik durumuyla belirlenen kimlik bölünmesi; bu durum kişinin bildirimiyle ya da başkalarının gözlemiyle saptanabilir. B: gündelik olayları, kişisel bilgileri ya da travmatik yaşantıları hatırlamada olağan unutkanlıkla açıklanamayan yineleyen boşluklar. C: klinik açıdan belirgin sıkıntı ya da işlevsellikte bozulma. D: tablo yaygın kabul gören kültürel ya da dinsel bir uygulamanın parçası değildir. E: bir maddeye ya da tıbbi duruma bağlanamaz. Vakada farklı ad ve çocuksu konuşma (A), zaman kaybı, tanımadığı kıyafetler ve yabancı el yazısıyla notlar (B) bulunur; madde kullanımı ve nörolojik neden ise dışlanmıştır (E).\n\nAyrımın kilit noktası seslerdir. DKB'de işitsel varsantılar (dış uyaran olmadan algılanan sesler) sıktır ve çoğunlukla kafanın içinde, birbiriyle tartışan ya da yorum yapan sesler olarak yaşanır. Bu sesler Schneider'in birinci sıra belirtilerine (eskiden şizofreni için özgül sayılan belirtiler) benzeyebilir. Ancak gerçeği değerlendirme korunur; sanrı, dağınık düşünce ve negatif belirtiler (duygulanımda küntleşme, isteksizlik gibi) görülmez. Kişi sesleri çoğu zaman kendi zihninin ayrışmış parçaları olarak tanımlar.\n\n### Çeldiriciler neden yanlış?\n- **Travma sonrası stres bozukluğu:** Yeniden yaşantılama ve kaçınma beklenir; ayrı kimlik durumları ve gündelik olaylara ilişkin amnezi TSSB ölçütleri arasında yer almaz.\n- **Şizofreni, birden çok epizod:** Sanrı, dağınık konuşma ve negatif belirtiler yoktur. İç sesler tek başına şizofreni tanısı için yeterli değildir.\n- **Sınırda kişilik bozukluğu:** Kimlik karmaşası ve stresle ilişkili geçici dissosiyasyon görülebilir; ancak ayrı adlarla beliren kişilik durumları ve yineleyen amnezi bu tabloyu açıklamaz.\n- **Dissosiyatif amnezi, dissosiyatif fügle:** Amnezi bulunur, fakat gözlenen ayrı kimlik durumları DKB tanısını gerektirir ve bu tanı öncelik kazanır.\n\n### Araştırmalardan\nKluft, DKB tanılı hastaların Schneider'in birinci sıra belirtilerini sıklıkla taşıdığını göstermiş ve bu belirtilerin şizofreniye özgü sayılmaması gerektiğini vurgulamıştır [1]. Dorahy ve arkadaşları, DKB ile şizofreni hastalarının işitsel varsantılarını karşılaştırmıştır. DKB grubunda seslerin daha erken yaşta başladığını ve çocuk seslerinin daha sık duyulduğunu bulmuşlardır; travma öyküsü olan şizofreni hastalarının bazı özellikleri ise DKB'ye yaklaşmaktadır . Dalenberg ve arkadaşlarının kapsamlı derlemesi, dissosiyasyonla travma arasındaki ilişkinin salt fantezi ya da telkinle açıklanamayacağını ortaya koymuştur [3].\n\n### Akılda kalsın\nŞizofrenide evin kendisi sarsılır; DKB'de ise ev sağlamdır ama içinde birbirinden habersiz kiracılar yaşar. Sesler tartışsa da adres, yani gerçeklik, değişmez.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Kluft",
+      "yil": 1987,
+      "baslik": "First-rank symptoms as a diagnostic clue to multiple personality disorder",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/ajp.144.3.293",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Dalenberg ve ark.",
+      "yil": 2012,
+      "baslik": "Evaluation of the evidence for the trauma and fantasy models of dissociation.",
+      "dergi": "Psychological Bulletin",
+      "doi": "10.1037/a0027447",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1929,
+     2924
+    ]
+   }
   },
   {
    "no": 12,
@@ -1451,7 +1656,35 @@
    },
    "kaynak": "DSM-5-TR (APA, 2022), Uyku-Uyanıklık Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru şık REM uyku davranış bozukluğudur. Gecenin ikinci yarısında rüya içeriğiyle uyumlu saldırgan hareketler görülmekte, hasta uyandırıldığında hemen yönelimini kazanıp rüyayı ayrıntılı anlatmakta ve polisomnografi atonisiz REM uykusunu göstermektedir.\n\n### Neden böyle?\nNormal REM uykusunda beyin sapındaki sublaterodorsal çekirdek (insanda subkoeruleus bölgesi) ventromedial medulla üzerinden spinal motor nöronları glisin ve GABA ile baskılar. Sonuç, göz ve solunum kasları dışında neredeyse tam felçtir (REM atonisi). Bu devre hasar gördüğünde kişi rüyasını fiilen oynar; rüya sıklıkla tehdit ve savunma temalıdır. REM dönemleri gecenin son üçte birinde uzadığı için ataklar sabaha karşı yoğunlaşır.\n\nDSM-5-TR ölçütleri bu tabloyu açıkça tanımlar: (A) uykuda seslendirme ve/veya karmaşık motor davranışla tekrarlayan uyanmalar; (B) davranışın REM uykusunda, genellikle uykuya dalıştan 90 dakikadan uzun süre sonra ve gecenin geç bölümünde ortaya çıkması; (C) uyanınca tümüyle uyanık ve konfüzyonsuz olma; (D) polisomnografide atonisiz REM uykusu ya da öyküye ek olarak yerleşik sinükleinopati tanısı; (E) klinik sıkıntı veya işlevsellikte bozulma (kişinin kendisini ya da yatak partnerini yaralaması dahil); (F) madde veya başka bir tıbbi durumla açıklanamama; (G) başka bir ruhsal ya da tıbbi bozuklukla daha iyi açıklanamama.\n\nKlinik önem tanının ötesindedir. İdiyopatik RBD, α-sinüklein birikimiyle giden hastalıkların (sinükleinopatiler: Parkinson hastalığı, Lewy cisimcikli demans, multipl sistem atrofisi) en güçlü prodromal belirtecidir. Koku kaybı (hiposmi) da bu patolojinin erken evrede koku soğanı ve alt beyin sapını tutmasıyla uyumludur. Çok merkezli izlem verileri yıllık yaklaşık %6, on yılı aşkın sürede ise hastaların çoğunda dönüşüm olduğunu göstermektedir.\n\n### Çeldiriciler neden yanlış?\n- **Uyurgezerlik tipi uyanma bozukluğu:** NREM derin uykuda, gecenin ilk üçte birinde görülür. Kişi uyandırıldığında konfüzedir ve rüyayı hatırlamaz; genellikle çocuk ve gençlerde başlar.\n- **Kâbus bozukluğu:** Rüya ayrıntılı hatırlanır, ancak REM atonisi korunduğu için kişi rüyayı canlandırmaz; yumruk sallama ve partnere vurma beklenmez.\n- **Uykuyla ilişkili nöbet (frontal lob epilepsisi):** Kısa, kalıplaşmış (stereotipik) ve çoğunlukla NREM'de kümelenen ataklar görülür. Rüya anlatısı yoktur; EEG'de epileptiform aktivite aranır.\n- **Uyku terörü tipi uyanma bozukluğu:** NREM'den çığlıkla ani uyanma, yoğun otonom uyarılma ve teselli edilememe görülür. Amnezi ve konfüzyon eşlik eder; içerik ya yoktur ya da kırıntı hâlindedir.\n\n### Araştırmalardan\nSchenck ve arkadaşları, yaşlı erkeklerde rüyayı canlandırma ve polisomnografide atonisiz REM uykusu bulgusunu ilk kez sistematik olarak tanımlamış ve tabloyu yeni bir parasomni kategorisi olarak önermiştir [1]. Iranzo ve arkadaşları idiyopatik RBD tanılı hastaları izlemiş ve yaklaşık yarısında, ortalama on yılı aşan bir süre içinde Parkinson hastalığı, Lewy cisimcikli demans ya da multipl sistem atrofisi geliştiğini göstermiştir. Bu çalışma, RBD'nin nörodejenerasyonun erken belirteci olduğu görüşünü pekiştirmiştir [2].\n\n### Akılda kalsın\nREM atonisi, rüya sinemasında seyircinin koltuğuna takılı emniyet kemeridir; kemer kopunca seyirci perdedeki kavgaya katılır. Kopan kemerin ardında çoğu zaman sinüklein vardır.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Schenck ve ark.",
+      "yil": 1986,
+      "baslik": "Chronic Behavioral Disorders of Human REM Sleep: A New Category of Parasomnia",
+      "dergi": "Sleep",
+      "doi": "10.1093/sleep/9.2.293",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Iranzo ve ark.",
+      "yil": 2006,
+      "baslik": "Rapid-eye-movement sleep behaviour disorder as an early marker for a neurodegenerative disorder: a descriptive study",
+      "dergi": "The Lancet Neurology",
+      "doi": "10.1016/s1474-4422(06)70476-8",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1930,
+     2951
+    ]
+   }
   },
   {
    "no": 13,
@@ -1843,7 +2076,44 @@
    },
    "kaynak": "Kaplan & Sadock's Synopsis of Psychiatry, 12. bs. (2022), Kişilik Bozuklukları",
    "tekrar": null,
-   "derin": null
+   "derin": {
+    "metin": "### Kısa cevap\nDoğru yanıt **serotonerjik işlevde düşüklüktür**. Beyin omurilik sıvısında (BOS) düşük 5-HIAA ve serotonerjik uyarıya körelmiş prolaktin yanıtı, dürtüsel saldırganlıkla en tekrarlanabilir biçimde ilişkilendirilmiş nörokimyasal bulgulardır.\n\n### Neden böyle?\nDSM-5-TR'de sınırda kişilik bozukluğunun ölçütleri arasında dürtüsellik (ölçüt 4), yineleyen intihar/kendine zarar verme davranışı (ölçüt 5) ve uygunsuz, yoğun öfke ya da öfkeyi denetleyememe (ölçüt 8) yer alır. Antisosyal kişilik bozukluğunda ise dürtüsellik (A3) ile kavgalarla kendini gösteren irritabilite ve saldırganlık (A4) bulunur. Bu ortak boyut, tepkisel ya da dürtüsel saldırganlıktır (provokasyona anlık, planlanmamış yanıt). Bu tür saldırganlık, amaca yönelik \"soğuk\" saldırganlıktan ayrılır.\n\nSerotonin (5-HT), orbitofrontal ve ventromedial prefrontal korteksin amigdala kaynaklı duygusal dürtüleri ketlemesini (baskılamasını) destekler. Serotonerjik iletim zayıfladığında bu yukarıdan aşağı denetim gevşer. Sonuçta tehdit algısı hızla eyleme dönüşür. Merkezî serotonerjik işlev iki yolla ölçülmüştür. Birincisi, BOS'taki 5-HIAA'dır (5-hidroksiindolasetik asit, serotoninin ana yıkım ürünü). İkincisi, fenfluramin gibi serotonin salıverici bir ajanla yapılan \"uyarı testi\"dir (challenge). Bu testte hipotalamustan salınan prolaktinin artışı serotonerjik duyarlılığın dolaylı göstergesidir. Dürtüsel saldırganlığı ve intihar girişimi olan bireylerde bu yanıt küntleşmiş bulunur.\n\nBu çerçeve, SSRI'ların (seçici serotonin geri alım inhibitörleri) kişilik bozukluklarında öfke ve dürtüsellik gibi hedef belirtiler için kullanılmasının temel gerekçesidir.\n\n### Çeldiriciler neden yanlış?\n- **Noradrenerjik iletimde azalma:** Bulgular daha çok ters yöndedir. Artmış noradrenerjik etkinlik uyarılmışlık, irritabilite ve tehdide aşırı duyarlılıkla ilişkilendirilir.\n- **Striatal dopamin sentezinde artış:** Dopamin ödül arayışı ve saldırganlığın pekiştirilmesinde rol oynar. Ancak kişilik bozukluklarındaki dürtüsel saldırganlıkla serotonin kadar tutarlı bir bağı gösterilmemiştir.\n- **Kortikal GABAerjik iletimde artış:** GABA ketleyicidir. Artışı beklenen biçimde sakinleştirici olurdu. Benzodiazepinlerle görülen paradoksal disinhibisyon, bir patofizyoloji modeli değil, ilaç yan etkisidir.\n- **Bazal ön beyin kolinerjik iletiminde azalma:** Bu bulgu dikkat ve bellek bozulmasıyla, özellikle Alzheimer hastalığıyla ilişkilidir. Saldırganlığın temel nörokimyası olarak kabul görmez.\n\n### Araştırmalardan\nLinnoila ve arkadaşları, şiddet suçu işlemiş Fin erkeklerini karşılaştırdı. Dürtüsel şiddet uygulayanlarda BOS 5-HIAA düzeyi, planlı şiddet uygulayanlara göre belirgin biçimde düşüktü [1]. Coccaro ve arkadaşları, kişilik bozukluğu olan hastalarda fenfluraminle uyarılmış prolaktin yanıtının küntleştiğini gösterdi. Bu körelme, dürtüsel saldırganlık ve intihar davranışıyla ilişkiliydi [2]. Siever ise kapsamlı derlemesinde, zayıf prefrontal \"fren\" ile aşırı duyarlı amigdala arasındaki dengesizliği serotonerjik açıdan bütünleştirdi [3].\n\n### Akılda kalsın\nDürtüsel saldırganlık gaz pedalına fazla basılmasından çok fren balatasının aşınmasına benzer. Bu benzetmede balata serotonindir: düşük 5-HIAA, zayıf fren demektir.",
+    "kaynaklar": [
+     {
+      "etiket": "[1]",
+      "yazar": "Linnoila ve ark.",
+      "yil": 1983,
+      "baslik": "Low cerebrospinal fluid 5-hydroxyindoleacetic acid concentration differentiates impulsive from nonimpulsive violent behavior",
+      "dergi": "Life Sciences",
+      "doi": "10.1016/0024-3205(83)90344-2",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[2]",
+      "yazar": "Coccaro ve ark.",
+      "yil": 1989,
+      "baslik": "Serotonergic Studies in Patients With Affective and Personality Disorders",
+      "dergi": "Archives of General Psychiatry",
+      "doi": "10.1001/archpsyc.1989.01810070013002",
+      "dogrulandi": true
+     },
+     {
+      "etiket": "[3]",
+      "yazar": "Siever",
+      "yil": 2008,
+      "baslik": "Neurobiology of Aggression and Violence",
+      "dergi": "American Journal of Psychiatry",
+      "doi": "10.1176/appi.ajp.2008.07111774",
+      "dogrulandi": true
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "tarih": "2027-01-02",
+    "token": [
+     1462,
+     2910
+    ]
+   }
   }
  ]
 }
